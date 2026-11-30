@@ -1,5 +1,7 @@
 # Blog Post Ideas
 
+Research added on 30 November 2026: 200 new how-to ideas across 10 Topics.md entries covering telemetry export and routing, log sampling, Kubernetes workload health, offline artifact and runtime operations, and Prometheus rules. Reddit, Stack Overflow, and upstream community questions informed the titles and related editorial follow-ups; popularity has not been measured. Each title includes research and primary reference links. Check current versions and historical issue status when drafting.
+
 Research added on 28 November 2026: 200 new how-to ideas across 10 Topics.md entries covering telemetry sampling and redaction, metric scale, Kubernetes operations, offline deployment, and Prometheus federation. Recurring Reddit, Stack Overflow, and upstream community questions informed the titles and related editorial follow-ups; popularity has not been measured. Each title includes research and primary reference links. Check current versions and historical issue status when drafting.
 
 Research added on 26 November 2026: 200 new how-to ideas across 10 Topics.md entries covering telemetry, log collection, Kubernetes policy and recovery, and offline package and image delivery. Reddit, Stack Overflow, and upstream community questions informed the titles and related editorial follow-ups; popularity has not been measured. Each title includes research and primary reference links. Check current versions and unresolved issue status when drafting.
@@ -3718,6 +3720,86 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 19. How to Test Pod Priority Deterministically with Artificial Resource Contention and Scheduler Events
 20. Why Kubernetes Cannot Prioritize Containers Within One Pod—and When to Split a Critical Sidecar Out
 
+21. How to Diagnose High-Priority Jobs Rejected by ResourceQuota Before the Scheduler Can Preempt
+
+    Research: [Source](https://github.com/kubernetes/kubernetes/issues/104335) · [Documentation 1](https://kubernetes.io/docs/concepts/policy/resource-quotas/) · [Documentation 2](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/).
+
+22. How to Explain a Preemptor Pod Binding to a Different Node Than nominatedNodeName
+
+    Research: [Source](https://stackoverflow.com/questions/51924683/pod-priority-and-preemption) · [Documentation](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/).
+
+23. How to Investigate Pod Priority Inversions Caused by Incomplete Pod-Level Resource Accounting
+
+    Research: [Source](https://github.com/kubernetes/kubernetes/issues/143972) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/api/v1/resource/helpers.go) · [Documentation 2](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) · [Documentation 3](https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/).
+
+24. How to Verify Why a Pod with preemptionPolicy Never Was Still Preempted
+
+    Research: [Source](https://stackoverflow.com/questions/73771225/can-you-prevent-a-kubernetes-job-from-being-preempted) · [Documentation](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/).
+
+25. How to Give a High-Priority Kubernetes Service More CPU Time Without Confusing PriorityClass with CPU Shares
+
+    Research: [Source](https://stackoverflow.com/questions/69949576/qos-class-of-guaranteed-for-pod-in-kubernetes) · [Documentation 1](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) · [Documentation 2](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/).
+
+26. How to Diagnose OOMKilled Containers That Already Use a High PriorityClass
+
+    Research: [Source](https://stackoverflow.com/questions/51138144/any-way-to-prevent-k8s-pod-eviction) · [Documentation 1](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) · [Documentation 2](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/).
+
+27. How to Separate Kueue Admission Priority from Kubernetes Pod Scheduling Priority
+
+    Research: [Source](https://github.com/kubernetes-sigs/kueue/discussions/3639) · [Documentation](https://kueue.sigs.k8s.io/docs/concepts/workload_priority_class/).
+
+28. How to Diagnose Kueue Preemption When the Job Pods Use preemptionPolicy Never
+
+    Research: [Source](https://github.com/kubernetes-sigs/kueue/discussions/3639) · [Documentation 1](https://kueue.sigs.k8s.io/docs/concepts/workload_priority_class/) · [Documentation 2](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/).
+
+29. How to Reprioritize a Suspended Kueue Job Without Trying to Mutate Running Pod Priority
+
+    Research: [Source](https://github.com/kubernetes-sigs/kueue/issues/9434) · [Documentation 1](https://kueue.sigs.k8s.io/docs/concepts/workload_priority_class/) · [Documentation 2](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/).
+
+30. How to Check PriorityClass Ordering for Deferred In-Place Pod Resize Requests
+
+    Research: [Source](https://github.com/kubernetes/kubernetes/issues/116971) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/).
+
+31. How to Investigate Async Preemption Delays After the Selected Victim Has Already Disappeared
+
+    Research: [Source](https://github.com/kubernetes/kubernetes/issues/141694) · [Documentation](https://github.com/kubernetes/kubernetes/blob/master/pkg/scheduler/framework/plugins/defaultpreemption/default_preemption.go).
+
+32. How to Separate Preemption Attempts, Victim Counts, and Successful Scheduling in Kubernetes Metrics
+
+    Research: [Source 1](https://github.com/kubernetes/kubernetes/issues/141694) · [Source 2](https://www.reddit.com/r/kubernetes/comments/1ck5mgr) · [Documentation 1](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/control-plane-metrics) · [Documentation 2](https://kubernetes.io/docs/reference/instrumentation/metrics/).
+
+33. How to Diagnose Non-Preempting Pod Scale-Up Stalls in Older Cluster Autoscaler Releases
+
+    Research: [Source](https://github.com/kubernetes/autoscaler/issues/6227) · [Documentation 1](https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler/FAQ.md) · [Documentation 2](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/) · [Documentation 3](https://github.com/kubernetes/autoscaler/pull/6577).
+
+34. How to Diagnose a DaemonSet Pod Blocked by maxPods and Equal-Priority Workloads
+
+    Research: [Source](https://github.com/kubernetes/kubernetes/issues/140984) · [Documentation 1](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
+
+35. How to Exclude Infrastructure DaemonSets from a Workload Quota with PriorityClass Scope Selectors
+
+    Research: [Source](https://stackoverflow.com/questions/66029329/is-it-possible-to-use-kubernetes-namespace-quota-excluding-certain-resources) · [Documentation](https://kubernetes.io/docs/concepts/policy/resource-quotas/).
+
+36. How to Check Whether a High-Priority Pod Can Preempt Workloads in Another Namespace
+
+    Research: [Source 1](https://github.com/kubernetes/kubernetes/issues/104335) · [Source 2](https://stackoverflow.com/questions/69460757/disabling-preemption-for-one-node) · [Documentation 1](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/) · [Documentation 2](https://kubernetes.io/docs/concepts/policy/resource-quotas/).
+
+37. How to Find Oversized Resource Requests Behind Preemptions on Apparently Idle Kubernetes Nodes
+
+    Research: [Source 1](https://www.reddit.com/r/kubernetes/comments/1ck5mgr) · [Source 2](https://stackoverflow.com/questions/69949576/qos-class-of-guaranteed-for-pod-in-kubernetes) · [Documentation 1](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) · [Documentation 2](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/).
+
+38. How to Fix Conflicting Kubelet Shutdown Grace Settings When Using Pod Priority Bands
+
+    Research: [Source](https://stackoverflow.com/questions/79718907/is-gkes-15s-pod-termination-grace-period-always-guaranteed-on-preemptible-node) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/staging/src/k8s.io/kubelet/config/v1beta1/types.go) · [Documentation 2](https://kubernetes.io/docs/concepts/cluster-administration/node-shutdown/).
+
+39. How to Distinguish Kubelet Critical-Pod Admission Preemption from Scheduler Preemption
+
+    Research: [Source 1](https://stackoverflow.com/questions/51138144/any-way-to-prevent-k8s-pod-eviction) · [Source 2](https://stackoverflow.com/questions/69460757/disabling-preemption-for-one-node) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/kubelet/metrics/metrics.go) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/).
+
+40. How to Resolve Helm Ownership Conflicts for a Shared Kubernetes PriorityClass
+
+    Research: [Source](https://forums.suse.com/t/longhorn-volume-creation-never-finishes/44485) · [Documentation 1](https://docs.edgedelta.com/second-agent-same-cluster/) · [Documentation 2](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/).
+
 ## Continuous Profiling
 
 1. How to Measure the Real CPU and Memory Overhead of an Always-On Profiler Before a Full Rollout
@@ -5678,6 +5760,86 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 18. How to Remove Stale Recording Rules After Deleting a `PrometheusRule` Resource
 19. How to Make Prometheus Operator Select `PrometheusRule` Resources Across Namespaces
 20. How to Troubleshoot a Rejected `PrometheusRule` with Kubernetes Events and Generated Config
+
+21. How to Count Configured Prometheus Alert Rules Separately from Active Alerts
+
+    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/v80yg6) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/api/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/).
+
+22. How to Fix Prometheus Alerts That Fire on Zero-Valued bool Comparison Results
+
+    Research: [Source 1](https://stackoverflow.com/questions/69870603/how-prometheus-rule-evaluation-works) · [Source 2](https://stackoverflow.com/questions/77555432/alert-not-triggered-in-prometheus) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
+
+23. How to Fail CI When Generated Prometheus Rule Files Contain Duplicate Rules
+
+    Research: [Source 1](https://github.com/prometheus/prometheus/issues/20382) · [Source 2](https://groups.google.com/g/prometheus-users/c/IdmmYqpYy3w/m/Pryenl4dAgAJ) · [Source 3](https://github.com/slok/sloth/issues/211) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/command-line/promtool/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/cmd/promtool/main.go).
+
+24. How to Fix Recording-Rule Label Overrides That Collapse Distinct Prometheus Series
+
+    Research: [Source](https://stackoverflow.com/questions/60928468/monitor-number-of-seconds-since-metric-change-as-prometheus-time-series) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
+
+25. How to Backfill a Chain of Dependent Prometheus Recording Rules in Stages
+
+    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/pegvdz) · [Documentation](https://prometheus.io/docs/prometheus/latest/storage/).
+
+26. How to Model Missing Scrapes and Stale Markers in Prometheus Alert Unit Tests
+
+    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1kh5qbk) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/unit_testing_rules/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/basics/).
+
+27. How to Test Prometheus Error-Ratio Rules with Zero Traffic and Missing Error Series
+
+    Research: [Source](https://github.com/prometheus/prometheus/discussions/20395) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/unit_testing_rules/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
+
+28. How to Test Calendar-Based Prometheus Alerts with a Fixed promtool Start Timestamp
+
+    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1kh5qbk) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/unit_testing_rules/) · [Documentation 2](https://github.com/prometheus/prometheus/releases).
+
+29. How to Assert All Expected Alerts When Multiple Prometheus Rules Share an Alert Name
+
+    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1wcmd20) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/unit_testing_rules/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/).
+
+30. How to Handle Last-Bit Floating-Point Differences in promtool Rule Tests
+
+    Research: [Source](https://github.com/prometheus/prometheus/discussions/20395) · [Documentation](https://prometheus.io/docs/prometheus/latest/configuration/unit_testing_rules/).
+
+31. How to Publish JUnit Results from Prometheus Rule Tests in Offline CI
+
+    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/e1l6ml) · [Documentation](https://prometheus.io/docs/prometheus/latest/command-line/promtool/).
+
+32. How to Run promtool Rule Tests in a Container with Read-Only Rule Files
+
+    Research: [Source](https://github.com/prometheus/prometheus/issues/13703) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/command-line/promtool/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/cmd/promtool/unittest.go).
+
+33. How to Diagnose Experimental PromQL Rules That Pass Validation but Fail promtool Tests
+
+    Research: [Source](https://github.com/prometheus/prometheus/issues/20045) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/command-line/promtool/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/feature_flags/).
+
+34. How to Diagnose Recording-Series Gaps After Removing Duplicate Prometheus Rules
+
+    Research: [Source](https://github.com/prometheus/prometheus/issues/20382) · [Documentation 1](https://github.com/prometheus/prometheus/blob/main/rules/group.go) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/).
+
+35. How to Fix Float and Integer Comparison Errors in Prometheus Alert Annotations
+
+    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1ped6we/alertmanager_change_description_message_based_on/) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/template_reference/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/template_examples/).
+
+36. How to Canary a Replacement Prometheus Alert Before Retiring the Existing Rule
+
+    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1wcmd20) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/api/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/) · [Documentation 3](https://prometheus.io/docs/alerting/latest/configuration/).
+
+37. How to Compare Loaded Prometheus Rule Definitions Across High-Availability Replicas
+
+    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1wcmd20) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/api/).
+
+38. How to Diagnose Prometheus Recording-Rule Samples Discarded as Duplicate Timestamps
+
+    Research: [Source](https://groups.google.com/g/prometheus-users/c/IdmmYqpYy3w/m/Pryenl4dAgAJ) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/rules/group.go).
+
+39. How to Audit Prometheus Rule Dependencies Before Disabling an Exporter
+
+    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1gfrfnz) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/api/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/command-line/promtool/) · [Documentation 3](https://pkg.go.dev/github.com/prometheus/prometheus/rules).
+
+40. How to Detect Prometheus Recording Rules That Evaluate Successfully but Return No Series
+
+    Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/1wcmd20) · [Source 2](https://www.reddit.com/r/PrometheusMonitoring/comments/n4uhnc) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/api/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/).
 
 ## Velero
 
@@ -15639,3 +15801,666 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 20. How to Detect Aging Federated Samples While the Prometheus Federation Target Is Still Up
 
     Research: [Source 1](https://github.com/prometheus/prometheus/issues/5302) · [Source 2](https://stackoverflow.com/questions/65487007/prometheus-fedration-cluster-data-synchronization-logic) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
+
+## OTLP Exporters
+
+1. How to Fix Ignored Signal-Specific OTLP Environment Variables in Manually Configured .NET SDKs
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-dotnet/issues/4154) · [Source 2](https://github.com/open-telemetry/opentelemetry-dotnet/discussions/5236) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
+
+2. How to Resolve NotSupportedException When .NET Libraries Register Both UseOtlpExporter and AddOtlpExporter
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/issues/4940) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
+
+3. How to Keep Separate .NET OTLP Destinations from Sharing the Same Named Exporter Options
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-dotnet/discussions/6002) · [Source 2](https://github.com/open-telemetry/opentelemetry-dotnet/discussions/5236) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
+
+4. How to Diagnose OTLP HTTP Export Failures Caused by Async-Only .NET DelegatingHandlers
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/issues/7299) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
+
+5. How to Restore OTLP HTTP Request Diagnostics After .NET Adds Exporter-Specific Logging Filters
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/issues/7299) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/RELEASENOTES.md).
+
+6. How to Repair Directory Ownership Errors in Experimental .NET OTLP Disk Retry Storage
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/RELEASENOTES.md) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
+
+7. How to Plan an Experimental .NET OTLP Disk Retry Upgrade When Older Buffered Files Will Not Be Replayed
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/RELEASENOTES.md) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/CHANGELOG.md).
+
+8. How to Check .NET OTLP Exporter Versions for Unsafe gRPC Retry Trailer Parsing
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/security/advisories/GHSA-mr8r-92fq-pj8p) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/CHANGELOG.md).
+
+9. How to Resolve NoHttpClient Errors from Conflicting Rust OTLP HTTP Client Features
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-rust/issues/2994) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-rust/blob/main/opentelemetry-otlp/src/lib.rs) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-rust/blob/main/opentelemetry-otlp/CHANGELOG.md).
+
+10. How to Migrate Rust OTLP TLS Features to an Explicit rustls Crypto Provider
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-rust/blob/main/opentelemetry-otlp/CHANGELOG.md) · [Source 2](https://www.reddit.com/r/rust/comments/1eyslrc) · [Documentation](https://github.com/open-telemetry/opentelemetry-rust/blob/main/opentelemetry-otlp/src/lib.rs).
+
+11. How to Diagnose Rust OTLP Shutdown Hangs on Single-Worker Tokio Runtimes
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-rust/issues/3542) · [Source 2](https://www.reddit.com/r/rust/comments/1fvlv98) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-rust/blob/main/opentelemetry-otlp/src/lib.rs) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-rust/blob/main/opentelemetry-sdk/CHANGELOG.md).
+
+12. How to Test Whether C++ OTLP ForceFlush Actually Finishes In-Flight Requests Before Exit
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-cpp/issues/4339) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-cpp/blob/main/exporters/otlp/src/otlp_http_exporter.cc) · [Documentation 2](https://opentelemetry.io/docs/specs/otel/trace/sdk/).
+
+13. How to Bound Python OTLP Retry and Shutdown Time After Upgrading the Exporter
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-python/issues/4043) · [Source 2](https://github.com/open-telemetry/opentelemetry-python/issues/4331) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-python/blob/main/CHANGELOG.md) · [Documentation 2](https://opentelemetry.io/docs/specs/otel/protocol/exporter/).
+
+14. How to Fix Percent-Encoded Commas Splitting .NET OTLP Header Values into Extra Headers
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/pull/8075) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/CHANGELOG.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
+
+15. How to Restore HTTPS_PROXY Support After Python OTLP HTTP Exporter 1.45.0 Bypasses the Proxy
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-python/issues/5710) · [Source 2](https://github.com/open-telemetry/opentelemetry-python/pull/5714) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-python/blob/main/CHANGELOG.md) · [Documentation 2](https://opentelemetry-python.readthedocs.io/en/latest/exporter/otlp/otlp.html).
+
+16. How to Distinguish OTLP ResourceExhausted Throttling from a Permanently Rejected Oversized Batch
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/5022) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/otlpexporter/otlp.go) · [Documentation 2](https://opentelemetry.io/docs/specs/otlp/).
+
+17. How to Handle a Single Oversized Span That Still Exceeds OTLP Limits After Reducing Batch Count
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/5022) · [Documentation 1](https://opentelemetry.io/docs/specs/otel/protocol/exporter/) · [Documentation 2](https://opentelemetry.io/docs/specs/otlp/).
+
+18. How to Choose Explicit Retryable gRPC Codes for Python OTLP Exporters
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/pull/4917) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-python/blob/main/CHANGELOG.md) · [Documentation 2](https://opentelemetry-python.readthedocs.io/en/latest/exporter/otlp/otlp.html).
+
+19. How to Rebuild a C++ OTLP HTTP Exporter with zlib Support to Enable Gzip
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-cpp/pull/2530) · [Documentation](https://github.com/open-telemetry/opentelemetry-cpp/blob/main/CHANGELOG.md).
+
+20. How to Diagnose Go OTLP Metric Timeouts That Hide a Collector Routing Error
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-go/issues/5536) · [Documentation 1](https://pkg.go.dev/go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
+
+
+## Telemetry Routing
+
+1. How to Archive All Logs and Route Errors with Copy and Move Actions in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Source 2](https://www.reddit.com/r/Observability/comments/1kr1cz6) · [Source 3](https://stackoverflow.com/questions/76533269/can-i-configure-multiple-exporters-with-different-filters) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
+
+2. How to Migrate Removed match_once Settings in the Alpha OpenTelemetry Routing Connector Without Duplicating Default Streams
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
+
+3. How to Debug Route Ordering with Copy and Move Actions in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
+
+4. How to Send One Matching Batch to Multiple Pipelines in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30663) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector/discussions/12476) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
+
+5. How to Set an Explicit OTTL Context for Catch-All Conditions in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
+
+6. How to Migrate Log-Body Routing from the Legacy OpenTelemetry Processor to the Alpha Routing Connector
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/20298) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
+
+7. How to Share the Alpha OpenTelemetry Routing Connector Across Signals Without Crossing Pipeline Types
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/43897) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/35762) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector/blob/main/connector/README.md).
+
+8. How to Migrate request Header Conditions to otelcol Metadata Paths in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/20913) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
+
+9. How to Separate OTTL Evaluation Errors from Unmatched Records in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/27020) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
+
+10. How to Diagnose Missing service.name Retry Loops in Older OpenTelemetry Collector Metric Routing
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/41550) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/filterprocessor/README.md).
+
+11. How to Profile CPU Spikes When Alpha OpenTelemetry streamID Routing Splits High-Cardinality Metric Batches
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49725) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/pprofextension/README.md).
+
+12. How to Detect Duplicate Logs on Healthy Backends During OpenTelemetry Load-Balancing Exporter Retries
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47600) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
+
+13. How to Test Whether One Failed Destination Blocks Other Routes in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/31775) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://opentelemetry.io/docs/collector/resiliency/).
+
+14. How to Measure the Memory Cost of Copy Actions in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/28900) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
+
+15. How to Generate Static Tables for Changing Tenant Inventories in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/36809) · [Source 2](https://www.reddit.com/r/OpenTelemetry/comments/1pk0il9/leveraging_multitenancy_for_tracing/) · [Source 3](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48895) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://opentelemetry.io/docs/collector/configuration/).
+
+16. How to Diagnose Empty Backend Addresses in an OpenTelemetry Collector Kubernetes Resolver
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/44472) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
+
+17. How to Compare Metric-Name and Stream-ID Routing in the OpenTelemetry Collector's Alpha Metric Load Balancing
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49725) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/41550) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
+
+18. How to Disambiguate Same-Named Log and Resource Attributes in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/27020) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/20298) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
+
+19. How to Compact Resource Groups Split by Fine-Grained Routes in the Alpha OpenTelemetry Routing Connector
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/groupbyattrsprocessor/README.md).
+
+20. How to Verify Destination Counts Before Changing Alpha OpenTelemetry Routing Connector Rules
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/28900) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30663) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/debugexporter/README.md).
+
+
+## Log Sampling
+
+1. How to Find Logs Dropped by Zap Production Sampling Inside Fast Loops
+
+    Research: [Source](https://github.com/uber-go/zap/discussions/1113) · [Documentation](https://github.com/uber-go/zap/blob/master/FAQ.md).
+
+2. How to Diagnose Cross-Request Log Loss When Zap Samples Identical Messages
+
+    Research: [Source 1](https://github.com/uber-go/zap/discussions/1113) · [Source 2](https://stackoverflow.com/questions/51244871/how-to-add-new-columns-fields-to-a-zap-log-entry) · [Documentation 1](https://pkg.go.dev/go.uber.org/zap/zapcore) · [Documentation 2](https://github.com/uber-go/zap/blob/master/FAQ.md).
+
+3. How to Count Zap Sampling Drops with SamplerHook Without Re-Logging Each Dropped Entry
+
+    Research: [Source](https://github.com/uber-go/zap/discussions/1113) · [Documentation](https://pkg.go.dev/go.uber.org/zap/zapcore).
+
+4. How to Avoid Expensive Field Construction for Log Entries That Zap Will Sample Out
+
+    Research: [Source](https://github.com/uber-go/zap/discussions/1113) · [Documentation](https://pkg.go.dev/go.uber.org/zap).
+
+5. How to Keep Error Logs Unsampled While Applying Zerolog Burst Sampling to Debug Output
+
+    Research: [Source 1](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Source 2](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://github.com/rs/zerolog/blob/master/README.md).
+
+6. How to Temporarily Disable Zerolog Sampling During an Incident and Restore It Afterwards
+
+    Research: [Source](https://www.reddit.com/r/devops/comments/udgohy) · [Documentation](https://github.com/rs/zerolog/blob/master/README.md).
+
+7. How to Distinguish Zerolog Sampler Drops from a Full Nonblocking Writer Buffer
+
+    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://github.com/rs/zerolog/blob/master/README.md).
+
+8. How to Sample All Logs for a Transaction Together with Vector key_field
+
+    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
+
+9. How to Explain Why Vector Transaction Sampling Does Not Keep the Configured Percentage of Log Lines
+
+    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
+
+10. How to Keep Critical Events Out of Vector Sampling with an Explicit Exclusion Condition
+
+    Research: [Source](https://www.reddit.com/r/devops/comments/udgohy) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
+
+11. How to Record Vector Sampling Rates in Events for Downstream Count Estimates
+
+    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
+
+12. How to Split a Vector Log Stream for Pipeline Experiments Without Losing the Unsampled Remainder
+
+    Research: [Source](https://github.com/vectordotdev/vector/issues/16432) · [Documentation 1](https://vector.dev/docs/reference/configuration/transforms/sample/) · [Documentation 2](https://vector.dev/docs/reference/configuration/transforms/route/) · [Documentation 3](https://vector.dev/docs/reference/vrl/functions/).
+
+13. How to Test Vector Log Sampling Counts Across Input Bursts Instead of Checking Only Event Content
+
+    Research: [Source](https://github.com/vectordotdev/vector/issues/20278) · [Documentation 1](https://vector.dev/docs/reference/configuration/unit-tests/) · [Documentation 2](https://vector.dev/docs/reference/configuration/transforms/sample/).
+
+14. How to Choose a Fallback Key for Logs Without Trace IDs in the Alpha OpenTelemetry Probabilistic Sampler
+
+    Research: [Source 1](https://www.reddit.com/r/microservices/comments/1b3xh57) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md).
+
+15. How to Diagnose Logs Refused for Missing Randomness by the Alpha OpenTelemetry Probabilistic Sampler
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md).
+
+16. How to Set Percentage-Based Log Priorities in the Alpha OpenTelemetry Probabilistic Sampler
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md).
+
+17. How to Preserve Threshold Attributes from the Alpha OpenTelemetry Log Sampler Through Transforms
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
+
+18. How to Compare Retained Log Cohorts Before Changing the Alpha OpenTelemetry Sampler's Hash Seed
+
+    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Source 2](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md).
+
+19. How to Estimate the Chance That Log Sampling Misses Every Occurrence of a Rare Error
+
+    Research: [Source 1](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Source 2](https://www.reddit.com/r/devops/comments/udgohy) · [Documentation](https://opentelemetry.io/docs/concepts/sampling/).
+
+20. How to Detect Compounded Log Loss When Both the Application Logger and OpenTelemetry Collector Sample Events
+
+    Research: [Source 1](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md) · [Documentation 2](https://github.com/rs/zerolog/blob/master/README.md).
+
+
+## Liveness Probes
+
+1. How to Fix Malformed HTTP POST Arguments in a Kubernetes Exec Liveness Probe
+
+    Research: [Source 1](https://stackoverflow.com/questions/75950328/why-curl-doesnt-work-in-livenessprobe-in-kubernetes) · [Source 2](https://stackoverflow.com/questions/53807528/liveness-probe-with-http-post) · [Documentation 1](https://curl.se/docs/manpage.html) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
+
+2. How to Preserve Failure Exit Codes in Kubernetes Exec Probes That Use Shell Pipelines
+
+    Research: [Source](https://stackoverflow.com/questions/67462890/kubernetes-how-to-write-livenessprobe-and-readinessprobe-with-exec-having-pipe) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
+
+3. How to Fix Django ALLOWED_HOSTS Errors in Kubernetes Liveness Probes
+
+    Research: [Source](https://stackoverflow.com/questions/72891864/my-k8s-liveness-probe-isnt-setting-the-host) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
+
+4. How to Stop Kubernetes HTTP Liveness Probes from Producing Broken-Pipe Logs on Large Responses
+
+    Research: [Source](https://stackoverflow.com/questions/75099674/kubernetes-liveness-httpget-probe-closes-the-connection-before-reading-the-ent) · [Documentation](https://github.com/kubernetes/kubernetes/blob/master/pkg/probe/http/http.go).
+
+5. How to Verify That a Changed Liveness Probe Reached Every StatefulSet Pod
+
+    Research: [Source](https://stackoverflow.com/questions/70836362/pods-in-statefulset-still-terminating-after-the-old-liveness-probe-time) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/).
+
+6. How to Monitor Certificate Expiry When an HTTPS Liveness Probe Still Passes
+
+    Research: [Source](https://stackoverflow.com/questions/53354180/how-to-prevent-kubernates-probing-https) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
+
+7. How to Combine Several In-Process Health Checks into One Kubernetes Liveness Result
+
+    Research: [Source](https://stackoverflow.com/questions/49172671/multiple-liveness-probes-in-kuberenetes) · [Documentation 1](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) · [Documentation 2](https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/pod-v1/#Probe).
+
+8. How to Capture Failed Exec-Probe Output When It Is Missing from kubectl logs
+
+    Research: [Source](https://stackoverflow.com/questions/34455040/kubernetes-liveness-probe-logging) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
+
+9. How to Measure Liveness Probe Timing When timeoutSeconds Exceeds periodSeconds
+
+    Research: [Source 1](https://stackoverflow.com/questions/66687912/kubernetes-health-check-timeoutseconds-exceeds-periodseconds/66688056) · [Source 2](https://stackoverflow.com/questions/77801283/kubernetes-health-probe-periodseconds-clarification) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/kubelet/prober/worker.go) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
+
+10. How to Tell Whether a Liveness Failure Restarted a Container or Recreated Its Pod
+
+    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1t72z3x/replacing_pods_which_are_failing_liveness_probes/) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/).
+
+11. How to Measure Liveness Recovery Time When CrashLoopBackOff Dominates the Probe Interval
+
+    Research: [Source](https://stackoverflow.com/questions/70183300/what-happens-when-kubernetes-liveness-probe-return-false) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/).
+
+12. How to Recheck Exec-Probe Timeout Behavior After a Kubernetes or Runtime Upgrade
+
+    Research: [Source](https://stackoverflow.com/questions/63887314/timeout-in-exec-type-container-probe) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
+
+13. How to Find Zombie Processes Created by Kubernetes Exec Health Checks
+
+    Research: [Source](https://github.com/k3s-io/k3s/issues/5675) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
+
+14. How to Correlate Liveness Probe Timeouts with Container CPU Throttling
+
+    Research: [Source](https://stackoverflow.com/questions/68007937/k8s-readiness-and-liveness-probes-failing-even-though-the-endpoints-are-working) · [Documentation 1](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
+
+15. How to Read a Kubernetes Probe Credential from a Mounted Secret Without Embedding It in httpHeaders
+
+    Research: [Source](https://stackoverflow.com/questions/41774643/define-a-livenessprobe-with-secret-httpheaders) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
+
+16. How to Check Whether Verbose Kubelet Probe Logs Expose Authorization Headers
+
+    Research: [Source](https://github.com/kubernetes/kubernetes/issues/140174) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
+
+17. How to Verify Startup-Probe Gating After a Liveness-Triggered Container Restart
+
+    Research: [Source](https://github.com/kubernetes/kubernetes/issues/141155) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
+
+18. How to Reject Stale Heartbeat Files After a Kubernetes Container Restarts
+
+    Research: [Source](https://stackoverflow.com/questions/68695228/is-there-a-liveness-probe-in-kubernetes-that-can-catch-when-a-python-container-f) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
+
+19. How to Explain a Passing MySQL Liveness Probe That Logs Access Denied
+
+    Research: [Source](https://stackoverflow.com/questions/77036325/mysql-container-liveness-and-readiness-probes-work-but-cause-a-lot-of-error-logs/77037403) · [Documentation 1](https://dev.mysql.com/doc/refman/8.4/en/mysqladmin.html) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
+
+20. How to Verify That a Failing Sidecar Liveness Probe Leaves the Main Container Running
+
+    Research: [Source](https://stackoverflow.com/questions/70183300/what-happens-when-kubernetes-liveness-probe-return-false) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
+
+
+## DaemonSets
+
+1. How to Stage a DaemonSet First Install Across Node Cohorts Without an API Server Surge
+
+    Research: [Source](https://www.reddit.com/r/RedditEng/comments/1mhlq5t) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
+
+2. How to Choose a DaemonSet Surge Strategy When Old and New Pods Bind the Same Host Port
+
+    Research: [Source 1](https://www.reddit.com/r/kubernetes/comments/mn8909) · [Source 2](https://stackoverflow.com/questions/58807598/how-do-i-expose-each-individual-pod-in-a-daemonset-without-hostnetwork) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
+
+3. How to Prevent Old and New DaemonSet Agents from Sharing a Writable Cursor Directory During Surge
+
+    Research: [Source](https://www.reddit.com/r/kubernetes/comments/mn8909) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go) · [Documentation 2](https://docs.edgedelta.com/second-agent-same-cluster/).
+
+4. How to Diagnose a DaemonSet with DESIRED Zero Before Restarting Controllers
+
+    Research: [Source](https://stackoverflow.com/questions/36407449/daemonset-doesnt-create-any-pods) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
+
+5. How to Reconcile DaemonSet numberMisscheduled After Node Label Changes
+
+    Research: [Source](https://github.com/kubernetes/kubernetes/issues/118823) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Documentation 2](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go).
+
+6. How to Investigate Clock Skew When Ready DaemonSet Pods Never Become Available
+
+    Research: [Source](https://github.com/kubernetes/kubernetes/issues/29229) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
+
+7. How to Put a CI Timeout Around a DaemonSet Rollout That Has No Deployment Progress Deadline
+
+    Research: [Source](https://stackoverflow.com/questions/67281173/why-k8s-rolling-update-didnt-stop-update-when-crashloopbackoff-pods-more-than-m) · [Documentation 1](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_status/) · [Documentation 2](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
+
+8. How to Inspect DaemonSet ControllerRevisions Before Rolling Back a Broken Agent Image
+
+    Research: [Source](https://stackoverflow.com/questions/67281173/why-k8s-rolling-update-didnt-stop-update-when-crashloopbackoff-pods-more-than-m) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/rollback-daemon-set/).
+
+9. How to Find DaemonSet Pods Still Running an Old Image Under the OnDelete Strategy
+
+    Research: [Source](https://stackoverflow.com/questions/52866960/kubernetes-how-to-gracefully-delete-pods-in-daemonset) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Documentation 2](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
+
+10. How to Confirm Which DaemonSet Pods Remain After kubectl drain --ignore-daemonsets
+
+    Research: [Source](https://www.reddit.com/r/kubernetes/comments/12770yi) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
+
+11. How to Keep a DaemonSet Off a Maintenance Node When Cordon Alone Does Not Work
+
+    Research: [Source](https://www.reddit.com/r/kubernetes/comments/12770yi) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
+
+12. How to Make One-Time DaemonSet Node Initialization Safe to Repeat After Pod Recreation
+
+    Research: [Source](https://stackoverflow.com/questions/76968325/making-daemonset-node-initialisation-pod-run-only-once-per-node) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
+
+13. How to Detect Stale Running Status for DaemonSet Pods on Powered-Off Nodes
+
+    Research: [Source](https://stackoverflow.com/questions/57074816/node-power-off-but-still-showing-daemonset-pod-running) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/).
+
+14. How to Distinguish Expected DaemonSet Surge Pods from Duplicate Controller Ownership
+
+    Research: [Source](https://www.reddit.com/r/kubernetes/comments/mn8909) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
+
+15. How to Add New DaemonSet Labels Without Changing Its Immutable Selector
+
+    Research: [Source](https://stackoverflow.com/questions/53304461/error-selector-does-not-match-template-labels) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
+
+16. How to Exclude Fargate Virtual Nodes from DaemonSet Eligibility in a Hybrid EKS Cluster
+
+    Research: [Source](https://stackoverflow.com/questions/78631383/how-to-prevent-daemonsets-scheduling-to-fargate-nodes) · [Documentation 1](https://docs.aws.amazon.com/eks/latest/userguide/fargate.html) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
+
+17. How to Diagnose Node-Local DaemonSet Service Failures When Other Nodes Still Have Healthy Endpoints
+
+    Research: [Source](https://stackoverflow.com/questions/63191191/do-services-send-traffic-to-local-pods-first) · [Documentation](https://kubernetes.io/docs/concepts/services-networking/service-traffic-policy/).
+
+18. How to Trace Simultaneous DaemonSet Restarts to a Template Change or Container Failure
+
+    Research: [Source](https://stackoverflow.com/questions/78520845/kubernetes-daemonset-pods-getting-restarted-for-no-clear-reason) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) · [Documentation 2](https://kubernetes.io/docs/tasks/manage-daemon/rollback-daemon-set/).
+
+19. How to Stop a DaemonSet Rollout from Advancing Before Its Agent Has Finished Warming Up
+
+    Research: [Source](https://stackoverflow.com/questions/67281173/why-k8s-rolling-update-didnt-stop-update-when-crashloopbackoff-pods-more-than-m) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
+
+20. How to Diagnose DaemonSet Surge Rollouts Stuck After Removing a Toleration
+
+    Research: [Source](https://github.com/kubernetes/kubernetes/issues/118823) · [Documentation 1](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/) · [Documentation 2](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go).
+
+
+## Cosign
+
+1. How to Diagnose Missing Signature Annotations After Upgrading to Cosign 3
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/4504) · [Documentation 1](https://docs.sigstore.dev/cosign/verifying/verify/) · [Documentation 2](https://github.com/sigstore/cosign/releases).
+
+2. How to Diagnose Cosign sign-blob Memory Spikes When Signing Large Release Files
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/5226) · [Documentation](https://github.com/sigstore/cosign/blob/main/cmd/cosign/cli/sign/sign_blob.go).
+
+3. How to Detect Signatures Omitted from a Successful Cosign Save Operation
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/5258) · [Documentation 1](https://github.com/sigstore/cosign/blob/main/pkg/oci/layout/write.go) · [Documentation 2](https://docs.sigstore.dev/cosign/verifying/verify/).
+
+4. How to Diagnose CI Log Stalls Caused by Large Cosign attest-blob Output
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/5205) · [Documentation 1](https://github.com/sigstore/cosign/blob/v3.1.4/cmd/cosign/cli/attest/attest_blob.go) · [Documentation 2](https://github.com/sigstore/cosign/blob/main/cmd/cosign/cli/attest/attest_blob.go).
+
+5. How to Diagnose Cosign Signature Uploads Going to the Wrong Repository with COSIGN_REPOSITORY
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/5033) · [Documentation](https://github.com/sigstore/cosign/blob/main/README.md).
+
+6. How to Test Cosign Authentication Separately for Image and Signature Repositories
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/5037) · [Documentation](https://github.com/sigstore/cosign/blob/main/README.md).
+
+7. How to Resolve Cosign Signing Failures in GitLab CI Caused by Docker Credential File Paths
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/3015) · [Documentation 1](https://github.com/sigstore/cosign/blob/main/README.md) · [Documentation 2](https://docs.sigstore.dev/cosign/key_management/signing_with_self-managed_keys/).
+
+8. How to Authenticate Cosign to Multiple Private Registries from a CI Credential Configuration
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/4123) · [Documentation](https://github.com/sigstore/cosign/blob/main/README.md).
+
+9. How to Sign a Podman-Built Image When Cosign Rejects containers-storage References
+
+    Research: [Source](https://www.reddit.com/r/podman/comments/1vfogc9/hitting_roadblock_on_local_image_signing/) · [Documentation](https://github.com/sigstore/cosign/blob/main/README.md).
+
+10. How to Diagnose Podman Signature Rejection After a Cosign Bundle-Format Change
+
+    Research: [Source](https://www.reddit.com/r/podman/comments/1sqmeze/podman_verify_cosigne_signature/) · [Documentation 1](https://github.com/sigstore/cosign/releases) · [Documentation 2](https://github.com/containers/container-libs/blob/main/image/docs/containers-policy.json.5.md).
+
+11. How to Prepare a Cosign Binary with PKCS#11 Support for an Offline Signing Host
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/3354) · [Documentation](https://docs.sigstore.dev/cosign/signing/pkcs11/).
+
+12. How to Select the Correct PKCS#11 Token and Key URI for Cosign Image Signing
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/3354) · [Documentation](https://docs.sigstore.dev/cosign/signing/pkcs11/).
+
+13. How to Diagnose Public-Key and Certificate Mismatches in Cosign HSM Verification
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/3354) · [Documentation 1](https://docs.sigstore.dev/cosign/signing/pkcs11/) · [Documentation 2](https://docs.sigstore.dev/cosign/verifying/verify/).
+
+14. How to Investigate YubiKey Signing Failures After Moving to Cosign 3
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/4748) · [Documentation 1](https://github.com/sigstore/cosign/releases) · [Documentation 2](https://docs.sigstore.dev/cosign/key_management/hardware-based-tokens/).
+
+15. How to Plan a Cosign Signing-Key Migration When Existing Keys Are in OpenPGP Format
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/3141) · [Documentation](https://docs.sigstore.dev/cosign/key_management/import-keypair/).
+
+16. How to Test Cosign Verification Policies with Deliberately Invalid Artifacts
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/5172) · [Documentation](https://docs.sigstore.dev/cosign/verifying/verify/).
+
+17. How to Capture Cosign Verification Results Reliably When CLI Success Messages Change
+
+    Research: [Source 1](https://github.com/sigstore/cosign/issues/5172) · [Source 2](https://github.com/sigstore/cosign/issues/4817) · [Documentation 1](https://github.com/sigstore/cosign/blob/main/doc/cosign.md) · [Documentation 2](https://docs.sigstore.dev/cosign/verifying/verify/).
+
+18. How to Fix Cosign Annotation Parsing Errors for Values Containing Equals Signs
+
+    Research: [Source](https://github.com/sigstore/cosign/pull/4957) · [Documentation 1](https://github.com/sigstore/cosign/releases) · [Documentation 2](https://docs.sigstore.dev/cosign/verifying/verify/).
+
+19. How to Sign Release Archives and SBOM Files with Cosign in a Noninteractive CI Workflow
+
+    Research: [Source](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/issues/2479) · [Documentation 1](https://github.com/sigstore/docs/blob/main/content/en/cosign/signing/signing_with_blobs.md) · [Documentation 2](https://docs.sigstore.dev/cosign/key_management/signing_with_self-managed_keys/).
+
+20. How to Distinguish Cosign Referrer Fetch Failures from Missing Attestations
+
+    Research: [Source](https://github.com/sigstore/cosign/issues/5216) · [Documentation](https://github.com/sigstore/cosign/blob/main/pkg/cosign/verify.go).
+
+
+## BuildKit
+
+1. How to Diagnose BuildKit Local Cache Export Failures from Concurrent Ingest-File Renames
+
+    Research: [Source 1](https://github.com/moby/buildkit/pull/7153#issuecomment-5785957508) · [Source 2](https://github.com/moby/buildkit/pull/7187) · [Documentation 1](https://docs.docker.com/build/cache/backends/local/) · [Documentation 2](https://github.com/moby/buildkit/releases/tag/v0.35.0).
+
+2. How to Mirror and Pin the Dockerfile Frontend Used by an Air-Gapped BuildKit Builder
+
+    Research: [Source](https://github.com/moby/buildkit/issues/5214) · [Documentation](https://docs.docker.com/build/buildkit/frontend/).
+
+3. How to Bootstrap a Buildx Builder from a Mirrored BuildKit Image Without Docker Hub Access
+
+    Research: [Source](https://github.com/moby/buildkit/issues/5214) · [Documentation](https://docs.docker.com/build/builders/drivers/docker-container/).
+
+4. How to Use a Local OCI Layout as a Named BuildKit Context for Disconnected Builds
+
+    Research: [Source](https://stackoverflow.com/questions/69008316/docker-use-local-image-with-buildx) · [Documentation](https://docs.docker.com/reference/cli/docker/buildx/build/).
+
+5. How to Verify Vendored Python Dependencies in a BuildKit Stage with Networking Disabled
+
+    Research: [Source](https://github.com/moby/buildkit/issues/5214) · [Documentation](https://github.com/moby/buildkit/blob/master/frontend/dockerfile/docs/reference.md).
+
+6. How to Diagnose Stale BuildKit COPY Cache Hits After Directory Permission Changes
+
+    Research: [Source](https://github.com/moby/buildkit/issues/7176) · [Documentation 1](https://docs.docker.com/build/cache/invalidation/) · [Documentation 2](https://github.com/moby/buildkit/blob/master/cache/contenthash/checksum.go).
+
+7. How to Restore a Specific Local BuildKit Cache Manifest After an Offline Transfer
+
+    Research: [Source](https://github.com/moby/buildkit/issues/1474) · [Documentation](https://docs.docker.com/build/cache/backends/local/).
+
+8. How to Diagnose Slow BuildKit Cache Hits Caused by Layer Download and Extraction
+
+    Research: [Source 1](https://github.com/moby/buildkit/issues/6499) · [Source 2](https://www.reddit.com/r/devops/comments/ugz2b4) · [Documentation](https://github.com/moby/buildkit/blob/master/README.md).
+
+9. How to Load Internal Registry CA Certificates from the Correct Rootless BuildKit Configuration
+
+    Research: [Source 1](https://github.com/moby/buildkit/issues/6406) · [Source 2](https://github.com/moby/buildkit/issues/6068) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/buildkitd.toml.md).
+
+10. How to Diagnose BuildKit Registry Login Failures at a Separate OAuth Token Endpoint
+
+    Research: [Source 1](https://github.com/moby/buildkit/issues/6416) · [Source 2](https://github.com/moby/buildkit/issues/4808) · [Documentation 1](https://github.com/moby/buildkit/blob/master/docs/buildkitd.toml.md) · [Documentation 2](https://github.com/moby/buildkit/blob/master/docs/reference/buildctl.md).
+
+11. How to Configure an Internal HTTP Registry for Rootless BuildKit Without Mixing TLS Options
+
+    Research: [Source](https://github.com/moby/buildkit/issues/5429) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/buildkitd.toml.md).
+
+12. How to Diagnose BuildKit Proxy TLS Failures After Updating CA Certificates in a RUN Step
+
+    Research: [Source](https://github.com/moby/buildkit/issues/7185) · [Documentation 1](https://github.com/moby/buildkit/blob/v0.35.0/docs/proxy.md) · [Documentation 2](https://github.com/moby/buildkit/releases/tag/v0.31.0).
+
+13. How to Diagnose Rootless BuildKit Failures Caused by Blocked User-Namespace Creation
+
+    Research: [Source 1](https://www.reddit.com/r/openshift/comments/1i6jlx6) · [Source 2](https://github.com/rootless-containers/rootlesskit/issues/198) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/rootless.md).
+
+14. How to Diagnose Rootless BuildKit proc Mount Errors When Process Sandboxing Is Enabled
+
+    Research: [Source](https://github.com/moby/buildkit/issues/4073) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/rootless.md).
+
+15. How to Diagnose fuse-overlayfs Extended-Attribute Failures in Rootless BuildKit
+
+    Research: [Source](https://github.com/moby/buildkit/issues/5478) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/rootless.md).
+
+16. How to Check Host Prerequisites for Rootless BuildKit on Bottlerocket
+
+    Research: [Source](https://github.com/moby/buildkit/issues/4667) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/rootless.md).
+
+17. How to Separate Pull and Push Credentials for BuildKit Builds Using Buildx
+
+    Research: [Source 1](https://www.reddit.com/r/docker/comments/1jzpzyi) · [Source 2](https://github.com/moby/moby/issues/37569) · [Documentation](https://docs.docker.com/build/building/registry-auth/).
+
+18. How to Investigate BuildKit Cache Snapshot Not Found Errors Before Pruning a Shared Builder
+
+    Research: [Source](https://github.com/moby/buildkit/issues/6977) · [Documentation 1](https://github.com/moby/buildkit/blob/master/README.md) · [Documentation 2](https://github.com/moby/buildkit/releases).
+
+19. How to Diagnose BuildKit Proxy-Network TLS Failures in Python and Node.js
+
+    Research: [Source](https://github.com/moby/buildkit/issues/7186) · [Documentation 1](https://github.com/moby/buildkit/blob/v0.35.0/docs/proxy.md) · [Documentation 2](https://github.com/moby/buildkit/releases/tag/v0.31.0) · [Documentation 3](https://github.com/moby/buildkit/releases/tag/v0.33.0).
+
+20. How to Identify Image and Git Fetches Outside BuildKit Exec Proxy Enforcement
+
+    Research: [Source](https://github.com/moby/buildkit/issues/7186) · [Documentation 1](https://github.com/moby/buildkit/blob/v0.35.0/docs/proxy.md) · [Documentation 2](https://github.com/moby/buildkit/releases/tag/v0.31.0) · [Documentation 3](https://github.com/moby/buildkit/releases/tag/v0.33.0).
+
+
+## CRI-O
+
+1. How to Import Offline Image Archives into the Image Store Used by CRI-O
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/5696) · [Documentation](https://github.com/cri-o/cri-o/blob/main/transfer.md).
+
+2. How to Diagnose Images Visible in Podman but Missing from CRI-O
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/5696) · [Documentation 1](https://github.com/cri-o/cri-o/blob/main/cri.md) · [Documentation 2](https://github.com/containers/container-libs/blob/main/storage/docs/containers-storage.conf.5.md).
+
+3. How to Verify a Mirrored CRI-O Pause Image Matches Every Kubernetes Node Architecture
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/1512) · [Documentation](https://kubernetes.io/docs/setup/production-environment/container-runtimes/).
+
+4. How to Provide Separate Pull Credentials for a Private CRI-O Pause Image
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/5696) · [Documentation](https://github.com/cri-o/cri-o/blob/main/docs/crio.conf.5.md).
+
+5. How to Prevent Unqualified CRI-O Image-Volume References from Resolving to an Unexpected Registry
+
+    Research: [Source 1](https://github.com/cri-o/cri-o/issues/8780) · [Source 2](https://www.reddit.com/r/kubernetes/comments/d8g0yq) · [Documentation](https://github.com/containers/container-libs/blob/main/image/docs/containers-registries.conf.5.md).
+
+6. How to Trace Which Registry Mirror CRI-O Actually Used for an Image Pull
+
+    Research: [Source 1](https://www.reddit.com/r/kubernetes/comments/17dyskk) · [Source 2](https://www.reddit.com/r/openshift/comments/jsysld) · [Documentation 1](https://github.com/containers/container-libs/blob/main/image/docs/containers-registries.conf.5.md) · [Documentation 2](https://github.com/cri-o/cri-o/blob/main/README.md).
+
+7. How to Keep CRI-O Registry Rewrites Confined to an Internal Namespace Prefix
+
+    Research: [Source](https://www.reddit.com/r/kubernetes/comments/17dyskk) · [Documentation](https://github.com/containers/container-libs/blob/main/image/docs/containers-registries.conf.5.md).
+
+8. How to Test CRI-O Registry Mirror Failover When a Pull-Through Cache Is Unavailable
+
+    Research: [Source 1](https://www.reddit.com/r/kubernetes/comments/rre1zk) · [Source 2](https://www.reddit.com/r/kubernetes/comments/17dyskk) · [Documentation](https://github.com/containers/container-libs/blob/main/image/docs/containers-registries.conf.5.md).
+
+9. How to Configure the CRI-O Credential Provider for Registry Mirrors Using Kubernetes Secrets
+
+    Research: [Source](https://www.cncf.io/blog/2026/03/09/registry-mirror-authentication-with-kubernetes-secrets/) · [Documentation 1](https://github.com/cri-o/crio-credential-provider) · [Documentation 2](https://github.com/cri-o/crio-credential-provider/blob/main/test/README.md).
+
+10. How to Diagnose CRI-O Startup Failure After a Blank Registry Prefix Is Generated
+
+    Research: [Source](https://access.redhat.com/solutions/6964437) · [Documentation](https://github.com/containers/container-libs/blob/main/image/docs/containers-registries.conf.5.md).
+
+11. How to Adjust CRI-O Image-Pull Progress Timeouts for Slow Internal Registries
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/8764) · [Documentation](https://github.com/cri-o/cri-o/blob/main/docs/crio.conf.5.md).
+
+12. How to Verify Unpinned CRI-O Images Become Eligible for Kubelet Garbage Collection
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/8202) · [Documentation 1](https://github.com/cri-o/cri-o/blob/main/docs/crio.conf.5.md) · [Documentation 2](https://github.com/cri-o/cri-o/blob/main/server/image_status.go).
+
+13. How to Reserve Offline Recovery Images Without Pinning the Entire CRI-O Cache
+
+    Research: [Source 1](https://github.com/cri-o/cri-o/issues/8202) · [Source 2](https://github.com/containerd/containerd/issues/6352) · [Documentation](https://github.com/cri-o/cri-o/blob/main/docs/crio.conf.5.md).
+
+14. How to Compare Running CRI-O Configuration with Drop-In Files During an Incident
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/7704) · [Documentation](https://github.com/cri-o/cri-o/blob/main/README.md).
+
+15. How to Check CRI-O Image Storage for Corruption Before Repairing an Offline Node
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/9496) · [Documentation](https://github.com/cri-o/cri-o/blob/main/docs/crio.8.md).
+
+16. How to Diagnose CRI-O Startup Blocked by Mounted Layers After an Unclean Shutdown
+
+    Research: [Source](https://access.redhat.com/solutions/6675291) · [Documentation](https://github.com/cri-o/cri-o/blob/main/docs/crio.8.md).
+
+17. How to Audit CRI-O Image-Cache Wipe Behavior Before Rebooting an Air-Gapped Node
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/9496) · [Documentation](https://github.com/cri-o/cri-o/blob/main/docs/crio.8.md).
+
+18. How to Enable TLS for CRI-O Metrics Scraped by an In-Cluster Collector
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/9125) · [Documentation 1](https://github.com/cri-o/cri-o/blob/main/tutorials/metrics.md) · [Documentation 2](https://github.com/cri-o/cri-o/blob/main/docs/crio.conf.5.md).
+
+19. How to Distinguish Missing CRI Pod Metrics from Disabled CRI-O Exporter Collectors
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/9125) · [Documentation 1](https://github.com/cri-o/cri-o/blob/main/tutorials/metrics.md) · [Documentation 2](https://github.com/cri-o/cri-o/blob/main/docs/crio.conf.5.md).
+
+20. How to Remove One Image Tag Without Deleting Every Alias in a Shared CRI-O Image Store
+
+    Research: [Source](https://github.com/cri-o/cri-o/issues/5696) · [Documentation 1](https://github.com/kubernetes-sigs/cri-tools/blob/master/docs/crictl.md) · [Documentation 2](https://docs.podman.io/en/stable/markdown/podman-untag.1.html).
