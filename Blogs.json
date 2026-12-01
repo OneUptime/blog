@@ -838139,5 +838139,18 @@
       "URL Parsing"
     ],
     "post": "2026-12-01-extract-ottl-url-components-without-credentials"
+  },
+  {
+    "title": "Handle NaN Metric Points with OTTL Before InfluxDB Export",
+    "description": "Filter NaN and infinite scalar metric points with OTTL before InfluxDB export, preserve finite values, and verify the actual line protocol output.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "InfluxDB",
+      "Data Quality"
+    ],
+    "post": "2026-12-01-handle-nan-metric-points-ottl-influxdb"
   }
 ]

@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-7. How to Handle NaN Metric Points in OTTL Before Exporting to InfluxDB
-
-    Research: [Source](https://stackoverflow.com/questions/79862853/opentelemetry-collector-with-prometheus-receiver-nan-values-to-influxdb-exporter) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
-
 8. How to Change Metric Descriptions with OTTL While Preserving Names and Values
 
     Research: [Source](https://stackoverflow.com/questions/78655292/using-transform-in-the-otel-collector) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
