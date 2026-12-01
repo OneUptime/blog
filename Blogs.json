@@ -836559,5 +836559,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-infisical-secret-references-folder-environment-permissions"
+  },
+  {
+    "title": "How to Structure Shared and Per-Application Secrets in Infisical Without Widening Machine-Identity Access",
+    "description": "Organize shared and application secrets with exact environment and folder permissions, deliberate imports, separate machine identities, and checks for unintended access.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Security",
+      "Secret",
+      "DevOps"
+    ],
+    "post": "2026-11-29-infisical-shared-per-application-secret-access"
   }
 ]
