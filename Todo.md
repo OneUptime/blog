@@ -112,7 +112,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## pgBadger
 
-38. How to Analyze PgBouncer Pool Activity Alongside PostgreSQL Queries with pgBadger
 39. How to Check pgBadger Exit Status and Report Freshness in Scheduled Jobs
 40. How to Generate EXPLAIN Scripts for the Slowest Queries with pgbadger_tools
 

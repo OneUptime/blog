@@ -834466,5 +834466,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-pgbadger-perl-542-precedence-errors"
+  },
+  {
+    "title": "How to Analyze PgBouncer Pool Activity Alongside PostgreSQL Queries with pgBadger",
+    "description": "Combine PgBouncer statistics and PostgreSQL query logs in one pgBadger report, verify both input formats, and distinguish pool waiting from query execution.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "PostgreSQL",
+      "PgBadger",
+      "PgBouncer",
+      "Database Monitoring",
+      "Logging"
+    ],
+    "post": "2026-11-29-pgbadger-pgbouncer-pool-postgresql-queries"
   }
 ]
