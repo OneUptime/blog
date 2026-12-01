@@ -838282,5 +838282,18 @@
       "Log Processing"
     ],
     "post": "2026-12-01-preserve-large-identifiers-ottl-parsejson"
+  },
+  {
+    "title": "Fix Map and String Type Errors in OTTL ExtractPatterns",
+    "description": "Fix OTTL ExtractPatterns type errors by selecting named captures, guarding empty results, and preserving existing log fields with verified Collector examples.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Log Processing",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-fix-ottl-extractpatterns-map-string-errors"
   }
 ]

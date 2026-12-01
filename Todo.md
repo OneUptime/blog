@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-19. How to Fix OTTL ExtractPatterns Statements That Return Maps Where Strings Are Required
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/29435) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
-
 20. How to Diagnose OTTL Collection Comparisons That Crash the Collector
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52946) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/README.md).
