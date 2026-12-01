@@ -834241,5 +834241,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-distinguish-zerolog-sampler-drops-from-a-full-nonblocking-writer-buffer"
+  },
+  {
+    "title": "How to Sample All Logs for a Transaction Together with Vector key_field",
+    "description": "Use a stable transaction identifier as Vector's sampling key, verify complete retained transactions, and handle missing identifiers without silently breaking log coherence.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Vector",
+      "Logging",
+      "Observability"
+    ],
+    "post": "2026-12-01-how-to-sample-all-logs-for-a-transaction-together-with-vector-key-field"
   }
 ]

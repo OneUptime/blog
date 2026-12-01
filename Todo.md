@@ -15970,10 +15970,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Log Sampling
 
-8. How to Sample All Logs for a Transaction Together with Vector key_field
-
-    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
-
 9. How to Explain Why Vector Transaction Sampling Does Not Keep the Configured Percentage of Log Lines
 
     Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
