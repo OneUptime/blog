@@ -834286,5 +834286,17 @@
       "Routing"
     ],
     "post": "2026-12-01-how-to-archive-all-logs-and-route-errors-with-copy-and-move-actions-in-the-alpha-opentelemetry-routing-connector"
+  },
+  {
+    "title": "How to Debug Route Ordering with Copy and Move Actions in the Alpha OpenTelemetry Routing Connector",
+    "description": "Trace which records remain after each routing rule, distinguish copy from move, and reproduce how swapping overlapping rules changes error and default destinations.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Routing",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-debug-route-ordering-with-copy-and-move-actions-in-the-alpha-opentelemetry-routing-connector"
   }
 ]

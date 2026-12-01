@@ -15891,10 +15891,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
 
-3. How to Debug Route Ordering with Copy and Move Actions in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
-
 4. How to Send One Matching Batch to Multiple Pipelines in the Alpha OpenTelemetry Routing Connector
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30663) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector/discussions/12476) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
