@@ -10636,10 +10636,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## CoreDNS
 
-1. How to Distinguish CoreDNS Search-Suffix NXDOMAIN Responses from Failed Application Lookups
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/duj86x) · [Documentation 1](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/) · [Documentation 2](https://coredns.io/plugins/log/).
-
 2. How to Reproduce CoreDNS A and AAAA Lookup Failures That nslookup Does Not Show
 
     Research: [Source](https://github.com/coredns/coredns/issues/8390) · [Documentation 1](https://coredns.io/plugins/log/) · [Documentation 2](https://coredns.io/plugins/cache/).

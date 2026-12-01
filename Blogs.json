@@ -835198,5 +835198,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-diagnose-single-replica-rollout-downtime-when-readiness-checks-pass"
+  },
+  {
+    "title": "How to Distinguish CoreDNS Search-Suffix NXDOMAIN Responses from Failed Application Lookups",
+    "description": "Separate expected search-path NXDOMAIN responses from application DNS failures by comparing resolver behavior, full query logs, and the final lookup result.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CoreDNS",
+      "DNS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-distinguish-coredns-search-suffix-nxdomain-responses-from-failed-application-lookups"
   }
 ]
