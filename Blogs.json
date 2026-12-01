@@ -836816,5 +836816,16 @@
       "Security"
     ],
     "post": "2026-11-29-python-handler-redaction-replacement-record"
+  },
+  {
+    "title": "How to Apply Python Log Redaction to Propagated Child Records with Handler Filters",
+    "description": "Place Python redaction filters on handlers that receive propagated child events, with a failing parent-filter control and a passing handler-filter test.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Python",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-python-redaction-propagated-child-handler-filters"
   }
 ]
