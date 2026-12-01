@@ -833919,5 +833919,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-correlate-liveness-probe-timeouts-with-container-cpu-throttling"
+  },
+  {
+    "title": "How to Reject Stale Heartbeat Files After a Kubernetes Container Restarts",
+    "description": "Tie file-based health evidence to the current container process lifetime and reject old, malformed, or expired heartbeat records after a restart.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Python",
+      "Health Check"
+    ],
+    "post": "2026-12-01-how-to-reject-stale-heartbeat-files-after-a-kubernetes-container-restarts"
   }
 ]
