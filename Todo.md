@@ -142,7 +142,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 15. Infisical Operator Stops Syncing at Access-Token Max TTL: Diagnose Reauthentication and Version Support
 16. How to Structure Shared and Per-Application Secrets in Infisical Without Widening Machine-Identity Access
 17. How to Use Infisical Secret References Across Folders and Environments Without Permission Failures
-18. How to Authenticate GitHub Actions to Infisical with OIDC Instead of a Long-Lived Client Secret
 19. How to Use Infisical `value_wo` and Ephemeral Terraform Resources Without Writing Secrets to State
 20. How to Rotate PostgreSQL Credentials with Infisical’s Dual-Phase User Pattern Without Downtime
 

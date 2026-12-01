@@ -836203,5 +836203,17 @@
       "Authentication"
     ],
     "post": "2026-11-29-externalize-kubernetes-serviceaccount-token-signing"
+  },
+  {
+    "title": "How to Authenticate GitHub Actions to Infisical with OIDC Instead of a Long-Lived Client Secret",
+    "description": "Replace a stored Infisical Client Secret in GitHub Actions with OIDC authentication, exact workload claims, scoped project access, and a pinned secrets-fetching action.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "GitHub Action",
+      "OIDC",
+      "Security"
+    ],
+    "post": "2026-11-29-github-actions-infisical-oidc-authentication"
   }
 ]
