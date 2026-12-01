@@ -10126,10 +10126,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/79072721/do-the-opentelemetry-spec-docs-recommend-require-otlp-consumer-behavior-for-attr) · [Documentation](https://opentelemetry.io/docs/specs/otel/resource/data-model/).
 
-11. How to Percent-Encode Commas and Equals Signs in OTEL_RESOURCE_ATTRIBUTES
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3295) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/resource/sdk.md).
-
 13. How to Opt In to Kubernetes Label-Based Resource Attributes with the OpenTelemetry Operator
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47534) · [Documentation](https://github.com/open-telemetry/opentelemetry-operator/blob/main/docs/auto-instrumentation/resource-attributes.md).

@@ -835309,5 +835309,16 @@
       "JavaScript"
     ],
     "post": "2026-11-24-how-to-migrate-javascript-resource-construction-to-resourcefromattributes-in-opentelemetry-2-x"
+  },
+  {
+    "title": "How to Percent-Encode Commas and Equals Signs in OTEL_RESOURCE_ATTRIBUTES",
+    "description": "Encode resource attribute delimiters correctly, avoid double encoding, and verify the values your OpenTelemetry SDK actually detects.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Observability",
+      "Configuration"
+    ],
+    "post": "2026-11-24-how-to-percent-encode-commas-and-equals-signs-in-otel-resource-attributes"
   }
 ]
