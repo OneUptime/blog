@@ -837925,5 +837925,17 @@
       "Storage"
     ],
     "post": "2026-12-01-reserve-collector-compaction-disk-space"
+  },
+  {
+    "title": "Recover Collector Queues After Power Loss Without Hiding Data Loss",
+    "description": "Preserve Collector storage after a power failure, replay isolated working copies, understand recreate and fsync limits, and verify which queued records were recovered.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Persistent Queue",
+      "Reliability"
+    ],
+    "post": "2026-12-01-recover-collector-storage-without-hiding-loss"
   }
 ]

@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-8. How to Recover Collector File Storage After Power Loss Without Silently Discarding Queued Data
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49735) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/storage/filestorage/README.md).
-
 9. How to Diagnose a Stalled Collector Sending Queue When Health Checks Still Pass
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/15700) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/exporterhelper/README.md).
