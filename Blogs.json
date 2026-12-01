@@ -837406,5 +837406,17 @@
       "Security"
     ],
     "post": "2026-11-30-how-to-restrict-a-private-apt-repository-key-to-its-own-source-entry"
+  },
+  {
+    "title": "How to Roll Out a Rotated Node.js CA Bundle When NODE_EXTRA_CA_CERTS Is Loaded at Startup",
+    "description": "Roll out Node.js extra CA trust with an overlap bundle, immutable Kubernetes configuration, new application processes, and verification-enabled HTTPS probes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Node.js",
+      "TLS",
+      "Kubernetes",
+      "Certificate Rotation"
+    ],
+    "post": "2026-11-30-how-to-roll-out-a-rotated-node-js-ca-bundle-when-node-extra-ca-certs-is-loaded-at-startup"
   }
 ]

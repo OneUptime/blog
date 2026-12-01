@@ -12075,10 +12075,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/62887106/how-to-use-tls-config-getclientcertificate) · [Documentation 1](https://pkg.go.dev/crypto/tls) · [Documentation 2](https://pkg.go.dev/net/http).
 
-6. How to Roll Out a Rotated Node.js CA Bundle When NODE_EXTRA_CA_CERTS Is Loaded at Startup
-
-    Research: [Source](https://stackoverflow.com/questions/70198705/how-can-i-set-node-extra-ca-certs-on-node) · [Documentation](https://nodejs.org/api/cli.html#node_extra_ca_certsfile).
-
 7. How to Refresh Java TLS Trust After Updating a Truststore on Disk
 
     Research: [Source](https://stackoverflow.com/questions/40382682/reload-java-truststore-programmatically) · [Documentation](https://docs.oracle.com/en/java/javase/21/security/java-secure-socket-extension-jsse-reference-guide.html).
