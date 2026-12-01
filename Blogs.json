@@ -836181,5 +836181,16 @@
       "DRA"
     ],
     "post": "2026-11-29-dra-prioritized-alternatives-gpu-device-class"
+  },
+  {
+    "title": "How to Explain DiskPressure That Persists After Freeing Disk Space on a Kubernetes Node",
+    "description": "Distinguish a lingering pressure transition window from wrong-mount cleanup, inode exhaustion, and unmet minimum reclaim targets.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-explain-diskpressure-after-freeing-node-disk-space"
   }
 ]
