@@ -835715,5 +835715,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-alloy-tempo-unknown-traceservice-wrong-port"
+  },
+  {
+    "title": "How to Investigate Grafana Alloy Thread Growth After Prometheus or Loki Endpoint Outages",
+    "description": "Separate operating-system threads from goroutines, capture profiles during endpoint failures, and correlate Alloy resource growth with retries and recovery.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Prometheus",
+      "Loki",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-alloy-thread-growth-after-endpoint-outages"
   }
 ]

@@ -11760,11 +11760,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1fj4bl4) · [Documentation](https://grafana.com/docs/alloy/latest/configure/windows/).
 
-20. How to Investigate Grafana Alloy Thread Growth After Prometheus or Loki Endpoint Outages
-
-    Research: [Source](https://github.com/grafana/alloy/issues/7019) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.remote_write/) · [Documentation 2](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.write/).
-
-
 ## Kyverno
 
 1. How to Escape Legacy Kyverno ClusterPolicy Variables When Rendering Them Through Helm
