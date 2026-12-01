@@ -10600,10 +10600,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## CoreDNS
 
-2. How to Reproduce CoreDNS A and AAAA Lookup Failures That nslookup Does Not Show
-
-    Research: [Source](https://github.com/coredns/coredns/issues/8390) · [Documentation 1](https://coredns.io/plugins/log/) · [Documentation 2](https://coredns.io/plugins/cache/).
-
 5. How to Restore CoreDNS Service Discovery When EndpointSlice List and Watch Permissions Are Missing
 
     Research: [Source](https://github.com/coredns/coredns/issues/5035) · [Documentation](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/).

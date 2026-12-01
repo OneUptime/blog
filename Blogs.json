@@ -835331,5 +835331,17 @@
       "Python"
     ],
     "post": "2026-11-24-how-to-represent-multiple-monitored-hosts-with-separate-python-meterprovider-resources"
+  },
+  {
+    "title": "How to Reproduce CoreDNS A and AAAA Lookup Failures That nslookup Does Not Show",
+    "description": "Reproduce intermittent DNS failures with the application's resolver, compare A and AAAA responses, and preserve the search-path and cache conditions that simple lookups can miss.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CoreDNS",
+      "DNS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-reproduce-coredns-a-and-aaaa-lookup-failures-that-nslookup-does-not-show"
   }
 ]
