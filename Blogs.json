@@ -835485,5 +835485,19 @@
       "Observability"
     ],
     "post": "2026-11-26-how-to-keep-grafana-exemplar-markers-aligned-when-displaying-latency-in-milliseconds"
+  },
+  {
+    "title": "How to Preserve Exemplar-Referenced Java Traces When Applying Collector Tail Sampling",
+    "description": "Keep traces referenced by Prometheus Java exemplars with a Collector attribute policy, then verify the marker and trace lookup end to end.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Prometheus",
+      "Java",
+      "Exemplars",
+      "Tail Sampling",
+      "Observability"
+    ],
+    "post": "2026-11-26-how-to-preserve-exemplar-referenced-java-traces-when-applying-collector-tail-sampling"
   }
 ]
