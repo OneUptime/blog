@@ -48,3 +48,69 @@ Tutorial / Guide
 
 ## Review Notes
 The corrected BigQuery queries assume the default date-sharded BigQuery export schema for Access Transparency logs routed by Cloud Logging. For new implementations, Google recommends considering a Cloud Logging bucket with Log Analytics and a linked BigQuery dataset when that better fits the retention and analysis model.
+
+---
+
+## December 2026 revision review
+
+Status: validated
+
+Post type: technical tutorial
+
+Technologies: GCP, Access Transparency, Compliance, Audit Logging, Security
+
+This publication retains the official-documentation review and focused checks recorded during drafting and recovery. The listed runtime checks cover their stated fixtures; they do not imply a production deployment test.
+
+## Sources consulted
+
+- https://docs.cloud.google.com/assured-workloads/access-transparency/docs/enable
+- https://cloud.google.com/assured-workloads/access-transparency/pricing
+- https://docs.cloud.google.com/assured-workloads/access-transparency/docs/exclusions
+- https://docs.cloud.google.com/assured-workloads/access-approval/docs/overview
+- https://docs.cloud.google.com/assured-workloads/access-approval/docs/reference/rest/v1/AccessApprovalSettings
+- https://docs.cloud.google.com/sdk/gcloud/reference/access-approval/settings/update
+- https://docs.cloud.google.com/assured-workloads/access-approval/docs/reference/rest/v1/organizations/updateAccessApprovalSettings
+- https://docs.cloud.google.com/bigquery/docs/reference/bq-cli-reference
+- https://docs.cloud.google.com/bigquery/docs/control-access-to-resources-iam
+- https://docs.cloud.google.com/logging/docs/export/configure_export_v2
+- https://docs.cloud.google.com/logging/docs/export/bigquery
+- https://docs.cloud.google.com/assured-workloads/access-transparency/docs/reading-logs
+- https://docs.cloud.google.com/sdk/gcloud/reference/access-approval/settings/get
+
+## Review and checks
+
+- bash -n fence1
+- bash -n fence2
+- bash -n fence3
+- bash -n fence4
+- bash -n fence5
+- bash -n fence6
+- bash -n fence7
+- Python AST fence8
+- bash -n fence9
+- Python AST fence12
+- Python AST fence13
+- Executed exact enrollment Python function using real google-cloud-access-approval1.19.0 protobuf/client construction with intercepted transport and AnonymousCredentials; no RPC. Enrollment and emails present; FieldMask serializes to enrolledServices,notificationEmails.
+- Metadata lengths valid; compared complete source revision to current active post.
+
+## Corrections
+
+- Retained verified default-control and approval-policy improvements.
+- Removed unsupported migration prediction and universal coverage/compliance claims; added exceptions and inherited-state checks.
+- Avoided unconditional advice to weaken existing manual approval to audit-only.
+- Fixed missing Python enrollment update mask and invalid BigQuery dataset IAM CLI command.
+- Added official documentation citations, read-back and sink verification instructions.
+- Clarified expanded reason/access row counts are not unique event counts and schema assumptions.
+
+## Limitations
+
+- No live Google Cloud configuration changes, authentication, SQL jobs or end-to-end sink/alert tests.
+- Unchanged alert/report snippets received syntax and schema-shape review, not SDK/runtime integration tests.
+- Initial requested SDK1.21.0 unavailable on configured package index; used available1.19.0. Python3.9 runtime emits SDK support warnings; isolated local serialization check still passed.
+- Initial fixture cleanup called nonexistent client.close; corrected fixture to transport.close without changing article.
+
+## Publication formatting
+
+The final README metadata is synchronized with Blogs.json. Publication edits shorten overlong metadata, normalize quotes and em dashes where required, use absolute URLs for OneUptime article links, and identify JSON Lines output accurately.
+
+README SHA-256: `6d804c4daa3ab3d3a6fa29324cd43e57494c7cf6db5a6b164a656ec1a40d622c`

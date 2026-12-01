@@ -20,2933 +20,108 @@ Researched on 19 November 2026 against the existing blog catalog and backlog. Ti
 
 Research: [OneUptime air-gapped deployment](https://oneuptime.com/enterprise/air-gapped/) · [Air-gapped observability](https://oneuptime.com/enterprise/air-gapped/observability).
 
-1. Air-Gapped Observability: How to Monitor Logs, Metrics, and Traces Without Internet Access
-
-    Completed: [Article](posts/2026-11-20-air-gapped-observability-logs-metrics-traces/README.md) (20 November 2026).
-
-    Scope: An end-to-end architecture with local collection, storage, querying, and alert evaluation.
-
-2. How to Choose Monitoring Tools for an Air-Gapped Environment
-
-    Completed: [Article](posts/2026-11-20-choose-monitoring-tools-air-gapped-environment/README.md) (20 November 2026).
-
-    Scope: Compare offline installation, licensing, local storage, notification delivery, and ongoing maintenance requirements.
-
-3. Self-Hosted vs. Air-Gapped Monitoring: What Is the Difference?
-
-    Completed: [Article](posts/2026-11-20-self-hosted-vs-air-gapped-monitoring/README.md) (20 November 2026).
-
-    Scope: Explain why self-hosting alone does not remove dependencies on public registries, identity providers, certificate services, and notification APIs.
-
-4. How to Test That Your Monitoring Stack Works Without Internet Access
-
-    Completed: [Article](posts/2026-11-20-test-monitoring-stack-without-internet/README.md) (20 November 2026).
-
-    Scope: Test cold starts, sign-in, telemetry ingestion, synthetic checks, and alert delivery with internet egress blocked; detect hidden runtime downloads.
-
 ### Offline OneUptime Deployment and Recovery
 
 Research: [Air-gapped installation](https://oneuptime.com/docs/en/installation/air-gapped) · [Self-hosted deployment](https://oneuptime.com/enterprise/self-hosted/) · [Air-gapped observability and TLS constraints](https://oneuptime.com/enterprise/air-gapped/observability).
-
-5. How to Install OneUptime in Air-Gapped Kubernetes with an Offline Installation Bundle
-
-    Completed: [Article](posts/2026-11-20-install-oneuptime-air-gapped-kubernetes-offline-bundle/README.md) (20 November 2026).
-
-    Scope: Prepare the release bundle on a connected machine, verify the transfer, import images into a private registry, and install the bundled chart.
-
-6. How to Upgrade OneUptime in an Air-Gapped Kubernetes Cluster
-
-    Completed: [Article](posts/2026-11-20-upgrade-oneuptime-air-gapped-kubernetes/README.md) (20 November 2026).
-
-    Scope: Stage the target release and rollback artifacts before the maintenance window, account for changed image dependencies, and rehearse without registry access to the internet.
-
-7. How to Configure OneUptime HTTPS with an Internal Certificate Authority
-
-    Completed: [Article](posts/2026-11-20-oneuptime-https-internal-certificate-authority/README.md) (20 November 2026).
-
-    Scope: Distribute CA trust and renew certificates without internet access; explain the documented OTLP/HTTP route when OneUptime's built-in gRPC ingress cannot obtain a public certificate.
-
-8. How to Restore Air-Gapped Monitoring from an Offline Bundle When the Private Registry Is Down
-
-    Completed: [Article](posts/2026-11-20-restore-air-gapped-monitoring-private-registry-down/README.md) (20 November 2026).
-
-    Scope: Bootstrap a replacement registry and monitoring deployment from retained images, charts, configuration, and database backups; test recovery on nodes without cached images.
-
-9. How to Configure Air-Gapped Monitoring with an Internal SAML or OIDC Identity Provider
-
-    Completed: [Article](posts/2026-11-20-air-gapped-monitoring-internal-identity-provider/README.md) (20 November 2026).
-
-    Scope: Keep login, metadata discovery, signing keys, and certificate trust inside the network; test access during an identity-provider outage.
 
 ### Air-Gapped Kubernetes Monitoring
 
 Research: [OpenTelemetry Collector Helm chart](https://opentelemetry.io/docs/platforms/kubernetes/helm/collector/) · [Auto-instrumentation image overrides](https://opentelemetry.io/docs/platforms/kubernetes/operator/automatic/) · [Operator webhook certificates](https://github.com/open-telemetry/opentelemetry-helm-charts/blob/main/charts/opentelemetry-operator/README.md) · [OneUptime Kubernetes agent](https://oneuptime.com/docs/en/monitor/kubernetes-agent) · [kube-prometheus-stack configuration](https://github.com/prometheus-community/helm-charts/blob/main/charts/kube-prometheus-stack/values.yaml).
 
-10. How to Install OpenTelemetry Collector in an Air-Gapped Kubernetes Cluster
-
-    Completed: [Article](posts/2026-11-20-install-opentelemetry-collector-air-gapped-kubernetes/README.md) (20 November 2026).
-
-    Scope: Package the chart and the required Collector distribution, configure a local telemetry destination, and verify collection without public image pulls.
-
-11. How to Mirror OpenTelemetry Auto-Instrumentation Images for Offline Kubernetes
-
-    Completed: [Article](posts/2026-11-20-mirror-opentelemetry-auto-instrumentation-images-offline/README.md) (20 November 2026).
-
-    Scope: Cover the language-specific images injected into application pods, which are separate from the Operator and Collector images.
-
-12. How to Configure OpenTelemetry Operator Webhook Certificates with an Internal CA
-
-    Completed: [Article](posts/2026-11-20-opentelemetry-operator-webhook-certificates-internal-ca/README.md) (20 November 2026).
-
-    Scope: Configure the supported user-supplied serving certificates and admission webhook CA bundle, including renewal and trust rotation inside an isolated cluster.
-
-13. How to Monitor Air-Gapped OpenShift Clusters with Restricted Security Policies
-
-    Completed: [Article](posts/2026-11-20-monitor-air-gapped-openshift-restricted-security-policies/README.md) (20 November 2026).
-
-    Scope: Combine offline image deployment with the OneUptime agent's restricted OpenShift configuration; identify which logs and metrics remain available without privileged collectors.
-
-14. How to Install kube-prometheus-stack in an Air-Gapped Kubernetes Cluster
-
-    Completed: [Article](posts/2026-11-20-install-kube-prometheus-stack-air-gapped-kubernetes/README.md) (20 November 2026).
-
-    Scope: Mirror chart dependencies, admission jobs, exporters, and Operator-managed images; keep Prometheus, Grafana, and Alertmanager functional locally.
-
 ### Dashboards and Application Monitoring Without Internet Access
 
 Research: [Offline Grafana plugin installation](https://grafana.com/docs/grafana/latest/administration/plugin-management/plugin-install/) · [Grafana configuration](https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/) · [OneUptime air-gapped monitoring](https://oneuptime.com/enterprise/air-gapped/) · [Internal application telemetry and session replay](https://oneuptime.com/enterprise/air-gapped/observability).
-
-15. How to Install Grafana Plugins in an Air-Gapped Environment
-
-    Completed: [Article](posts/2026-11-20-install-grafana-plugins-air-gapped-environment/README.md) (20 November 2026).
-
-    Scope: Transfer versioned plugin archives, install them locally, and validate signatures and compatibility without relying on the online plugin catalog.
-
-16. How to Stop Grafana from Making Internet Requests in an Air-Gapped Network
-
-    Completed: [Article](posts/2026-11-20-stop-grafana-internet-requests-air-gapped-network/README.md) (20 November 2026).
-
-    Scope: Audit update checks, usage reporting, plugin downloads, signature-key retrieval, and dashboard resources; verify behavior during startup and normal use.
-
-17. How to Run Synthetic Browser Monitoring in an Air-Gapped Network
-
-    Completed: [Article](posts/2026-11-20-synthetic-browser-monitoring-air-gapped-network/README.md) (20 November 2026).
-
-    Scope: Stage browser runtimes and test assets, use internal authentication, and identify application scripts or fonts that still load from public CDNs.
-
-18. How to Set Up Real User Monitoring for Internal Applications Without Cloud Services
-
-    Completed: [Article](posts/2026-11-20-real-user-monitoring-internal-applications-without-cloud/README.md) (20 November 2026).
-
-    Scope: Bundle browser instrumentation locally and route telemetry to a self-hosted endpoint, including internal TLS trust and browser-origin restrictions.
-
-19. How to Fix Missing Images and Fonts in Self-Hosted Session Replay
-
-    Completed: [Article](posts/2026-11-20-fix-missing-images-fonts-self-hosted-session-replay/README.md) (20 November 2026).
-
-    Scope: Reproduce playback in an air-gapped viewer's browser and make the original asset URLs available internally; do not assume the recording embeds every external resource.
 
 ### Offline Alerting and Incident Response
 
 Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-gapped/) · [Mattermost integration](https://oneuptime.com/docs/en/workspace-connections/mattermost) · [Custom notification channels](https://oneuptime.com/docs/en/self-hosted/custom-notification-channels) · [Status page domains and certificates](https://oneuptime.com/docs/en/status-pages/branding-and-domains) · [Air-gapped AI](https://oneuptime.com/enterprise/air-gapped/ai).
 
-20. Air-Gapped Alerting: How to Deliver Incident Notifications Without Cloud Services
-
-    Completed: [Article](posts/2026-11-20-air-gapped-alerting-incident-notifications-without-cloud/README.md) (20 November 2026).
-
-    Scope: Design and test local delivery and acknowledgment paths using internal email, chat, or paging infrastructure; identify channels that still need external connectivity.
-
-21. How to Manage Air-Gapped Incidents with OneUptime and Mattermost
-
-    Completed: [Article](posts/2026-11-20-manage-air-gapped-incidents-oneuptime-mattermost/README.md) (20 November 2026).
-
-    Scope: Connect both self-hosted services, verify internal callback routes, and test incident notifications and acknowledgments without cloud chat services.
-
-22. How to Connect an Internal Pager System to Self-Hosted OneUptime
-
-    Completed: [Article](posts/2026-11-20-connect-internal-pager-system-self-hosted-oneuptime/README.md) (20 November 2026).
-
-    Scope: Use signed custom-channel requests, retries, and acknowledgment callbacks; document the required Enterprise entitlement and the pager system's own delivery dependencies.
-
-23. How to Keep an Internal Status Page Available During a Kubernetes Outage
-
-    Completed: [Article](posts/2026-11-20-keep-internal-status-page-available-kubernetes-outage/README.md) (20 November 2026).
-
-    Scope: Place the OneUptime deployment and its DNS, identity, and storage dependencies outside the monitored cluster's failure domain; rehearse internal access during an outage.
-
-24. How to Connect OneUptime to Ollama for Air-Gapped Incident Investigations
-
-    Completed: [Article](posts/2026-11-20-connect-oneuptime-ollama-air-gapped-incident-investigations/README.md) (20 November 2026).
-
-    Scope: Stage model artifacts before disconnecting, configure the internal inference endpoint, and validate tool calling and read-only incident investigation without hosted AI APIs.
-
-
 ## Aerospike
-
-1. Aerospike `INVALID_NODE_ERROR` in Docker or Testcontainers: Fix Advertised Addresses and Mapped Ports
-
-    Completed: [Article](posts/2026-11-20-fix-aerospike-invalid-node-error-docker-testcontainers/README.md) (20 November 2026).
-2. Aerospike Nodes Will Not Form a Cluster: Debug Mesh Seeds, Heartbeat Addresses, Cluster Names, and Firewalls
-
-    Completed: [Article](posts/2026-11-20-debug-aerospike-cluster-mesh-heartbeat-firewalls/README.md) (20 November 2026).
-3. Intermittent Aerospike Timeouts During Node Failure or Migration: Tune `socketTimeout`, `totalTimeout`, Retries, and Backoff
-
-    Completed: [Article](posts/2026-11-20-tune-aerospike-timeouts-node-failure-migration/README.md) (20 November 2026).
-4. `AEROSPIKE_ERR_TIMEOUT` on Batch or Query Operations: Find the Client, Queue, Storage, or Hot-Key Bottleneck
-
-    Completed: [Article](posts/2026-11-20-diagnose-aerospike-batch-query-timeout-bottlenecks/README.md) (20 November 2026).
-5. Aerospike Batch Reads Return `failedNodes`: Retry Only Unresolved Keys Without Duplicating Side Effects
-
-    Completed: [Article](posts/2026-11-20-retry-aerospike-batch-reads-failed-nodes-unresolved-keys/README.md) (20 November 2026).
-6. `AEROSPIKE_ERR_INDEX_NOT_READABLE`: Wait for Every Node’s Secondary Index to Reach `RW`
-
-    Completed: [Article](posts/2026-11-20-fix-aerospike-index-not-readable-wait-all-nodes/README.md) (20 November 2026).
-10. How to Resume a Large Aerospike Query with `PartitionFilter` Without Starting Over After a Failure
-
-    Completed: [Article](posts/2026-11-20-resume-aerospike-query-partitionfilter-after-failure/README.md) (20 November 2026).
-11. Aerospike TTL Values `-2`, `-1`, and `0`: Preserve, Never Expire, or Inherit the Namespace Default?
-
-    Completed: [Article](posts/2026-11-20-aerospike-ttl-preserve-never-expire-namespace-default/README.md) (20 November 2026).
-12. Expired Aerospike Records Still Appear in Counts: Understand Logical Expiry, NSUP, and Cleanup Lag
-
-    Completed: [Article](posts/2026-11-20-aerospike-expired-record-counts-nsup-cleanup-lag/README.md) (20 November 2026).
-13. Deleted Aerospike Records Reappear After a Cold Start: Use Durable Deletes, Tombstones, or Truncation
-
-    Completed: [Article](posts/2026-11-20-aerospike-deleted-records-reappear-cold-start/README.md) (20 November 2026).
-14. Aerospike Tombstones Keep Growing: Check Tomb-Raider Age, Migrations, and Defragmentation Progress
-
-    Completed: [Article](posts/2026-11-20-aerospike-tombstones-growing-tomb-raider-migrations/README.md) (20 November 2026).
-15. Aerospike Entered Stop-Writes: Identify the Exact Memory, Index, Disk, or Clock-Skew Threshold
-
-    Completed: [Article](posts/2026-11-20-aerospike-stop-writes-memory-index-disk-clock-skew/README.md) (20 November 2026).
-16. Disk Free Space Keeps Falling After Deletes: Tune Aerospike Defragmentation Without Causing Write Amplification
-
-    Completed: [Article](posts/2026-11-20-aerospike-defragmentation-free-space-write-amplification/README.md) (20 November 2026).
-17. How to Perform an Aerospike Rolling Restart with Quiesce, Roster Handoff, and Partition Checks
-
-    Completed: [Article](posts/2026-11-20-aerospike-rolling-restart-quiesce-roster-partition-checks/README.md) (20 November 2026).
-18. Dead Partitions After Replacing a Disk in Strong Consistency Mode: When—and When Not—to `revive`
-
-    Completed: [Article](posts/2026-11-20-aerospike-dead-partitions-disk-replacement-revive/README.md) (20 November 2026).
-19. Aerospike `SESSION` vs. `LINEARIZE` Reads: Choose the Consistency and Availability Trade-Off Deliberately
-
-    Completed: [Article](posts/2026-11-20-aerospike-session-linearize-read-consistency/README.md) (20 November 2026).
-20. How to Capacity-Plan an Aerospike Cluster for Index Memory, SSD, Replication, and One-Node Failure
-
-    Completed: [Article](posts/2026-11-20-capacity-plan-aerospike-memory-ssd-node-failure/README.md) (20 November 2026).
 
 ## nslookup
 
-1. nslookup Times Out Twice and Then Succeeds: Identify the Dead Resolver in a Multi-Server DNS List
-
-    Completed: [Article](posts/2026-11-20-nslookup-timeouts-dead-resolver-multiple-dns-servers/README.md) (20 November 2026).
-2. nslookup Works but Browsers and ping Fail: Trace the Windows Resolver, DNS Cache, DoH, and NRPT
-
-    Completed: [Article](posts/2026-11-20-nslookup-works-browser-ping-fail-windows-dns/README.md) (20 November 2026).
-3. Fixing “Default Server: Unknown” in nslookup Without Mistaking It for a Query Failure
-
-    Completed: [Article](posts/2026-11-20-nslookup-default-server-unknown-reverse-dns/README.md) (20 November 2026).
-4. A New DNS Record Still Returns NXDOMAIN: Use nslookup to Track Negative Caching and SOA TTL
-
-    Completed: [Article](posts/2026-11-20-new-dns-record-nxdomain-negative-cache-soa-ttl/README.md) (20 November 2026).
-5. Which DNS View Answered? Compare nslookup Results from a VPN Adapter, Domain Controller, and Public Resolver
-
-    Completed: [Article](posts/2026-11-20-compare-dns-views-vpn-domain-controller-public-resolver/README.md) (20 November 2026).
-6. Stop DNS Suffixes from Corrupting nslookup Tests: Short Names, FQDNs, and the Trailing Dot
-
-    Completed: [Article](posts/2026-11-20-nslookup-dns-suffixes-fqdn-trailing-dot/README.md) (20 November 2026).
-7. How to Query Every Authoritative Name Server with nslookup and Find Zone Replication Drift
-
-    Completed: [Article](posts/2026-11-20-nslookup-authoritative-servers-zone-replication-drift/README.md) (20 November 2026).
-8. Non-Authoritative Answer in nslookup: When It Is Normal and When Stale Cache Is the Real Problem
-
-    Completed: [Article](posts/2026-11-20-nslookup-non-authoritative-answer-stale-cache/README.md) (20 November 2026).
-9. How to Validate Forward-Confirmed Reverse DNS with nslookup Before Sending Mail
-
-    Completed: [Article](posts/2026-11-20-validate-forward-confirmed-reverse-dns-nslookup-mail/README.md) (20 November 2026).
-10. How to Query MX, TXT, SRV, CAA, and SOA Records with nslookup on Windows and Linux
-
-    Completed: [Article](posts/2026-11-20-query-mx-txt-srv-caa-soa-nslookup-windows-linux/README.md) (20 November 2026).
-11. NXDOMAIN, SERVFAIL, REFUSED, or Timeout? Decode nslookup Failures Before Changing DNS
-
-    Completed: [Article](posts/2026-11-20-decode-nslookup-nxdomain-servfail-refused-timeout/README.md) (20 November 2026).
-12. Why nslookup Can Query a DNS Server by IP but Not by Name: Bootstrap Resolution and Glue Records
-
-    Completed: [Article](posts/2026-11-20-nslookup-server-ip-name-bootstrap-glue-records/README.md) (20 November 2026).
-13. One Hostname, Different IPs: Use nslookup Debug Output to Separate Round-Robin DNS from Stale Cache
-
-    Completed: [Article](posts/2026-11-20-nslookup-round-robin-dns-stale-cache/README.md) (20 November 2026).
-14. How to Test Active Directory SRV Records with nslookup and Find Broken Domain Controller Registration
-
-    Completed: [Article](posts/2026-11-20-nslookup-active-directory-srv-domain-controller-registration/README.md) (20 November 2026).
-15. Why nslookup Uses the Wrong DNS Server: Interface Metrics, VPN Adapters, and Per-Link Resolver Rules
-
-    Completed: [Article](posts/2026-11-20-nslookup-wrong-dns-server-vpn-interface-routing/README.md) (20 November 2026).
-16. How to Trace a CNAME Chain with nslookup Without Confusing Aliases, Canonical Names, and Final A Records
-
-    Completed: [Article](posts/2026-11-20-trace-cname-chain-nslookup-alias-final-address/README.md) (20 November 2026).
-17. How to Spot Broken DNS Delegation with nslookup by Comparing Parent NS, Child NS, and Glue Records
-
-    Completed: [Article](posts/2026-11-20-nslookup-broken-delegation-parent-child-glue/README.md) (20 November 2026).
-18. Bulk nslookup Without Fragile Text Parsing: Reliable DNS Checks in PowerShell and Shell Pipelines
-
-    Completed: [Article](posts/2026-11-20-bulk-dns-checks-powershell-shell-without-text-parsing/README.md) (20 November 2026).
-19. Why nslookup Resolves an IP but Reverse Lookup Fails: PTR Ownership, Delegation, and Missing Records
-
-    Completed: [Article](posts/2026-11-20-nslookup-reverse-lookup-fails-ptr-ownership-delegation/README.md) (20 November 2026).
-20. How to Use nslookup Interactive Debug Mode to Inspect TTLs, Authority, and Additional Records
-
-    Completed: [Article](posts/2026-11-20-nslookup-interactive-debug-ttl-authority-additional/README.md) (20 November 2026).
-
 ## CDKTF
-
-1. CDKTF Init Says “Unable to Request Pre-Built Provider Information”: Recover with Local Provider Bindings
-
-    Completed: [Article](posts/2026-11-20-cdktf-init-prebuilt-provider-information-local-bindings/README.md) (20 November 2026).
-2. CDKTF Version Skew: Align the CLI, Core Library, Constructs, jsii, Terraform, and Provider Packages
-
-    Completed: [Article](posts/2026-11-20-cdktf-version-skew-cli-core-constructs-jsii-provider/README.md) (20 November 2026).
-3. Why `TF_VAR_*` Is Still a Token During `cdktf synth`—and Where Runtime Variables Actually Resolve
-
-    Completed: [Article](posts/2026-11-20-cdktf-tf-var-token-synth-runtime-variables/README.md) (20 November 2026).
-4. Multiple AWS Accounts or Regions in One CDKTF Stack: Alias Providers Without Configuration Collisions
-
-    Completed: [Article](posts/2026-11-20-cdktf-aws-multiple-accounts-regions-provider-aliases/README.md) (20 November 2026).
-5. CDKTF Cross-Stack Reference Says “Unable to Find Remote State”: Check Apply Order, Workspaces, and Backend Access
-
-    Completed: [Article](posts/2026-11-20-cdktf-cross-stack-remote-state-apply-order-workspace/README.md) (20 November 2026).
-6. Recovering a CDKTF State Lock After a Canceled Deploy with `terraform force-unlock`
-
-    Completed: [Article](posts/2026-11-20-cdktf-state-lock-canceled-deploy-force-unlock/README.md) (20 November 2026).
-7. CDKTF Import Without Address Drift: Match Generated Logical IDs Before Touching Existing Resources
-
-    Completed: [Article](posts/2026-11-20-cdktf-import-generated-logical-ids-resource-address/README.md) (20 November 2026).
-8. Refactoring CDKTF Construct IDs Without Recreating Infrastructure: Moved Blocks and Stable Logical IDs
-
-    Completed: [Article](posts/2026-11-20-cdktf-refactor-construct-ids-moved-stable-logical-id/README.md) (20 November 2026).
-9. Treat `cdktf.out` as a Build Artifact: Reuse Reviewed Synth Output Safely in CI
-
-    Completed: [Article](posts/2026-11-20-cdktf-out-reviewed-build-artifact-ci/README.md) (20 November 2026).
-10. How to Diff Every CDKTF Stack and Produce One CI Summary
-
-    Completed: [Article](posts/2026-11-20-diff-every-cdktf-stack-one-ci-summary/README.md) (20 November 2026).
-11. Why a CDKTF “Module” Deploys No Resources: Constructs vs Generated Terraform Module Bindings
-
-    Completed: [Article](posts/2026-11-20-cdktf-module-no-resources-constructs-generated-bindings/README.md) (20 November 2026).
-12. Loading Helm Values from Local YAML in CDKTF Without Breaking Multiline Strings or Leaking Secrets
-
-    Completed: [Article](posts/2026-11-20-cdktf-helm-local-yaml-values-multiline-secrets/README.md) (20 November 2026).
-13. CDKTF Provider Bindings Are Missing a Resource: Regenerate Locally and Pin the Schema Version
-
-    Completed: [Article](posts/2026-11-20-cdktf-missing-provider-resource-regenerate-schema/README.md) (20 November 2026).
-14. CDKTF Destroy Says “Nothing to Destroy”: Find the Wrong Stack ID, State Key, or Backend
-
-    Completed: [Article](posts/2026-11-20-cdktf-nothing-to-destroy-wrong-stack-state-backend/README.md) (20 November 2026).
-15. Why a CDKTF Stack Cannot Create Its Own Remote-State Bucket—and How to Bootstrap It Safely
-
-    Completed: [Article](posts/2026-11-20-cdktf-bootstrap-remote-state-bucket-safely/README.md) (20 November 2026).
-16. Runtime Conditionals in CDKTF: Generate `count` or `for_each` Instead of Branching on Tokens
-
-    Completed: [Article](posts/2026-11-20-cdktf-runtime-conditionals-count-for-each-tokens/README.md) (20 November 2026).
-17. Migrating CDKTF S3 State Locking from DynamoDB to `use_lockfile` Without Backend Errors
-
-    Completed: [Article](posts/2026-11-20-cdktf-s3-locking-dynamodb-use-lockfile-migration/README.md) (20 November 2026).
-18. CDKTF Python Synth Cannot Import Installed Packages: Fix the Pipenv App Command and Runtime
-
-    Completed: [Article](posts/2026-11-20-cdktf-python-synth-pipenv-app-runtime/README.md) (20 November 2026).
-19. Passing Aliased Assume-Role Providers into External Terraform Modules from CDKTF
-
-    Completed: [Article](posts/2026-11-20-cdktf-aliased-assume-role-providers-external-modules/README.md) (20 November 2026).
-20. CDKTF CLI Installs but Will Not Run on Windows: Align Node.js, npm, PATH, and Execution Policy
-
-    Completed: [Article](posts/2026-11-20-cdktf-cli-windows-node-npm-path-execution-policy/README.md) (20 November 2026).
 
 ## RethinkDB
 
-1. RethinkDB Changefeed Aborted as Unavailable: Reconnect with Backoff and Reconcile Missed Updates
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-changefeed-unavailable-reconnect-reconcile/README.md) (20 November 2026).
-2. Race-Free RethinkDB Subscriptions: Use `include_initial` to Bridge the Snapshot-to-Changefeed Gap
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-include-initial-snapshot-changefeed-gap/README.md) (20 November 2026).
-3. How to Stop a RethinkDB Changefeed Cleanly and Prevent Cursor and Connection Leaks
-
-    Completed: [Article](posts/2026-11-20-stop-rethinkdb-changefeed-cursor-connection-leaks/README.md) (20 November 2026).
-4. RethinkDB Connection Pools in Production: Isolate Changefeeds, Rotate Failed Nodes, and Close Idle Connections
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-connection-pools-isolate-feeds-failed-nodes/README.md) (20 November 2026).
-7. Keyset Pagination in RethinkDB: Replace Slow `skip` with Indexed `between` Boundaries
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-keyset-pagination-indexed-between/README.md) (20 November 2026).
-8. Primary Replica Not Available After Table Creation: Wait for RethinkDB Readiness Before Writing
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-table-creation-wait-write-readiness/README.md) (20 November 2026).
-9. Why a Two-Node RethinkDB Cluster Cannot Fail Over Writes—and the Three-Replica Fix
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-two-node-failover-three-voting-replicas/README.md) (20 November 2026).
-10. Multi-Datacenter RethinkDB Without Split Brain: Place Primaries with Server Tags and Preserve a Majority
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-multi-datacenter-tags-voting-majority/README.md) (20 November 2026).
-11. RethinkDB `write_acks` Explained Through Failure: When `single` Can Lose an Acknowledged Write
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-write-acks-single-acknowledged-write-loss/README.md) (20 November 2026).
-12. How to Fail Over RethinkDB Client Connections When the Seed Node Dies
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-client-connection-failover-seed-node/README.md) (20 November 2026).
-13. Diagnosing Unavailable RethinkDB Shards with `table_status`, `table_config`, `jobs`, and `stats`
-
-    Completed: [Article](posts/2026-11-20-diagnose-unavailable-rethinkdb-shards-system-tables/README.md) (20 November 2026).
-14. How to Measure RethinkDB Table Disk Usage Across Every Shard and Replica
-
-    Completed: [Article](posts/2026-11-20-measure-rethinkdb-table-disk-usage-shards-replicas/README.md) (20 November 2026).
-15. RethinkDB Restore Says the Python Driver Is Missing: Repair PATH, Package, and Version Mismatches
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-restore-python-driver-path-package-mismatch/README.md) (20 November 2026).
-16. How to Rebuild RethinkDB Secondary Indexes After an Upgrade and Wait Until They Are Ready
-
-    Completed: [Article](posts/2026-11-20-rebuild-rethinkdb-secondary-indexes-upgrade-readiness/README.md) (20 November 2026).
-17. Running RethinkDB on Kubernetes: Give Every Pod a Stable Identity and Its Own Persistent Volume
-
-    Completed: [Article](posts/2026-11-20-rethinkdb-kubernetes-stable-identity-persistent-volumes/README.md) (20 November 2026).
-20. Zero-Downtime Migration from RethinkDB: Snapshot, Changefeed Catch-Up, Dual Reads, and Cutover Checks
-
-    Completed: [Article](posts/2026-11-20-migrate-rethinkdb-snapshot-changefeed-cutover-checks/README.md) (20 November 2026).
-
 ## Cloud Automation
-
-1. Untagged Cloud Resources: Automate Owner Notification, Quarantine, and Grace-Period Deletion
-
-    Completed: [Article](posts/2026-11-20-untagged-cloud-resources-owner-notification-quarantine-grace-period/README.md) (20 November 2026).
-2. How to Shut Down Idle Dev Environments Safely with Opt-Out Tags, Dependency Checks, and Startup Verification
-
-    Completed: [Article](posts/2026-11-20-shut-down-idle-dev-environments-dependencies-startup-checks/README.md) (20 November 2026).
-3. Cross-Account AWS Automation with STS: Trust Policies, Role Chains, Session Names, and CloudTrail Attribution
-
-    Completed: [Article](posts/2026-11-20-cross-account-aws-sts-trust-role-chains-cloudtrail/README.md) (20 November 2026).
-4. Migrating Azure Automation Runbooks from Run As Accounts to Managed Identities Without Overgranting RBAC
-
-    Completed: [Article](posts/2026-11-20-azure-automation-run-as-managed-identity-rbac-migration/README.md) (20 November 2026).
-5. Azure Runbook Works in the Test Pane but Fails on Schedule: Context, Identity, and Module-Version Checks
-
-    Completed: [Article](posts/2026-11-20-azure-runbook-test-pane-scheduled-failure-context-modules/README.md) (20 November 2026).
-6. Event-Driven Cloud Remediation Without Loops: Idempotency Keys, Dedupe Stores, and Suppression Windows
-
-    Completed: [Article](posts/2026-11-20-event-driven-cloud-remediation-idempotency-dedupe-loops/README.md) (20 November 2026).
-7. Cloud API Eventual Consistency: Use Waiters and Read-After-Write Verification Instead of Fixed Sleeps
-
-    Completed: [Article](posts/2026-11-20-cloud-api-eventual-consistency-waiters-read-after-write/README.md) (20 November 2026).
-8. How to Delete Cloud Environments in Dependency Order Without Leaving Disks, IPs, or Snapshots Behind
-
-    Completed: [Article](posts/2026-11-20-delete-cloud-environments-dependency-order-orphan-resources/README.md) (20 November 2026).
-9. Cleaning Up Abandoned Preview Environments with TTL Labels, Owner Extensions, and Orphan Sweeps
-
-    Completed: [Article](posts/2026-11-20-cleanup-preview-environments-ttl-owner-extensions-orphan-sweeps/README.md) (20 November 2026).
-10. Automating AWS Account Vending: Control Tower, Identity Center Assignments, Budgets, and Baseline Guardrails
-
-    Completed: [Article](posts/2026-11-20-automate-aws-account-vending-control-tower-identity-budgets/README.md) (20 November 2026).
-11. How to Separate Foundational and Disposable Cloud Resources into Independent Automation Lifecycles
-
-    Completed: [Article](posts/2026-11-20-separate-foundational-disposable-cloud-resource-lifecycles/README.md) (20 November 2026).
-12. Durable Cloud Automation for Long-Running APIs: Polling, Callbacks, Checkpoints, and Resume Tokens
-
-    Completed: [Article](posts/2026-11-20-durable-cloud-automation-polling-callbacks-checkpoints/README.md) (20 November 2026).
-13. Rolling Back Partial Cloud Workflows with Compensating Actions When No Transaction Exists
-
-    Completed: [Article](posts/2026-11-20-compensate-partial-cloud-workflows-without-transactions/README.md) (20 November 2026).
-14. How to Trace One Automation Run Across Queues, Functions, and Cloud APIs with Correlation IDs
-
-    Completed: [Article](posts/2026-11-20-trace-automation-run-queues-functions-cloud-apis/README.md) (20 November 2026).
-15. Testing Cloud Automation Safely: Contract Mocks, Sandbox Accounts, and Canary-Scoped Production Runs
-
-    Completed: [Article](posts/2026-11-20-test-cloud-automation-mocks-sandbox-canary/README.md) (20 November 2026).
-16. How to Stop Overlapping Scheduled Cloud Jobs with Per-Resource Leases and Fencing Tokens
-
-    Completed: [Article](posts/2026-11-20-stop-overlapping-cloud-jobs-leases-fencing-tokens/README.md) (20 November 2026).
-17. Adopting Existing Cloud Resources into Automation Without Recreating or Renaming Them
-
-    Completed: [Article](posts/2026-11-20-adopt-existing-cloud-resources-without-recreation/README.md) (20 November 2026).
-18. Cloud Quota Preflight Checks: Fail Before Provisioning Leaves a Half-Built Environment
-
-    Completed: [Article](posts/2026-11-20-cloud-quota-preflight-before-provisioning/README.md) (20 November 2026).
-19. The Cloud Control Plane Says “Succeeded” but the Resource Is Not Ready: Verify Data-Plane Health Before Continuing
-
-    Completed: [Article](posts/2026-11-20-cloud-control-plane-success-data-plane-readiness/README.md) (20 November 2026).
-20. Building a Kill Switch for Runaway Cloud Automation Without Losing the Audit Trail
-
-    Completed: [Article](posts/2026-11-20-kill-switch-cloud-automation-audit-trail/README.md) (20 November 2026).
-21. How to Authenticate GitHub Actions to AWS, Azure, and GCP with OIDC Instead of Long-Lived Cloud Keys
-
-    Completed: [Article](posts/2026-11-20-github-actions-oidc-aws-azure-gcp/README.md) (20 November 2026).
-22. GitHub OIDC Cloud Login Fails: Debug Audience, Subject, Branch, Environment, and Reusable-Workflow Claims
-
-    Completed: [Article](posts/2026-11-20-debug-github-oidc-cloud-login-claims/README.md) (20 November 2026).
-23. How to Derive Least-Privilege Cloud IAM for Automation from Audit Logs Before Removing Administrator Access
-
-    Completed: [Article](posts/2026-11-20-derive-cloud-iam-automation-audit-logs/README.md) (20 November 2026).
-24. Terraform State Lock Is Stuck in CI: Prove the Writer Is Gone Before Running `force-unlock`
-
-    Completed: [Article](posts/2026-11-20-terraform-state-lock-ci-prove-writer-gone/README.md) (20 November 2026).
-25. How to Queue Terraform Applies per State File Without Serializing Every Cloud Environment
-
-    Completed: [Article](posts/2026-11-20-queue-terraform-applies-per-state/README.md) (20 November 2026).
-26. How to Detect Cloud Drift on a Schedule Without Automatically Applying Destructive Changes
-
-    Completed: [Article](posts/2026-11-20-detect-cloud-drift-schedule-without-auto-apply/README.md) (20 November 2026).
-27. How to Import Existing Cloud Resources in CI with Terraform Import Blocks and a No-Change Gate
-
-    Completed: [Article](posts/2026-11-20-terraform-import-blocks-ci-no-change-gate/README.md) (20 November 2026).
-28. How to Bootstrap the Remote State Backend and CI Identity Without a Terraform Chicken-and-Egg Loop
-
-    Completed: [Article](posts/2026-11-20-bootstrap-terraform-state-backend-ci-identity/README.md) (20 November 2026).
-29. How to Refactor Terraform State in CI with `moved` Blocks and Auditable One-Time Migrations
-
-    Completed: [Article](posts/2026-11-20-refactor-terraform-state-ci-moved-blocks/README.md) (20 November 2026).
-30. EventBridge Rule Is Enabled but Lambda Never Runs: Debug Target ARNs, Resource Policies, and `FailedInvocations`
-
-    Completed: [Article](posts/2026-11-20-eventbridge-enabled-rule-lambda-not-running/README.md) (20 November 2026).
-31. EventBridge Delivered the Event but Lambda Failed: Configure Async Destinations and DLQs at the Correct Boundary
-
-    Completed: [Article](posts/2026-11-20-eventbridge-lambda-async-destinations-dlq-boundaries/README.md) (20 November 2026).
-32. How to Replay a Cloud Automation DLQ Without Repeating Side Effects That Already Succeeded
-
-    Completed: [Article](posts/2026-11-20-replay-cloud-automation-dlq-without-duplicate-effects/README.md) (20 November 2026).
-33. How to Secure Azure Automation Webhooks: Rotate Tokenized URLs, Validate Payloads, and Keep Secrets Out of Job Logs
-
-    Completed: [Article](posts/2026-11-20-secure-azure-automation-webhooks-rotation-validation/README.md) (20 November 2026).
-34. How to Promote Azure Automation Runbooks from Git Without Deploying an Unpublished or Stale Draft
-
-    Completed: [Article](posts/2026-11-20-promote-azure-automation-runbooks-git-published-content/README.md) (20 November 2026).
-35. How to Rotate a Cloud Application Secret with Dual Versions and Zero Authentication Downtime
-
-    Completed: [Article](posts/2026-11-20-rotate-cloud-application-secret-overlapping-versions/README.md) (20 November 2026).
-36. How to Automate Daily, Weekly, and Monthly Snapshot Retention Across Azure Subscriptions with Tags
-
-    Completed: [Article](posts/2026-11-20-azure-snapshot-retention-daily-weekly-monthly-tags/README.md) (20 November 2026).
-37. How to Prove Automated Cloud Backups Are Restorable with Ephemeral Restore Drills and Integrity Checks
-
-    Completed: [Article](posts/2026-11-20-prove-cloud-backups-ephemeral-restore-integrity-drills/README.md) (20 November 2026).
-38. How to Patch Linux VMs Across AWS, Azure, and GCP in Canary Rings with Reboot and Rollback Gates
-
-    Completed: [Article](posts/2026-11-20-patch-linux-vms-multicloud-canary-rings/README.md) (20 November 2026).
-39. Cloud APIs Return 429 or `ThrottlingException`: Coordinate Queues, `Retry-After`, Concurrency, and Full-Jitter Backoff
-
-    Completed: [Article](posts/2026-11-20-cloud-api-throttling-queues-retry-after-jitter/README.md) (20 November 2026).
-40. How to Schedule Cloud Automation Across Time Zones Without DST Double-Runs or Missed Maintenance Windows
-
-    Completed: [Article](posts/2026-11-20-schedule-cloud-automation-timezones-dst-windows/README.md) (20 November 2026).
 
 ## File Storage
 
-1. Zero-Downtime SMB File-Share Migration: Pre-Seed, Delta Sync, Freeze Writes, and Cut Over DNS
-
-    Completed: [Article](posts/2026-11-20-smb-file-share-migration-preseed-delta-dns-cutover/README.md) (20 November 2026).
-2. Preserving NTFS ACLs, Owners, Audit Rules, and Timestamps During a File-Share Migration
-
-    Completed: [Article](posts/2026-11-20-preserve-ntfs-acls-owners-audit-timestamps-migration/README.md) (20 November 2026).
-3. Moving File Shares Between Active Directory Domains: SIDHistory, ACL Translation, and Share Permissions
-
-    Completed: [Article](posts/2026-11-20-move-file-shares-ad-domains-sidhistory-acl-translation/README.md) (20 November 2026).
-4. How to Back Up Millions of Small Files Without Letting Per-File API Calls Dominate the Run
-
-    Completed: [Article](posts/2026-11-20-back-up-millions-small-files-reduce-api-overhead/README.md) (20 November 2026).
-5. NFS Clients Read Stale Data After Another Writer Updates a File: Attribute Caches, `fsync`, and Reopen Semantics
-
-    Completed: [Article](posts/2026-11-20-nfs-stale-data-attribute-cache-fsync-reopen/README.md) (20 November 2026).
-6. Can Multiple Hosts Safely Write the Same Shared File? Advisory Locks, Atomic Rename, and Application Coordination
-
-    Completed: [Article](posts/2026-11-20-multiple-hosts-shared-file-locks-atomic-rename/README.md) (20 November 2026).
-7. Kubernetes NFS Volume Says “Permission Denied”: Align UID/GID, `fsGroup`, `root_squash`, and Export Rules
-
-    Completed: [Article](posts/2026-11-20-kubernetes-nfs-permission-denied-uid-fsgroup-root-squash/README.md) (20 November 2026).
-8. SMB or NFS for a Mixed Windows and Linux Fleet? Compare Identity, Locking, Case, and Failover Semantics
-
-    Completed: [Article](posts/2026-11-20-choose-smb-nfs-mixed-windows-linux-fleet/README.md) (20 November 2026).
-9. Why `df`, `ls`, and Application Threads Hang When NFS Fails: Choosing `hard`, `soft`, `timeo`, and `retrans`
-
-    Completed: [Article](posts/2026-11-20-nfs-hangs-hard-soft-timeo-retrans/README.md) (20 November 2026).
-10. Large Sequential I/O Is Fast but Directory Listings Crawl: Benchmark File-Storage Metadata Separately
-
-    Completed: [Article](posts/2026-11-20-benchmark-file-storage-metadata-separately/README.md) (20 November 2026).
-11. Deleted Files but Capacity Did Not Return: Find Open Handles, Snapshots, and Metadata Reservations
-
-    Completed: [Article](posts/2026-11-20-deleted-files-capacity-open-handles-snapshots/README.md) (20 November 2026).
-12. Why a File-Storage Snapshot Is Not a Ransomware-Safe Backup: Isolation, Immutability, and Restore Drills
-
-    Completed: [Article](posts/2026-11-20-file-storage-snapshot-ransomware-safe-backup/README.md) (20 November 2026).
-13. How to Measure File-Share Restore Time When Metadata, Not Terabytes, Controls the RTO
-
-    Completed: [Article](posts/2026-11-20-measure-file-share-restore-time-metadata-rto/README.md) (20 November 2026).
-14. How to Stop Sync Software from Propagating Accidental Deletions or Ransomware into Every File Copy
-
-    Completed: [Article](posts/2026-11-20-stop-sync-propagating-deletions-ransomware/README.md) (20 November 2026).
-15. Preserving Sparse Files, Hard Links, Symlinks, and Extended Attributes Across Storage Migrations
-
-    Completed: [Article](posts/2026-11-20-preserve-sparse-files-links-extended-attributes-migration/README.md) (20 November 2026).
-16. Audit Long Paths, Illegal Characters, Reserved Names, and Case Collisions Before a Cloud File Migration
-
-    Completed: [Article](posts/2026-11-20-audit-file-paths-names-case-cloud-migration/README.md) (20 November 2026).
-17. How to Validate a Multi-Terabyte File-Share Migration with Manifests, Checksums, and Exception Reconciliation
-
-    Completed: [Article](posts/2026-11-20-validate-file-share-migration-manifests-checksums/README.md) (20 November 2026).
-18. Resumable Cloud File Transfers: Replace Browser Uploads with Chunking, Retries, and End-to-End Checksums
-
-    Completed: [Article](posts/2026-11-20-resumable-cloud-file-transfers-chunks-retries-checksums/README.md) (20 November 2026).
-19. Active-Active File Storage Across Regions: Why Locks and Cache Coherence Complicate Failover
-
-    Completed: [Article](posts/2026-11-20-active-active-file-storage-regions-locks-cache-coherence/README.md) (20 November 2026).
-20. SMB Authentication Works by IP but Fails by Hostname: Debug DNS, SPNs, Kerberos, and NTLM Fallback
-
-    Completed: [Article](posts/2026-11-20-smb-ip-works-hostname-fails-dns-spn-kerberos/README.md) (20 November 2026).
-
 ## Open Source
-
-1. Before Making a Private Repository Public: Purge Secrets, Rotate Credentials, and Verify Git History
-
-    Completed: [Article](posts/2026-11-20-private-repository-public-secrets-history-review/README.md) (20 November 2026).
-16. Sign and Reproduce Open Source Releases So Users Can Verify What They Download
-
-    Completed: [Article](posts/2026-11-20-sign-reproduce-open-source-release-artifacts/README.md) (20 November 2026).
-17. Git Tags, GitHub Releases, and Package Registries: Establish One Source of Truth for Open Source Versions
-
-    Completed: [Article](posts/2026-11-20-git-tags-github-releases-package-version-consistency/README.md) (20 November 2026).
 
 ## VXLAN
 
-1. VXLAN Tunnel Is Up but Bridged Workloads Cannot Reach Each Other: Check Bridge Addressing and Flood Entries
-
-    Completed: [Article](posts/2026-11-20-vxlan-up-bridged-workloads-unreachable-addressing-flood/README.md) (20 November 2026).
-2. ARP Requests Enter the VXLAN but Never Reach the VM: Trace the Linux Bridge, FDB, and Neighbor State
-
-    Completed: [Article](posts/2026-11-20-vxlan-arp-request-missing-vm-bridge-fdb-neighbor/README.md) (20 November 2026).
-3. Why One Remote VTEP Works but the Third Does Not: Repair an Incomplete Head-End Replication List
-
-    Completed: [Article](posts/2026-11-20-vxlan-third-vtep-incomplete-head-end-replication/README.md) (20 November 2026).
-4. Small Pings Work but Large Packets Disappear over VXLAN: Prove the Path MTU with Don’t-Fragment Tests
-
-    Completed: [Article](posts/2026-11-20-vxlan-small-pings-large-packets-path-mtu-df/README.md) (20 November 2026).
-5. Preserve a 1500-Byte Tenant MTU over VXLAN: Provision the Extra 50 Bytes Across the Underlay
-
-    Completed: [Article](posts/2026-11-20-preserve-1500-tenant-mtu-vxlan-underlay/README.md) (20 November 2026).
-6. Capture and Decode a VXLAN Packet: Correlate Inner MACs, Outer VTEPs, VNI, and UDP Port
-
-    Completed: [Article](posts/2026-11-20-capture-decode-vxlan-inner-outer-vni/README.md) (20 November 2026).
-7. No NVE Peers Even Though VTEP Loopbacks Ping: Check the EVPN Address Family, Update Source, and Route Targets
-
-    Completed: [Article](posts/2026-11-20-no-nve-peers-vtep-ping-evpn/README.md) (20 November 2026).
-8. An EVPN Type 2 Route Exists but the Host Is Unreachable: Follow MAC/IP State from BGP to the FDB
-
-    Completed: [Article](posts/2026-11-20-evpn-type2-host-unreachable-bgp-fdb/README.md) (20 November 2026).
-9. An EVPN Type 5 Route Is Advertised but Not Installed: Debug Route-Target Import and VRF-to-L3VNI Mapping
-
-    Completed: [Article](posts/2026-11-20-evpn-type5-not-installed-vrf-l3vni/README.md) (20 November 2026).
-10. Diagnose a VLAN-to-VNI Mismatch Without Chasing the VXLAN Underlay
-
-    Completed: [Article](posts/2026-11-20-diagnose-vlan-vni-mismatch-vxlan/README.md) (20 November 2026).
-11. Anycast Gateway Works on One Leaf Only: Verify the Shared MAC, SVI State, and Symmetric IRB
-
-    Completed: [Article](posts/2026-11-20-anycast-gateway-one-leaf-shared-mac-svi/README.md) (20 November 2026).
-12. ARP Suppression Silences Reachable Hosts: Validate EVPN MAC/IP Bindings Before Enabling It
-
-    Completed: [Article](posts/2026-11-20-arp-suppression-evpn-mac-ip-bindings/README.md) (20 November 2026).
-13. DHCP and PXE Break After ARP Suppression: Trace BUM Traffic Across a Pure L2VNI
-
-    Completed: [Article](posts/2026-11-20-dhcp-pxe-arp-suppression-pure-l2vni/README.md) (20 November 2026).
-14. Duplicate MAC Moves in EVPN VXLAN: Distinguish Host Mobility from Loops and Miswired Multihoming
-
-    Completed: [Article](posts/2026-11-20-evpn-duplicate-mac-mobility-loops-multihoming/README.md) (20 November 2026).
-15. EVPN Multihoming Drops BUM Traffic: Check the ESI, Designated Forwarder Election, and Split Horizon
-
-    Completed: [Article](posts/2026-11-20-evpn-multihoming-bum-df-split-horizon/README.md) (20 November 2026).
-16. Choose Multicast Flooding, Ingress Replication, or EVPN for VXLAN BUM Traffic at Your Scale
-
-    Completed: [Article](posts/2026-11-20-vxlan-bum-multicast-ingress-replication-evpn-scale/README.md) (20 November 2026).
-17. Route Through a Central Firewall in EVPN VXLAN Without Fighting the Distributed Anycast Gateway
-
-    Completed: [Article](posts/2026-11-20-evpn-vxlan-central-firewall-anycast-gateway/README.md) (20 November 2026).
-18. Stretch VXLAN Between Data Centers Without Stretching the Failure Domain: Bound BUM, MTU, and Convergence Risk
-
-    Completed: [Article](posts/2026-11-20-stretch-vxlan-data-centers-bound-failure-domain/README.md) (20 November 2026).
-19. Should You Run VXLAN Across the Public Internet? Account for Encryption, Fragmentation, and Carrier MTU
-
-    Completed: [Article](posts/2026-11-20-vxlan-public-internet-encryption-carrier-mtu/README.md) (20 November 2026).
-20. VXLAN Packets Reach UDP 4789 but Are Dropped: Check VNI Membership, Local VTEP IP, and Firewall State
-
-    Completed: [Article](posts/2026-11-20-vxlan-udp-4789-arrives-dropped-vni-local-vtep/README.md) (20 November 2026).
-
 ## Compliance Automation
-
-6. Detect Broken Compliance Connectors Before They Create an Audit-Period Evidence Gap
-
-    Completed: [Article](posts/2026-11-20-detect-broken-compliance-connectors-evidence-gaps/README.md) (20 November 2026).
-7. Run Compliance Connectors with Least Privilege: Read-Only Scopes, Credential Rotation, and Collection Logs
-
-    Completed: [Article](posts/2026-11-20-compliance-connectors-least-privilege-rotation-logs/README.md) (20 November 2026).
-8. When an Automated Control Fails: Route Exceptions to Owners Without Creating Alert Fatigue
-
-    Completed: [Article](posts/2026-11-20-automated-control-failures-owner-routing-alert-fatigue/README.md) (20 November 2026).
-12. Make Audit Evidence Tamper-Evident with Hashes, Immutable Storage, Trusted Time, and Chain of Custody
-
-    Completed: [Article](posts/2026-11-20-audit-evidence-hashes-immutable-storage-chain-custody/README.md) (20 November 2026).
-13. Reconcile Deployment Logs with Approved Changes and Flag Orphaned Production Releases
-
-    Completed: [Article](posts/2026-11-20-reconcile-deployment-logs-approved-changes/README.md) (20 November 2026).
-16. Translate “Log Everything” into a Risk-Based Evidence Plan: Events, Retention, Cost, and Sensitive Data
-
-    Completed: [Article](posts/2026-11-20-risk-based-evidence-logging-plan-retention-sensitive-data/README.md) (20 November 2026).
-17. Quarantine Noncompliant Resources Without Letting Automated Remediation Cause an Outage
-
-    Completed: [Article](posts/2026-11-20-quarantine-noncompliant-resources-safe-remediation/README.md) (20 November 2026).
 
 ## Cloud Databases
 
-1. Managed Database Failover Finished but Applications Still Fail: Fix DNS TTLs, Stale Pools, and Retry Storms
-
-    Completed: [Article](posts/2026-11-20-rds-failover-finished-application-dns-pools-retries/README.md) (20 November 2026).
-2. Run a Cloud Database Failover Drill That Tests Application Recovery, Not Just Endpoint Switchover
-
-    Completed: [Article](posts/2026-11-20-cloud-database-failover-drill-application-recovery/README.md) (20 November 2026).
-3. Drain and Rebuild Database Connection Pools Cleanly After a Managed Failover
-
-    Completed: [Article](posts/2026-11-20-drain-rebuild-database-pools-managed-failover/README.md) (20 November 2026).
-4. A Read Replica Is Healthy but Queries Are Stale: Gate Read-After-Write Traffic on Replay Position
-
-    Completed: [Article](posts/2026-11-20-read-replica-stale-gate-reads-replay-position/README.md) (20 November 2026).
-5. Why the Cloud Read Replica Is Slower Than the Primary: Compare Cache Warmth, Instance Class, and Recovery Work
-
-    Completed: [Article](posts/2026-11-20-cloud-read-replica-slower-primary-cache-recovery/README.md) (20 November 2026).
-6. Managed Backups Passed but Cross-Account Restore Failed: Design IAM, KMS, Network, and DNS for Real DR
-
-    Completed: [Article](posts/2026-11-20-rds-cross-account-restore-iam-kms-network-dns/README.md) (20 November 2026).
-7. Keep Cloud Database Backups from Saturating Production I/O: Choose Windows, Export Methods, and Replica Offload
-
-    Completed: [Article](posts/2026-11-20-cloud-database-backup-io-windows-export-replica/README.md) (20 November 2026).
-9. Find Orphaned Manual Snapshots After Cloud Database Blue/Green Deployments and Restores
-
-    Completed: [Article](posts/2026-11-20-find-orphaned-rds-snapshots-blue-green-restores/README.md) (20 November 2026).
-10. Managed Database Maintenance Restarted Your Primary: Keep Connection Storms from Extending the Outage
-
-    Completed: [Article](posts/2026-11-20-database-maintenance-restart-connection-storms/README.md) (20 November 2026).
-11. CDC Says “Caught Up” but Rows Are Missing: Validate Counts, Checksums, Large Objects, and Schema Changes
-
-    Completed: [Article](posts/2026-11-20-cdc-caught-up-missing-rows-validate-data-schema/README.md) (20 November 2026).
-12. Move a Managed PostgreSQL Database When Neither Provider Grants Superuser or Filesystem Access
-
-    Completed: [Article](posts/2026-11-20-move-managed-postgresql-without-superuser-filesystem/README.md) (20 November 2026).
-13. Upgrade Cloud PostgreSQL Extensions Safely: Inventory Compatibility Before `ALTER EXTENSION UPDATE`
-
-    Completed: [Article](posts/2026-11-20-upgrade-cloud-postgresql-extensions-compatibility/README.md) (20 November 2026).
-14. Managed PostgreSQL Rejects the Extension You Need: Choose SQL-Only Alternatives, Sidecars, or Self-Hosting
-
-    Completed: [Article](posts/2026-11-20-managed-postgresql-unsupported-extension-alternatives/README.md) (20 November 2026).
-15. Private IP, Auth Proxy, or Public TLS? Choose the Right Cloud Database Connection Path
-
-    Completed: [Article](posts/2026-11-20-cloud-database-private-ip-auth-proxy-public-tls/README.md) (20 November 2026).
-16. Cloud Database IAM Authentication Works but SQL Authorization Fails: Map Identities to Roles
-
-    Completed: [Article](posts/2026-11-20-cloud-database-iam-login-sql-role-permissions/README.md) (20 November 2026).
-17. Replace Shared Cloud Database Passwords with One-Hour, Identity-Bound Sessions
-
-    Completed: [Article](posts/2026-11-20-replace-shared-database-passwords-identity-tokens/README.md) (20 November 2026).
-18. Rotate Cloud Database Credentials Without Breaking Long-Lived Connection Pools
-
-    Completed: [Article](posts/2026-11-20-rotate-database-credentials-long-lived-pools/README.md) (20 November 2026).
-19. Rotate RDS and Cloud SQL CA Certificates Without a Connection Outage
-
-    Completed: [Article](posts/2026-11-20-rotate-rds-cloud-sql-ca-certificates/README.md) (20 November 2026).
-20. Keep Terraform from Deleting a Production Cloud Database: Provider Protection, `prevent_destroy`, and Final Snapshots
-
-    Completed: [Article](posts/2026-11-20-terraform-database-deletion-protection-final-snapshots/README.md) (20 November 2026).
-
 ## Azure MySQL
-
-1. Troubleshooting Azure MySQL Flexible Server Error 10060: Firewall Rules, DNS, and Outbound Port 3306
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-error-10060-firewall-dns-port-3306/README.md) (20 November 2026).
-2. Why Azure App Service Cannot Reach a Private Azure MySQL Endpoint: VNet Integration, DNS Linking, and Routing
-
-    Completed: [Article](posts/2026-11-20-app-service-private-mysql-vnet-dns-routing/README.md) (20 November 2026).
-3. Connecting an On-Premises MySQL Client to a VNet-Integrated Azure MySQL Server Through VPN or ExpressRoute
-
-    Completed: [Article](posts/2026-11-20-on-premises-azure-mysql-vpn-expressroute/README.md) (20 November 2026).
-4. Passwordless Azure MySQL Connections: Managed Identity, Microsoft Entra Tokens, and Database User Mapping
-
-    Completed: [Article](posts/2026-11-20-passwordless-azure-mysql-managed-identity-user-mapping/README.md) (20 November 2026).
-5. Fixing Azure MySQL `CERTIFICATE_VERIFY_FAILED` Without Disabling TLS: CA Chains, Hostnames, and Client Modes
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-certificate-verify-failed-ca-hostname/README.md) (20 November 2026).
-6. Diagnosing Unexplained CPU Spikes in Azure MySQL with Query Performance Insight and Slow Logs
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-cpu-spikes-query-insight-slow-logs/README.md) (20 November 2026).
-7. Fixing Intermittent Azure MySQL Timeouts: Connection Limits, Idle Sessions, and Pool Sizing
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-timeouts-connection-limits-pool-sizing/README.md) (20 November 2026).
-8. Point-in-Time Restoring Azure MySQL to a New Server and Cutting Over Without Overwriting the Source
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-point-in-time-restore-new-server-cutover/README.md) (20 November 2026).
-9. Recovering a Deleted Azure MySQL Flexible Server Within the Five-Day Backup Window
-
-    Completed: [Article](posts/2026-11-20-recover-deleted-azure-mysql-flexible-server/README.md) (20 November 2026).
-10. Testing Azure MySQL Disaster Recovery with Geo-Restore, DNS Cutover, and RTO Evidence
-
-    Completed: [Article](posts/2026-11-20-test-azure-mysql-geo-restore-dns-cutover-rto/README.md) (20 November 2026).
-11. Migrating Amazon RDS for MySQL to Azure with MyDumper, MyLoader, and Data-In Replication
-
-    Completed: [Article](posts/2026-11-20-migrate-rds-mysql-azure-mydumper-data-in-replication/README.md) (20 November 2026).
-12. Speeding Up Large Azure MySQL Imports: Parallel Loaders, Temporary Compute, and IOPS Tuning
-
-    Completed: [Article](posts/2026-11-20-speed-up-large-azure-mysql-imports/README.md) (20 November 2026).
-13. Consolidating Multiple MySQL Sources into One Azure Flexible Server: Data-In Replication Limits and Staging Patterns
-
-    Completed: [Article](posts/2026-11-20-consolidate-multiple-mysql-sources-azure/README.md) (20 November 2026).
-14. Scheduling Azure MySQL Maintenance and Alerting on Planned Maintenance Events
-
-    Completed: [Article](posts/2026-11-20-schedule-azure-mysql-maintenance-alerts/README.md) (20 November 2026).
-15. Troubleshooting Azure MySQL Read-Replica Lag: Binlogs, Long Transactions, and Replica Sizing
-
-    Completed: [Article](posts/2026-11-20-troubleshoot-azure-mysql-read-replica-lag/README.md) (20 November 2026).
-16. Preventing Azure MySQL from Going Read-Only: Storage Autogrow, Capacity Alerts, and IOPS Headroom
-
-    Completed: [Article](posts/2026-11-20-prevent-azure-mysql-storage-read-only/README.md) (20 November 2026).
-17. Sending Azure MySQL Audit Logs to Log Analytics Without Drowning in Events
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-audit-logs-log-analytics/README.md) (20 November 2026).
-18. Building an Azure Monitor Alert Pack for MySQL CPU, Connections, Storage, and Replication Lag
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-monitor-alert-pack/README.md) (20 November 2026).
-19. Debugging Azure MySQL Bicep Deployments That Fail with SKU, Zone, or Regional Capacity Errors
-
-    Completed: [Article](posts/2026-11-20-debug-azure-mysql-bicep-sku-zone-capacity/README.md) (20 November 2026).
-20. Moving Azure MySQL from VNet Integration to Private Link or Public Access: Downtime and DNS Checklist
-
-    Completed: [Article](posts/2026-11-20-move-azure-mysql-vnet-private-link-public-access/README.md) (20 November 2026).
-21. How to Measure Application Recovery During an Azure MySQL Zone-Redundant Forced Failover
-
-    Completed: [Article](posts/2026-11-20-measure-azure-mysql-zone-redundant-failover-recovery/README.md) (20 November 2026).
-22. How to Promote a Cross-Region Azure MySQL Read Replica During an Outage
-
-    Completed: [Article](posts/2026-11-20-promote-cross-region-azure-mysql-read-replica/README.md) (20 November 2026).
-23. How to Route Read-Only Traffic Across Azure MySQL Replicas with ProxySQL
-
-    Completed: [Article](posts/2026-11-20-route-azure-mysql-read-replicas-proxysql/README.md) (20 November 2026).
-24. How to Preflight Azure MySQL 8.0 Compatibility with Upgrade Checker and Replica Error Logs
-
-    Completed: [Article](posts/2026-11-20-preflight-azure-mysql-80-upgrade-compatibility/README.md) (20 November 2026).
-25. How to Import an Existing Azure MySQL Flexible Server, VNet, and Private DNS Links into Terraform State
-
-    Completed: [Article](posts/2026-11-20-import-azure-mysql-network-dns-terraform-state/README.md) (20 November 2026).
-26. How to Verify Which Azure MySQL Parameter Changes Require a Restart and Coordinate It Safely
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-parameter-restart-assessment/README.md) (20 November 2026).
-27. How to Import MySQL Routines, Triggers, and Events into Azure Without `DEFINER` or `SUPER` Errors
-
-    Completed: [Article](posts/2026-11-20-import-azure-mysql-routines-triggers-events-definer/README.md) (20 November 2026).
-28. How to Retain Azure MySQL Backups Beyond 35 Days with `mydumper` and Blob Storage
-
-    Completed: [Article](posts/2026-11-20-retain-azure-mysql-backups-mydumper-blob-storage/README.md) (20 November 2026).
-29. How to Recover One Azure MySQL Database or Table from a Full-Server Point-in-Time Restore
-
-    Completed: [Article](posts/2026-11-20-recover-azure-mysql-table-full-server-pitr/README.md) (20 November 2026).
-31. How to Run Azure MySQL Schema Migrations from Azure Pipelines with `AzureMysqlDeployment@2`
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-schema-migrations-pipelines-task/README.md) (20 November 2026).
-32. How to Enable Customer-Managed Key Encryption for Azure MySQL and Rotate the Key Safely
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-customer-managed-key-rotation/README.md) (20 November 2026).
-33. How to Clone an Azure MySQL Production Database for Development and Mask Sensitive Data
-
-    Completed: [Article](posts/2026-11-20-clone-azure-mysql-development-mask-sensitive-data/README.md) (20 November 2026).
-34. How to Schedule Azure MySQL Stop and Start for Dev/Test Without Missing the 30-Day Automatic Restart
-
-    Completed: [Article](posts/2026-11-20-schedule-azure-mysql-stop-start-automatic-restart/README.md) (20 November 2026).
-35. How to Diagnose Azure MySQL Burstable-Tier Slowdowns Caused by Exhausted CPU Credits
-
-    Completed: [Article](posts/2026-11-20-azure-mysql-burstable-exhausted-cpu-credits/README.md) (20 November 2026).
-36. How to Diagnose High Memory Use in Azure MySQL Before Scaling Up
-
-    Completed: [Article](posts/2026-11-20-diagnose-azure-mysql-high-memory-before-scaling/README.md) (20 November 2026).
-37. How to Detect Azure MySQL IOPS Throttling and Tune Storage Performance
-
-    Completed: [Article](posts/2026-11-20-detect-azure-mysql-iops-throttling-storage-performance/README.md) (20 November 2026).
-38. How to Stream Azure MySQL Changes with Debezium Using Data-Out Binlog Replication
-
-    Completed: [Article](posts/2026-11-20-stream-azure-mysql-debezium-data-out-binlog/README.md) (20 November 2026).
-39. How to Scale Azure MySQL Compute and Storage with Connection Retries and Minimal Application Disruption
-
-    Completed: [Article](posts/2026-11-20-scale-azure-mysql-compute-storage-connection-retries/README.md) (20 November 2026).
-40. How to Preserve Azure MySQL Scheduled Events Across Dump-and-Restore Migrations
-
-    Completed: [Article](posts/2026-11-20-preserve-azure-mysql-scheduled-events-dump-restore/README.md) (20 November 2026).
 
 ## Mutating Webhooks
 
-1. Returning a Valid Kubernetes AdmissionReview v1 Response: UID, Base64 JSON Patch, and PatchType
-
-    Completed: [Article](posts/2026-11-20-kubernetes-admissionreview-v1-response-uid-json-patch/README.md) (20 November 2026).
-2. Writing JSON Patch That Survives Missing Labels and Empty Pod Arrays in a Mutating Webhook
-
-    Completed: [Article](posts/2026-11-20-webhook-json-patch-missing-labels-empty-pod-arrays/README.md) (20 November 2026).
-3. Fixing Mutating Webhook TLS Errors: Service DNS SANs, `caBundle`, and Certificate Rotation
-
-    Completed: [Article](posts/2026-11-20-fix-mutating-webhook-tls-service-dns-ca-bundle-rotation/README.md) (20 November 2026).
-4. Why cert-manager `caBundle` Injection Stalls for a Mutating Webhook: Annotations, RBAC, and Rotation Checks
-
-    Completed: [Article](posts/2026-11-20-cert-manager-webhook-ca-bundle-injection-stalls/README.md) (20 November 2026).
-5. Why Your Mutating Webhook Is Never Called: Checking Rules, Operations, API Versions, Subresources, and Selectors
-
-    Completed: [Article](posts/2026-11-20-mutating-webhook-never-called-rules-selectors/README.md) (20 November 2026).
-6. Debugging `failed calling webhook`: Service Endpoints, NetworkPolicy, Control-Plane Routing, and Timeouts
-
-    Completed: [Article](posts/2026-11-20-debug-failed-calling-webhook-endpoints-routing-timeouts/README.md) (20 November 2026).
-7. Scoping Mutating Webhooks with `namespaceSelector` and `objectSelector` Without Breaking System Namespaces
-
-    Completed: [Article](posts/2026-11-20-scope-mutating-webhooks-protect-system-namespaces/README.md) (20 November 2026).
-8. Using CEL `matchConditions` to Skip Irrelevant Mutating Webhook Calls Before They Hit Your Service
-
-    Completed: [Article](posts/2026-11-20-cel-matchconditions-skip-irrelevant-webhook-calls/README.md) (20 November 2026).
-9. Making Mutating Webhooks Idempotent Under `reinvocationPolicy: IfNeeded`
-
-    Completed: [Article](posts/2026-11-20-idempotent-mutating-webhooks-reinvocation-ifneeded/README.md) (20 November 2026).
-10. Designing Multiple Mutating Webhooks When Invocation Order and Reinvocation Can Change
-
-    Completed: [Article](posts/2026-11-20-design-mutating-webhooks-changing-invocation-order/README.md) (20 November 2026).
-11. Handling UPDATE and DELETE Admission Requests Correctly with `oldObject` and `object`
-
-    Completed: [Article](posts/2026-11-20-handle-update-delete-admission-oldobject-object/README.md) (20 November 2026).
-12. Supporting `kubectl --dry-run=server` with Accurate Mutating Webhook `sideEffects`
-
-    Completed: [Article](posts/2026-11-20-mutating-webhook-server-dry-run-sideeffects/README.md) (20 November 2026).
-13. Using `matchPolicy: Equivalent` Without Mutating the Wrong API Version
-
-    Completed: [Article](posts/2026-11-20-webhook-matchpolicy-equivalent-api-version/README.md) (20 November 2026).
-14. Safely Switching a Mutating Webhook from `failurePolicy: Ignore` to `Fail`: Canary Scope, Readiness Checks, and Rollback
-
-    Completed: [Article](posts/2026-11-20-switch-webhook-failurepolicy-ignore-to-fail/README.md) (20 November 2026).
-15. Keeping Mutating Webhooks Fast and Available: Replicas, PodDisruptionBudgets, and `timeoutSeconds`
-
-    Completed: [Article](posts/2026-11-20-keep-mutating-webhooks-fast-available/README.md) (20 November 2026).
-16. Observing Mutating Webhooks with API Server Metrics, Audit Annotations, and Patch Logs
-
-    Completed: [Article](posts/2026-11-20-observe-mutating-webhooks-metrics-audit-patches/README.md) (20 November 2026).
-17. Canarying a Mutating Webhook with Opt-In Namespaces Before Cluster-Wide Enforcement
-
-    Completed: [Article](posts/2026-11-20-canary-mutating-webhook-opt-in-namespaces/README.md) (20 November 2026).
-18. Applying Mutations to Existing Kubernetes Resources with a Reconciliation Job Instead of a Webhook
-
-    Completed: [Article](posts/2026-11-20-reconcile-existing-kubernetes-resources-with-job/README.md) (20 November 2026).
-19. Injecting an Init Container, Volume, and Volume Mount Atomically with JSON Patch
-
-    Completed: [Article](posts/2026-11-20-inject-init-container-volume-mount-json-patch/README.md) (20 November 2026).
-20. Replacing Simple Mutating Webhooks with Kubernetes 1.36 MutatingAdmissionPolicy: ApplyConfiguration vs. JSONPatch
-
-    Completed: [Article](posts/2026-11-20-kubernetes-mutatingadmissionpolicy-applyconfiguration-jsonpatch/README.md) (20 November 2026).
-21. How to Prevent a Mutating Webhook from Blocking Its Own Pods During Node Failure
-
-    Completed: [Article](posts/2026-11-20-prevent-mutating-webhook-blocking-own-pods/README.md) (20 November 2026).
-22. How to Deploy a Webhook Server and `MutatingWebhookConfiguration` in Safe Helm or GitOps Order
-
-    Completed: [Article](posts/2026-11-20-deploy-webhook-safe-helm-gitops-order/README.md) (20 November 2026).
-23. How to Load Mutating Webhook Configuration from Static Manifests for Bootstrap-Time Enforcement in Kubernetes 1.37
-
-    Completed: [Article](posts/2026-11-20-kubernetes-static-mutating-webhook-manifests-bootstrap/README.md) (20 November 2026).
-24. How to Skip Static Mirror Pods and Other Kubernetes Objects Whose Real State Cannot Be Mutated
-
-    Completed: [Article](posts/2026-11-20-skip-static-mirror-pods-mutating-webhooks/README.md) (20 November 2026).
-25. How to Decide Whether a Kubernetes Finalizer Belongs in a Controller or a Mutating Webhook
-
-    Completed: [Article](posts/2026-11-20-kubernetes-finalizer-controller-or-mutating-webhook/README.md) (20 November 2026).
-26. How to Escape Slashes and Tildes in JSON Patch Paths for Kubernetes Labels and Annotations
-
-    Completed: [Article](posts/2026-11-20-escape-json-patch-paths-labels-annotations/README.md) (20 November 2026).
-27. How to Stop Mutating Webhook Fields from Sticking Across `kubectl apply` Updates
-
-    Completed: [Article](posts/2026-11-20-stop-mutating-webhook-fields-sticking-kubectl-apply/README.md) (20 November 2026).
-28. How to Choose Between Mutating Workload Templates and the Pods They Create
-
-    Completed: [Article](posts/2026-11-20-choose-workload-template-or-pod-mutation/README.md) (20 November 2026).
-29. How to Mutate CronJob Templates, Jobs, and Generated Pods Without Applying the Same Change Twice
-
-    Completed: [Article](posts/2026-11-20-mutate-cronjob-job-pod-without-duplicate-injection/README.md) (20 November 2026).
-30. How to Design a Replacement Workflow When a Mutating Webhook Cannot Change `metadata.namespace`
-
-    Completed: [Article](posts/2026-11-20-replace-workload-when-webhook-cannot-change-namespace/README.md) (20 November 2026).
-31. How to Preserve New Pod Fields When an Older Mutating Webhook Uses Stale Go Types
-
-    Completed: [Article](posts/2026-11-20-preserve-new-pod-fields-stale-webhook-go-types/README.md) (20 November 2026).
-32. How to Prevent Mixed Webhook Replicas from Returning Different Patches During a Rolling Upgrade
-
-    Completed: [Article](posts/2026-11-20-prevent-mixed-webhook-patches-rolling-upgrade/README.md) (20 November 2026).
-33. How to Version Injected Fields So a Mutating Webhook Can Upgrade or Roll Back Its Own Changes
-
-    Completed: [Article](posts/2026-11-20-version-webhook-injected-fields-upgrade-rollback/README.md) (20 November 2026).
-34. How to Resolve Image Tags to Digests Without Making the Container Registry an API Server Dependency
-
-    Completed: [Article](posts/2026-11-20-resolve-image-digests-without-admission-registry-dependency/README.md) (20 November 2026).
-35. How to Rewrite Container Images to a Private Registry Without Breaking Digests or Pull Credentials
-
-    Completed: [Article](posts/2026-11-20-rewrite-images-private-registry-digests-pull-credentials/README.md) (20 November 2026).
-36. How to Inject Pod Resource Defaults Without Conflicting with LimitRange, VPA, or User Intent
-
-    Completed: [Article](posts/2026-11-20-pod-resource-defaults-limitrange-vpa-user-intent/README.md) (20 November 2026).
-37. How to Add `imagePullSecrets` in a Mutating Webhook Without Duplicating ServiceAccount Credentials
-
-    Completed: [Article](posts/2026-11-20-add-imagepullsecrets-webhook-without-duplicates/README.md) (20 November 2026).
-38. How to Inject Pod Topology Spread Constraints with a Mutating Webhook Without Making Pods Unschedulable
-
-    Completed: [Article](posts/2026-11-20-inject-topology-spread-without-unschedulable-pods/README.md) (20 November 2026).
-39. How to Set `automountServiceAccountToken` in a Mutating Webhook Without Breaking API-Dependent Workloads
-
-    Completed: [Article](posts/2026-11-20-default-serviceaccount-token-mount-api-dependent-workloads/README.md) (20 November 2026).
-40. How to Default Pod Security Context Fields with a Mutating Webhook Without Weakening Existing Settings
-
-    Completed: [Article](posts/2026-11-20-default-pod-security-context-preserve-existing-settings/README.md) (20 November 2026).
-
 ## TeamCity
-
-1. Fixing TeamCity “No Compatible Agents”: Authorization, Agent Pools, Implicit Requirements, and Missing Tools
-
-    Completed: [Article](posts/2026-11-20-fix-teamcity-no-compatible-agents/README.md) (20 November 2026).
-2. Running Docker Builds on TeamCity Agents: Host Socket vs. Docker-in-Docker
-
-    Completed: [Article](posts/2026-11-20-teamcity-docker-builds-host-socket-vs-dind/README.md) (20 November 2026).
-3. Building a Custom TeamCity Agent Image with Pinned JDK, Node.js, Docker, and CLI Toolchains
-
-    Completed: [Article](posts/2026-11-20-custom-teamcity-agent-image-pinned-toolchains/README.md) (20 November 2026).
-7. TeamCity Snapshot vs. Artifact Dependencies: Keeping Source Revisions and Build Outputs Aligned
-
-    Completed: [Article](posts/2026-11-20-teamcity-snapshot-artifact-dependencies-aligned-builds/README.md) (20 November 2026).
-13. Keeping Secrets Out of TeamCity Kotlin DSL and Logs with Password Parameters and HashiCorp Vault
-
-    Completed: [Article](posts/2026-11-20-teamcity-secrets-password-parameters-hashicorp-vault/README.md) (20 November 2026).
-15. Designing TeamCity Clean-Up Rules That Preserve Artifacts Still Needed by Build Chains
-
-    Completed: [Article](posts/2026-11-20-teamcity-cleanup-preserve-build-chain-artifacts/README.md) (20 November 2026).
-16. Backing Up and Restoring TeamCity with an External Database, Data Directory, and Artifact Store
-
-    Completed: [Article](posts/2026-11-20-teamcity-backup-restore-external-database-artifacts/README.md) (20 November 2026).
-17. Upgrading TeamCity Server and Agents with a Tested Backup and Rollback Plan
-
-    Completed: [Article](posts/2026-11-20-upgrade-teamcity-server-agents-backup-rollback/README.md) (20 November 2026).
-18. Running TeamCity Behind NGINX with HTTPS, Correct Forwarded Headers, and Working Agent Connections
-
-    Completed: [Article](posts/2026-11-20-teamcity-nginx-https-forwarded-headers-agents/README.md) (20 November 2026).
-19. Autoscaling Ephemeral TeamCity Agents on Kubernetes Without Losing Build Caches
-
-    Completed: [Article](posts/2026-11-20-autoscale-ephemeral-teamcity-kubernetes-agents-caches/README.md) (20 November 2026).
 
 ## cAdvisor
 
-1. Running cAdvisor Safely with Docker Compose: Required Host Mounts, Devices, and Read-Only Access
-
-    Completed: [Article](posts/2026-11-20-cadvisor-docker-compose-host-mounts-devices-read-only/README.md) (20 November 2026).
-2. Fixing Prometheus-to-cAdvisor “Connection Refused” in Docker Compose: Service DNS vs. `localhost`
-
-    Completed: [Article](posts/2026-11-20-fix-prometheus-cadvisor-connection-refused-compose-dns/README.md) (20 November 2026).
-3. Monitoring Multiple Docker Hosts with cAdvisor: Per-Host Scrapes and Stable Prometheus Labels
-
-    Completed: [Article](posts/2026-11-20-monitor-multiple-docker-hosts-cadvisor-stable-labels/README.md) (20 November 2026).
-4. Deploying cAdvisor as a Docker Swarm Global Service Without Scraping the Same Node Twice
-
-    Completed: [Article](posts/2026-11-20-cadvisor-docker-swarm-global-service-duplicate-scrapes/README.md) (20 November 2026).
-5. Scraping Kubernetes cAdvisor Metrics Through the Kubelet: `/metrics/cadvisor`, TLS, and RBAC
-
-    Completed: [Article](posts/2026-11-20-scrape-kubelet-cadvisor-metrics-tls-rbac/README.md) (20 November 2026).
-6. Kubelet-Embedded vs. Standalone cAdvisor: Avoiding Duplicate Container Metrics in Kubernetes
-
-    Completed: [Article](posts/2026-11-20-kubelet-standalone-cadvisor-duplicate-container-metrics/README.md) (20 November 2026).
-7. Troubleshooting Missing cAdvisor Metrics on cgroup v2 and Rootless Docker
-
-    Completed: [Article](posts/2026-11-20-cadvisor-missing-metrics-cgroup-v2-rootless-docker/README.md) (20 November 2026).
-8. Why cAdvisor Disk I/O Metrics Disappear: Device Mounts, cgroup Controllers, and Rootless Limits
-
-    Completed: [Article](posts/2026-11-20-cadvisor-disk-io-missing-device-cgroup-rootless/README.md) (20 November 2026).
-9. Selecting cAdvisor Metric Groups Correctly with `enable_metrics` and `disable_metrics`
-
-    Completed: [Article](posts/2026-11-20-select-cadvisor-metric-groups-enable-disable/README.md) (20 November 2026).
-10. Reducing cAdvisor Cardinality with Container Label Whitelists and Prometheus Relabeling
-
-    Completed: [Article](posts/2026-11-20-reduce-cadvisor-cardinality-container-labels-relabeling/README.md) (20 November 2026).
-11. Calculating Container CPU Cores, Percent, and Throttling from cAdvisor Metrics
-
-    Completed: [Article](posts/2026-11-20-calculate-cadvisor-container-cpu-cores-percent-throttling/README.md) (20 November 2026).
-12. cAdvisor Memory Metrics Explained: Usage, Working Set, RSS, Cache, and Container Limits
-
-    Completed: [Article](posts/2026-11-20-cadvisor-memory-usage-working-set-rss-cache-limits/README.md) (20 November 2026).
-13. Why `container_fs_usage_bytes` Does Not Match a Container’s Writable Layer—and What to Monitor Instead
-
-    Completed: [Article](posts/2026-11-20-cadvisor-filesystem-usage-container-writable-layer/README.md) (20 November 2026).
-14. Alerting on Container OOM Kills with cAdvisor Without Losing Events Across Restarts
-
-    Completed: [Article](posts/2026-11-20-cadvisor-oom-alerts-restarts-event-gaps/README.md) (20 November 2026).
-15. Troubleshooting Missing Per-Container Network Metrics in Host-Networked Containers
-
-    Completed: [Article](posts/2026-11-20-cadvisor-host-network-missing-container-metrics/README.md) (20 November 2026).
-16. Tuning cAdvisor Housekeeping and Prometheus Scrape Intervals Without Stale Data or High Overhead
-
-    Completed: [Article](posts/2026-11-20-tune-cadvisor-housekeeping-prometheus-scrape-intervals/README.md) (20 November 2026).
-17. Securing the cAdvisor Metrics Endpoint with a Reverse Proxy, TLS, and Authentication
-
-    Completed: [Article](posts/2026-11-20-secure-cadvisor-metrics-nginx-tls-authentication/README.md) (20 November 2026).
-18. Building Grafana Dashboards That Filter cAdvisor Pseudo-Containers and Survive Label Changes
-
-    Completed: [Article](posts/2026-11-20-grafana-cadvisor-filters-stable-label-contract/README.md) (20 November 2026).
-19. Keeping Metrics for Stopped Containers After cAdvisor Forgets Them
-
-    Completed: [Article](posts/2026-11-20-retain-stopped-container-metrics-cadvisor-prometheus/README.md) (20 November 2026).
-20. Migrating cAdvisor Images from `gcr.io` to `ghcr.io` for v0.53 and Later
-
-    Completed: [Article](posts/2026-11-20-migrate-cadvisor-images-gcr-ghcr-release-tags/README.md) (20 November 2026).
-21. How to Determine Which cAdvisor Version Is Embedded in a Kubernetes Release
-
-    Completed: [Article](posts/2026-11-20-identify-cadvisor-version-embedded-kubernetes/README.md) (20 November 2026).
-22. How to Fix cAdvisor When It Reports Only the Host Root Cgroup
-
-    Completed: [Article](posts/2026-11-20-fix-cadvisor-only-host-root-cgroup/README.md) (20 November 2026).
-23. How to Restore Missing Container, Image, Pod, and Namespace Labels in cAdvisor
-
-    Completed: [Article](posts/2026-11-20-restore-cadvisor-container-image-pod-namespace-labels/README.md) (20 November 2026).
-24. How to Avoid Double-Counting Parent Cgroups in cAdvisor Memory Queries
-
-    Completed: [Article](posts/2026-11-20-avoid-double-counting-parent-cgroups-cadvisor-memory/README.md) (20 November 2026).
-25. How to Reconcile cAdvisor and Docker Stats CPU Percent on Multi-Core Hosts
-
-    Completed: [Article](posts/2026-11-20-reconcile-cadvisor-docker-stats-cpu-percent-multicore/README.md) (20 November 2026).
-26. How to Monitor Container Restarts When cAdvisor Has No Restart Counter
-
-    Completed: [Article](posts/2026-11-20-monitor-container-restarts-without-cadvisor-counter/README.md) (20 November 2026).
-27. How to Correct Duplicate cAdvisor Network Metrics for Shared Network Namespaces
-
-    Completed: [Article](posts/2026-11-20-correct-duplicate-cadvisor-shared-network-namespace-metrics/README.md) (20 November 2026).
-28. How to Fix Prometheus Label-Length Errors Caused by cAdvisor Device Paths
-
-    Completed: [Article](posts/2026-11-20-fix-prometheus-label-length-cadvisor-device-paths/README.md) (20 November 2026).
-29. How to Diagnose Zero `container_cpu_load_average_10s` Values in cAdvisor
-
-    Completed: [Article](posts/2026-11-20-diagnose-zero-cadvisor-cpu-load-average-10s/README.md) (20 November 2026).
-30. How to Diagnose Missing Container Names When cAdvisor Monitors Rootless Podman
-
-    Completed: [Article](posts/2026-11-20-diagnose-cadvisor-missing-container-names-rootless-podman/README.md) (20 November 2026).
-31. How to Run cAdvisor on Synology DSM and Diagnose Missing Filesystem Metrics
-
-    Completed: [Article](posts/2026-11-20-run-cadvisor-synology-dsm-missing-filesystem-metrics/README.md) (20 November 2026).
-32. How to Fix cAdvisor Container Discovery Failures Caused by inotify Limits
-
-    Completed: [Article](posts/2026-11-20-fix-cadvisor-discovery-inotify-limits/README.md) (20 November 2026).
-33. How to Change cAdvisor’s Port Without Breaking Its Health Check
-
-    Completed: [Article](posts/2026-11-20-change-cadvisor-port-health-checks/README.md) (20 November 2026).
-34. How to Use cAdvisor and Node Exporter Together Without Duplicating Host Metrics
-
-    Completed: [Article](posts/2026-11-20-cadvisor-node-exporter-without-duplicate-host-metrics/README.md) (20 November 2026).
-35. How to Run cAdvisor with a Nondefault Docker Data Root and Keep Filesystem Metrics
-
-    Completed: [Article](posts/2026-11-20-cadvisor-nondefault-docker-data-root-filesystem-metrics/README.md) (20 November 2026).
-36. How to Fix cAdvisor Permission Denials on SELinux-Enforcing Container Hosts
-
-    Completed: [Article](posts/2026-11-20-fix-cadvisor-permission-denials-selinux-hosts/README.md) (20 November 2026).
-37. How to Query cAdvisor’s REST API for Raw Container and Machine Statistics
-
-    Completed: [Article](posts/2026-11-20-query-cadvisor-rest-api-container-machine-statistics/README.md) (20 November 2026).
-38. How to Benchmark cAdvisor Collection Overhead Before Enabling Expensive Metrics
-
-    Completed: [Article](posts/2026-11-20-benchmark-cadvisor-collection-overhead-expensive-metrics/README.md) (20 November 2026).
-39. How to Map cAdvisor Container IDs to Docker Compose Service Names in Prometheus
-
-    Completed: [Article](posts/2026-11-20-map-cadvisor-container-ids-compose-service-names/README.md) (20 November 2026).
-40. How to Upgrade cAdvisor Without Breaking Metric Names, Labels, or Dashboards
-
-    Completed: [Article](posts/2026-11-20-upgrade-cadvisor-without-breaking-metrics-labels-dashboards/README.md) (20 November 2026).
-
 ## NATS
-
-1. Core NATS or JetStream? How to Choose the Right Delivery Guarantee for Each Message Flow
-
-    Completed: [Article](posts/2026-11-20-core-nats-jetstream-choose-delivery-guarantee/README.md) (20 November 2026).
-2. Why a NATS JetStream Consumer Resumes After Restart—and How to Reset Its Durable Cursor Safely
-
-    Completed: [Article](posts/2026-11-20-nats-jetstream-durable-consumer-restart-reset-cursor/README.md) (20 November 2026).
-3. How to Scale NATS JetStream Workers Horizontally with One Shared Pull Consumer
-
-    Completed: [Article](posts/2026-11-20-scale-nats-jetstream-workers-shared-pull-consumer/README.md) (20 November 2026).
-4. Why JetStream Redelivers Messages Your Worker Already Processed: AckSync, AckWait, BackOff, and Idempotency
-
-    Completed: [Article](posts/2026-11-20-jetstream-redelivery-acksync-ackwait-backoff-idempotency/README.md) (20 November 2026).
-5. How to Replay NATS JetStream Messages from a Sequence or Timestamp Without Moving a Production Consumer
-
-    Completed: [Article](posts/2026-11-20-replay-nats-jetstream-sequence-timestamp-isolated-consumer/README.md) (20 November 2026).
-6. How to Handle Poison Messages in JetStream with MaxDeliver Advisories and a Dead-Letter Workflow
-
-    Completed: [Article](posts/2026-11-20-jetstream-poison-messages-maxdeliver-dead-letter-workflow/README.md) (20 November 2026).
-7. How to Achieve Effectively-Once Processing in NATS JetStream with Message Deduplication, Double Acks, and Idempotency
-
-    Completed: [Article](posts/2026-11-20-effectively-once-nats-jetstream-deduplication-idempotency/README.md) (20 November 2026).
-8. Limits, Interest, or Work Queue? How to Choose a NATS JetStream Retention Policy
-
-    Completed: [Article](posts/2026-11-20-choose-nats-jetstream-retention-limits-interest-workqueue/README.md) (20 November 2026).
-9. How to Diagnose NATS Slow Consumers and Add Backpressure Before the Server Disconnects Them
-
-    Completed: [Article](posts/2026-11-20-diagnose-nats-slow-consumers-bounded-backpressure/README.md) (20 November 2026).
-10. How to Stop Async JetStream Publishers from Overrunning Storage: Pending Limits, Publish Acks, and Client-Side Backpressure
-
-    Completed: [Article](posts/2026-11-20-bound-async-jetstream-publishers-pending-acks-backpressure/README.md) (20 November 2026).
-11. How to Configure NATS Mutual TLS in Docker Without Certificate SAN or Hostname Errors
-
-    Completed: [Article](posts/2026-11-20-nats-mutual-tls-docker-certificate-san-hostnames/README.md) (20 November 2026).
-12. How to Isolate NATS Tenants with Accounts, JWT Credentials, Subject Permissions, and Imports/Exports
-
-    Completed: [Article](posts/2026-11-20-isolate-nats-tenants-accounts-jwt-subject-permissions/README.md) (20 November 2026).
-13. How to Run a Three-Replica JetStream Cluster on Kubernetes: PVCs, Zone Spread, PDBs, and Rolling Upgrades
-
-    Completed: [Article](posts/2026-11-20-three-replica-jetstream-kubernetes-pvc-zone-spread-upgrades/README.md) (20 November 2026).
-14. How to Back Up and Recover NATS JetStream: Stream Snapshots, RAFT Quorum, and Peer Removal
-
-    Completed: [Article](posts/2026-11-20-backup-recover-nats-jetstream-snapshots-quorum-peers/README.md) (20 November 2026).
-15. How to Replicate JetStream Across Regions: Mirrors vs. Sources, Gateways, and Leaf Nodes
-
-    Completed: [Article](posts/2026-11-20-replicate-jetstream-regions-mirrors-sources-gateways-leaf-nodes/README.md) (20 November 2026).
-16. NATS Reconnect Buffers Explained: How to Bound Offline Publishes, Flush State, and Drain on Shutdown
-
-    Completed: [Article](posts/2026-11-20-nats-reconnect-buffers-offline-publishes-flush-drain/README.md) (20 November 2026).
-17. How to Route JetStream Events with Multi-Subject Filters and Subject Transforms Without Breaking Permissions
-
-    Completed: [Article](posts/2026-11-20-route-jetstream-multi-subject-filters-transforms-permissions/README.md) (20 November 2026).
-18. How to Debug NATS Request-Reply Timeouts, No-Responders Errors, and Orphaned Replies
-
-    Completed: [Article](posts/2026-11-20-debug-nats-request-reply-timeouts-no-responders-orphaned-replies/README.md) (20 November 2026).
-19. How to Connect Browser Clients to NATS over WebSockets with TLS and Origin Controls
-
-    Completed: [Article](posts/2026-11-20-browser-nats-websockets-tls-origin-controls/README.md) (20 November 2026).
-20. How to Diagnose NATS Cluster and JetStream Health with `/varz`, `/connz`, `/routez`, and `/jsz`
-
-    Completed: [Article](posts/2026-11-20-diagnose-nats-cluster-jetstream-varz-connz-routez-jsz/README.md) (20 November 2026).
 
 ## Artifact Management
 
-1. How to Organize Hosted, Proxy, and Virtual Artifact Repositories by Format, Team, and Trust Boundary
-
-    Completed: [Article](posts/2026-11-20-organize-artifact-repositories-format-team-trust-boundary/README.md) (20 November 2026).
-2. How to Publish Generic Build Artifacts with Immutable Versions, Checksums, and Searchable Metadata
-
-    Completed: [Article](posts/2026-11-20-publish-generic-artifacts-immutable-versions-checksums-metadata/README.md) (20 November 2026).
-3. How to Version CI Artifacts with SemVer, Pre-Release Labels, and Commit Digests Without Overwriting Builds
-
-    Completed: [Article](posts/2026-11-20-version-ci-artifacts-semver-prerelease-commit-digests/README.md) (20 November 2026).
-4. How to Enforce Artifact Immutability for Maven Coordinates, Package Versions, and Container Tags
-
-    Completed: [Article](posts/2026-11-20-enforce-artifact-immutability-maven-packages-container-tags/README.md) (20 November 2026).
-5. How to Detect an Accidental Artifact Rebuild Between Test and Production Using Digests and Provenance
-
-    Completed: [Article](posts/2026-11-20-detect-artifact-rebuild-test-production-digests-provenance/README.md) (20 November 2026).
-6. How to Promote Container Images Safely: Retag by Digest, Copy Between Repositories, or Change Release Metadata?
-
-    Completed: [Article](posts/2026-11-20-promote-container-images-digest-copy-release-metadata/README.md) (20 November 2026).
-7. How to Design Artifact Retention Rules That Preserve Deployed Releases, Rollback Targets, and Audit Evidence
-
-    Completed: [Article](posts/2026-11-20-artifact-retention-deployed-releases-rollback-audit-evidence/README.md) (20 November 2026).
-8. How to Reclaim Nexus or Artifactory Disk Space Safely with Product-Specific Cleanup and Compaction
-
-    Completed: [Article](posts/2026-11-20-reclaim-nexus-artifactory-disk-cleanup-compaction/README.md) (20 November 2026).
-9. How to Find Artifacts Still Used in Production Before a Cleanup Job Deletes Them
-
-    Completed: [Article](posts/2026-11-20-find-production-artifacts-before-cleanup/README.md) (20 November 2026).
-10. How to Proxy Maven Central, npm, PyPI, and Docker Hub Without Letting Cache Expiry Break Reproducible Builds
-
-    Completed: [Article](posts/2026-11-20-proxy-package-registries-cache-expiry-reproducible-builds/README.md) (20 November 2026).
-11. How to Prevent Dependency Confusion with Private Namespace Routing, Upstream Allow-Lists, and Repository Order
-
-    Completed: [Article](posts/2026-11-20-prevent-dependency-confusion-private-namespace-routing/README.md) (20 November 2026).
-12. How to Debug 401 and 403 Errors When Maven, npm, pip, or Docker Publishes to an Artifact Repository
-
-    Completed: [Article](posts/2026-11-20-debug-artifact-publish-401-403-maven-npm-python-docker/README.md) (20 November 2026).
-13. How to Give CI Pipelines Short-Lived Artifact Repository Access with OIDC Instead of Static Tokens
-
-    Completed: [Article](posts/2026-11-20-ci-artifact-repository-short-lived-oidc-access/README.md) (20 November 2026).
-14. How to Attach SBOMs, SLSA Provenance, and Cosign Signatures to OCI Artifacts—and Verify Them at Deploy Time
-
-    Completed: [Article](posts/2026-11-20-attach-sbom-slsa-cosign-oci-verify-deployment/README.md) (20 November 2026).
-15. How to Re-Scan Stored Artifacts for New CVEs and Quarantine Vulnerable Versions Without Mutating Them
-
-    Completed: [Article](posts/2026-11-20-rescan-artifacts-new-cves-quarantine-immutable-versions/README.md) (20 November 2026).
-16. How to Migrate from Nexus to Artifactory Without Changing Package Coordinates or Losing Checksums
-
-    Completed: [Article](posts/2026-11-20-migrate-nexus-artifactory-preserve-coordinates-checksums/README.md) (20 November 2026).
-17. How to Back Up an Artifact Repository Consistently: Database, Blob Store, Encryption Keys, and Restore Drills
-
-    Completed: [Article](posts/2026-11-20-back-up-artifact-repository-consistent-restore/README.md) (20 November 2026).
-18. How to Design Artifact Repository Replication and Failover Around Explicit RPO and RTO Targets
-
-    Completed: [Article](posts/2026-11-20-artifact-repository-replication-rpo-rto/README.md) (20 November 2026).
-19. How to Trace an Artifact from Source Commit to Build Run, Signature, Promotion, and Production Deployment
-
-    Completed: [Article](posts/2026-11-20-trace-artifact-source-build-promotion-production/README.md) (20 November 2026).
-20. How to Build an Air-Gapped Artifact Mirror with a Complete Dependency Closure and Controlled Updates
-
-    Completed: [Article](posts/2026-11-20-air-gapped-artifact-mirror-dependency-closure/README.md) (20 November 2026).
-
 ## Clusterpedia
-
-1. How to Install Clusterpedia with Helm Using an External PostgreSQL or MySQL Database
-
-    Completed: [Article](posts/2026-11-20-install-clusterpedia-helm-external-database/README.md) (20 November 2026).
-2. How to Configure kubectl for Clusterpedia Multi-Cluster Search Through the Kubernetes Aggregation API
-
-    Completed: [Article](posts/2026-11-20-configure-kubectl-clusterpedia-aggregation-api/README.md) (20 November 2026).
-3. How to Import a Kubernetes Cluster into Clusterpedia with a Least-Privilege ServiceAccount
-
-    Completed: [Article](posts/2026-11-20-import-clusterpedia-least-privilege-serviceaccount/README.md) (20 November 2026).
-4. Why a PediaCluster Is Unhealthy: Debugging API Reachability, CA Data, Tokens, RBAC, and Discovery
-
-    Completed: [Article](posts/2026-11-20-debug-unhealthy-pediacluster/README.md) (20 November 2026).
-5. How to Reuse Clusterpedia Sync Policies Across Clusters with ClusterSyncResources and Per-Cluster Overrides
-
-    Completed: [Article](posts/2026-11-20-reuse-clusterpedia-sync-policies-overrides/README.md) (20 November 2026).
-6. How to Synchronize Custom Resources Across Kubernetes Versions Without Silent Clusterpedia Query Gaps
-
-    Completed: [Article](posts/2026-11-20-clusterpedia-custom-resource-version-query-gaps/README.md) (20 November 2026).
-7. How to Use Clusterpedia Sync Wildcards Without Creating an Informer and Storage Explosion
-
-    Completed: [Article](posts/2026-11-20-control-clusterpedia-sync-wildcard-growth/README.md) (20 November 2026).
-8. How to Search Pods Across Selected Clusters, Namespaces, and Names with Clusterpedia
-
-    Completed: [Article](posts/2026-11-20-search-pods-clusters-namespaces-names-clusterpedia/README.md) (20 November 2026).
-9. How to Query Nested Kubernetes Status and Annotation Fields with Clusterpedia Field Selectors
-
-    Completed: [Article](posts/2026-11-20-query-nested-fields-clusterpedia/README.md) (20 November 2026).
-10. How to Find Every Pod Owned by a Deployment with Clusterpedia Owner Seniority
-
-    Completed: [Article](posts/2026-11-20-find-deployment-pods-clusterpedia-owner-seniority/README.md) (20 November 2026).
-11. How to Paginate Large Clusterpedia Queries Without kubectl Fetching Every Remaining Page
-
-    Completed: [Article](posts/2026-11-20-paginate-clusterpedia-without-kubectl-draining-pages/README.md) (20 November 2026).
-12. How to Build Stable Multi-Field Sorts for Clusterpedia Pagination
-
-    Completed: [Article](posts/2026-11-20-stable-multi-field-sorts-clusterpedia-pagination/README.md) (20 November 2026).
-13. How to Query Deployments, DaemonSets, and StatefulSets Together with Clusterpedia Collection Resources
-
-    Completed: [Article](posts/2026-11-20-query-workloads-clusterpedia-collection-resources/README.md) (20 November 2026).
-14. How to Search Clusterpedia by Creation-Time Window and Fuzzy Resource Name
-
-    Completed: [Article](posts/2026-11-20-search-clusterpedia-time-window-fuzzy-name/README.md) (20 November 2026).
-15. How to Auto-Import Cluster API, Karmada, or vCluster Clusters with a ClusterImportPolicy
-
-    Completed: [Article](posts/2026-11-20-auto-import-clusterpedia-clusterimportpolicy/README.md) (20 November 2026).
-16. How to Tune Clusterpedia Database Connection Pools and Slow-Query Logging for Many Clusters
-
-    Completed: [Article](posts/2026-11-20-tune-clusterpedia-database-pools-slow-query-logging/README.md) (20 November 2026).
-17. How to Reduce Clusterpedia Storage by Pruning managedFields and Last-Applied Annotations
-
-    Completed: [Article](posts/2026-11-20-reduce-clusterpedia-storage-prune-metadata/README.md) (20 November 2026).
-18. How to Fix Slow PediaCluster Health Checks with Clusterpedia’s Standalone TCP Feature Gate
-
-    Completed: [Article](posts/2026-11-20-clusterpedia-health-check-standalone-tcp/README.md) (20 November 2026).
-19. How to Use Clusterpedia Raw SQL Queries Without Exposing an Injection Endpoint
-
-    Completed: [Article](posts/2026-11-20-clusterpedia-parameterized-sql-query-boundary/README.md) (20 November 2026).
-20. How to Recover Clusterpedia After Storage Loss: Restore the Database or Re-Synchronize Member Clusters?
-
-    Completed: [Article](posts/2026-11-20-recover-clusterpedia-storage-loss/README.md) (20 November 2026).
 
 ## Container Registries
 
-1. Self-Hosting CNCF Distribution Registry 3: TLS, Basic Auth, and S3-Compatible Storage
-
-    Completed: [Article](posts/2026-11-20-distribution-registry-3-tls-auth-s3/README.md) (20 November 2026).
-2. Fixing Private Registry `x509: certificate signed by unknown authority` Without Using `--insecure-registry`
-
-    Completed: [Article](posts/2026-11-20-private-registry-unknown-authority-ca-trust/README.md) (20 November 2026).
-3. `unauthorized` vs. `insufficient_scope`: Debugging the OCI Registry Bearer-Token Flow
-
-    Completed: [Article](posts/2026-11-20-registry-bearer-token-unauthorized-insufficient-scope/README.md) (20 November 2026).
-4. Why a Valid `imagePullSecret` Still Produces `ImagePullBackOff`: Registry Host Matching and Secret Scope
-
-    Completed: [Article](posts/2026-11-20-imagepullsecret-registry-host-namespace-scope/README.md) (20 November 2026).
-5. Replacing Long-Lived `imagePullSecrets` with Kubelet Image Credential Provider Plugins
-
-    Completed: [Article](posts/2026-11-20-kubelet-image-credential-provider-migration/README.md) (20 November 2026).
-6. Stopping Docker Hub 429s During Kubernetes Node Rotations with an Authenticated Pull-Through Cache
-
-    Completed: [Article](posts/2026-11-20-docker-hub-rate-limits-node-rotation-pull-through-cache/README.md) (20 November 2026).
-7. Making a Self-Hosted Container Registry Highly Available: Shared Storage, Load Balancing, and Safe Caches
-
-    Completed: [Article](posts/2026-11-20-distribution-registry-high-availability-shared-storage/README.md) (20 November 2026).
-8. Reclaiming Registry Disk Space Safely: Delete Manifests, Put the Registry in Read-Only Mode, Then Run Garbage Collection
-
-    Completed: [Article](posts/2026-11-20-distribution-registry-safe-garbage-collection/README.md) (20 November 2026).
-9. Writing Retention Rules That Preserve Multi-Platform Images, Signatures, and SBOM Referrers
-
-    Completed: [Article](posts/2026-11-20-registry-retention-multiplatform-signatures-sbom/README.md) (20 November 2026).
-10. Copying a Multi-Platform Image Between Registries Without Collapsing It to One Architecture
-
-    Completed: [Article](posts/2026-11-20-copy-multiplatform-image-between-registries/README.md) (20 November 2026).
-11. Mirroring an Entire Container Release into an Air-Gapped Registry with Digest Verification
-
-    Completed: [Article](posts/2026-11-20-mirror-container-release-air-gapped-digest-verification/README.md) (20 November 2026).
-12. Promoting the Exact Same Image Digest from Staging to Production Without Rebuilding
-
-    Completed: [Article](posts/2026-11-20-promote-same-image-digest-staging-production/README.md) (20 November 2026).
-13. Why Registry UIs Show `unknown/unknown`: Distinguishing Attestations from Broken Platform Manifests
-
-    Completed: [Article](posts/2026-11-20-registry-unknown-platform-attestations-manifests/README.md) (20 November 2026).
-14. Querying the OCI Distribution API: Bearer Tokens, Media-Type `Accept` Headers, and Pagination
-
-    Completed: [Article](posts/2026-11-20-query-oci-distribution-api-auth-media-types-pagination/README.md) (20 November 2026).
-15. Why a Registry Push Completes but Pull Fails with `blob unknown`: Upload State, Cross-Repository Mounts, and Garbage Collection
-
-    Completed: [Article](posts/2026-11-20-registry-push-success-pull-blob-unknown/README.md) (20 November 2026).
-16. Backing Up and Restoring a Self-Hosted Registry Without Changing Image Digests
-
-    Completed: [Article](posts/2026-11-20-backup-restore-registry-preserve-image-digests/README.md) (20 November 2026).
-17. Reliable Registry Webhook Consumers: Deduplication, Retries, and Event Ordering
-
-    Completed: [Article](posts/2026-11-20-reliable-registry-webhook-consumers/README.md) (20 November 2026).
-18. Registry SLOs That Catch Real Pull Failures: 5xx Rate, Manifest Latency, Blob Throughput, and Storage Errors
-
-    Completed: [Article](posts/2026-11-20-registry-slos-real-pull-failures/README.md) (20 November 2026).
-19. Rotating Container Registry Storage Credentials Without Interrupting Pulls, Pushes, or Garbage Collection
-
-    Completed: [Article](posts/2026-11-20-rotate-registry-storage-credentials/README.md) (20 November 2026).
-20. Failing Over Between Container Registries Without Serving Stale Tags or Missing Digests
-
-    Completed: [Article](posts/2026-11-20-container-registry-failover-stale-tags-missing-digests/README.md) (20 November 2026).
-
 ## JuiceFS
-
-1. Choosing a JuiceFS Metadata Engine: Redis, MySQL, PostgreSQL, TiKV, or etcd
-
-    Completed: [Article](posts/2026-11-20-choose-juicefs-metadata-engine/README.md) (20 November 2026).
-2. Formatting JuiceFS for S3-Compatible Storage: Bucket Endpoint, TLS, and Credential Checks
-
-    Completed: [Article](posts/2026-11-20-format-juicefs-s3-compatible-storage/README.md) (20 November 2026).
-3. Mounting JuiceFS at Boot with systemd: Network Readiness, FUSE, and Stale Daemon Cleanup
-
-    Completed: [Article](posts/2026-11-20-mount-juicefs-boot-systemd/README.md) (20 November 2026).
-4. JuiceFS Mount Hangs or Disappears: Debugging with `--foreground`, `--verbose`, and Client Logs
-
-    Completed: [Article](posts/2026-11-20-debug-juicefs-hanging-disappearing-mount/README.md) (20 November 2026).
-5. Recovering JuiceFS After Redis Loss: Restoring Automatic Metadata Backups Without Orphaning Data
-
-    Completed: [Article](posts/2026-11-20-recover-juicefs-redis-loss-metadata-backups/README.md) (20 November 2026).
-6. Creating an Application-Consistent JuiceFS Backup: Quiescing Writes, Dumping Metadata, and Protecting Objects
-
-    Completed: [Article](posts/2026-11-20-application-consistent-juicefs-backup/README.md) (20 November 2026).
-7. Migrating JuiceFS Metadata from Redis to MySQL with `dump` and `load`
-
-    Completed: [Article](posts/2026-11-20-migrate-juicefs-metadata-redis-mysql/README.md) (20 November 2026).
-8. Sizing and Placing JuiceFS Local Cache: `cache-dir`, `cache-size`, and `free-space-ratio`
-
-    Completed: [Article](posts/2026-11-20-size-place-juicefs-local-cache/README.md) (20 November 2026).
-9. JuiceFS `--writeback` for Small Files: When It Helps and How Staging Data Gets Lost
-
-    Completed: [Article](posts/2026-11-20-juicefs-writeback-small-files-staging-risk/README.md) (20 November 2026).
-10. Warming JuiceFS Cache Before a Job Without Causing Prefetch Read Amplification
-
-    Completed: [Article](posts/2026-11-20-warm-juicefs-cache-without-read-amplification/README.md) (20 November 2026).
-11. When JuiceFS Cache Slows Sequential Reads: Using `--cache-partial-only` Correctly
-
-    Completed: [Article](posts/2026-11-20-juicefs-cache-partial-only-sequential-reads/README.md) (20 November 2026).
-12. Fixing JuiceFS `flush timeout` and Slow Uploads to Object Storage
-
-    Completed: [Article](posts/2026-11-20-fix-juicefs-flush-timeout-slow-uploads/README.md) (20 November 2026).
-13. Providing ReadWriteMany Volumes with the JuiceFS CSI Driver and Dynamic Provisioning
-
-    Completed: [Article](posts/2026-11-20-juicefs-csi-readwritemany-dynamic-provisioning/README.md) (20 November 2026).
-14. JuiceFS CSI Pod Stuck in `ContainerCreating`: Tracing the Mount Pod, CSIDriver, and Kubelet Root
-
-    Completed: [Article](posts/2026-11-20-juicefs-csi-containercreating-mount-pod-kubelet/README.md) (20 November 2026).
-15. Reducing JuiceFS CSI Mount-Pod Overhead with Shared Mounts and Right-Sized Resources
-
-    Completed: [Article](posts/2026-11-20-reduce-juicefs-csi-mount-pod-overhead/README.md) (20 November 2026).
-16. Fixing JuiceFS Permission Mismatches Across Hosts by Synchronizing UID and GID Values
-
-    Completed: [Article](posts/2026-11-20-fix-juicefs-uid-gid-permission-mismatches/README.md) (20 November 2026).
-17. Encrypting JuiceFS Data at Rest Without Leaving Plaintext in the Client Cache
-
-    Completed: [Article](posts/2026-11-20-encrypt-juicefs-data-client-cache/README.md) (20 November 2026).
-18. Why Deleting JuiceFS Files Does Not Immediately Shrink Object Storage Usage: Trash, Open Handles, and Garbage Collection
-
-    Completed: [Article](posts/2026-11-20-juicefs-deletion-object-storage-trash-gc/README.md) (20 November 2026).
-19. Bringing Existing S3 Data into JuiceFS: Why Raw Bucket Objects Are Invisible and When to Use `sync`
-
-    Completed: [Article](posts/2026-11-20-import-existing-s3-data-juicefs-sync/README.md) (20 November 2026).
-20. Exposing a JuiceFS Volume Through the S3 Gateway: Credentials, TLS, and Multi-User Limitations
-
-    Completed: [Article](posts/2026-11-20-juicefs-s3-gateway-credentials-tls-multi-user/README.md) (20 November 2026).
-21. How to Upgrade a Mounted JuiceFS Client In Place with Smooth FUSE Handover
-
-    Completed: [Article](posts/2026-11-20-upgrade-juicefs-client-smooth-fuse-handover/README.md) (20 November 2026).
-22. How to Rotate Expiring S3 STS Credentials in JuiceFS Without Unmounting Clients
-
-    Completed: [Article](posts/2026-11-20-rotate-juicefs-expiring-s3-sts-credentials/README.md) (20 November 2026).
-23. How to Mount JuiceFS as a Non-Root User with `user_allow_other` and a Writable Cache Directory
-
-    Completed: [Article](posts/2026-11-20-mount-juicefs-non-root-writable-cache/README.md) (20 November 2026).
-24. JuiceFS in Docker Compose: How to Propagate a FUSE Mount with `rshared` and `/dev/fuse`
-
-    Completed: [Article](posts/2026-11-20-juicefs-docker-compose-fuse-mount-propagation/README.md) (20 November 2026).
-25. How to Diagnose Slow Small-File Workloads in JuiceFS with `.accesslog`, `stats`, and `profile`
-
-    Completed: [Article](posts/2026-11-20-diagnose-juicefs-small-file-accesslog-stats-profile/README.md) (20 November 2026).
-26. How to Tune JuiceFS Metadata Cache TTLs for Git-Style Workloads Without Hiding Remote Changes
-
-    Completed: [Article](posts/2026-11-20-tune-juicefs-metadata-cache-ttls-git-workloads/README.md) (20 November 2026).
-27. How to Benchmark JuiceFS Metadata and Object-Storage Latency Separately with `bench` and `mdtest`
-
-    Completed: [Article](posts/2026-11-20-benchmark-juicefs-metadata-object-storage-latency/README.md) (20 November 2026).
-28. How to Monitor JuiceFS FUSE, Cache, Metadata, and Object-Store Metrics with Prometheus and Grafana
-
-    Completed: [Article](posts/2026-11-20-monitor-juicefs-metrics-prometheus-grafana/README.md) (20 November 2026).
-29. How to Set Directory, User, and Group Quotas in JuiceFS—and Repair Incorrect Usage Counters
-
-    Completed: [Article](posts/2026-11-20-juicefs-directory-user-group-quotas-usage-counters/README.md) (20 November 2026).
-30. How to Restore Accidentally Deleted JuiceFS Files with `juicefs restore --put-back`
-
-    Completed: [Article](posts/2026-11-20-restore-deleted-juicefs-files-put-back/README.md) (20 November 2026).
-31. How to Distinguish Real JuiceFS Corruption from Leaked or Stale Objects with `fsck` and `gc`
-
-    Completed: [Article](posts/2026-11-20-juicefs-fsck-gc-corruption-leaked-stale-objects/README.md) (20 November 2026).
-32. How to Defragment Randomly Rewritten JuiceFS Files with `juicefs compact`
-
-    Completed: [Article](posts/2026-11-20-defragment-juicefs-random-writes-compact/README.md) (20 November 2026).
-33. How to Clone Large JuiceFS Directory Trees Without Duplicating Object Data—and Preserve Ownership
-
-    Completed: [Article](posts/2026-11-20-clone-juicefs-directory-trees-preserve-ownership/README.md) (20 November 2026).
-34. How to Resume an Interrupted `juicefs sync` with Checkpoints and Verify Every Byte
-
-    Completed: [Article](posts/2026-11-20-resume-juicefs-sync-checkpoints-byte-verification/README.md) (20 November 2026).
-35. How to Preserve Empty Directories, Permissions, and Symlinks During a Local-to-JuiceFS Migration
-
-    Completed: [Article](posts/2026-11-20-preserve-directories-permissions-symlinks-juicefs-migration/README.md) (20 November 2026).
-36. How to Run `juicefs format` Once from Terraform or Argo CD Without Reinitializing an Existing Filesystem
-
-    Completed: [Article](posts/2026-11-20-juicefs-format-terraform-argocd-initialization/README.md) (20 November 2026).
-37. How to Run JuiceFS on Spark, Flink, and Hive with the Hadoop Java SDK and Correct Off-Heap Memory
-
-    Completed: [Article](posts/2026-11-20-juicefs-spark-flink-hive-java-sdk-off-heap-memory/README.md) (20 November 2026).
-38. How to Fix `Class io.juicefs.JuiceFileSystem Not Found` and `No FileSystem for scheme: jfs`
-
-    Completed: [Article](posts/2026-11-20-fix-juicefs-java-class-not-found-jfs-scheme/README.md) (20 November 2026).
-39. How to Recover a JuiceFS CSI Mount Automatically After the FUSE Process Crashes
-
-    Completed: [Article](posts/2026-11-20-recover-juicefs-csi-fuse-mount-crash/README.md) (20 November 2026).
-40. How to Avoid Privileged Application Pods by Choosing the JuiceFS CSI Driver over In-Container FUSE
-
-    Completed: [Article](posts/2026-11-20-juicefs-csi-unprivileged-application-pods/README.md) (20 November 2026).
 
 ## Preemption
 
-1. Why a PodDisruptionBudget Did Not Protect a Pod from Scheduler Preemption—and What Protection Actually Works
-
-    Completed: [Article](posts/2026-11-20-poddisruptionbudget-scheduler-preemption-protection/README.md) (20 November 2026).
-2. Why a `Guaranteed` QoS Pod Can Still Be Preempted by a Higher-Priority Pod
-
-    Completed: [Article](posts/2026-11-20-guaranteed-qos-pod-higher-priority-preemption/README.md) (20 November 2026).
-3. Scheduler Preemption vs. Node-Pressure Eviction: Which Policy Chose the Victim?
-
-    Completed: [Article](posts/2026-11-20-scheduler-preemption-node-pressure-eviction-victim/README.md) (20 November 2026).
-4. Why a Preemptor Stays Pending After Its Victims Terminate: Grace Periods and `nominatedNodeName`
-
-    Completed: [Article](posts/2026-11-20-preemptor-pending-grace-period-nominated-node/README.md) (20 November 2026).
-5. How Inter-Pod Affinity Can Make Kubernetes Preemption Impossible
-
-    Completed: [Article](posts/2026-11-20-inter-pod-affinity-preemption-impossible/README.md) (20 November 2026).
-6. Why Zone-Wide Anti-Affinity Needs Cross-Node Preemption—and Why the Default Scheduler Cannot Do It
-
-    Completed: [Article](posts/2026-11-20-zone-anti-affinity-cross-node-preemption/README.md) (20 November 2026).
-7. Why Preemption Cannot Fix Untolerated Taints, Unavailable Storage, or Impossible Node Affinity
-
-    Completed: [Article](posts/2026-11-20-preemption-taints-storage-node-affinity/README.md) (20 November 2026).
-8. Auditing Which Pod Preempted Which Victims with Events and the `DisruptionTarget` Condition
-
-    Completed: [Article](posts/2026-11-20-audit-preemptor-victims-events-disruptiontarget/README.md) (20 November 2026).
-9. Making Kubernetes Jobs Preemption-Safe with Checkpoints, Idempotent Retries, and Pod Failure Policies
-
-    Completed: [Article](posts/2026-11-20-kubernetes-jobs-preemption-checkpoints-retries/README.md) (20 November 2026).
-10. Protecting Stateful Quorums from Preemption When PDB Enforcement Is Only Best Effort
-
-    Completed: [Article](posts/2026-11-20-stateful-quorum-preemption-pdb-best-effort/README.md) (20 November 2026).
-11. Preventing Tenants from Claiming Cluster-Critical Priority with Admission Policy and PriorityClass-Scoped Quotas
-
-    Completed: [Article](posts/2026-11-20-tenant-priority-admission-policy-quotas/README.md) (20 November 2026).
-12. Rolling Out a New `globalDefault` PriorityClass Without Surprising Existing Pods
-
-    Completed: [Article](posts/2026-11-20-rollout-globaldefault-priorityclass-existing-pods/README.md) (20 November 2026).
-13. Changing a Deployment’s Priority Safely When Pod Priority Is Immutable
-
-    Completed: [Article](posts/2026-11-20-change-deployment-priority-immutable-pods/README.md) (20 November 2026).
-14. Should Cluster Autoscaler Add a Node Before Kubernetes Preempts Pods? Controlling the Race
-
-    Completed: [Article](posts/2026-11-20-cluster-autoscaler-preemption-capacity-race/README.md) (20 November 2026).
-15. Why a Non-Preempting High-Priority Pod Can Still Lose Its Place During Scheduler Backoff
-
-    Completed: [Article](posts/2026-11-20-nonpreempting-high-priority-pod-scheduler-backoff/README.md) (20 November 2026).
-16. Disabling `DefaultPreemption` in a Custom Scheduler Profile Without Changing the Default Scheduler
-
-    Completed: [Article](posts/2026-11-20-disable-defaultpreemption-custom-scheduler-profile/README.md) (20 November 2026).
-17. Reserving Burst Capacity with Low-Priority Pause Pods That Yield to Production Workloads
-
-    Completed: [Article](posts/2026-11-20-reserve-burst-capacity-low-priority-pause-pods/README.md) (20 November 2026).
-18. How Kubernetes Selects Preemption Victims When Several Nodes Could Fit the Preemptor
-
-    Completed: [Article](posts/2026-11-20-kubernetes-preemption-victim-selection-multiple-nodes/README.md) (20 November 2026).
-19. Why Kubernetes Sometimes Preempts Higher-Priority Victims While Lower-Priority Pods Keep Running
-
-    Completed: [Article](posts/2026-11-20-higher-priority-preemption-victims-lower-priority-pods-survive/README.md) (20 November 2026).
-20. Testing Kubernetes 1.36 Workload-Aware Preemption for Gang-Scheduled PodGroups
-
-    Completed: [Article](posts/2026-11-20-kubernetes-136-workload-aware-preemption-podgroups/README.md) (20 November 2026).
-
 ## Kubebuilder
-
-1. How to Watch a Referenced Resource You Do Not Own in Kubebuilder with `EnqueueRequestsFromMapFunc`
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-watch-unowned-reference-map-function/README.md) (20 November 2026).
-2. How to Watch an External CRD in Kubebuilder Without Importing Its Go Types
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-watch-external-crd-unstructured/README.md) (20 November 2026).
-3. Why Kubebuilder Cannot Tell You Which Event Triggered Reconcile—and How to Model State Transitions Instead
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-reconcile-events-state-transitions/README.md) (20 November 2026).
-4. How to Stop Status Updates from Retriggering an Endless Kubebuilder Reconcile Loop
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-stop-status-update-reconcile-loop/README.md) (20 November 2026).
-5. How to Filter Noisy Updates and Excluded Namespaces with Kubebuilder Predicates
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-predicates-noisy-updates-namespace-filter/README.md) (20 November 2026).
-6. Debugging Kubebuilder `Forbidden` Watch Errors: From RBAC Markers to the Deployed ClusterRole
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-forbidden-watch-rbac-deployed-role/README.md) (20 November 2026).
-7. How to Fix `kubebuilder create webhook requires a previously created API` by Repairing the PROJECT File
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-webhook-previously-created-api-project-file/README.md) (20 November 2026).
-8. How to Configure a Kubebuilder Webhook for the `/status` Subresource Without Double-Handling Admission Requests
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-status-subresource-webhook-routing/README.md) (20 November 2026).
-9. Why a Redeployed Kubebuilder Webhook Still Uses Old Validation Code: Image, Service, and Webhook Checks
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-webhook-old-validation-code-image-service/README.md) (20 November 2026).
-10. How to Enforce Immutable CRD Fields in Kubebuilder with `ValidateUpdate`
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-immutable-crd-fields-validateupdate/README.md) (20 November 2026).
-11. How to Test Kubebuilder Validation Markers When the Fake Client Does Not Run API-Server Validation
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-validation-markers-fake-client-envtest/README.md) (20 November 2026).
-12. Fixing `multiple hubs defined for group-kind` in Kubebuilder Conversion Webhooks
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-conversion-multiple-hubs-group-kind/README.md) (20 November 2026).
-13. How to Handle Non-Reversible Field Changes in Kubebuilder Conversion Webhooks Without Breaking Reads
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-non-reversible-conversion-preserve-fields/README.md) (20 November 2026).
-14. How to Clear CRD `status.storedVersions` Before Removing an API Version from a Kubebuilder Operator
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-crd-storedversions-storage-migration/README.md) (20 November 2026).
-15. Why Kubebuilder envtest Never Schedules Pods or Garbage-Collects Children—and What to Assert Instead
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-envtest-pod-scheduling-garbage-collection/README.md) (20 November 2026).
-16. How to Make Kubebuilder envtest Work in CI and Air-Gapped Builds with `setup-envtest` and `KUBEBUILDER_ASSETS`
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-envtest-ci-air-gapped-builds/README.md) (20 November 2026).
-17. How to Index Referenced Object Names in Kubebuilder for Fast Reverse Lookups
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-index-cross-namespace-object-references/README.md) (20 November 2026).
-18. How to Scope a Kubebuilder Manager Cache to Selected Namespaces Without Missing Watched Objects
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-manager-cache-selected-namespaces/README.md) (20 November 2026).
-19. How to Record Kubernetes Events from Kubebuilder Without Emitting Duplicates on Every Reconcile
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-events-readiness-transitions/README.md) (20 November 2026).
-20. How to Upgrade a Kubebuilder go/v3 Project to go/v4 While Preserving Controllers, Webhooks, and Kustomize Overlays
-
-    Completed: [Article](posts/2026-11-20-kubebuilder-go-v3-v4-project-migration/README.md) (20 November 2026).
 
 ## HugePages
 
-1. Explicit HugeTLB vs Transparent Huge Pages: How to Choose for Latency, Capacity Guarantees, and Operational Control
-
-    Completed: [Article](posts/2026-11-20-hugetlb-transparent-huge-pages-latency-capacity/README.md) (20 November 2026).
-2. How to Diagnose `mmap(MAP_HUGETLB)` ENOMEM When Linux Still Has Free RAM
-
-    Completed: [Article](posts/2026-11-20-mmap-map-hugetlb-enomem-free-ram/README.md) (20 November 2026).
-3. How to Reserve 1 GiB HugeTLB Pages at Boot When Runtime Allocation Fails from Fragmentation
-
-    Completed: [Article](posts/2026-11-20-reserve-1gib-hugetlb-pages-boot-fragmentation/README.md) (20 November 2026).
-4. How to Run 2 MiB and 1 GiB Huge Page Pools Side by Side with Separate hugetlbfs Mounts
-
-    Completed: [Article](posts/2026-11-20-2mib-1gib-hugepage-pools-separate-hugetlbfs-mounts/README.md) (20 November 2026).
-5. How to Reserve Huge Pages on Specific NUMA Nodes and Verify the Application Uses the Right Socket
-
-    Completed: [Article](posts/2026-11-20-reserve-huge-pages-numa-nodes-verify-placement/README.md) (20 November 2026).
-6. Where Did My Huge Pages Go? Finding the Processes and Mappings Consuming the HugeTLB Pool
-
-    Completed: [Article](posts/2026-11-20-find-processes-mappings-consuming-hugetlb-pool/README.md) (20 November 2026).
-7. How to Interpret `HugePages_Free`, `HugePages_Rsvd`, `HugePages_Surp`, and `Hugetlb` Without Double-Counting Memory
-
-    Completed: [Article](posts/2026-11-20-interpret-hugepages-counters-without-double-counting/README.md) (20 November 2026).
-8. How to Verify Whether a Linux Allocation Actually Uses THP with `smaps`, `numa_maps`, and `vmstat`
-
-    Completed: [Article](posts/2026-11-20-verify-linux-allocation-thp-smaps-numa-maps-vmstat/README.md) (20 November 2026).
-9. How to Fix `mmap` SIGBUS After a HugeTLB Mapping Succeeds but the Page Fault Cannot Be Backed
-
-    Completed: [Article](posts/2026-11-20-fix-hugetlb-mmap-sigbus-page-fault-backing/README.md) (20 November 2026).
-10. How to Request Non-Default Huge Page Sizes with `MAP_HUGE_*` for `mmap` and `SHM_HUGE_*` for `shmget`
-
-    Completed: [Article](posts/2026-11-20-nondefault-huge-page-sizes-mmap-shmget/README.md) (20 November 2026).
-11. How to Explain THP Allocation Stalls with `compact_stall`, `thp_fault_alloc`, and the Defrag Policy
-
-    Completed: [Article](posts/2026-11-20-thp-allocation-stalls-compaction-defrag-policy/README.md) (20 November 2026).
-12. Why `MADV_HUGEPAGE` Does Not Collapse Your Mapping: Alignment, Fragmentation, and `khugepaged` Diagnostics
-
-    Completed: [Article](posts/2026-11-20-madv-hugepage-not-collapsing-khugepaged-diagnostics/README.md) (20 November 2026).
-13. How to Use `MADV_COLLAPSE` and Multi-Size THP Without Assuming `never` Disables Every Collapse
-
-    Completed: [Article](posts/2026-11-20-madv-collapse-multi-size-thp-never-policy/README.md) (20 November 2026).
-14. How to Fix a Kubernetes Pod Stuck Pending After Huge Pages Were Added to the Node
-
-    Completed: [Article](posts/2026-11-20-kubernetes-pending-pod-after-adding-huge-pages/README.md) (20 November 2026).
-15. How to Debug Huge Page ENOMEM or SIGBUS Inside a Kubernetes Pod When the Host Pool Is Free
-
-    Completed: [Article](posts/2026-11-20-kubernetes-hugepage-enomem-sigbus-free-host-pool/README.md) (20 November 2026).
-16. How to Use Kubernetes Huge Pages with hugetlbfs `mmap`, `SHM_HUGETLB` `shmget`, and Multiple Page Sizes
-
-    Completed: [Article](posts/2026-11-20-kubernetes-hugetlbfs-mmap-shmget-multiple-page-sizes/README.md) (20 November 2026).
-17. How to Enforce Huge Page Capacity with Kubernetes ResourceQuota and Per-Container cgroup Limits
-
-    Completed: [Article](posts/2026-11-20-kubernetes-hugepage-resourcequota-container-limits/README.md) (20 November 2026).
-18. How to Fix DPDK `No Free Hugepages Reported` by Checking Page Size, NUMA, Mounts, and Permissions
-
-    Completed: [Article](posts/2026-11-20-dpdk-no-free-hugepages-page-size-numa-mounts/README.md) (20 November 2026).
-19. How to Size DPDK Huge Pages Per NUMA Socket Without Reserving Unusable Memory
-
-    Completed: [Article](posts/2026-11-20-size-dpdk-hugepages-per-numa-socket/README.md) (20 November 2026).
-20. Why a Huge-Page-Backed KVM Guest Will Not Start: NUMA Cell Capacity, Memlock, and Libvirt XML Checks
-
-    Completed: [Article](posts/2026-11-20-kvm-hugepage-guest-startup-numa-memlock-libvirt/README.md) (20 November 2026).
-
 ## DB2
-
-1. How to Diagnose Db2 `SQL0964C` by Finding the Transaction Holding the Active Log
-
-    Completed: [Article](posts/2026-11-20-db2-sql0964c-oldest-transaction-active-log/README.md) (20 November 2026).
-2. How to Distinguish Db2 Deadlocks from Lock Timeouts with `SQL0911N` Reason Codes and Event Monitors
-
-    Completed: [Article](posts/2026-11-20-db2-deadlock-lock-timeout-sql0911n-event-monitors/README.md) (20 November 2026).
-3. How to Find the Db2 Session and SQL Statement Blocking a Table with `MON_GET_APPL_LOCKWAIT`
-
-    Completed: [Article](posts/2026-11-20-db2-blocking-session-sql-mon-get-appl-lockwait/README.md) (20 November 2026).
-4. How to Take a Recoverable Online Db2 Backup with `INCLUDE LOGS` and Validate It with `db2ckbkp`
-
-    Completed: [Article](posts/2026-11-20-db2-online-backup-include-logs-db2ckbkp/README.md) (20 November 2026).
-5. How to Restore a Db2 Online Backup with `LOGTARGET` and Roll Forward Through an `OVERFLOW LOG PATH`
-
-    Completed: [Article](posts/2026-11-20-db2-restore-logtarget-overflow-log-path/README.md) (20 November 2026).
-6. How to Identify Exactly Which Db2 Archive Logs a Backup Needs Before Moving It Off-Host
-
-    Completed: [Article](posts/2026-11-20-db2-backup-required-archive-logs-off-host/README.md) (20 November 2026).
-7. How to Perform a Db2 Redirected Restore to New Storage Paths with a Generated CLP Script
-
-    Completed: [Article](posts/2026-11-20-db2-redirected-restore-generated-clp-storage-paths/README.md) (20 November 2026).
-8. How to Clone a Db2 LUW Database Under a New Name Without Overwriting the Source
-
-    Completed: [Article](posts/2026-11-20-clone-db2-database-new-name-preserve-source/README.md) (20 November 2026).
-9. How to Restore Db2 to a Point in Time—and Know When You Must Start Over from the Backup
-
-    Completed: [Article](posts/2026-11-20-db2-point-in-time-recovery-restart-backup/README.md) (20 November 2026).
-10. How to Build a Db2 HADR Pair from Backup to `PEER` State
-
-    Completed: [Article](posts/2026-11-20-build-db2-hadr-pair-backup-peer/README.md) (20 November 2026).
-11. How to Diagnose Db2 HADR Stuck in `REMOTE_CATCHUP` or `DISCONNECTED` with `MON_GET_HADR`
-
-    Completed: [Article](posts/2026-11-20-db2-hadr-remote-catchup-disconnected-mon-get-hadr/README.md) (20 November 2026).
-12. Planned Db2 HADR Takeover vs `BY FORCE`: How to Switch Roles Without Split-Brain
-
-    Completed: [Article](posts/2026-11-20-db2-planned-hadr-takeover-by-force-split-brain/README.md) (20 November 2026).
-13. How to Apply Db2 Fix Packs with an HADR Rolling Update and Controlled Role Switch
-
-    Completed: [Article](posts/2026-11-20-db2-hadr-fix-pack-rolling-update/README.md) (20 November 2026).
-14. How to Find and Explain Long-Running Db2 SQL with Monitor Functions, `db2expln`, and `db2exfmt`
-
-    Completed: [Article](posts/2026-11-20-find-explain-long-running-db2-sql/README.md) (20 November 2026).
-15. How to Collect Db2 RUNSTATS for Skewed Columns and Refresh Cached Access Plans Safely
-
-    Completed: [Article](posts/2026-11-20-db2-runstats-skewed-columns-cached-plans/README.md) (20 November 2026).
-16. When to Run Db2 REORG, RUNSTATS, REBIND, and Package-Cache Flushes—and in What Order
-
-    Completed: [Article](posts/2026-11-20-db2-reorg-runstats-rebind-cache-maintenance-order/README.md) (20 November 2026).
-17. Why Db2 Disk Space Does Not Shrink After DELETE and REORG—and How to Reclaim the Tablespace
-
-    Completed: [Article](posts/2026-11-20-db2-disk-space-delete-reorg-reclaim-tablespace/README.md) (20 November 2026).
-18. How to Recover a Db2 Table from REORG-Pending or LOAD-Pending State Without Guesswork
-
-    Completed: [Article](posts/2026-11-20-db2-reorg-pending-load-pending-recovery/README.md) (20 November 2026).
-19. How to Monitor Db2 BACKUP, RESTORE, REORG, and RUNSTATS Progress with `MON_GET_UTILITY`
-
-    Completed: [Article](posts/2026-11-20-monitor-db2-utility-progress/README.md) (20 November 2026).
-20. How to Configure Db2 JDBC TLS and Diagnose Truststore, Hostname, and Protocol Failures
-
-    Completed: [Article](posts/2026-11-20-db2-jdbc-tls-truststore-hostname-protocol/README.md) (20 November 2026).
 
 ## Kube-bench
 
-1. How to Run kube-bench Once per Kubernetes Node and Preserve Node-Attributed Results
-
-    Completed: [Article](posts/2026-11-20-kube-bench-once-per-node-attributed-results/README.md) (20 November 2026).
-2. How to Fix kube-bench Jobs Stuck in Pending by Correcting Control-Plane Selectors and Tolerations
-
-    Completed: [Article](posts/2026-11-20-kube-bench-pending-control-plane-selectors-tolerations/README.md) (20 November 2026).
-3. How to Fix kube-bench HostPath Mount Failures on Read-Only or Managed Nodes
-
-    Completed: [Article](posts/2026-11-20-kube-bench-hostpath-read-only-managed-nodes/README.md) (20 November 2026).
-4. How to Fix kube-bench “Missing version_mapping” and Config-Directory Errors After Binary Installation
-
-    Completed: [Article](posts/2026-11-20-kube-bench-missing-version-mapping-config-directory/README.md) (20 November 2026).
-5. How to Select the Correct kube-bench CIS Profile for EKS, AKS, GKE, K3s, RKE2, and MicroK8s
-
-    Completed: [Article](posts/2026-11-20-select-kube-bench-cis-profile-kubernetes-distributions/README.md) (20 November 2026).
-6. How to Override kube-bench Kubernetes Version Detection Without Running the Wrong Benchmark
-
-    Completed: [Article](posts/2026-11-20-kube-bench-version-detection-override-benchmark/README.md) (20 November 2026).
-7. How to Customize kube-bench Component Paths for Nonstandard Kubernetes Distributions
-
-    Completed: [Article](posts/2026-11-20-kube-bench-custom-component-paths/README.md) (20 November 2026).
-8. How to Interpret kube-bench PASS, FAIL, WARN, and INFO Results—and Identify Manual Checks
-
-    Completed: [Article](posts/2026-11-20-interpret-kube-bench-pass-fail-warn-info/README.md) (20 November 2026).
-9. How to Re-run Only Failed kube-bench Checks and Groups During Remediation
-
-    Completed: [Article](posts/2026-11-20-rerun-failed-kube-bench-checks-groups/README.md) (20 November 2026).
-10. How to Record Approved kube-bench Exceptions with `--skip` Without Hiding New Drift
-
-    Completed: [Article](posts/2026-11-20-kube-bench-approved-skip-exceptions-drift/README.md) (20 November 2026).
-11. How to Gate CI on kube-bench Failures with JUnit Output and Deterministic Exit Codes
-
-    Completed: [Article](posts/2026-11-20-kube-bench-ci-junit-exit-codes/README.md) (20 November 2026).
-12. How to Parse kube-bench JSON and Track CIS Compliance Drift Between Cluster Releases
-
-    Completed: [Article](posts/2026-11-20-kube-bench-json-compliance-drift-cluster-releases/README.md) (20 November 2026).
-13. How to Schedule kube-bench as a CronJob Without Leaving Privileged Scanner Pods Running
-
-    Completed: [Article](posts/2026-11-20-kube-bench-cronjob-bounded-scanner-pods/README.md) (20 November 2026).
-14. How to Send kube-bench Findings to AWS Security Hub with IRSA and Least-Privilege IAM
-
-    Completed: [Article](posts/2026-11-20-kube-bench-security-hub-irsa-least-privilege/README.md) (20 November 2026).
-15. How to Run kube-bench in an Air-Gapped Cluster with Pinned Images and Versioned CIS Configs
-
-    Completed: [Article](posts/2026-11-20-kube-bench-air-gapped-image-benchmark-bundle/README.md) (20 November 2026).
-16. How to Debug kube-bench Checks with `--include-test-output` and Verbose Logs
-
-    Completed: [Article](posts/2026-11-20-debug-kube-bench-test-output-verbose-logs/README.md) (20 November 2026).
-17. How to Audit Managed Kubernetes When kube-bench Cannot Access the Control Plane
-
-    Completed: [Article](posts/2026-11-20-kube-bench-managed-kubernetes-control-plane-evidence/README.md) (20 November 2026).
-18. How to Roll Out kube-bench Kubelet Remediations Without Draining an Entire Production Node Pool
-
-    Completed: [Article](posts/2026-11-20-roll-out-kube-bench-kubelet-remediations/README.md) (20 November 2026).
-19. How to Validate a Custom kube-bench Control YAML Before Rolling It Out Cluster-Wide
-
-    Completed: [Article](posts/2026-11-20-validate-custom-kube-bench-control-yaml/README.md) (20 November 2026).
-20. How to Fix kube-bench `exec format error` by Matching the Image Architecture to the Node
-
-    Completed: [Article](posts/2026-11-20-kube-bench-exec-format-error-node-architecture/README.md) (20 November 2026).
-
 ## CyberArk
-
-1. How to Diagnose CyberArk CPM When Verify Succeeds but Password Change Fails
-
-    Completed: [Article](posts/2026-11-20-cyberark-cpm-verify-succeeds-password-change-fails/README.md) (20 November 2026).
-2. How to Configure a CyberArk Reconcile Account Without Giving It Excessive Privileges
-
-    Completed: [Article](posts/2026-11-20-cyberark-reconcile-account-least-privilege/README.md) (20 November 2026).
-3. How to Rotate Windows Service, Scheduled Task, and IIS App Pool Credentials with CyberArk Dependencies
-
-    Completed: [Article](posts/2026-11-20-cyberark-windows-service-task-iis-dependencies/README.md) (20 November 2026).
-4. How to Troubleshoot CyberArk CPM Rotations That Are Skipped Without an Error
-
-    Completed: [Article](posts/2026-11-20-cyberark-cpm-rotations-skipped-without-error/README.md) (20 November 2026).
-5. How to Rotate Cross-Domain Windows Accounts with CyberArk CPM: DNS, Ports, and Reconcile Accounts
-
-    Completed: [Article](posts/2026-11-20-cyberark-cpm-cross-domain-windows-accounts/README.md) (20 November 2026).
-6. How to Build and Debug a Custom CyberArk CPM Plug-In for an Unsupported Target
-
-    Completed: [Article](posts/2026-11-20-build-debug-custom-cyberark-cpm-plugin/README.md) (20 November 2026).
-7. How to Troubleshoot CyberArk PSM RDP Failures Caused by NLA, Connection Components, or Load Balancers
-
-    Completed: [Article](posts/2026-11-20-cyberark-psm-rdp-nla-components-load-balancers/README.md) (20 November 2026).
-8. How to Diagnose CyberArk PSM for SSH (PSMP) Authentication Failures One Hop at a Time
-
-    Completed: [Article](posts/2026-11-20-cyberark-psmp-authentication-one-hop/README.md) (20 November 2026).
-9. How to Repair CyberArk PVWA or CPM Connectivity After a Component Credential File Breaks
-
-    Completed: [Article](posts/2026-11-20-repair-cyberark-component-credential-files/README.md) (20 November 2026).
-10. How to Fix CyberArk PVWA “Failed to Contact Domain” Errors During LDAPS Integration
-
-    Completed: [Article](posts/2026-11-20-cyberark-pvwa-ldaps-failed-contact-domain/README.md) (20 November 2026).
-11. How to Upgrade CyberArk PAM Self-Hosted in the Correct Component Order with a Tested Rollback
-
-    Completed: [Article](posts/2026-11-20-upgrade-cyberark-pam-component-order-rollback/README.md) (20 November 2026).
-12. How to Test CyberArk DR Vault Failover Without Losing Password Operations or PSM Recordings
-
-    Completed: [Article](posts/2026-11-20-test-cyberark-dr-vault-failover/README.md) (20 November 2026).
-13. How to Bulk-Onboard CyberArk Accounts Idempotently with the PVWA REST API
-
-    Completed: [Article](posts/2026-11-20-bulk-onboard-cyberark-accounts-idempotently/README.md) (20 November 2026).
-14. How to Manage CyberArk Safes and Membership Permissions as Code with the REST API
-
-    Completed: [Article](posts/2026-11-20-cyberark-safes-membership-permissions-as-code/README.md) (20 November 2026).
-15. How to Handle CyberArk REST API Tokens, Pagination, and 401/403/409/429 Errors Safely
-
-    Completed: [Article](posts/2026-11-20-cyberark-rest-api-tokens-pagination-errors/README.md) (20 November 2026).
-16. How to Fix CyberArk Account PATCH Requests That Return 200 but Do Not Update `secretManagement`
-
-    Completed: [Article](posts/2026-11-20-cyberark-account-patch-secretmanagement-not-updating/README.md) (20 November 2026).
-17. How to Retrieve Application Secrets from CyberArk Without Creating a Secret Zero
-
-    Completed: [Article](posts/2026-11-20-retrieve-cyberark-application-secrets-without-secret-zero/README.md) (20 November 2026).
-18. How to Rotate CyberArk Dual Accounts Without Downtime During Application Cutover
-
-    Completed: [Article](posts/2026-11-20-rotate-cyberark-dual-accounts-application-cutover/README.md) (20 November 2026).
-19. How to Deploy CyberArk Secrets Provider for Kubernetes with Least-Privilege Conjur Policy and RBAC
-
-    Completed: [Article](posts/2026-11-20-deploy-cyberark-secrets-provider-kubernetes-least-privilege/README.md) (20 November 2026).
-20. How to Troubleshoot CyberArk Conjur Kubernetes Authentication: TLS, CSR, ServiceAccount, and Token Volume Failures
-
-    Completed: [Article](posts/2026-11-20-troubleshoot-conjur-kubernetes-authentication/README.md) (20 November 2026).
 
 ## Multus
 
-1. How to Debug a Pod Stuck in ContainerCreating After Multus Fails to Add a Secondary Network
-
-    Completed: [Article](posts/2026-11-20-debug-multus-secondary-network-containercreating/README.md) (20 November 2026).
-2. How to Set a Multus Secondary Interface as the Pod’s Default Route Without Breaking Cluster DNS
-
-    Completed: [Article](posts/2026-11-20-multus-secondary-default-route-cluster-dns/README.md) (20 November 2026).
-3. How to Allocate Cluster-Wide Multus IPs with Whereabouts and Reconcile Stale or Duplicate Leases
-
-    Completed: [Article](posts/2026-11-20-multus-whereabouts-cluster-wide-ipam-reconciliation/README.md) (20 November 2026).
-4. How to Attach NetworkAttachmentDefinitions Across Namespaces Safely in Multus
-
-    Completed: [Article](posts/2026-11-20-multus-network-attachments-across-namespaces/README.md) (20 November 2026).
-5. How to Choose Macvlan vs IPvlan for Multus on Clouds That Reject Multiple MAC Addresses
-
-    Completed: [Article](posts/2026-11-20-multus-macvlan-ipvlan-cloud-mac-restrictions/README.md) (20 November 2026).
-6. How to Restore Multus Networking After a Node Reboot When multus-shim Cannot Find the Pod
-
-    Completed: [Article](posts/2026-11-20-multus-shim-pod-not-found-node-reboot/README.md) (20 November 2026).
-7. How to Diagnose Multus Macvlan Pods That Communicate on One Node but Not Across Nodes
-
-    Completed: [Article](posts/2026-11-20-multus-macvlan-same-node-cross-node-failure/README.md) (20 November 2026).
-8. How to Configure Delegated CNIs for Multus Nodes with Different Host Interface Names
-
-    Completed: [Article](posts/2026-11-20-multus-delegates-different-node-interface-names/README.md) (20 November 2026).
-9. How to Request Custom Interface Names, MAC Addresses, and IPs in Multus—and Verify Delegated CNI Support
-
-    Completed: [Article](posts/2026-11-20-multus-custom-interface-mac-ip-requests/README.md) (20 November 2026).
-10. How to Read and Validate the Multus network-status Annotation for Multi-Network Pods
-
-    Completed: [Article](posts/2026-11-20-read-validate-multus-network-status-annotation/README.md) (20 November 2026).
-11. How to Run the Multus DHCP Daemon and Troubleshoot Pods That Never Receive a Lease
-
-    Completed: [Article](posts/2026-11-20-multus-dhcp-daemon-missing-leases/README.md) (20 November 2026).
-12. How to Combine Cilium as the Primary CNI with Multus Without Losing Secondary Interfaces
-
-    Completed: [Article](posts/2026-11-20-cilium-primary-cni-multus-secondary-interfaces/README.md) (20 November 2026).
-13. How to Enforce NetworkPolicy on Multus Secondary Interfaces: Capabilities and Gaps
-
-    Completed: [Article](posts/2026-11-20-networkpolicy-multus-secondary-interface-gaps/README.md) (20 November 2026).
-14. How to Configure Source-Based Routing for Multus Pods with Two Default Gateways
-
-    Completed: [Article](posts/2026-11-20-multus-source-based-routing-multiple-interfaces/README.md) (20 November 2026).
-15. How to Diagnose MTU Mismatches Across Multus, VLAN, and Overlay Interfaces Before They Cause Silent Packet Loss
-
-    Completed: [Article](posts/2026-11-20-multus-vlan-overlay-mtu-mismatch-diagnosis/README.md) (20 November 2026).
-16. How to Migrate Multus from the Thin Plugin to the Thick Plugin and Verify the Daemon Socket
-
-    Completed: [Article](posts/2026-11-20-migrate-multus-thin-thick-plugin-daemon-socket/README.md) (20 November 2026).
-17. How to Scrape Multus Thick-Plugin Metrics and Alert on CNI ADD and DEL Failures
-
-    Completed: [Article](posts/2026-11-20-scrape-multus-thick-plugin-metrics-cni-failures/README.md) (20 November 2026).
-18. How to Clean Up Orphaned Multus Interfaces and CNI Cache After Failed Pod Deletion
-
-    Completed: [Article](posts/2026-11-20-clean-up-orphaned-multus-interfaces-cni-cache/README.md) (20 November 2026).
-19. How to Chain SR-IOV with Multus and Match Device-Plugin Resources to NetworkAttachmentDefinitions
-
-    Completed: [Article](posts/2026-11-20-chain-sriov-multus-device-plugin-resource-matching/README.md) (20 November 2026).
-20. How to Roll Out Multus Upgrades Without Breaking Existing Pods or the Primary CNI
-
-    Completed: [Article](posts/2026-11-20-roll-out-multus-upgrades-preserve-primary-cni/README.md) (20 November 2026).
-
-21. How to Receive External Multicast Traffic Through a Multus Secondary Network
-
-    Completed: [Article](posts/2026-11-20-receive-external-multicast-multus-secondary-network/README.md) (20 November 2026).
-22. How to Connect Multus Macvlan Pods to Services on Their Own Kubernetes Node
-
-    Completed: [Article](posts/2026-11-20-connect-multus-macvlan-pods-own-node-services/README.md) (20 November 2026).
-23. How to Debug a Multus Pod That Responds to Ping but Refuses TCP Connections
-
-    Completed: [Article](posts/2026-11-20-multus-pod-ping-works-tcp-connection-refused/README.md) (20 November 2026).
-24. How to Design Service Discovery for Multus Secondary IP Addresses
-
-    Completed: [Article](posts/2026-11-20-service-discovery-multus-secondary-ip-addresses/README.md) (20 November 2026).
-25. How to Hot-Plug a Network into a Running Pod with the Multus Dynamic Networks Controller
-
-    Completed: [Article](posts/2026-11-20-hot-plug-running-pod-multus-dynamic-networks-controller/README.md) (20 November 2026).
-26. How to Diagnose Multus Interfaces That Do Not Appear Inside Kata Containers
-
-    Completed: [Article](posts/2026-11-20-diagnose-multus-interfaces-missing-kata-containers/README.md) (20 November 2026).
-27. How to Build Redundant Pod Network Paths with Multus and Bond CNI
-
-    Completed: [Article](posts/2026-11-20-redundant-pod-network-paths-multus-bond-cni/README.md) (20 November 2026).
-28. How to Diagnose Bond CNI Link Not Found Errors After a Containerd Upgrade
-
-    Completed: [Article](posts/2026-11-20-bond-cni-link-not-found-containerd-upgrade/README.md) (20 November 2026).
-29. How to Configure VLAN Access and Trunk Ports with Multus and OVS CNI
-
-    Completed: [Article](posts/2026-11-20-vlan-access-trunk-ports-multus-ovs-cni/README.md) (20 November 2026).
-30. How to Schedule Multus Pods Only on Nodes with the Required OVS Bridge
-
-    Completed: [Article](posts/2026-11-20-schedule-multus-pods-required-ovs-bridge/README.md) (20 November 2026).
-31. How to Fix CPU Architecture Mismatches in Multus Delegated CNI Binaries
-
-    Completed: [Article](posts/2026-11-20-fix-multus-delegated-cni-binary-architecture/README.md) (20 November 2026).
-32. How to Resolve Multus Plugin Not Found Errors Caused by K3s CNI Paths
-
-    Completed: [Article](posts/2026-11-20-multus-plugin-not-found-k3s-cni-paths/README.md) (20 November 2026).
-33. How to Evaluate a Single Macvlan Primary Interface for Multus Pods
-
-    Completed: [Article](posts/2026-11-20-evaluate-single-macvlan-primary-interface-multus/README.md) (20 November 2026).
-34. How to Apply Pod Network Sysctls Through Multus and the Tuning CNI Plugin
-
-    Completed: [Article](posts/2026-11-20-pod-network-sysctls-multus-tuning-cni/README.md) (20 November 2026).
-35. How to Prepare Host Bridges and VLAN Interfaces Before Scheduling Multus Workloads
-
-    Completed: [Article](posts/2026-11-20-prepare-host-bridges-vlans-multus-workloads/README.md) (20 November 2026).
-36. How to Avoid Macvlan and IPvlan Parent-Interface Conflicts in Multus
-
-    Completed: [Article](posts/2026-11-20-avoid-macvlan-ipvlan-parent-conflicts-multus/README.md) (20 November 2026).
-37. How to Attach a Default Secondary Network to Multus Pods While Excluding System Namespaces
-
-    Completed: [Article](posts/2026-11-20-multus-default-secondary-network-exclude-system-namespaces/README.md) (20 November 2026).
-38. How to Pass a Dedicated Host NIC into a Multus Pod with the Host-Device CNI Plugin
-
-    Completed: [Article](posts/2026-11-20-dedicated-host-nic-multus-host-device-cni/README.md) (20 November 2026).
-39. How to Expose Coturn Relay Ports Through a Dedicated Multus Network
-
-    Completed: [Article](posts/2026-11-20-coturn-relay-ports-dedicated-multus-network/README.md) (20 November 2026).
-40. How to Make Home Assistant mDNS Discovery Work Across a Multus LAN Interface
-
-    Completed: [Article](posts/2026-11-20-home-assistant-mdns-discovery-multus-lan/README.md) (20 November 2026).
-
 ## NGINX
-
-1. How to Fix NGINX Upstream TLS Name Mismatches with proxy_ssl_name and SNI
-
-    Completed: [Article](posts/2026-11-20-fix-nginx-upstream-tls-name-proxy-ssl-name-sni/README.md) (20 November 2026).
-2. How to Configure NGINX as an mTLS Client to an HTTPS Upstream with the Correct Certificate Chain
-
-    Completed: [Article](posts/2026-11-20-nginx-mtls-client-upstream-certificate-chain/README.md) (20 November 2026).
-3. How to Re-Resolve DNS for NGINX Upstream Servers Without Reloading Workers
-
-    Completed: [Article](posts/2026-11-20-nginx-upstream-dns-refresh-without-reload/README.md) (20 November 2026).
-4. How to Prevent Cache Stampedes in NGINX with proxy_cache_lock and Stale-While-Revalidate
-
-    Completed: [Article](posts/2026-11-20-nginx-cache-stampedes-lock-stale-revalidate/README.md) (20 November 2026).
-5. How to Revalidate Expired NGINX Cache Entries with ETag and Last-Modified Instead of Refetching Bodies
-
-    Completed: [Article](posts/2026-11-20-nginx-cache-revalidate-etag-last-modified/README.md) (20 November 2026).
-6. How to Cache Large Range-Requested Files with the NGINX Slice Module Without Breaking Cache Keys
-
-    Completed: [Article](posts/2026-11-20-nginx-slice-large-files-cache-keys/README.md) (20 November 2026).
-7. How to Bound NGINX Graceful Reloads When Old Workers Hold WebSocket and SSE Connections
-
-    Completed: [Article](posts/2026-11-20-bound-nginx-graceful-reloads-websocket-sse/README.md) (20 November 2026).
-8. How to Test NGINX for HTTP Request Smuggling When Frontend and Upstream Parsers Disagree
-
-    Completed: [Article](posts/2026-11-20-test-nginx-request-smuggling-parser-disagreement/README.md) (20 November 2026).
-9. How to Pass OAuth Identity Headers from auth_request Subrequests to NGINX Upstreams
-
-    Completed: [Article](posts/2026-11-20-nginx-auth-request-oauth-identity-headers/README.md) (20 November 2026).
-10. How to Cache NGINX auth_request Results Without Reusing One User’s Authorization for Another
-
-    Completed: [Article](posts/2026-11-20-cache-nginx-auth-request-per-user-authorization/README.md) (20 November 2026).
-11. How to Authenticate POST Requests with NGINX auth_request Without Losing or Duplicating the Request Body
-
-    Completed: [Article](posts/2026-11-20-nginx-auth-request-post-body-preservation/README.md) (20 November 2026).
-12. How to Route NGINX Stream Traffic by ALPN Without Terminating TLS
-
-    Completed: [Article](posts/2026-11-20-nginx-stream-alpn-routing-tls-passthrough/README.md) (20 November 2026).
-13. How to Debug Empty ssl_preread_server_name Values in NGINX Stream Routing
-
-    Completed: [Article](posts/2026-11-20-debug-empty-nginx-ssl-preread-server-name/README.md) (20 November 2026).
-14. How to Proxy Bidirectional gRPC Streams Through NGINX Without Premature Half-Closes
-
-    Completed: [Article](posts/2026-11-20-nginx-bidirectional-grpc-stream-half-close/README.md) (20 November 2026).
-15. How to Set Safe NGINX Retry Rules for gRPC Without Replaying Non-Idempotent Calls
-
-    Completed: [Article](posts/2026-11-20-nginx-grpc-retries-non-idempotent-calls/README.md) (20 November 2026).
-16. How to Stop NGINX from Timing Out Idle gRPC Streams Without Masking Dead Backends
-
-    Completed: [Article](posts/2026-11-20-nginx-idle-grpc-stream-timeouts/README.md) (20 November 2026).
-17. How to Keep NGINX Upstream Connections Reusable When Backends Are Discovered Through DNS
-
-    Completed: [Article](posts/2026-11-20-nginx-upstream-keepalive-dns-discovery/README.md) (20 November 2026).
-18. How to Prevent NGINX njs Fetch Handlers from Failing on DNS, TLS, or Subrequest Errors
-
-    Completed: [Article](posts/2026-11-20-nginx-njs-fetch-dns-tls-subrequest-errors/README.md) (20 November 2026).
-19. How to Validate JWTs Against Rotating JWKS in NGINX njs Without Fetching Keys per Request
-
-    Completed: [Article](posts/2026-11-20-nginx-njs-jwt-rotating-jwks-cache/README.md) (20 November 2026).
-20. How to Debug NGINX Cache Bypass and No-Cache Decisions with $upstream_cache_status
-
-    Completed: [Article](posts/2026-11-20-nginx-cache-bypass-no-cache-status/README.md) (20 November 2026).
 
 ## Renovate
 
-7. How to Handle Date-Based and Vendor-Suffixed Docker Tags with Renovate Regex Versioning
-
-    Completed: [Article](posts/2026-11-20-renovate-date-vendor-docker-regex-versioning/README.md) (20 November 2026).
-8. How to Pin Docker Images by Tag and Digest with Renovate Without Switching Image Variants
-
-    Completed: [Article](posts/2026-11-20-renovate-docker-tag-digest-image-variants/README.md) (20 November 2026).
-9. How to Authenticate Self-Hosted Renovate to Azure Artifacts npm Registries with hostRules
-
-    Completed: [Article](posts/2026-11-20-renovate-azure-artifacts-npm-hostrules/README.md) (20 November 2026).
-10. How to Configure Renovate for Private Go Modules on GitHub or GitLab Without Leaking Tokens
-
-    Completed: [Article](posts/2026-11-20-renovate-private-go-modules-github-gitlab/README.md) (20 November 2026).
-13. How to Gate Major Renovate Updates Through the Dependency Dashboard While Shipping Security Fixes Immediately
-
-    Completed: [Article](posts/2026-11-20-renovate-major-dashboard-approval-security-fixes/README.md) (20 November 2026).
-14. How to Delay Renovate PRs Until a Release Has Aged Without Blocking Vulnerability Remediation
-
-    Completed: [Article](posts/2026-11-20-renovate-release-age-security-remediation/README.md) (20 November 2026).
-19. How to Persist Renovate Repository and Package-Manager Caches Across Ephemeral CI Runs
-
-    Completed: [Article](posts/2026-11-20-persist-renovate-caches-ephemeral-ci/README.md) (20 November 2026).
-20. How to Scale Self-Hosted Renovate Across Thousands of Repositories Without Hitting API or PR Rate Limits
-
-    Completed: [Article](posts/2026-11-20-scale-renovate-repositories-api-pr-limits/README.md) (20 November 2026).
-
 ## Garbage Collection
-
-1. How to Read Unified JVM GC Logs and Correlate Stop-the-World Pauses with p99 Latency
-
-    Completed: [Article](posts/2026-11-20-jvm-gc-logs-stop-the-world-p99-latency/README.md) (20 November 2026).
-2. How to Diagnose G1 “to-space exhausted” Events Before They Become Full GCs
-
-    Completed: [Article](posts/2026-11-20-diagnose-g1-to-space-exhausted-full-gc/README.md) (20 November 2026).
-3. How to Find and Reduce G1 Humongous Allocations That Fragment the Old Generation
-
-    Completed: [Article](posts/2026-11-20-g1-humongous-allocations-old-generation/README.md) (20 November 2026).
-4. How to Tune G1 IHOP and G1ReservePercent When Concurrent Marking Finishes Too Late
-
-    Completed: [Article](posts/2026-11-20-tune-g1-ihop-reserve-late-marking/README.md) (20 November 2026).
-5. How to Distinguish a JVM GC Pause from a Safepoint, CPU Starvation, or Host Swapping
-
-    Completed: [Article](posts/2026-11-20-distinguish-jvm-gc-safepoint-cpu-swapping/README.md) (20 November 2026).
-6. How to Migrate a Latency-Sensitive JVM Service from G1 to Generational ZGC and Benchmark the Tradeoff
-
-    Completed: [Article](posts/2026-11-20-migrate-g1-generational-zgc-benchmark/README.md) (20 November 2026).
-7. How to Stop System.gc() from Triggering Full JVM Collections Without Breaking Direct-Buffer Cleanup
-
-    Completed: [Article](posts/2026-11-20-system-gc-full-collections-direct-buffer-cleanup/README.md) (20 November 2026).
-8. How to Investigate Long G1 Reference-Processing Pauses Caused by Weak, Soft, and Phantom References
-
-    Completed: [Article](posts/2026-11-20-g1-reference-processing-pauses/README.md) (20 November 2026).
-9. How to Set GOGC and GOMEMLIMIT Together for a Go Service Running Under a Kubernetes Memory Limit
-
-    Completed: [Article](posts/2026-11-20-gogc-gomemlimit-kubernetes-memory/README.md) (20 November 2026).
-10. How to Diagnose Go GC Thrashing When GOMEMLIMIT Is Below the Live Heap
-
-    Completed: [Article](posts/2026-11-20-go-gc-thrashing-gomemlimit-live-heap/README.md) (20 November 2026).
-11. How to Explain High Go RSS When pprof Shows a Small Heap: Scavenging, Stacks, and cgo
-
-    Completed: [Article](posts/2026-11-20-go-high-rss-small-pprof-heap/README.md) (20 November 2026).
-12. How to Diagnose Go GC Assist Latency with Runtime Traces and GC Limiter Metrics
-
-    Completed: [Article](posts/2026-11-20-go-gc-assist-latency-runtime-traces/README.md) (20 November 2026).
-13. How to Capture a .NET GC Dump in Production While Minimizing OOM and Long Gen 2 Pause Risk
-
-    Completed: [Article](posts/2026-11-20-dotnet-gcdump-production-memory-pause-risk/README.md) (20 November 2026).
-14. How to Diagnose .NET Large Object Heap Fragmentation with dotnet-counters, dotnet-trace, and gcdump
-
-    Completed: [Article](posts/2026-11-20-dotnet-large-object-heap-fragmentation/README.md) (20 November 2026).
-15. How to Reduce .NET Pinned Object Heap Pressure in High-Throughput Socket Services
-
-    Completed: [Article](posts/2026-11-20-dotnet-pinned-object-heap-socket-buffers/README.md) (20 November 2026).
-16. How to Choose Server GC vs Workstation GC for .NET Services in CPU-Limited Containers
-
-    Completed: [Article](posts/2026-11-20-dotnet-server-workstation-gc-cpu-limits/README.md) (20 November 2026).
-17. How to Tune .NET High-Memory Thresholds and Heap Hard Limits Inside Containers
-
-    Completed: [Article](posts/2026-11-20-dotnet-container-heap-hard-limit-high-memory/README.md) (20 November 2026).
-18. How to Debug Python Reference Cycles with gc.DEBUG_SAVEALL Without Mistaking Collectable Objects for Leaks
-
-    Completed: [Article](posts/2026-11-20-python-debug-saveall-reference-cycles/README.md) (20 November 2026).
-19. How to Tune CPython’s Cyclic GC Thresholds After Python 3.14.5 Restored Generation 1
-
-    Completed: [Article](posts/2026-11-20-python-gc-thresholds-restored-generation-one/README.md) (20 November 2026).
-20. How to Capture Near-Heap-Limit V8 Snapshots Before Node.js Crashes from OOM
-
-    Completed: [Article](posts/2026-11-20-nodejs-near-heap-limit-v8-snapshots/README.md) (20 November 2026).
 
 ## Teradata
 
-1. Teradata Error 2646: Diagnose Spool Exhaustion Before Adding More Space
-
-    Completed: [Article](posts/2026-11-20-teradata-2646-spool-exhaustion-diagnosis/README.md) (20 November 2026).
-2. Find and Fix AMP Skew in Teradata: Primary Indexes, Redistribution, and Hot Values
-
-    Completed: [Article](posts/2026-11-20-teradata-amp-skew-primary-index-redistribution/README.md) (20 November 2026).
-3. Read a Teradata `EXPLAIN` Plan: All-AMP Scans, Redistributes, Duplicates, and Confidence
-
-    Completed: [Article](posts/2026-11-20-read-teradata-explain-plan-data-movement/README.md) (20 November 2026).
-4. Collect Teradata Statistics That the Optimizer Can Actually Use
-
-    Completed: [Article](posts/2026-11-20-teradata-statistics-optimizer-useful-columns/README.md) (20 November 2026).
-5. Choose a Teradata Primary Index for Even Distribution and Local Joins
-
-    Completed: [Article](posts/2026-11-20-teradata-primary-index-distribution-local-joins/README.md) (20 November 2026).
-7. CTE, Derived Table, or Volatile Table in Teradata: Which One Reduces Rework and Spool?
-
-    Completed: [Article](posts/2026-11-20-teradata-cte-derived-volatile-table-rework/README.md) (20 November 2026).
-17. Bulk Load Teradata from Python: Batch Inserts vs FastLoad and When Parallel Sessions Pay Off
-
-    Completed: [Article](posts/2026-11-20-teradata-python-batch-inserts-fastload/README.md) (20 November 2026).
-18. Diagnose Teradata Python Driver Timeouts: Connection, Logon, Request, and Session Limits
-
-    Completed: [Article](posts/2026-11-20-teradata-python-driver-timeout-boundaries/README.md) (20 November 2026).
-19. Configure Secure Teradata Connections with TLS, Browser/OIDC, Kerberos, and Stored Passwords
-
-    Completed: [Article](posts/2026-11-20-secure-teradata-python-tls-identity-passwords/README.md) (20 November 2026).
-
 ## YDB
-
-1. Run YDB in Testcontainers Without Breaking Endpoint Discovery
-
-    Completed: [Article](posts/2026-11-20-ydb-testcontainers-endpoint-discovery/README.md) (20 November 2026).
-2. Fix “Unable to Connect” in YDB: Endpoint, Database Path, TLS, and Credentials Checklist
-
-    Completed: [Article](posts/2026-11-20-fix-ydb-unable-to-connect/README.md) (20 November 2026).
-3. Integrate YDB with Java: Native SDK, JDBC, Connection Pooling, and Retry Boundaries
-
-    Completed: [Article](posts/2026-11-20-ydb-java-sdk-jdbc-pooling-retries/README.md) (20 November 2026).
-4. Connect SQLAlchemy 2.0 to YDB: URLs, Credentials, TLS, and Engine Configuration
-
-    Completed: [Article](posts/2026-11-20-sqlalchemy-ydb-urls-credentials-tls-engine/README.md) (20 November 2026).
-5. Use `Serial` and `BigSerial` in YDB Without Creating a Hot Primary-Key Partition
-
-    Completed: [Article](posts/2026-11-20-ydb-serial-bigserial-hot-primary-key/README.md) (20 November 2026).
-8. Avoid Write Amplification from Too Many YDB Secondary Indexes
-
-    Completed: [Article](posts/2026-11-20-ydb-secondary-index-write-amplification/README.md) (20 November 2026).
-9. Design YDB Primary Keys and Partitioning to Prevent Hot Shards
-
-    Completed: [Article](posts/2026-11-20-ydb-primary-keys-partitioning-hot-shards/README.md) (20 November 2026).
-11. Configure YDB TTL and Understand Why Expired Rows Can Still Appear
-
-    Completed: [Article](posts/2026-11-20-ydb-ttl-expired-rows-visible/README.md) (20 November 2026).
-12. Change Compression on a Live YDB Column Table: `lz4`, `zstd`, and When Old Data Is Recompressed
-
-    Completed: [Article](posts/2026-11-20-ydb-column-table-compression-live-change/README.md) (20 November 2026).
-13. Build a YDB Changefeed Consumer That Preserves Per-Key Ordering and Survives Restarts
-
-    Completed: [Article](posts/2026-11-20-ydb-changefeed-consumer-ordering-restarts/README.md) (20 November 2026).
-14. Find YDB’s Top CPU and Read-Heavy Queries with `.sys` Views
-
-    Completed: [Article](posts/2026-11-20-ydb-top-cpu-read-heavy-system-views/README.md) (20 November 2026).
-15. Read a YDB Query Plan to Spot Full Scans, Fan-Out, and Missing Indexes
-
-    Completed: [Article](posts/2026-11-20-read-ydb-query-plan-scans-fanout-indexes/README.md) (20 November 2026).
-16. Retry YDB Transactions Correctly: Whole-Transaction Retries, Idempotency, and Commit Ambiguity
-
-    Completed: [Article](posts/2026-11-20-ydb-transaction-retries-idempotency-commit-ambiguity/README.md) (20 November 2026).
-18. Size and Tune YDB SDK Session Pools for Serverless Cold Starts and Overload
-
-    Completed: [Article](posts/2026-11-20-ydb-session-pools-serverless-cold-starts-overload/README.md) (20 November 2026).
-19. Back Up and Restore YDB with Local Dumps, S3 Export, and Incremental Backup Collections
-
-    Completed: [Article](posts/2026-11-20-ydb-backup-local-dumps-s3-incremental-collections/README.md) (20 November 2026).
-20. Deploy YDB on Kubernetes Without PDisk Permission and Storage-Pool Failures
-
-    Completed: [Article](posts/2026-11-20-ydb-kubernetes-pdisk-permissions-storage-pools/README.md) (20 November 2026).
-21. How to Shut Down the YDB SDK Cleanly Without gRPC Teardown Crashes
-
-    Completed: [Article](posts/2026-11-20-ydb-sdk-clean-shutdown-grpc-teardown/README.md) (20 November 2026).
-22. How to Avoid YDB SDK Breakage When Your Application Uses `fork()`
-
-    Completed: [Article](posts/2026-11-20-ydb-sdk-fork-process-local-clients/README.md) (20 November 2026).
-23. How to Fix YDB “Active Sessions Limit Exceeded” Caused by Copied Session Handles
-
-    Completed: [Article](posts/2026-11-20-ydb-active-session-limit-copied-handles/README.md) (20 November 2026).
-25. How to Set YDB Client Timeouts So Failed Nodes Do Not Stall Queries
-
-    Completed: [Article](posts/2026-11-20-ydb-client-timeouts-failed-nodes-query-budgets/README.md) (20 November 2026).
-26. How to Run Parallel YDB C++ Queries Without “Pending Previous Query Completion”
-
-    Completed: [Article](posts/2026-11-20-parallel-ydb-cpp-queries-separate-sessions/README.md) (20 November 2026).
-27. How to Reduce YDB “Transaction Locks Invalidated” Errors by Trimming Read Sets and Hot-Row Contention
-
-    Completed: [Article](posts/2026-11-20-ydb-transaction-locks-invalidated-read-sets-hot-rows/README.md) (20 November 2026).
-28. How to Prevent YDB’s “Exceeded Maximum Allowed Number of Active Transactions” Error
-
-    Completed: [Article](posts/2026-11-20-ydb-active-transactions-limit-lifecycle/README.md) (20 November 2026).
-29. How to Fix YDB “Datashard: Reply Size Limit Exceeded” on Large Reads and Joins
-
-    Completed: [Article](posts/2026-11-20-ydb-datashard-reply-size-large-reads-joins/README.md) (20 November 2026).
-30. How to Fix YDB “Datashard Program Size Limit Exceeded” During Batch Writes
-
-    Completed: [Article](posts/2026-11-20-ydb-datashard-program-size-batch-writes/README.md) (20 November 2026).
-37. How to Turn a Large YDB Join into an Index Lookup Join
-
-    Completed: [Article](posts/2026-11-20-ydb-large-join-index-lookup/README.md) (20 November 2026).
-38. How to Reduce YDB Transaction Latency by Combining Operations in One YQL Query
-
-    Completed: [Article](posts/2026-11-20-ydb-transaction-latency-combined-yql-query/README.md) (20 November 2026).
-40. How to Restore YDB Autopartition Merging on Pre-22.2 Row Tables by Setting a Minimum Partition Count
-
-    Completed: [Article](posts/2026-11-20-ydb-pre-22-2-row-table-partition-merging/README.md) (20 November 2026).
-
-43. How to Grant YDB Table and Directory Permissions to the Correct User or Group
-
-    Completed: [Article](posts/2026-11-20-ydb-table-directory-permissions-correct-principal/README.md) (20 November 2026).
-44. How to Trace Inherited YDB Permissions When Revoking Direct Access Is Not Enough
-
-    Completed: [Article](posts/2026-11-24-ydb-inherited-permissions-direct-revoke/README.md) (24 November 2026).
-48. How to Diagnose YDB JSON Filters That Do Not Use a JSON Index
-
-    Completed: [Article](posts/2026-11-24-ydb-json-filter-index-diagnosis/README.md) (24 November 2026).
-51. How to Set YDB Changefeed Retention for Consumers That Fall Behind
-
-    Completed: [Article](posts/2026-11-24-ydb-changefeed-retention-consumer-recovery/README.md) (24 November 2026).
-52. How to Enable the YDB Kafka Listener and Publish Its Port from Docker
-
-    Completed: [Article](posts/2026-11-24-ydb-kafka-listener-docker-port/README.md) (24 November 2026).
-53. How to Configure Authentication for Kafka Clients Connecting to YDB Topics
-
-    Completed: [Article](posts/2026-11-24-ydb-kafka-client-sasl-authentication/README.md) (24 November 2026).
-54. How to Configure Kafka Consumer CRC Checking for YDB Topic Compatibility
-
-    Completed: [Article](posts/2026-11-24-ydb-kafka-consumer-crc-compatibility/README.md) (24 November 2026).
-55. How to Investigate Unknown Topic or Partition Errors on YDB CDC Kafka Reads
-
-    Completed: [Article](posts/2026-11-24-ydb-cdc-kafka-unknown-topic-partition/README.md) (24 November 2026).
-56. How to Deliver Managed YDB Changes to an Apache Kafka Cluster with Data Transfer
-
-    Completed: [Article](posts/2026-11-24-managed-ydb-changes-kafka-data-transfer/README.md) (24 November 2026).
-57. How to Set YDB_PDISK_SIZE for a Fresh Local YDB Development Container
-
-    Completed: [Article](posts/2026-11-24-ydb-pdisk-size-fresh-development-container/README.md) (24 November 2026).
-58. How to Preserve Local YDB Data Across Docker Container Recreation
-
-    Completed: [Article](posts/2026-11-24-preserve-local-ydb-data-container-recreation/README.md) (24 November 2026).
-59. How to Separate YDB Application Connectivity Checks from Cluster SelfCheck Results
-
-    Completed: [Article](posts/2026-11-24-ydb-application-connectivity-cluster-selfcheck/README.md) (24 November 2026).
 
 ## Direct Connect
 
-1. AWS Direct Connect BGP Is Stuck in Idle: A Layer-by-Layer Troubleshooting Checklist
-
-    Completed: [Article](posts/2026-11-24-direct-connect-bgp-idle-troubleshooting/README.md) (24 November 2026).
-2. Direct Connect Link Is Down or Shows No Light: Validate Optics, Cross-Connects, and LOA-CFA
-
-    Completed: [Article](posts/2026-11-24-direct-connect-link-down-optics-cross-connect/README.md) (24 November 2026).
-3. Public, Private, or Transit VIF: Choose the Right AWS Direct Connect Attachment
-
-    Completed: [Article](posts/2026-11-24-choose-direct-connect-vif-attachment/README.md) (24 November 2026).
-4. Get an AWS Direct Connect Public VIF Out of “Verifying”: ASN and Prefix Approval Checklist
-
-    Completed: [Article](posts/2026-11-24-direct-connect-public-vif-verifying-approval/README.md) (24 November 2026).
-5. Filter the Routes Received on a Direct Connect Public VIF with Prefix Lists and BGP Communities
-
-    Completed: [Article](posts/2026-11-24-filter-direct-connect-public-vif-routes/README.md) (24 November 2026).
-6. Respect Direct Connect’s 100-Prefix-Per-Address-Family Limit Before a Private or Transit VIF BGP Session Drops
-
-    Completed: [Article](posts/2026-11-24-direct-connect-prefix-allocation-bgp-limits/README.md) (24 November 2026).
-7. How to Trace Direct Connect Traffic with Transit Gateway Flow Logs and VPC Flow Logs
-
-    Completed: [Article](posts/2026-11-24-trace-direct-connect-tgw-vpc-flow-logs/README.md) (24 November 2026).
-8. How to Connect an AWS Cloud WAN Core Network to Direct Connect Through a Direct Connect Gateway
-
-    Completed: [Article](posts/2026-11-24-connect-cloud-wan-direct-connect-gateway/README.md) (24 November 2026).
-9. How to Turn Direct Connect Maintenance Events into AWS Health and EventBridge Alerts
-
-    Completed: [Article](posts/2026-11-24-direct-connect-maintenance-health-eventbridge-alerts/README.md) (24 November 2026).
-10. Make Jumbo Frames Work Across Direct Connect, DX Gateway, and Transit Gateway
-
-    Completed: [Article](posts/2026-11-24-direct-connect-jumbo-frames-transit-gateway/README.md) (24 November 2026).
-11. Encrypt AWS Direct Connect with MACsec: Port, Cipher, CKN/CAK, and Rotation Prerequisites
-
-    Completed: [Article](posts/2026-11-24-direct-connect-macsec-prerequisites-key-rotation/README.md) (24 November 2026).
-12. Encrypt a Hosted Direct Connect Connection with IPsec When MACsec Is Unavailable
-
-    Completed: [Article](posts/2026-11-24-encrypt-hosted-direct-connect-ipsec/README.md) (24 November 2026).
-13. Monitor Direct Connect in CloudWatch: Link State, Throughput, MAC Errors, and Optical Levels
-
-    Completed: [Article](posts/2026-11-24-monitor-direct-connect-cloudwatch-signals/README.md) (24 November 2026).
-14. Stop One Direct Connect VIF from Saturating a Shared Dedicated Port with VIF Rate Limiters
-
-    Completed: [Article](posts/2026-11-24-direct-connect-vif-rate-limiters-shared-port/README.md) (24 November 2026).
-15. Accept and Operate a Cross-Account Hosted VIF Without Confusing Connection and VIF Ownership
-
-    Completed: [Article](posts/2026-11-24-cross-account-hosted-vif-ownership/README.md) (24 November 2026).
-16. How to Rotate a Direct Connect VIF BGP Authentication Key with a Controlled Session Reset
-
-    Completed: [Article](posts/2026-11-24-rotate-direct-connect-bgp-authentication-key/README.md) (24 November 2026).
-17. Upgrade a Hosted Direct Connect Connection: What the Partner Can Resize and When to Replace It
-
-    Completed: [Article](posts/2026-11-24-upgrade-hosted-direct-connect-connection/README.md) (24 November 2026).
-18. Build and Modify a Direct Connect LAG Without Overcommitting Member Links
-
-    Completed: [Article](posts/2026-11-24-direct-connect-lag-member-capacity/README.md) (24 November 2026).
-19. Connect Two On-Premises Sites with Direct Connect SiteLink and Avoid Duplicate-Route Black Holes
-
-    Completed: [Article](posts/2026-11-24-direct-connect-sitelink-duplicate-route-black-holes/README.md) (24 November 2026).
-20. Reach Amazon S3 over Direct Connect: Public VIF, PrivateLink, or VPN over a Public VIF?
-
-    Completed: [Article](posts/2026-11-24-s3-direct-connect-public-vif-privatelink-vpn/README.md) (24 November 2026).
-
 ## PodDisruptionBudgets
-
-1. How to Calculate a PodDisruptionBudget from Replica Count, Failure Tolerance, and Drain Concurrency
-
-    Completed: [Article](posts/2026-11-24-calculate-poddisruptionbudget-replicas-drain-concurrency/README.md) (24 November 2026).
-2. Why Is `ALLOWED DISRUPTIONS` Zero? How to Read Every PodDisruptionBudget Status Field
-
-    Completed: [Article](posts/2026-11-24-poddisruptionbudget-zero-allowed-disruptions-status/README.md) (24 November 2026).
-3. How Kubernetes Rounds Percentage PDBs—and Why `minAvailable` and `maxUnavailable` Behave Oppositely at One Replica
-
-    Completed: [Article](posts/2026-11-24-kubernetes-percentage-pdb-rounding-one-replica/README.md) (24 November 2026).
-4. Why `kubectl delete pod` Bypasses Your PodDisruptionBudget but `kubectl drain` Does Not
-
-    Completed: [Article](posts/2026-11-24-kubectl-delete-pod-drain-pdb-eviction/README.md) (24 November 2026).
-5. How `unhealthyPodEvictionPolicy: AlwaysAllow` Unblocks Node Drains—and What Recovery Protection You Give Up
-
-    Completed: [Article](posts/2026-11-24-pdb-alwaysallow-unhealthy-pod-eviction-tradeoffs/README.md) (24 November 2026).
-6. A NotReady Pod Is Blocking Node Drain: How to Break a Deadlocked PodDisruptionBudget
-
-    Completed: [Article](posts/2026-11-24-notready-pod-blocks-drain-pdb-recovery/README.md) (24 November 2026).
-7. How to Debug a PodDisruptionBudget Selector That Matches No Pods—or Far Too Many
-
-    Completed: [Article](posts/2026-11-24-debug-pdb-selector-missing-extra-pods/README.md) (24 November 2026).
-8. Why Overlapping PodDisruptionBudgets Make Eviction Fail—and How to Untangle Their Selectors
-
-    Completed: [Article](posts/2026-11-24-overlapping-pdbs-eviction-selector-repair/README.md) (24 November 2026).
-9. Why `selector: {}` Matches Every Pod in a `policy/v1` PDB—and How to Audit the Blast Radius
-
-    Completed: [Article](posts/2026-11-24-audit-empty-pdb-selector-namespace-scope/README.md) (24 November 2026).
-10. How to Test a PodDisruptionBudget Through the Eviction API Without Draining a Shared Node
-
-    Completed: [Article](posts/2026-11-24-test-pdb-eviction-api-without-node-drain/README.md) (24 November 2026).
-11. How to Coordinate HPA `minReplicas` with a PDB So Autoscaling Does Not Stall Maintenance
-
-    Completed: [Article](posts/2026-11-24-coordinate-hpa-minreplicas-pdb-maintenance/README.md) (24 November 2026).
-12. Cluster Autoscaler Reports “Not Enough PodDisruptionBudget”: How to Find the Blocking Workload
-
-    Completed: [Article](posts/2026-11-24-cluster-autoscaler-not-enough-pdb-blocking-workload/README.md) (24 November 2026).
-13. Karpenter Consolidation Is Blocked by a PDB: How Pod Budgets Differ from NodePool Disruption Budgets
-
-    Completed: [Article](posts/2026-11-24-karpenter-pdb-nodepool-disruption-budgets/README.md) (24 November 2026).
-14. How to Design a PodDisruptionBudget for a StatefulSet That Must Preserve Quorum
-
-    Completed: [Article](posts/2026-11-24-statefulset-pdb-preserve-quorum/README.md) (24 November 2026).
-15. Can a Single-Replica Workload Survive a Zero-Downtime Drain? PDB Limits and Surge Workarounds
-
-    Completed: [Article](posts/2026-11-24-single-replica-zero-downtime-drain-pdb-surge/README.md) (24 November 2026).
-16. Why a PDB Cannot Guarantee Node or Zone Availability—and How to Pair It with Topology Spread Constraints
-
-    Completed: [Article](posts/2026-11-24-pdb-node-zone-availability-topology-spread/README.md) (24 November 2026).
-17. Why a PodDisruptionBudget Does Not Stop Node-Pressure Eviction, Graceful Shutdown, or Hardware Failure
-
-    Completed: [Article](posts/2026-11-24-pdb-node-pressure-shutdown-hardware-failure/README.md) (24 November 2026).
-18. How to Enforce PDB Coverage for Deployments and StatefulSets Without Blocking Jobs or Single Replicas
-
-    Completed: [Article](posts/2026-11-24-enforce-pdb-coverage-deployments-statefulsets-ci/README.md) (24 November 2026).
-19. How to Alert Before a PDB Blocks Maintenance with `kube_poddisruptionbudget_status_pod_disruptions_allowed`
-
-    Completed: [Article](posts/2026-11-24-alert-pdb-blocked-maintenance-prometheus/README.md) (24 November 2026).
-20. How to Prevent a Helm Chart from Shipping a PDB That Deadlocks Single-Replica Installations
-
-    Completed: [Article](posts/2026-11-24-helm-chart-pdb-single-replica-defaults/README.md) (24 November 2026).
 
 ### Research additions — 20 November 2026
 
-21. How to Repair Helm Release Metadata That Still References policy/v1beta1 PodDisruptionBudgets
-
-    Completed: [Article](posts/2026-11-24-repair-helm-release-metadata-policy-v1beta1-pdb/README.md) (24 November 2026).
-
-    Research: [Source](https://stackoverflow.com/questions/78303546/how-do-i-resolve-this-problem-with-upgrading-my-helm) · [Documentation](https://github.com/helm/helm-mapkubeapis).
-
-22. How to Remove Orphaned PodDisruptionBudgets Created by Helm Hooks
-
-    Completed: [Article](posts/2026-11-24-remove-orphaned-pdb-helm-hooks/README.md) (24 November 2026).
-
-    Research: [Source](https://github.com/helm/helm/issues/9206) · [Documentation](https://helm.sh/docs/topics/charts_hooks/).
-
-23. How to Fix Helm Values That Render Both minAvailable and maxUnavailable in a PodDisruptionBudget
-
-    Completed: [Article](posts/2026-11-24-fix-helm-pdb-minavailable-maxunavailable-values/README.md) (24 November 2026).
-
-    Research: [Source](https://github.com/cert-manager/cert-manager/issues/6118) · [Documentation](https://kubernetes.io/docs/tasks/run-application/configure-pdb/).
-
-24. How to Fix CalculateExpectedPodCountFailed When a PodDisruptionBudget Matches Job Pods
-
-    Completed: [Article](posts/2026-11-24-pdb-calculateexpectedpodcountfailed-job-pods/README.md) (24 November 2026).
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/129625) · [Documentation](https://kubernetes.io/docs/tasks/run-application/configure-pdb/).
-
-25. How to Configure PodDisruptionBudgets for RayCluster Pods Without a Scale Subresource
-
-    Completed: [Article](posts/2026-11-24-raycluster-pdb-without-scale-subresource/README.md) (24 November 2026).
-
-    Research: [Source](https://github.com/ray-project/kuberay/issues/2662) · [Documentation](https://kubernetes.io/docs/tasks/run-application/configure-pdb/).
-
-26. How to Diagnose KubeVirt VMPool Evictions Blocked by PodDisruptionBudget Scale Lookups
-
-    Completed: [Article](posts/2026-11-24-kubevirt-vmpool-pdb-scale-lookup-evictions/README.md) (24 November 2026).
-
-    Research: [Source](https://github.com/kubevirt/kubevirt/issues/18063) · [Documentation](https://www.kubernetes.dev/resources/keps/981/).
-
-27. How to Fix Vault Standby Readiness Responses That Exhaust a PodDisruptionBudget
-
-    Completed: [Article](posts/2026-11-24-vault-standby-readiness-pdb-budget/README.md) (24 November 2026).
-
-    Research: [Source](https://github.com/hashicorp/vault-helm/issues/1173) · [Documentation](https://developer.hashicorp.com/vault/api-docs/system/health).
-
-28. How to Unblock a StatefulSet Drain When Node Affinity Prevents Its Replacement Pod from Scheduling
-
-    Completed: [Article](posts/2026-11-24-statefulset-drain-node-affinity-pending-replacement/README.md) (24 November 2026).
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/91141) · [Documentation](https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node/).
-
-29. How to Investigate kubectl drain Retrying a StatefulSet Pod That Has Already Moved Nodes
-
-    Completed: [Article](posts/2026-11-24-kubectl-drain-retries-statefulset-pod-moved-nodes/README.md) (24 November 2026).
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/138229) · [Documentation](https://github.com/kubernetes/kubectl/blob/master/pkg/drain/drain.go).
-
-30. How to Account for Application Warm-Up in PodDisruptionBudgets When minReadySeconds Does Not Apply
-
-    Completed: [Article](posts/2026-11-24-pdb-application-warmup-minreadyseconds/README.md) (24 November 2026).
-
-    Research: [Source](https://github.com/kubernetes/community/issues/194) · [Documentation 1](https://kubernetes.io/docs/tasks/run-application/configure-pdb/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).
-
-31. How to Include ALB Target Health in PodDisruptionBudget Decisions with Readiness Gates
-
-    Completed: [Article](posts/2026-11-24-alb-target-health-pdb-readiness-gates/README.md) (24 November 2026).
-
-    Research: [Source](https://github.com/aws/containers-roadmap/issues/2511) · [Documentation](https://kubernetes-sigs.github.io/aws-load-balancer-controller/latest/deploy/pod_readiness_gate/).
-
-32. How to Identify the PodDisruptionBudget Behind an EKS PodEvictionFailure Using Audit Logs
-
-    Completed: [Article](posts/2026-11-24-eks-podevictionfailure-pdb-audit-logs/README.md) (24 November 2026).
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1khaah7) · [Documentation](https://repost.aws/knowledge-center/eks-node-group-update-failures).
-
-33. How to Resolve CoreDNS Add-on Upgrades That Conflict with an Existing PodDisruptionBudget
-
-    Completed: [Article](posts/2026-11-24-eks-coredns-addon-pdb-upgrade-conflict/README.md) (24 November 2026).
-
-    Research: [Source](https://www.reddit.com/r/aws/comments/tg2b57) · [Documentation](https://docs.aws.amazon.com/eks/latest/userguide/managing-coredns.html).
-
-34. How to Change an ECK PodDisruptionBudget Without the Operator Reverting the Edit
-
-    Completed: [Article](posts/2026-11-24-eck-pdb-operator-reverts-edit/README.md) (24 November 2026).
-
-    Research: [Source](https://discuss.elastic.co/t/poddisruptionbudget-was-restarting/273914) · [Documentation](https://www.elastic.co/docs/deploy-manage/deploy/cloud-on-k8s/pod-disruption-budget).
-
-35. How to Diagnose Elasticsearch Shard Health Blocking an ECK Node Drain
-
-    Completed: [Article](posts/2026-11-24-eck-node-drain-elasticsearch-shard-health/README.md) (24 November 2026).
-
-    Research: [Source](https://discuss.elastic.co/t/eck-elasticsearch-performing-full-restart-of-es-nodes/312798) · [Documentation](https://www.elastic.co/docs/deploy-manage/deploy/cloud-on-k8s/pod-disruption-budget).
-
-36. How to Separate Elasticsearch Master and Data Node Disruption Budgets in ECK
-
-    Completed: [Article](posts/2026-11-25-eck-separate-master-data-pdbs/README.md) (25 November 2026).
-
-    Research: [Source](https://discuss.elastic.co/t/eck-elasticsearch-performing-full-restart-of-es-nodes/312798) · [Documentation](https://www.elastic.co/docs/deploy-manage/deploy/cloud-on-k8s/pod-disruption-budget).
-
-37. How to Avoid False PDB Alerts for the Protected CloudNativePG Primary
-
-    Completed: [Article](posts/2026-11-25-cloudnativepg-protected-primary-pdb-alerts/README.md) (25 November 2026).
-
-    Research: [Source](https://github.com/cloudnative-pg/cloudnative-pg/discussions/3865) · [Documentation](https://cloudnative-pg.io/docs/current/kubernetes_upgrade/).
-
-38. How to Wait for PodDisruptionBudget Reconciliation Before Starting Automated Evictions
-
-    Completed: [Article](posts/2026-11-25-wait-pdb-reconciliation-before-automated-evictions/README.md) (25 November 2026).
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/35324) · [Documentation](https://kubernetes.io/docs/reference/kubernetes-api/policy/pod-disruption-budget-v1/).
-
-39. How to Distinguish PDB Rejections from Broad Tolerations During an EKS Node Upgrade
-
-    Completed: [Article](posts/2026-11-25-eks-upgrade-pdb-rejections-broad-tolerations/README.md) (25 November 2026).
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1khaah7) · [Documentation](https://repost.aws/knowledge-center/eks-node-group-update-failures).
-
-40. How to Coordinate Maintenance Across Clusters When PodDisruptionBudgets Are Namespace-Scoped
-
-    Completed: [Article](posts/2026-11-25-coordinate-multicluster-maintenance-pdbs/README.md) (25 November 2026).
-
-    Research: [Source](https://www.youtube.com/watch?v=2IPf_AyKSsU) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/).
-
 ## SpiceDB
-
-10. How to Roll Out a SpiceDB Schema Migration Without Invalidating Existing Relationships
-
-    Completed: [Article](posts/2026-11-25-spicedb-schema-migration-existing-relationships/README.md) (25 November 2026).
-
-15. How to Guarantee Read-After-Write Authorization with ZedTokens and `at_least_as_fresh`
-
-    Completed: [Article](posts/2026-11-25-spicedb-read-after-write-zedtokens/README.md) (25 November 2026).
-
-16. Why `fully_consistent` May Still Miss a Recent CockroachDB Write—and How a ZedToken Fixes It
-
-    Completed: [Article](posts/2026-11-25-spicedb-cockroachdb-fully-consistent-read-after-write/README.md) (25 November 2026).
-
-17. How to Prevent Concurrent Relationship Writers from Reintroducing Revoked Access with Preconditions
-
-    Completed: [Article](posts/2026-11-25-spicedb-concurrent-writers-revoked-access-preconditions/README.md) (25 November 2026).
-
-18. How to Keep Application Data and SpiceDB Relationships in Sync with Transactions, Outbox Events, or CQRS
-
-    Completed: [Article](posts/2026-11-25-sync-application-data-spicedb-outbox-cqrs/README.md) (25 November 2026).
-
-19. How to Bootstrap Millions of Relationships When Migrating from Legacy RBAC to SpiceDB
-
-    Completed: [Article](posts/2026-11-25-bootstrap-spicedb-relationships-legacy-rbac/README.md) (25 November 2026).
-
-20. Bulk Import Failed on an Existing Relationship: How to Resume with Skip or `TOUCH` Semantics
-
-    Completed: [Article](posts/2026-11-25-spicedb-bulk-import-existing-relationship-skip-touch/README.md) (25 November 2026).
 
 ## Postmortems
 
-1. How to Write a Postmortem When the Root Cause Is Still Unknown
-
-    Completed: [Article](posts/2026-11-25-write-postmortem-root-cause-unknown/README.md) (25 November 2026).
-
-2. The Draft Named the Wrong Root Cause: How to Record Hypotheses, Confidence, and Red Herrings
-
-    Completed: [Article](posts/2026-11-25-correct-postmortem-root-cause-hypotheses/README.md) (25 November 2026).
-
-3. How to Prevent Hindsight Bias from Rewriting What Responders Knew at the Time
-
-    Completed: [Article](posts/2026-11-25-prevent-hindsight-bias-incident-postmortems/README.md) (25 November 2026).
-
-4. How to Interview Incident Responders Without Contaminating Their Recollections
-
-    Completed: [Article](posts/2026-11-25-interview-incident-responders-recollections/README.md) (25 November 2026).
-
-5. How to Calculate Revenue, Error-Budget, and Customer Impact for a Postmortem
-
-    Completed: [Article](posts/2026-11-25-calculate-postmortem-revenue-error-budget-customer-impact/README.md) (25 November 2026).
-
-6. How to Write a Postmortem Executive Summary That Preserves the Technical Truth
-
-    Completed: [Article](posts/2026-11-25-write-postmortem-executive-summary-technical-truth/README.md) (25 November 2026).
-
-7. How to Produce Internal and Customer-Facing Postmortems from One Incident Record
-
-    Completed: [Article](posts/2026-11-25-internal-customer-postmortems-one-incident-record/README.md) (25 November 2026).
-
-8. What Should You Redact Before Publishing a Postmortem? Secrets, PII, Security Details, and Legal Review
-
-    Completed: [Article](posts/2026-11-25-redact-postmortem-secrets-personal-security-details/README.md) (25 November 2026).
-
-9. How to Run a Shared Postmortem with a Cloud Provider or Other Third-Party Vendor
-
-    Completed: [Article](posts/2026-11-25-shared-postmortem-cloud-provider-vendor/README.md) (25 November 2026).
-
-10. How to Review a Cross-Team Incident When No Single Service Owns the Failure
-
-    Completed: [Article](posts/2026-11-25-review-cross-team-incident-shared-failure/README.md) (25 November 2026).
-
-11. How to Run an Asynchronous Postmortem Across Time Zones Without Losing Debate or Decisions
-
-    Completed: [Article](posts/2026-11-25-asynchronous-postmortem-across-time-zones/README.md) (25 November 2026).
-
-12. How to Close a Postmortem When Corrective Actions Are Rejected or Deferred
-
-    Completed: [Article](posts/2026-11-25-close-postmortem-rejected-deferred-actions/README.md) (25 November 2026).
-
-13. How to Use AI to Draft a Postmortem Without Inventing a Timeline or Exposing Sensitive Logs
-
-    Completed: [Article](posts/2026-11-25-ai-postmortem-drafts-evidence-sensitive-logs/README.md) (25 November 2026).
-
-14. How to Reconcile Conflicting Incident Accounts with Evidence and Confidence Levels
-
-    Completed: [Article](posts/2026-11-25-reconcile-conflicting-incident-accounts/README.md) (25 November 2026).
-
-15. How to Use Postmortems to Expose Hidden Service Dependencies and Update the Architecture Map
-
-    Completed: [Article](posts/2026-11-25-postmortems-hidden-service-dependencies-architecture-map/README.md) (25 November 2026).
-
-16. How to Review a Postmortem Draft for Unsupported Claims, Missing Evidence, and Ambiguous Language
-
-    Completed: [Article](posts/2026-11-25-review-postmortem-unsupported-claims-evidence-language/README.md) (25 November 2026).
-
-17. Which Postmortem Metrics Actually Improve Reliability? Action Closure, Recurrence, Detection, and Review Lag
-
-    Completed: [Article](posts/2026-11-25-postmortem-metrics-reliability-action-recurrence-review-lag/README.md) (25 November 2026).
-
-18. How to Turn Postmortem Findings into Runbook Updates That Help the Next On-Call
-
-    Completed: [Article](posts/2026-11-25-postmortem-findings-runbook-updates-on-call/README.md) (25 November 2026).
-
-19. How to Analyze “Where We Got Lucky” and Find the Safeguards You Still Need
-
-    Completed: [Article](posts/2026-11-25-postmortem-luck-missing-safeguards/README.md) (25 November 2026).
-
-20. How to Separate Prevention, Detection, Mitigation, and Blast-Radius Actions in a Postmortem
-
-    Completed: [Article](posts/2026-11-25-postmortem-prevention-detection-mitigation-blast-radius/README.md) (25 November 2026).
-
 ## Model Versioning
-
-1. MLflow Registry Stages Are Deprecated: Migrate Production and Staging to Aliases Without Breaking Model URIs
-
-    Completed: [Article](posts/2026-11-25-mlflow-migrate-registry-stages-aliases-model-uris/README.md) (25 November 2026).
-
-2. What Should “Latest” Mean in a Model Registry? Use Immutable Versions and a Movable Champion Alias
-
-    Completed: [Article](posts/2026-11-25-model-registry-latest-immutable-version-champion-alias/README.md) (25 November 2026).
-
-3. How to Promote an MLflow Model Across Dev, Staging, and Production Registered Models with `copy_model_version`
-
-    Completed: [Article](posts/2026-11-25-promote-mlflow-model-environments-copy-model-version/README.md) (25 November 2026).
-
-4. How to Prevent Concurrent Training Jobs from Moving the Same Production Alias Out of Order
-
-    Completed: [Article](posts/2026-11-25-prevent-concurrent-model-alias-promotions-out-of-order/README.md) (25 November 2026).
-
-5. How to Trace an MLflow Model Version Back to Its Run, Git Commit, Dataset Snapshot, and Environment
-
-    Completed: [Article](posts/2026-11-25-trace-mlflow-model-version-run-git-dataset-environment/README.md) (25 November 2026).
-
-6. How to Version a Model and Its Preprocessing Pipeline as One Deployable Artifact
-
-    Completed: [Article](posts/2026-11-25-version-model-preprocessing-one-deployable-artifact/README.md) (25 November 2026).
-
-7. How to Block Model Promotion When a New Input Signature Breaks Existing Clients
-
-    Completed: [Article](posts/2026-11-25-block-model-promotion-breaking-input-signature/README.md) (25 November 2026).
-
-9. How to Version an LLM Application Snapshot: Model, Prompt, Tools, Retrieval Index, and Parameters
-
-    Completed: [Article](posts/2026-11-25-version-llm-application-snapshot/README.md) (25 November 2026).
-
-10. Registry Version, Deployment Alias, or Artifact Digest: What Should Production Pin?
-
-    Completed: [Article](posts/2026-11-25-production-model-pin-version-alias-artifact-digest/README.md) (25 November 2026).
-
-12. Why an MLflow `models:/` URI Works Locally but Fails in Production: Tracking URI, Artifact URI, and Credentials
-
-    Completed: [Article](posts/2026-11-25-mlflow-models-uri-fails-production-tracking-artifacts-credentials/README.md) (25 November 2026).
-
-13. How to Move an MLflow Artifact Store Without Stranding Existing Model Versions
-
-    Completed: [Article](posts/2026-11-25-move-mlflow-artifact-store-preserve-model-versions/README.md) (25 November 2026).
-
-14. How to Migrate Registered Models Between MLflow Workspaces Without Losing Versions, Aliases, or Lineage
-
-    Completed: [Article](posts/2026-11-25-migrate-mlflow-registered-models-workspaces-lineage/README.md) (25 November 2026).
-
-15. How to Compare Model Versions with Equal Accuracy but Different Calibration, Latency, and Memory Use
-
-    Completed: [Article](posts/2026-11-25-compare-models-equal-accuracy-calibration-latency-memory/README.md) (25 November 2026).
-
-18. Why `mlflow gc` Can Delete Artifacts Referenced by Registered Models—and How to Build a Safe Reachability Check
-
-    Completed: [Article](posts/2026-11-25-mlflow-gc-model-artifact-reachability-check/README.md) (25 November 2026).
-
-19. How to Keep Model Loader Dependencies Compatible Across Python, Framework, and Operating-System Upgrades
-
-    Completed: [Article](posts/2026-11-25-model-loader-dependencies-python-framework-os-upgrades/README.md) (25 November 2026).
-
-20. How to Roll Back Weights, Code, Prompt, Data, and Configuration with One Versioned Model Manifest
-
-    Completed: [Article](posts/2026-11-25-rollback-model-release-manifest-weights-code-prompt-data-config/README.md) (25 November 2026).
 
 ## pgBadger
 
-1. pgBadger Parsed the File but Found Zero Queries: Fix `log_line_prefix`, Format Detection, and Query Logging
-
-    Completed: [Article](posts/2026-11-25-pgbadger-zero-queries-log-prefix-format-query-logging/README.md) (25 November 2026).
-
-2. How to Capture Locks, Temp Files, Autovacuum, and Checkpoints for pgBadger Without Logging Every Statement
-
-    Completed: [Article](posts/2026-11-25-pgbadger-locks-temp-autovacuum-checkpoints-without-query-logging/README.md) (25 November 2026).
-
-3. `log_min_duration_statement` vs `log_duration` vs `log_statement`: Which Input Produces a Trustworthy pgBadger Report?
-
-    Completed: [Article](posts/2026-11-25-pgbadger-duration-statement-logging-report-accuracy/README.md) (25 November 2026).
-
-4. How to Parse PostgreSQL `jsonlog` from CloudNativePG and Cloud SQL with pgBadger
-
-    Completed: [Article](posts/2026-11-25-pgbadger-jsonlog-cloudnativepg-cloud-sql/README.md) (25 November 2026).
-
-5. How to Build Gap-Free pgBadger Reports from Rotating Amazon RDS and CloudWatch Logs
-
-    Completed: [Article](posts/2026-11-25-pgbadger-gap-free-rds-cloudwatch-rotated-logs/README.md) (25 November 2026).
-
-6. How to Run pgBadger Directly Against `journalctl` Without Copying PostgreSQL Logs to a Temporary File
-
-    Completed: [Article](posts/2026-11-25-pgbadger-journalctl-without-temporary-log-files/README.md) (25 November 2026).
-
-7. How to Analyze Remote and Compressed PostgreSQL Logs over SSH with pgBadger
-
-    Completed: [Article](posts/2026-11-25-pgbadger-remote-compressed-postgresql-logs-ssh/README.md) (25 November 2026).
-
-8. How to Generate Daily and Weekly Incremental pgBadger Reports Without Counting Rotated Logs Twice
-
-    Completed: [Article](posts/2026-11-25-pgbadger-daily-weekly-incremental-reports-rotation/README.md) (25 November 2026).
-
-9. pgBadger Says “No New Entries Since Last Run”: Repairing Stale `--last-parsed` State After Rotation
-
-    Completed: [Article](posts/2026-11-25-pgbadger-no-new-entries-stale-last-parsed-rotation/README.md) (25 November 2026).
-
-10. pgBadger `-j` vs `-J`: Parallelize One Huge Log or Hundreds of Small Logs?
-
-    Completed: [Article](posts/2026-11-25-pgbadger-j-jobs-parallel-large-many-logs/README.md) (25 November 2026).
-
-11. How to Stop pgBadger from Exhausting Memory on Busy PostgreSQL Logs
-
-    Completed: [Article](posts/2026-11-25-pgbadger-memory-busy-postgresql-logs/README.md) (25 November 2026).
-
-12. How to Anonymize SQL Literals Before Sharing a pgBadger Report
-
-    Completed: [Article](posts/2026-11-25-pgbadger-anonymize-sql-literals-sharing-reports/README.md) (25 November 2026).
-
-13. How to Exclude Health Checks, `pg_dump`, Migrations, and Other Noise from pgBadger
-
-    Completed: [Article](posts/2026-11-25-pgbadger-exclude-health-checks-backups-migrations/README.md) (25 November 2026).
-
-14. How to Slice a pgBadger Report by Database, User, Application, Client, PID, or Session
-
-    Completed: [Article](posts/2026-11-25-pgbadger-slice-database-user-application-client-session/README.md) (25 November 2026).
-
-15. Slowest, Most Frequent, or Most Total Time: Which pgBadger Query Ranking Should You Fix First?
-
-    Completed: [Article](posts/2026-11-25-pgbadger-query-rankings-slowest-frequent-total-time/README.md) (25 November 2026).
-
-16. How to Find Queries Spilling to Disk with pgBadger and `log_temp_files`
-
-    Completed: [Article](posts/2026-11-25-pgbadger-find-disk-spills-log-temp-files/README.md) (25 November 2026).
-
-17. How to Diagnose Lock Waits, Deadlocks, and Cancelled Queries with pgBadger
-
-    Completed: [Article](posts/2026-11-25-pgbadger-lock-waits-deadlocks-cancelled-queries/README.md) (25 November 2026).
-
-18. How to Audit Autovacuum and Autoanalyze Activity with pgBadger
-
-    Completed: [Article](posts/2026-11-25-pgbadger-audit-autovacuum-autoanalyze/README.md) (25 November 2026).
-
-19. How to Correlate PostgreSQL Checkpoint Spikes with Query Latency in pgBadger
-
-    Completed: [Article](posts/2026-11-25-pgbadger-checkpoint-spikes-query-latency/README.md) (25 November 2026).
-
-20. How to Export pgBadger JSON, Raw CSV, and Normalized Query Fingerprints into an Observability Pipeline
-
-    Completed: [Article](posts/2026-11-25-pgbadger-export-json-csv-query-fingerprints/README.md) (25 November 2026).
-
-21. How to Build a Monthly pgBadger Report from Existing Binary Data
-
-    Completed: [Article](posts/2026-11-25-pgbadger-monthly-report-existing-binary-data/README.md) (25 November 2026).
-
-22. How to Rebuild pgBadger HTML Reports After an Upgrade Without Reprocessing Logs
-
-    Completed: [Article](posts/2026-11-25-pgbadger-rebuild-html-after-upgrade/README.md) (25 November 2026).
-
-23. How to Keep pgBadger Binary Data Separate from Published HTML Reports
-
-    Completed: [Article](posts/2026-11-25-pgbadger-separate-binary-data-published-html/README.md) (25 November 2026).
-
-24. How to Generate Per-Database pgBadger Reports and Verify Their Calendar Links
-
-    Completed: [Article](posts/2026-11-25-pgbadger-per-database-reports-calendar-links/README.md) (25 November 2026).
-
-25. How to Preserve SQL Comments in pgBadger to Trace Queries Back to Application Code
-
-    Completed: [Article](posts/2026-11-25-pgbadger-preserve-sql-comments-application-code/README.md) (25 November 2026).
-
-26. How to Separate Parse, Bind, and Execute Time in pgBadger Prepared Query Reports
-
-    Completed: [Article](posts/2026-11-25-pgbadger-parse-bind-execute-prepared-queries/README.md) (25 November 2026).
-
-27. How to Include auto_explain Plans in pgBadger Reports
-
-    Completed: [Article](posts/2026-11-25-pgbadger-include-auto-explain-plans/README.md) (25 November 2026).
-
-28. How to Connect pgBadger Explain Plan Links to a Private Visualization Service
-29. How to Align Log Timestamps and JavaScript Chart Time Zones in pgBadger
-30. How to Customize Query and Session Duration Histogram Buckets in pgBadger
-31. How to Interpret pgBadger Connection Counts Without Mistaking Them for Concurrent Sessions
-32. How to Retain More Slow Query Examples per Normalized Statement in pgBadger
-33. How to Troubleshoot Truncated Multiline SQL in pgBadger Reports
-34. How to Produce pgBadger HTML and JSON Reports from One Saved Binary Analysis
-35. How to Resolve Perl 5.42 Precedence Errors When Running pgBadger
-36. How to Configure PostgreSQL Log Message Language for pgBadger Compatibility
-37. How to Restrict pgBadger Analysis to an Incident Window Spanning Multiple Days
-38. How to Analyze PgBouncer Pool Activity Alongside PostgreSQL Queries with pgBadger
-39. How to Check pgBadger Exit Status and Report Freshness in Scheduled Jobs
-40. How to Generate EXPLAIN Scripts for the Slowest Queries with pgbadger_tools
-
 ## Kubernetes
 
-1. How to Fix Kubernetes 1.36 Rejections of Non-Canonical IP Addresses and CIDRs
-2. How to Mount Models and Static Assets from an OCI Registry with Kubernetes 1.36 Image Volumes
-3. How to Diagnose Unhealthy GPUs and DRA Devices from `allocatedResourcesStatus` in Pod Status
-4. How to Use Kubelet PSI Metrics to Detect CPU, Memory, and I/O Stalls Before Node Evictions
-5. Kubernetes 1.36 SELinux Volume Mounts: Preventing Label Conflicts When Pods Share a Volume
-6. How to Recover from Stale CSI Attach Limits with Mutable `CSINode` Allocatable Counts
-7. How to Query Kubelet and System Service Logs Through the Kubernetes Node Logs API Without SSH
-8. How to Externalize Kubernetes ServiceAccount Token Signing Without Distributing the Private Key to Every API Server
-9. How to Replace Broad `nodes/proxy` RBAC with Fine-Grained Kubelet Permissions—and What Still Requires Proxy Access
-10. How to Configure DRA Prioritized Alternatives When the Preferred GPU or Device Class Is Unavailable
-11. How to Give a CSI Driver Short-Lived ServiceAccount Tokens with `CSIDriver.spec.tokenRequests`
 12. How to Set Pod-Level CPU and Memory Budgets Without Double-Counting Container Requests
-13. How to Restart Only Selected Container Exit Codes with Kubernetes `restartPolicyRules`
-14. How to Prefer Same-Node Service Endpoints with `trafficDistribution` Without Assuming Guaranteed Locality
-15. How to Stop Unexpected Linux Group Membership with `supplementalGroupsPolicy: Strict`
-16. How to Project and Rotate Cluster CA Trust with `ClusterTrustBundle` Instead of Copying CA Secrets
-17. How to Change PVC IOPS or Throughput In Place with `VolumeAttributesClass`
 18. How to Recover from a Failed PVC Expansion by Retrying a Smaller—but Still Valid—Requested Size
-19. Kubernetes `StorageVersionMigration`: Rewrite Secrets Before Retiring an At-Rest Encryption Key
-20. Why Existing Custom Resources Fail New CEL Rules—and How CRD Validation Ratcheting Changes Upgrades
-
 ## Infisical
 
-1. How to Back Up and Restore Self-Hosted Infisical: PostgreSQL, `ENCRYPTION_KEY`, and `AUTH_SECRET`
-2. How to Upgrade Self-Hosted Infisical Safely When Schema Migrations Run at Startup
-3. Infisical Is Stuck on “Boot up migration failed”: Check Database Privileges, Locks, and Version Jumps
-4. How to Run Infisical Highly Available with Multiple App Replicas, PostgreSQL, and Redis Sentinel
-5. Infisical Cannot Authenticate to Redis: Fix URI Encoding, TLS, ACLs, and Sentinel Settings
-6. How to Put Infisical Behind NGINX or Traefik with the Correct `SITE_URL`, TLS Headers, and Trusted Proxy CIDRs
-7. Self-Hosted Infisical Sends No Invite or MFA Emails: How to Configure and Test SMTP
-8. How to Authenticate the Infisical CLI in Headless CI with Universal Auth and No Browser Login
 9. Infisical Universal Auth Fails: Separate 401 Credential or Lockout Errors from 403 Role and Scope Denials
-10. How to Use Infisical Kubernetes Auth Without Storing a Machine-Identity Client Secret in the Cluster
-11. InfisicalSecret Reports “Unknown Field”: Repair Stale CRDs and Duplicate Operator Installations
-12. How to Sync Infisical Secrets Across Kubernetes Namespaces with Least-Privilege Operator RBAC
-13. How to Render `kubernetes.io/dockerconfigjson`, TLS, and Basic-Auth Secrets with the Infisical Operator
-14. How to Reload Deployments After an Infisical Secret Change Without Creating a Restart Loop
-15. Infisical Operator Stops Syncing at Access-Token Max TTL: Diagnose Reauthentication and Version Support
-16. How to Structure Shared and Per-Application Secrets in Infisical Without Widening Machine-Identity Access
-17. How to Use Infisical Secret References Across Folders and Environments Without Permission Failures
-18. How to Authenticate GitHub Actions to Infisical with OIDC Instead of a Long-Lived Client Secret
-19. How to Use Infisical `value_wo` and Ephemeral Terraform Resources Without Writing Secrets to State
-20. How to Rotate PostgreSQL Credentials with Infisical’s Dual-Phase User Pattern Without Downtime
-
 ## Oracle Database
 
-1. ORA-12514 After a PDB Restart: How to Trace Service Registration with `lsnrctl services`, `LOCAL_LISTENER`, and `ALTER SYSTEM REGISTER`
-2. ORA-12154 Works in SQL Developer but Fails in Cron or a Service: How to Trace `TNS_ADMIN`, Oracle Home, and Naming Resolution
-3. ORA-12516 Under Load: How to Distinguish Exhausted `PROCESSES` and `SESSIONS` from Missing Listener Handlers and Connection Leaks
-4. ORA-65096 When Creating an Oracle User: Are You in `CDB$ROOT` Instead of the Target PDB?
 5. Oracle PDB Returns to `MOUNTED` After Every Restart: How to Use `SAVE STATE` and Verify Its Service
-6. ORA-00257 Archiver Error: How to Recover a Full Fast Recovery Area Without Deleting Archive Logs Behind RMAN’s Back
-7. ORA-01653 or ORA-01654 “Unable to Extend”: How to Check Autoextend, `MAXSIZE`, Free Extents, and User Quotas
-8. ORA-01555 “Snapshot Too Old”: How to Separate Undersized Undo from Fetch-Across-Commit and Slow-Query Problems
-9. An Oracle Session Is Blocking Production: How to Find the Root Blocker and Choose `CANCEL SQL`, `DISCONNECT SESSION`, or `KILL SESSION`
 10. How to Restore an Oracle Database to a New Host When You Have RMAN Backups but No SPFILE or Control File
 11. An Oracle Table Was Dropped: When to Use Flashback Table, RMAN Table Recovery, or Database Point-in-Time Recovery
 12. How to Prove an Oracle RMAN Backup Is Recoverable with `RESTORE VALIDATE`, Logical Checks, and an Isolated Restore Drill
@@ -5741,21 +2916,8 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Prometheus Rules
 
-2. How to Fix a Valid Prometheus Rule File That Does Not Appear on the `/rules` Page
-3. How to Validate Prometheus Rule YAML and PromQL with `promtool check rules`
-4. How to Debug an Alerting Rule That Stays Inactive, Pending, or Never Reaches Firing
 5. How to Use `for` and `keep_firing_for` to Prevent Flapping Prometheus Alerts
-6. How to Prevent Prometheus Alert Rules from Failing with Many-to-Many Vector Matching Errors
 7. How to Template `$labels`, `$value`, External Labels, and Runbook URLs in Prometheus Alerts
-8. How to Prevent One Kubernetes Incident from Creating Hundreds of Per-Pod Prometheus Alerts
-9. How to Set Different Prometheus Alert Thresholds per Service Without Duplicating Rules
-10. How to Exclude Maintenance Targets from a Prometheus Alerting Rule with `unless`
-11. How to Alert on Missing Metrics with `absent()` and `absent_over_time()`
-12. How to Write Prometheus Ratio Alerts When Numerator and Denominator Labels Differ
-13. How to Order Dependent Recording Rules for Same-Cycle Evaluation
-14. How to Choose Prometheus Rule Group Intervals Without Skipped Evaluations
-15. How to Use Rule Group `query_offset` When Metrics Arrive Late
-16. How to Cap Alerts and Recorded Series with a Prometheus Rule Group `limit`
 17. How to Name Prometheus Recording Rules with the `level:metric:operations` Convention
 18. How to Remove Stale Recording Rules After Deleting a `PrometheusRule` Resource
 19. How to Make Prometheus Operator Select `PrometheusRule` Resources Across Namespaces
@@ -12587,45 +9749,9 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## PromQL
 
-1. How to Keep PromQL topk Graphs to a Fixed Set of Series with the @ Modifier
-
-    Research: [Source](https://stackoverflow.com/questions/71552862/prometheus-topk-function-returning-all-results) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/basics/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
-2. How to Preserve the Winning Series Labels When Taking a PromQL Maximum
-
-    Research: [Source](https://stackoverflow.com/questions/78026139/use-max-by-in-promql-query-while-keeping-a-label-that-is-not-part-of-the-by) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
-3. How to Distinguish PromQL Threshold-Breach Samples from Resampled Time Steps
-
-    Research: [Source](https://stackoverflow.com/questions/78227695/how-to-list-all-the-missing-series-though-the-count-over-time-over-a-condition-i) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/basics/).
-
 4. How to Count Distinct Label Values Seen Anywhere in a PromQL Time Window
 
     Research: [Source](https://stackoverflow.com/questions/71323993/prometheus-query-to-count-unique-label-values-over-a-period/71332369) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
-5. How to Retrieve Raw Prometheus Samples Instead of Resampled query_range Results
-
-    Research: [Source](https://stackoverflow.com/questions/62446427/promql-is-it-possible-to-get-total-count-in-query-range) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/basics/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
-
-6. How to Combine PromQL Alert Conditions When One Side Has No Labels
-
-    Research: [Source](https://stackoverflow.com/questions/74489544/how-do-i-perform-a-logical-and-between-two-expressions-for-a-prometheus-alert) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
-7. How to Return a Labeled 0 or 1 When Comparing Two PromQL Aggregations
-
-    Research: [Source](https://stackoverflow.com/questions/78385233/return-1-or-0-from-promql-query-if-the-output-out-both-promql-result-are-same) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
-8. How to Find Applications That Never Expose a Tenant Label Using PromQL
-
-    Research: [Source](https://stackoverflow.com/questions/79061700/prometheus-list-labels-for-all-metrics-not-having-a-label) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/operators/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/basics/).
-
-9. How to Preserve Unmatched Hardware Sensors When Enriching PromQL Labels
-
-    Research: [Source](https://stackoverflow.com/questions/72217597/prometheus-queries-how-to-give-a-default-label-when-it-is-missing/72218915) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/operators/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/functions/).
-
-10. How to Apply label_replace to Counter Rates Without an Unnecessary PromQL Subquery
-
-    Research: [Source](https://stackoverflow.com/questions/51614030/prometheus-aggregate-and-relabel-by-regex) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/basics/).
 
 11. How to Detect One Disappearing Prometheus Series While Other Instances Still Report
 
@@ -12840,10 +9966,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1rwy7dw/air_gapped_on_premise_deployments/) · [Documentation](https://docs.zarf.dev/ref/create/).
 
-2. How to Find Operator-Created Images That Zarf Cannot Discover by Rendering Helm Charts
-
-    Research: [Source](https://github.com/zarf-dev/zarf/discussions/2061) · [Documentation](https://docs.zarf.dev/commands/zarf_dev_find-images/).
-
 3. How to Diagnose Zarf Registry CrashLoopBackOff on Mixed AMD64 and ARM64 Clusters
 
     Research: [Source](https://github.com/zarf-dev/zarf/discussions/3759) · [Documentation](https://docs.zarf.dev/ref/init-package/).
@@ -12922,77 +10044,9 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/77305777/opentelemetry-collector-failing-to-export-to-jaeger-via-otlp) · [Documentation 1](https://opentelemetry.io/docs/specs/otlp/) · [Documentation 2](https://www.jaegertracing.io/docs/latest/architecture/apis/).
 
-2. How to Encode Bearer Tokens in OTLP Header Environment Variables Without Double Encoding
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/4492) · [Documentation](https://opentelemetry.io/docs/specs/otel/protocol/exporter/).
-
-3. How to Refresh Short-Lived OTLP Authentication Tokens with JavaScript Header Callbacks
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/5994) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/experimental/CHANGELOG.md).
-
-4. How to Diagnose Go OTLP Log Exporter Trust Failures with a Private Certificate Authority
-
-    Research: [Source](https://stackoverflow.com/questions/79572790/otlp-log-grpc-exporter-not-working-when-using-self-signed-certificate) · [Documentation](https://opentelemetry.io/docs/specs/otel/protocol/exporter/).
-
-5. How to Diagnose Python OTLP TLS Failures Behind Corporate Certificate Inspection
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/5880) · [Documentation](https://opentelemetry-python.readthedocs.io/en/latest/exporter/otlp/otlp.html).
-
-6. How to Detect OTLP Batches Lost Behind HTTP Redirects in Python Exporters
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/5865) · [Documentation](https://opentelemetry.io/docs/specs/otlp/).
-
-7. How to Investigate Node.js OTLP Exports That Outlast timeoutMillis During TCP Connection Setup
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/7243) · [Documentation](https://opentelemetry.io/docs/specs/otel/protocol/exporter/).
-
-8. How to Diagnose Browser OTLP Batches Lost When Page-Hide Exports Exceed the Keepalive Budget
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/7230) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/experimental/CHANGELOG.md).
-
-9. How to Measure Browser OTLP Payload Savings Before Switching from JSON to Protobuf
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3118) · [Documentation](https://opentelemetry.io/docs/specs/otlp/).
-
-10. How to Validate bytesValue Encoding in Node.js OTLP JSON Log Payloads
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/6190) · [Documentation](https://protobuf.dev/programming-guides/json/).
-
-11. How to Preserve Nanosecond Timestamps When Building OTLP JSON Requests Manually
-
-    Research: [Source](https://stackoverflow.com/questions/72719361/send-traces-to-opentelemetry-collector) · [Documentation](https://opentelemetry.io/docs/specs/otlp/).
-
-12. How to Encode Trace IDs and Span IDs Correctly in a Custom OTLP JSON Client
-
-    Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1coq4sj) · [Documentation](https://opentelemetry.io/docs/specs/otlp/).
-
-13. How to Replay Saved OTLP JSON Files with the Alpha File Receiver for Offline Investigation
-
-    Research: [Source](https://stackoverflow.com/questions/78563671/read-otlp-from-a-file-instead-of-http-grpc) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/otlpjsonfilereceiver/README.md).
-
-14. How to Test an OTLP gRPC Endpoint with Explicit Protobuf Descriptors When Reflection Is Disabled
-
-    Research: [Source](https://stackoverflow.com/questions/74273230/how-to-send-a-trace-data-to-an-otlp-grpc-endpoint) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-proto) · [Documentation 2](https://github.com/fullstorydev/grpcurl).
-
-15. How to Investigate Go OTLP Metric Loss After Transient EOF Errors
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-go/issues/9471) · [Documentation](https://pkg.go.dev/go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp).
-
-16. How to Configure a Node.js OTLP HTTP Exporter with a Custom Proxy Agent
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/5719) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/experimental/CHANGELOG.md).
-
-17. How to Audit Per-Signal TLS and Compression Settings When JavaScript Traces Work but Logs Fail
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/4971) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/experimental/CHANGELOG.md).
-
 18. How to Distinguish JavaScript OTLP JSON Exporter Packages from HTTP Protobuf Exporter Packages
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3118) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/3.x/migration-guide.md).
-
-19. How to Test OTLP JSON Forward Compatibility with Unknown Fields and Integer Enum Values
-
-    Research: [Source](https://stackoverflow.com/questions/72719361/send-traces-to-opentelemetry-collector) · [Documentation](https://github.com/open-telemetry/opentelemetry-proto/blob/main/docs/specification.md).
 
 20. How to Validate OTLP Signal Export Configuration After Moving Node.js SDK Settings into YAML
 
@@ -13000,33 +10054,9 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Resource Attributes
 
-1. How to Migrate JavaScript Resource Construction to resourceFromAttributes in OpenTelemetry 2.x
-
-    Research: [Source](https://www.reddit.com/r/webdev/comments/1lduuc8/modern_approaches_to_tracing/) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/upgrade-to-2.x.md).
-
 2. How to Preserve telemetry.sdk Attributes When Supplying a Custom JavaScript OpenTelemetry Resource
 
     Research: [Source](https://stackoverflow.com/questions/77991192/how-to-retrieve-resource-attributes-whilst-using-opentelemetry-node-js-sdk) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/upgrade-to-2.x.md) · [Documentation 2](https://opentelemetry.io/docs/specs/semconv/resource/).
-
-3. How to Diagnose OpenTelemetry Go Resource Creation Errors Caused by Conflicting Schema URLs
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-go/issues/4476) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/resource/sdk.md).
-
-4. How to Wait for Asynchronous Resource Attributes in a Custom JavaScript OpenTelemetry Exporter
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/4638) · [Documentation](https://open-telemetry.github.io/opentelemetry-js/interfaces/_opentelemetry_resources.Resource.html).
-
-5. How to Investigate Unhandled Resource Detector Rejections After Upgrading to OpenTelemetry JavaScript 2.0
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/5539) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/CHANGELOG.md?plain=1).
-
-6. How to Share OpenTelemetry Resource Metadata with Application Logging Without a Global getResource API
-
-    Research: [Source](https://stackoverflow.com/questions/77991192/how-to-retrieve-resource-attributes-whilst-using-opentelemetry-node-js-sdk) · [Documentation 1](https://open-telemetry.github.io/opentelemetry-js/interfaces/_opentelemetry_resources.Resource.html) · [Documentation 2](https://opentelemetry.io/docs/languages/js/resources/).
-
-7. How to Represent Multiple Monitored Hosts with Separate Python MeterProvider Resources
-
-    Research: [Source](https://stackoverflow.com/questions/77447399/how-to-implement-opentelemetry-resource-in-python) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/resource/sdk.md).
 
 8. How to Keep Request Tenant IDs Out of Process-Wide OpenTelemetry Resources
 
@@ -13036,25 +10066,9 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1fubpcp) · [Documentation](https://opentelemetry.io/docs/specs/otel/common/attribute-naming/).
 
-10. How to Verify That a Telemetry Backend Preserves Custom OpenTelemetry Resource Attributes
-
-    Research: [Source](https://stackoverflow.com/questions/79072721/do-the-opentelemetry-spec-docs-recommend-require-otlp-consumer-behavior-for-attr) · [Documentation](https://opentelemetry.io/docs/specs/otel/resource/data-model/).
-
-11. How to Percent-Encode Commas and Equals Signs in OTEL_RESOURCE_ATTRIBUTES
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3295) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/resource/sdk.md).
-
-12. How to Debug Resource Attribute Precedence Between Operator Environment Variables, Annotations, and Labels
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47534) · [Documentation](https://github.com/open-telemetry/opentelemetry-operator/blob/main/docs/auto-instrumentation/resource-attributes.md).
-
 13. How to Opt In to Kubernetes Label-Based Resource Attributes with the OpenTelemetry Operator
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47534) · [Documentation](https://github.com/open-telemetry/opentelemetry-operator/blob/main/docs/auto-instrumentation/resource-attributes.md).
-
-14. How to Investigate service.name Changing After a k8sattributes Processor Upgrade
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47534) · [Documentation](https://opentelemetry.io/docs/specs/semconv/non-normative/k8s-attributes/).
 
 15. How to Make JavaScript Resource Detector Merge Order Deterministic After an SDK Upgrade
 
@@ -13064,21 +10078,9 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-go/issues/9430) · [Documentation](https://opentelemetry.io/docs/languages/sdk-configuration/declarative-configuration/).
 
-17. How to Diagnose Missing Prometheus target_info Series from OpenTelemetry Resource Identity
-
-    Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1m79ia2) · [Documentation](https://prometheus.io/docs/guides/opentelemetry/).
-
 18. How to Preserve Original OpenTelemetry Service Identity Labels Alongside Prometheus job and instance
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1m79ia2) · [Documentation](https://prometheus.io/docs/guides/opentelemetry/).
-
-19. How to Avoid Assigning Collector Host Metadata to Telemetry from Remote Applications
-
-    Research: [Source](https://stackoverflow.com/questions/77447399/how-to-implement-opentelemetry-resource-in-python) · [Documentation](https://opentelemetry.io/docs/specs/otel/resource/).
-
-20. How to Test Resource Attribute Types When Moving Configuration from Code to Environment Variables
-
-    Research: [Source](https://stackoverflow.com/questions/79072721/do-the-opentelemetry-spec-docs-recommend-require-otlp-consumer-behavior-for-attr) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/resource/sdk.md).
 
 ## Span Links
 
@@ -13328,18 +10330,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Readiness Probes
 
-1. How to Fix a Kubernetes Readiness Probe When the Application Only Binds to localhost
-
-    Research: [Source](https://stackoverflow.com/questions/61303668/kubernetes-readiness-probe-failed-dial-tcp-10-244-0-105000-connect-connectio) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
-2. How to Correct a Readiness Probe That Uses a Service NodePort Instead of the Container Port
-
-    Research: [Source](https://stackoverflow.com/questions/75060490/readiness-probe-failing-for-pod) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
-3. How to Make an Exec Readiness Probe Fail When curl Receives an HTTP Error
-
-    Research: [Source](https://stackoverflow.com/questions/66064514/kubernetes-http-health-check-not-working-as-expected-500-response-is-ignored) · [Documentation 1](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) · [Documentation 2](https://curl.se/docs/manpage.html).
-
 4. How to Use Pipes in Exec Readiness Probes Without Passing Shell Syntax to curl
 
     Research: [Source](https://stackoverflow.com/questions/58932210/kubernetes-how-to-pass-pipe-character-in-readiness-probe-command/58932820) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
@@ -13351,14 +10341,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 6. How to Set a Readiness Probe Host Header Without Sending the Probe Through Public DNS
 
     Research: [Source](https://stackoverflow.com/questions/74265227/kubernetes-health-probes-with-wildcard-hosts-and-certificates) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
-7. How to Detect Readiness Probe False Positives Caused by Cross-Host Redirects
-
-    Research: [Source](https://stackoverflow.com/questions/56539630/kubernetes-readiness-check-does-not-correctly-set-http-host-header) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
-8. How to Fix HTTP-to-HTTPS Scheme Mismatches in Kubernetes Readiness Probes
-
-    Research: [Source](https://stackoverflow.com/questions/57225183/kubernetes-http-health-check-fails-with-http-server-gave-http-response-to-http) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
 
 9. How to Log Which Dependency Failed a Readiness Check Without Relying on Pod Events Alone
 
@@ -13372,10 +10354,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/67963991/is-probing-of-a-pod-retried-after-a-readiness-probe-fails) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-12. How to Compare Current EndpointSlice Readiness with Historical Probe Failure Events
-
-    Research: [Source](https://stackoverflow.com/questions/59419074/readiness-probe-failed-but-still-running-and-endpoint-doesnt-remove-the-pod-id) · [Documentation](https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/).
-
 13. How to Break a StatefulSet Bootstrap Deadlock Caused by Quorum-Based Readiness Checks
 
     Research: [Source](https://stackoverflow.com/questions/50971333/readiness-probe-for-statefulset-not-individual-pod-container) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) · [Documentation 2](https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/).
@@ -13384,29 +10362,13 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/11q6et5) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-15. How to Diagnose Single-Replica Rollout Downtime When Readiness Checks Pass
-
-    Research: [Source](https://stackoverflow.com/questions/53668964/kubernetes-0-downtime-using-readiness-probe-and-rollback-strategy-not-working) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).
-
-16. How to Test What Happens to Existing Connections When a Pod Becomes Unready
-
-    Research: [Source](https://www.reddit.com/r/devops/comments/1bvujwp) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/pod-termination/).
-
 17. How to Inspect Ready and Serving EndpointSlice Conditions During Pod Termination
 
     Research: [Source](https://www.reddit.com/r/devops/comments/1bvujwp) · [Documentation 1](https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/pod-termination/).
 
-18. How to Investigate Readiness Timeouts During CPU-Intensive Spring Boot Workloads
-
-    Research: [Source](https://stackoverflow.com/questions/76737587/actuator-enpoint-not-responding-under-heavy-load-on-openshift) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html).
-
 19. How to Use Separate gRPC Health Service Names for Readiness and Liveness Checks
 
     Research: [Source](https://stackoverflow.com/questions/75367341/probes-not-found-on-path?noredirect=1) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
-20. How to Account for Readiness initialDelaySeconds After a Startup Probe Succeeds
-
-    Research: [Source](https://stackoverflow.com/questions/48572691/what-is-the-default-value-of-initialdelayseconds/56664299) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
 
 ## RKE2
 
@@ -13574,41 +10536,9 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## CoreDNS
 
-1. How to Distinguish CoreDNS Search-Suffix NXDOMAIN Responses from Failed Application Lookups
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/duj86x) · [Documentation 1](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/) · [Documentation 2](https://coredns.io/plugins/log/).
-
-2. How to Reproduce CoreDNS A and AAAA Lookup Failures That nslookup Does Not Show
-
-    Research: [Source](https://github.com/coredns/coredns/issues/8390) · [Documentation 1](https://coredns.io/plugins/log/) · [Documentation 2](https://coredns.io/plugins/cache/).
-
-3. How to Compare CoreDNS Replicas to Isolate DNS Failures to One Kubernetes Node
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/16xqs0w) · [Documentation](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/).
-
-4. How to Diagnose CoreDNS Waiting on Kubernetes by Separating API Routing from RBAC Failures
-
-    Research: [Source](https://github.com/coredns/coredns/issues/5035) · [Documentation 1](https://coredns.io/plugins/kubernetes/) · [Documentation 2](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/).
-
 5. How to Restore CoreDNS Service Discovery When EndpointSlice List and Watch Permissions Are Missing
 
     Research: [Source](https://github.com/coredns/coredns/issues/5035) · [Documentation](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/).
-
-6. How to Test CoreDNS Behavior During Kubernetes API Outages Without Restarting Its Pods
-
-    Research: [Source](https://github.com/coredns/coredns/issues/4199) · [Documentation](https://coredns.io/plugins/kubernetes/).
-
-7. How to Check Upstream DNS Resolution When CoreDNS Health and Readiness Endpoints Are Green
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1l3taht) · [Documentation 1](https://coredns.io/plugins/health/) · [Documentation 2](https://coredns.io/plugins/ready/) · [Documentation 3](https://coredns.io/plugins/forward/).
-
-8. How to Make CoreDNS Retry a Second Upstream After a SERVFAIL Response
-
-    Research: [Source](https://github.com/coredns/coredns/issues/7118) · [Documentation](https://coredns.io/plugins/forward/).
-
-9. How to Identify CoreDNS REFUSED Responses Caused by Forwarding Concurrency Limits
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1cx6hi1) · [Documentation](https://coredns.io/plugins/forward/).
 
 10. How to Bound Stale CoreDNS Answers During an Upstream DNS Outage
 
@@ -14148,46 +11078,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## K3s
 
-1. How to Reduce Air-Gapped K3s Restart Delays with Conditional Image Imports
-
-    Research: [Source](https://github.com/k3s-io/k3s/issues/15026) · [Documentation](https://docs.k3s.io/add-ons/import-images).
-
-2. How to Reimport Pruned K3s Images When an Unchanged Air-Gap Archive Is Skipped
-
-    Research: [Source](https://github.com/k3s-io/k3s/issues/15026) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://docs.k3s.io/installation/airgap).
-
-3. How to Diagnose K3s Air-Gap Import Errors Caused by Duplicate Registry Retagging
-
-    Research: [Source](https://github.com/k3s-io/k3s/issues/14482) · [Documentation 1](https://docs.k3s.io/installation/airgap) · [Documentation 2](https://github.com/k3s-io/k3s/blob/main/pkg/agent/containerd/containerd.go).
-
-4. How to Find Preloaded K3s Images Missing from the Kubernetes Containerd Namespace
-
-    Research: [Source](https://github.com/k3s-io/k3s/discussions/10443) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://docs.k3s.io/advanced).
-
-5. How to Verify Air-Gap Image Coverage Before Rescheduling K3s Pods to Another Node
-
-    Research: [Source](https://github.com/k3s-io/k3s/discussions/10443) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://kubernetes.io/docs/concepts/containers/images/).
-
-6. How to Stage K3s System Images Before an Offline system-upgrade-controller Rollout
-
-    Research: [Source](https://github.com/k3s-io/k3s/issues/12022) · [Documentation 1](https://docs.k3s.io/installation/airgap) · [Documentation 2](https://docs.k3s.io/upgrades/automated).
-
-7. How to Pin Offline K3s Upgrade Plans Without Depending on an Internet Release Channel
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1foobm6) · [Documentation 1](https://docs.k3s.io/upgrades/automated) · [Documentation 2](https://docs.k3s.io/installation/airgap).
-
-8. How to Diagnose an Offline K3s Upgrade That Still Starts the Previous Binary
-
-    Research: [Source](https://slack-archive.rancher.com/t/34413414/hi-everyone-i-have-a-question-regarding-upgrading-our-k3s-se) · [Documentation 1](https://docs.k3s.io/upgrades/manual) · [Documentation 2](https://docs.k3s.io/installation/configuration).
-
-9. How to Provide a Default Route for K3s Nodes on an Isolated Network
-
-    Research: [Source](https://github.com/k3s-io/k3s/issues/11640) · [Documentation 1](https://docs.k3s.io/installation/airgap) · [Documentation 2](https://docs.k3s.io/installation/requirements).
-
-10. How to Diagnose Internal DNS Failures on K3s Hosts Without Upstream Nameservers
-
-    Research: [Source](https://github.com/k3s-io/k3s/discussions/7306) · [Documentation 1](https://docs.k3s.io/installation/airgap) · [Documentation 2](https://docs.k3s.io/advanced).
-
 11. How to Separate Registry CA Trust Errors from Authentication Failures in K3s
 
     Research: [Source](https://github.com/k3s-io/k3s/discussions/3830) · [Documentation](https://docs.k3s.io/installation/private-registry).
@@ -14480,14 +11370,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://community.grafana.com/t/exemplars-not-working/147674) · [Documentation 1](https://grafana.com/docs/mimir/latest/manage/use-exemplars/before-you-begin/) · [Documentation 2](https://github.com/prometheus/client_python/blob/master/docs/content/instrumenting/exemplars.md).
 
-2. How to Keep Grafana Exemplar Markers Aligned When Displaying Latency in Milliseconds
-
-    Research: [Source](https://community.grafana.com/t/grafana-exemplars-scale/69301) · [Documentation](https://grafana.com/docs/grafana/latest/datasources/prometheus/query-editor/).
-
-3. How to Disable Exemplar Queries in Provisioned Grafana Panels for Unsupported Prometheus Proxies
-
-    Research: [Source 1](https://community.grafana.com/t/disable-exemplars-for-prometheus-dashboards/56012) · [Source 2](https://community.grafana.com/t/issue-error-log-spam-with-exemplar-query-failed-exemplars-are-not-even-enabled/57958) · [Documentation](https://grafana.com/docs/grafana/latest/datasources/prometheus/query-editor/).
-
 4. How to Verify That the OpenTelemetry Java Agent Generates Exemplars Before Debugging Grafana
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-java-instrumentation/discussions/13698) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-java-instrumentation) · [Documentation 2](https://opentelemetry.io/docs/specs/otel/metrics/data-model/).
@@ -14496,33 +11378,9 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1ow8c61/opentelemetry_worth_the_effort/) · [Documentation](https://github.com/prometheus/client_python/blob/master/docs/content/multiprocess/_index.md).
 
-6. How to Preserve Exemplar-Referenced Java Traces When Applying Collector Tail Sampling
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/2922) · [Documentation](https://github.com/prometheus/client_java/blob/main/examples/example-exemplars-tail-sampling/README.md).
-
-7. How to Interpret Exemplar Refreshes for Cumulative OpenTelemetry Counters
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/3891) · [Documentation](https://opentelemetry.io/docs/specs/otel/metrics/sdk/).
-
 8. How to Size Prometheus Exemplar Storage from Ingestion Rate and Investigation Windows
 
     Research: [Source 1](https://groups.google.com/g/prometheus-developers/c/JELFPHd-oFM) · [Source 2](https://www.reddit.com/r/golang/comments/1haeewd) · [Documentation 1](https://github.com/prometheus/prometheus/blob/main/docs/feature_flags.md) · [Documentation 2](https://prometheus.io/docs/prometheus/3.9/configuration/configuration/).
-
-9. How to Verify Exemplar Recovery After a Prometheus Restart with Memory Snapshots
-
-    Research: [Source](https://github.com/prometheus/prometheus/issues/9228) · [Documentation](https://github.com/prometheus/prometheus/blob/main/docs/feature_flags.md).
-
-10. How to Diagnose Out-of-Order Exemplar Errors After Scrape Ownership Changes
-
-    Research: [Source 1](https://github.com/grafana/alloy/issues/1117) · [Source 2](https://github.com/prometheus/prometheus/issues/13577) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/api/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/storage/remote/write_handler.go).
-
-11. How to Find Mimir Tenant Overrides That Prevent Exemplar Storage
-
-    Research: [Source](https://community.grafana.com/t/exemplars-not-working/147674) · [Documentation](https://grafana.com/docs/mimir/latest/manage/use-exemplars/before-you-begin/).
-
-12. How to Diagnose Missing Counter Exemplars in Google Managed Service for Prometheus
-
-    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1ow8c61/opentelemetry_worth_the_effort/) · [Documentation](https://docs.cloud.google.com/stackdriver/docs/managed-prometheus/exemplars).
 
 13. How to Make Managed Prometheus Exemplars Resolve to the Correct Cloud Trace Project
 
@@ -14579,14 +11437,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/78046144/how-to-register-custom-events-in-application-insights-by-using-opentelemetry-ne) · [Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-add-modify?tabs=aspnetcore#send-custom-events).
 
-6. How to Diagnose Why Exception Span Events Do Not Set an OpenTelemetry Span to Error
-
-    Research: [Source](https://stackoverflow.com/questions/79090479/opentelemetry-span-recordexception-with-quarkus-rabbitmq) · [Documentation](https://opentelemetry.io/blog/2024/otel-errors/).
-
-7. How to Avoid Recording the Same Exception in Both Manual and Automatic Span Events
-
-    Research: [Source](https://www.reddit.com/r/mcp/comments/1w32u4v/my_scrubber_stripped_emails_from_error_messages/) · [Documentation](https://opentelemetry.io/docs/specs/semconv/general/recording-errors/).
-
 8. How to Redact Sensitive Span Event Attributes That Span-Level Rules Miss
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/36633) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
@@ -14598,14 +11448,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 10. How to Find Browser Navigation Events Timestamped Before Their OpenTelemetry Span Starts
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/7017) · [Documentation 1](https://opentelemetry.io/docs/specs/otel/trace/api/) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-js/blob/main/CHANGELOG.md).
-
-11. How to Preserve Original Event Times When Importing Delayed Annotations into Recording Spans
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3279) · [Documentation 1](https://opentelemetry.io/docs/specs/otel/trace/api/) · [Documentation 2](https://opentelemetry-python.readthedocs.io/en/stable/api/trace.html).
-
-12. How to Diagnose Span Events That Appear Only After Long-Running Operations Finish
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/373) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/trace/sdk.md).
 
 13. How to Decide Which Legacy Message-Publish Span Events Should Become Attributes
 
@@ -14626,10 +11468,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 17. How to Find Late-Stage Span Events with TraceQL event:timeSinceStart Filters
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3279) · [Documentation](https://grafana.com/docs/tempo/latest/traceql/construct-traceql-queries/).
-
-18. How to Avoid Event Enrichment in Read-Only SpanProcessor OnEnd Callbacks
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/1089) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/trace/sdk.md).
 
 19. How to Diagnose OTTL Context Errors When Combining Span Predicates with Event Filters
 
@@ -14727,169 +11565,11 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Fluent Bit
 
-1. How to Use Application Event Time in Fluent Bit Without Losing the Original Timestamp Field
-
-    Research: [Source](https://stackoverflow.com/questions/75762348/whats-the-purpose-of-time-key-in-fluent-bit-parsers) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/parsers/configuring-parser).
-
-2. How to Diagnose Fluent Bit Timestamp Parsing When the Parser Targets a Missing Record Key
-
-    Research: [Source](https://stackoverflow.com/questions/78928089/simple-parsing-of-json-timestamp-not-working-in-fluentbit) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/filters/parser) · [Documentation 2](https://docs.fluentbit.io/manual/data-pipeline/parsers/configuring-parser).
-
-3. How to Convert Millisecond Unix Timestamps into Fluent Bit Event Time with Lua
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/9156) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/parsers/configuring-parser) · [Documentation 2](https://docs.fluentbit.io/manual/data-pipeline/filters/lua).
-
-4. How to Decode Escaped JSON into a Nested Fluent Bit Field Without Flattening the Record
-
-    Research: [Source 1](https://stackoverflow.com/questions/79843982/how-to-parse-an-escaped-json-string-into-a-json-object-and-use-it-as-an-object-i) · [Source 2](https://github.com/fluent/fluent-bit/issues/1278) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/parsers/decoders).
-
-5. How to Preserve Kubernetes Metadata When Applying a Fluent Bit Parser Filter
-
-    Research: [Source 1](https://stackoverflow.com/questions/79843982/how-to-parse-an-escaped-json-string-into-a-json-object-and-use-it-as-an-object-i) · [Source 2](https://stackoverflow.com/questions/69581731/fluent-bit-kubernetes-annotation-does-not-work) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/parser).
-
-6. How to Filter Fluent Bit Logs by Severity When the Level Is Inside a JSON String
-
-    Research: [Source](https://stackoverflow.com/questions/75737734/fluent-bit-grep-filter-not-working-as-expected) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/filters/grep) · [Documentation 2](https://docs.fluentbit.io/manual/data-pipeline/filters/parser).
-
-7. How to Prevent Fluent Bit Rewrite-Tag Rules from Reprocessing Their Own Emitted Records
-
-    Research: [Source 1](https://stackoverflow.com/questions/64459784/how-to-overwrite-a-rewrite-tag-in-fluent-bit) · [Source 2](https://www.reddit.com/r/devops/comments/iyiwz4) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/rewrite-tag).
-
-8. How to Apply a Second Fluent Bit Rewrite-Tag Rule Using Record Fields Instead of a Tag as a Key
-
-    Research: [Source](https://stackoverflow.com/questions/64459784/how-to-overwrite-a-rewrite-tag-in-fluent-bit) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/rewrite-tag).
-
-9. How to Capture the Sender IP for Syslog Devices That Omit Hostnames in Fluent Bit
-
-    Research: [Source](https://www.reddit.com/r/devops/comments/n7512e) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/inputs/syslog).
-
-10. How to Fix Graylog Missing Host Errors by Mapping Fluent Bit GELF Fields
-
-    Research: [Source](https://www.reddit.com/r/graylog/comments/18x33ea) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/gelf).
-
-11. How to Diagnose OTLP Transport and Port Mismatches Between Fluent Bit and an OpenTelemetry Collector
-
-    Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1ef5fee) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/opentelemetry).
-
-12. How to Keep Fluent Bit Tailing a File After an Oversized Log Line
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/10435) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/inputs/tail).
-
-13. How to Diagnose Fluent Bit CPU Spikes from Very Large Tail Records Under Tight Memory Limits
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/9903) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/inputs/tail) · [Documentation 2](https://github.com/aws/aws-for-fluent-bit/blob/mainline/troubleshooting/debugging.md).
-
-14. How to Bound CRI and Docker Multiline Buffers in Fluent Bit 5.1.4 and Later
-
-    Research: [Source 1](https://github.com/fluent/fluent-bit/issues/8871) · [Source 2](https://github.com/fluent/fluent-bit/issues/10435) · [Documentation 1](https://github.com/fluent/fluent-bit-docs/blob/master/pipeline/parsers/multiline-parsing.md) · [Documentation 2](https://fluentbit.io/announcements/v5.1.4/).
-
-15. How to Apply Different Fluent Bit Parsers to stdout and stderr in the Same Kubernetes Pod
-
-    Research: [Source](https://stackoverflow.com/questions/69581731/fluent-bit-kubernetes-annotation-does-not-work) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/kubernetes).
-
-16. How to Diagnose Fluent Bit S3 Disk Growth When Generic Storage Limits Do Not Apply
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/7390) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/s3).
-
-17. How to Investigate Fluent Bit S3 Buffer Full Errors When the Spool Directory Is Empty
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/12149) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/s3).
-
-18. How to Verify Fluent Bit S3 Delivery Independently of Generic Output Success Counters
-
-    Research: [Source 1](https://github.com/aws/aws-for-fluent-bit/issues/254) · [Source 2](https://github.com/fluent/fluent-bit/issues/7390) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/s3).
-
-19. How to Fix Fluent Bit Parser File Resolution During Hot Reload on Older Releases
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/8918) · [Documentation](https://github.com/fluent/fluent-bit-docs/blob/master/administration/hot-reload.md).
-
-20. How to Detect Fluent Bit Collectors That Stop Forwarding After a Certificate-Triggered Hot Reload
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/10518) · [Documentation 1](https://github.com/fluent/fluent-bit-docs/blob/master/administration/hot-reload.md) · [Documentation 2](https://github.com/aws/aws-for-fluent-bit/blob/mainline/troubleshooting/debugging.md).
-
-
 ## Grafana Alloy
-
-1. How to Alert on Hosts That Stop Sending Metrics Through Grafana Alloy
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1md3ti1) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.remote_write/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/functions/).
 
 2. How to Connect Grafana Alloy Embedded Unix Exporter Targets to a Prometheus Scrape Pipeline
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1hrcn0l) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.exporter.unix/).
-
-3. How to Reduce Grafana Alloy Scrape Memory by Verifying Target Sharding Across Cluster Peers
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1hv4kpr) · [Documentation](https://grafana.com/docs/alloy/latest/configure/clustering/configure-alloy/).
-
-4. How to Reduce Duplicate Metric Scrapes While a Grafana Alloy Cluster Starts
-
-    Research: [Source 1](https://www.reddit.com/r/grafana/comments/1fdcnni) · [Source 2](https://www.reddit.com/r/grafana/comments/1lsxkeg) · [Documentation](https://grafana.com/docs/alloy/latest/configure/clustering/configure-alloy/).
-
-5. How to Diagnose Nonsequential WAL Segment Errors in Grafana Alloy Remote Write
-
-    Research: [Source](https://github.com/grafana/alloy/issues/6165) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.remote_write/).
-
-6. How to Size Grafana Alloy Remote-Write Retention for Intermittently Connected Sites
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1fzndr5) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.remote_write/).
-
-7. How to Prepend Journald SYSLOG_IDENTIFIER to Log Messages in Grafana Alloy
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1jkz8io) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.journal/) · [Documentation 2](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.process/).
-
-8. How to Send Script Output to Grafana Alloy Through the Loki Push API
-
-    Research: [Source](https://www.reddit.com/r/devops/comments/1nloznd) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.api/).
-
-9. How to Load Database Connection Strings as Secrets in Grafana Alloy
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1lvjxqu) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/local/local.file/).
-
-10. How to Apply Custom Configuration Paths and Arguments to the Grafana Alloy Windows Service
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1fj4bl4) · [Documentation](https://grafana.com/docs/alloy/latest/configure/windows/).
-
-11. How to Diagnose Network-Device Syslog Messages That Grafana Alloy Receives but Cannot Parse
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1jbz9w0) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.syslog/).
-
-12. How to Give Grafana Alloy Read Access to Application Logs That Rotate Under Another User
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1lj9pyn) · [Documentation](https://grafana.com/docs/alloy/latest/access_permissions/linux/).
-
-13. How to Drop Stale Journal Entries Before Grafana Alloy Replays Them to Loki
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1lsxkeg) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.journal/) · [Documentation 2](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.process/).
-
-14. How to Diagnose cAdvisor Permission Errors in Grafana Alloy Running as a systemd Service
-
-    Research: [Source](https://github.com/grafana/alloy/issues/4068) · [Documentation 1](https://grafana.com/docs/alloy/latest/access_permissions/linux/) · [Documentation 2](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.exporter.cadvisor/).
-
-15. How to Fix Unknown TraceService Errors When Grafana Alloy Exports to the Wrong Tempo Port
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1irxqer) · [Documentation 1](https://grafana.com/docs/tempo/latest/troubleshooting/send-traces/alloy/) · [Documentation 2](https://grafana.com/docs/alloy/latest/access_permissions/).
-
-16. How to Use telemetrygen to Separate Missing Application Spans from a Broken Grafana Alloy Trace Pipeline
-
-    Research: [Source](https://stackoverflow.com/questions/79400979/cannot-see-any-traces-from-alloy-in-grafana) · [Documentation 1](https://grafana.com/docs/learning-paths/send-traces-alloy/view-traces/) · [Documentation 2](https://grafana.com/docs/tempo/latest/troubleshooting/send-traces/alloy/).
-
-17. How to Avoid Span-Metric Counter Collisions Across Multiple Grafana Alloy Instances
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1q7l2u6/issues_with_metric_values/) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/otelcol/otelcol.connector.spanmetrics/).
-
-18. How to Diagnose Grafana Alloy Docker Log Streams That Disconnect Every Refresh Interval
-
-    Research: [Source 1](https://www.reddit.com/r/grafana/comments/1xq2pjj/alloys_lokisourcedocker_cut_every_docker_log/) · [Source 2](https://github.com/grafana/alloy/issues/7290) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.docker/) · [Documentation 2](https://github.com/grafana/alloy/releases).
-
-19. How to Restore Grafana Alloy Configuration Loading When Experimental Loki WAL Requires a Stability Flag
-
-    Research: [Source](https://github.com/grafana/alloy/issues/7314) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.write/) · [Documentation 2](https://github.com/grafana/alloy/pull/7257) · [Documentation 3](https://grafana.com/whats-new/2026-10-22-alloy-v121/).
-
-20. How to Investigate Grafana Alloy Thread Growth After Prometheus or Loki Endpoint Outages
-
-    Research: [Source](https://github.com/grafana/alloy/issues/7019) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.remote_write/) · [Documentation 2](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.write/).
-
 
 ## Kyverno
 
@@ -15059,41 +11739,9 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## APT
 
-1. How to Refresh Offline APT Indexes Before Requesting Newly Available Packages
-
-    Research: [Source](https://askubuntu.com/questions/1144640/how-to-escape-dependency-hell) · [Documentation 1](https://manpages.ubuntu.com/manpages/jammy/man8/apt-offline.8.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).
-
-2. How to Build an Offline APT Dependency Bundle Without Relying on the Download Host's Installed Packages
-
-    Research: [Source 1](https://www.reddit.com/r/debian/comments/jrwlnx/download_packages_and_dependencies_without/) · [Source 2](https://askubuntu.com/questions/1033682/how-to-download-a-software-package-with-all-dependencies-and-sub-dependencies?noredirect=1) · [Documentation 1](https://manpages.ubuntu.com/manpages/jammy/man8/apt-offline.8.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).
-
-3. How to Detect Incomplete apt-offline Bundles Before Transferring Them to Disconnected Servers
-
-    Research: [Source](https://askubuntu.com/questions/1566635/im-trying-to-install-packages-on-an-offline-pc-using-apt-offline-but-im-getti/1566662) · [Documentation](https://manpages.ubuntu.com/manpages/jammy/man8/apt-offline.8.html).
-
-4. How to Make Offline APT Installations Fail When Required Packages Are Missing from the Cache
-
-    Research: [Source](https://askubuntu.com/questions/1516968/copy-some-apt-packages-so-that-they-can-be-installed-offline) · [Documentation](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).
-
 5. How to Bootstrap Updated Debian Archive Keys on a Disconnected Server
 
     Research: [Source 1](https://www.reddit.com/r/debian/comments/usbwqr) · [Source 2](https://www.reddit.com/r/debian/comments/1li26fk) · [Documentation](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html).
-
-6. How to Restrict a Private APT Repository Key to Its Own Source Entry
-
-    Research: [Source 1](https://www.reddit.com/r/linuxquestions/comments/1mp9992) · [Source 2](https://askubuntu.com/questions/1391954/what-is-the-signed-by-option-in-deb-command) · [Documentation 1](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/sources.list.5.en.html).
-
-7. How to Diagnose APT NO_PUBKEY Errors Caused by Unreadable Keyring Files
-
-    Research: [Source](https://askubuntu.com/questions/1391954/what-is-the-signed-by-option-in-deb-command) · [Documentation 1](https://manpages.debian.org/trixie/apt/sources.list.5.en.html) · [Documentation 2](https://learn.microsoft.com/en-us/troubleshoot/azure/virtual-machines/linux/apt-common-issues-in-ubuntu).
-
-8. How to Separate HTTPS Certificate Failures from APT Repository Signature Errors
-
-    Research: [Source](https://www.reddit.com/r/debian/comments/1g8mdeu) · [Documentation 1](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html).
-
-9. How to Handle Expired APT Release Metadata on One Offline Mirror Without Disabling All Expiry Checks
-
-    Research: [Source](https://unix.stackexchange.com/questions/2544/how-to-work-around-release-file-expired-problem-on-a-local-mirror) · [Documentation 1](https://manpages.debian.org/trixie/apt/sources.list.5.en.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html).
 
 10. How to Diagnose APT Release Files That Are Not Valid Yet by Checking System Time
 
@@ -15102,10 +11750,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 11. How to Reject Stale APT Mirror Metadata That Has No Valid-Until Field
 
     Research: [Source](https://www.reddit.com/r/debian/comments/usbwqr) · [Documentation 1](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/sources.list.5.en.html).
-
-12. How to Make APT Update Jobs Return a Failure When Any Repository Refresh Fails
-
-    Research: [Source](https://lists.ubuntu.com/archives/foundations-bugs/2021-March/446279.html) · [Documentation](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).
 
 13. How to Bound APT Lock Waits in Cloud-Init and Provisioning Scripts
 
@@ -15123,10 +11767,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://askubuntu.com/questions/1431940/what-are-phased-updates-and-why-does-ubuntu-use-them/1450794) · [Source 2](https://www.reddit.com/r/Ubuntu/comments/1j06byc/the_following_upgrades_have_been_deferred_due_to/) · [Documentation](https://ubuntu.com/server/docs/explanation/software/about-apt-upgrade-and-phased-updates/).
 
-17. How to Store Private APT Repository Credentials in auth.conf Instead of Source URLs
-
-    Research: [Source](https://unix.stackexchange.com/questions/800627/apt-auth-conf-file-with-machine-login-password-fails-on-an-not-findable-extra-ju) · [Documentation](https://manpages.debian.org/trixie/apt/apt_auth.conf.5.en.html).
-
 18. How to Diagnose APT Authentication Failures Caused by Protocol and Path Matching
 
     Research: [Source](https://www.reddit.com/r/debian/comments/l19q1i) · [Documentation](https://manpages.debian.org/trixie/apt/apt_auth.conf.5.en.html).
@@ -15140,26 +11780,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
     Research: [Source 1](https://askubuntu.com/questions/1520471/skipping-acquire-of-configured-file-doesnt-support-architecture-i386-ubuntu) · [Source 2](https://askubuntu.com/questions/1345751/apt-error-repository-doesnt-support-architecture-i386?noredirect=1) · [Documentation](https://manpages.debian.org/trixie/apt/sources.list.5.en.html).
 
 ## Head Sampling
-
-1. How to Diagnose Python Spans That Disappear Only When curl Sends traceparent Ending in 00
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/4430) · [Documentation](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/trace/sampling.py).
-
-2. How to Stop Sampling New Root Traces While Continuing Sampled Upstream Traces
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/5884) · [Documentation](https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/).
-
-3. How to Test All Five ParentBased Sampler Branches with Local and Remote Span Contexts
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/5884) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/packages/sdk-trace/README.md).
-
-4. How to Apply Different Root Sampling Rates Within One JavaScript TracerProvider
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/4783) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/packages/sdk-trace/README.md).
-
-5. How to Change a JavaScript Head-Sampling Ratio Through a Delegating Sampler at Runtime
-
-    Research: [Source](https://stackoverflow.com/questions/77289085/opentelemetry-adjust-sampling-ratio-programmatically) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/packages/sdk-trace/README.md).
 
 6. How to Validate OTEL_TRACES_SAMPLER_ARG and Detect Unsafe Fallback Sampling
 
@@ -15177,25 +11797,9 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-java-contrib/issues/65) · [Source 2](https://stackoverflow.com/questions/73809803/how-to-exclude-urlshealth-check-traces-in-opentelemetry) · [Documentation](https://github.com/open-telemetry/opentelemetry-java-contrib/blob/main/samplers/README.md).
 
-10. How to Verify RECORD_ONLY Spans Reach Local Processors Without Entering the Trace Export Queue
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/3145) · [Documentation](https://opentelemetry.io/docs/specs/otel/trace/sdk/).
-
-11. How to Preserve Parent TraceState When a Custom Go Sampler Returns Its SamplingResult
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/issues/6058) · [Documentation](https://github.com/open-telemetry/opentelemetry-go/blob/main/sdk/trace/sampling.go).
-
-12. How to Diagnose an OpenTelemetry Sampling Environment Variable Overridden by Go WithSampler
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/3851) · [Documentation](https://github.com/open-telemetry/opentelemetry-go/blob/main/sdk/trace/provider.go).
-
 13. How to Verify a Python Custom Sampler Entry Point Is Loaded by opentelemetry-instrument
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/3851) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/trace/sampling.py) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/_configuration/__init__.py).
-
-14. How to Measure a Head-Sampling Ratio Using Fresh Trace IDs Instead of Replaying One ID
-
-    Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/wac55q) · [Documentation](https://github.com/open-telemetry/opentelemetry-go/blob/main/sdk/trace/sampling.go).
 
 15. How to Investigate TraceIdRatioBased Boundary Drops When JavaScript Sampling Is Set to One
 
@@ -15217,107 +11821,13 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/5884) · [Documentation](https://opentelemetry.io/docs/specs/otel/trace/sdk/).
 
-20. How to Test That a Custom Head Sampler Uses the Original Span Name Before Instrumentation Renames It
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/11639) · [Documentation](https://github.com/open-telemetry/opentelemetry-java/blob/main/sdk/trace/src/main/java/io/opentelemetry/sdk/trace/samplers/Sampler.java).
-
-
 ## Log Redaction
 
-1. How to Test String and Map Log Bodies with the Alpha OpenTelemetry Redaction Processor
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37239) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
-2. How to Detect Partial Log Redaction Caused by Overlapping blocked_values Patterns
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49858) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
-3. How to Audit allowed_values Exceptions That Bypass OpenTelemetry Log Masking
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/43826) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
-4. How to Redact Multiline Secrets as One Value Instead of Leaving Log Fragments
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/50296) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
-5. How to Check Whether ignored_keys Lets Sensitive Log Attributes Bypass Every Redaction Rule
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/43826) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
-6. How to Mask Numeric Log Fields That String-Only Redaction Rules Miss
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37239) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
-7. How to Remove Redaction Audit Key Names Before Logs Leave an Internal Collector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/50770) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
-8. How to Diagnose Inconsistent HMAC Log Pseudonyms Across OpenTelemetry Collectors
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37239) · [Source 2](https://stackoverflow.com/questions/76572244/opentelemetry-collector-redact-log-content) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
-9. How to Remove a Secret from Both Parsed Log Attributes and the Original JSON Body
-
-    Research: [Source](https://stackoverflow.com/questions/76572244/opentelemetry-collector-redact-log-content) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
-
-10. How to Keep Raw Logs Out of a Persistent Export Queue by Ordering Redaction Before Export
-
-    Research: [Source](https://stackoverflow.com/questions/76572244/opentelemetry-collector-redact-log-content) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector/tree/main/exporter/exporterhelper).
-
-11. How to Redact Hyphenated and Case-Sensitive Header Keys in Pino Logs
-
-    Research: [Source](https://github.com/pinojs/pino/issues/847) · [Documentation](https://github.com/pinojs/pino/blob/main/docs/redaction.md).
-
-12. How to Regression-Test Deep Wildcard Redaction After a Pino Redaction Dependency Upgrade
-
-    Research: [Source](https://github.com/pinojs/redact/issues/19) · [Documentation](https://github.com/pinojs/redact/blob/main/README.md).
-
-13. How to Remove Noisy Pino Headers While Masking Authorization with a Custom Serializer
-
-    Research: [Source](https://github.com/pinojs/pino/issues/1815) · [Documentation 1](https://github.com/pinojs/pino/blob/main/docs/redaction.md) · [Documentation 2](https://github.com/pinojs/pino/blob/main/docs/api.md).
-
-14. How to Verify Pino Redaction Covers Child Logger Bindings as Well as Per-Call Objects
-
-    Research: [Source](https://github.com/pinojs/pino/issues/847) · [Documentation 1](https://github.com/pinojs/pino/blob/main/docs/redaction.md) · [Documentation 2](https://github.com/pinojs/pino/blob/main/docs/api.md).
-
-15. How to Redact urllib3 URL Secrets Stored in Python LogRecord.args
-
-    Research: [Source](https://stackoverflow.com/questions/75929920/redact-sensitive-info-from-urllib3-logger) · [Documentation](https://docs.python.org/3/library/logging.html).
-
-16. How to Apply Python Log Redaction to Propagated Child Records with Handler Filters
-
-    Research: [Source](https://stackoverflow.com/questions/34904946/how-to-filter-stdout-in-python-logging/63662744) · [Documentation](https://docs.python.org/3/library/logging.html).
-
-17. How to Redact One Log Handler in Python 3.12+ Without Mutating Records Sent to Another
-
-    Research: [Source](https://stackoverflow.com/questions/34904946/how-to-filter-stdout-in-python-logging/63662744) · [Documentation](https://docs.python.org/3/library/logging.html).
-
-18. How to Test That Python Exception Formatting Does Not Reintroduce Redacted Secrets
-
-    Research: [Source](https://stackoverflow.com/questions/75929920/redact-sensitive-info-from-urllib3-logger) · [Documentation](https://docs.python.org/3/library/logging.html).
-
-19. How to Check Both Structured State and FormattedMessage in OpenTelemetry .NET Log Redaction
-
-    Research: [Source](https://www.reddit.com/r/dotnet/comments/1rc9z1x/implementing_opentelemetry_with_serilog/) · [Documentation](https://opentelemetry.io/docs/languages/dotnet/logs/redaction/).
-
-20. How to Redact Nested Windows Event Log Fields in Structured Bodies
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37239) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/windowseventlogreceiver/README.md).
-
-
 ## Cardinality
-
-1. How to Adjust Route Error-Rate Alerts for OpenTelemetry Cardinality Overflow
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/9943) · [Documentation](https://opentelemetry.io/blog/2026/cardinality-limits-in-opentelemetry/).
 
 2. How to Budget Backend Series Across Replicas When Each OpenTelemetry SDK Has Its Own Cardinality Cap
 
     Research: [Source](https://www.reddit.com/r/Observability/comments/1rzk7hs/what_do_you_use_for_reducing_or_guardrails_for/) · [Documentation](https://github.com/open-telemetry/opentelemetry-rust/blob/main/docs/metrics.md).
-
-3. How to Verify OpenTelemetry Attribute Filtering Happens Before Cardinality Enforcement
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/3798) · [Documentation](https://opentelemetry.io/docs/specs/otel/metrics/sdk/).
 
 4. How to Scope a Java Metric Cardinality Limit to One Instrument with a View
 
@@ -15327,10 +11837,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-java/issues/5489) · [Documentation](https://opentelemetry.io/docs/specs/otel/metrics/sdk/).
 
-6. How to Test Observable Metrics at the OpenTelemetry Cardinality Limit
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/9943) · [Documentation](https://opentelemetry.io/docs/specs/otel/metrics/sdk/).
-
 7. How to Diagnose OpenTelemetry Baggage Views That Reintroduce Unbounded HTTP Attributes
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-java/issues/7134) · [Documentation](https://github.com/open-telemetry/opentelemetry-java/blob/main/sdk/metrics/src/main/java/io/opentelemetry/sdk/metrics/View.java).
@@ -15339,37 +11845,13 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-go-contrib/issues/3071) · [Documentation 1](https://opentelemetry.io/docs/languages/go/instrumentation/) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/4322) · [Documentation 3](https://github.com/open-telemetry/opentelemetry-go-contrib/blob/main/CHANGELOG.md).
 
-9. How to Catch Cardinality Regressions in a Metrics Endpoint Before a Kubernetes Rollout
-
-    Research: [Source](https://www.reddit.com/r/Observability/comments/1rzk7hs/what_do_you_use_for_reducing_or_guardrails_for/) · [Documentation](https://prometheus.io/docs/prometheus/latest/command-line/promtool/).
-
-10. How to Distinguish Prometheus Series Churn from a Large Stable Active-Series Set
-
-    Research: [Source](https://www.reddit.com/r/devops/comments/12aygos) · [Documentation 1](https://prometheus.io/docs/concepts/jobs_instances/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
-
 11. How to Compare Prometheus TSDB Blocks to Find Cardinality Growth Across Deployments
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1v2o121/prometheus_failed_compation/) · [Documentation](https://prometheus.io/docs/prometheus/latest/command-line/promtool/).
 
-12. How to Check Label Uniqueness Before a Prometheus labeldrop Rule Creates Colliding Series
-
-    Research: [Source](https://stackoverflow.com/questions/62383398/metric-relabel-configs-what-happens-if-labels-become-non-unique) · [Documentation](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
-
-13. How to Estimate the Series Added by One New Classic Histogram Bucket Across All Label Sets
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1pp1h0a/trying_to_do_capacity_planning_for_prometheus/) · [Documentation](https://prometheus.io/docs/practices/histograms/).
-
 14. How to Prevent Semantic-Convention Dual Emission from Doubling HTTP Metric Series
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1mbwd5o) · [Documentation](https://opentelemetry.io/docs/specs/semconv/non-normative/http-migration/).
-
-15. How to Separate Label-Count and Label-Length Failures from Prometheus Series Cardinality
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/twpqsz) · [Documentation](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
-
-16. How to Measure Metric Relabeling Savings Using Prometheus Pre- and Post-Relabel Sample Counts
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1k0hduo) · [Documentation](https://prometheus.io/docs/concepts/jobs_instances/).
 
 17. How to Bound OpenTelemetry HTTP Method Labels While Preserving Approved Custom Methods
 
@@ -15382,11 +11864,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 19. How to Retire Ephemeral Prometheus Client Label Sets When Their Workloads End
 
     Research: [Source](https://www.reddit.com/r/devops/comments/12aygos) · [Documentation](https://prometheus.io/docs/instrumenting/writing_clientlibs/).
-
-20. How to Estimate Per-Tenant Metric Cardinality from Actual Label Combinations
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1pp1h0a/trying_to_do_capacity_planning_for_prometheus/) · [Documentation](https://prometheus.io/docs/concepts/data_model/).
-
 
 ## ExternalDNS
 
@@ -15473,41 +11950,9 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Node Pressure
 
-1. How to Reproduce Kubelet memory.available from Cgroup Statistics When free Shows Spare RAM
-
-    Research: [Source 1](https://github.com/kubernetes/kubernetes/issues/52386) · [Source 2](https://www.reddit.com/r/kubernetes/comments/1qq8lf7/question_about_eviction_thresholds_and/) · [Documentation](https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/).
-
-2. How to Identify Active Page Cache Behind MemoryPressure During Disk-Intensive Kubernetes Jobs
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/43916) · [Documentation](https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/).
-
 3. How to Preserve Default Kubelet Eviction Signals When Overriding One evictionHard Threshold
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/119985) · [Documentation](https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/).
-
-4. How to Give Soft Node-Pressure Evictions a Termination Window for preStop Hooks
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/107024) · [Documentation 1](https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/).
-
-5. How to Explain DiskPressure That Persists After Freeing Disk Space on a Kubernetes Node
-
-    Research: [Source](https://stackoverflow.com/questions/70392898/1-nodes-had-taint-node-kubernetes-io-disk-pressure-that-the-pod-didnt-to) · [Documentation](https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/).
-
-6. How to Reduce Repeated Node-Pressure Evictions by Configuring Minimum Resource Reclaim
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1dm8jn0) · [Documentation](https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/).
-
-7. How to Reconstruct Kubelet Eviction Order from Resource Requests and Pod Priority
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/129759) · [Documentation](https://github.com/kubernetes/kubernetes/blob/master/pkg/kubelet/eviction/helpers.go).
-
-8. How to Investigate High-Priority DaemonSet Evictions During Kubernetes Disk Pressure
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/101167) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Documentation 2](https://github.com/kubernetes/kubernetes/blob/master/pkg/kubelet/eviction/helpers.go).
-
-9. How to Map Kubelet nodefs, imagefs, and containerfs Signals to the Correct Host Mounts
-
-    Research: [Source 1](https://github.com/kubernetes/kubernetes/issues/52336) · [Source 2](https://stackoverflow.com/questions/57857884/disk-usage-in-kubernetes-pod) · [Documentation 1](https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/) · [Documentation 2](https://github.com/kubernetes/kubernetes/blob/master/staging/src/k8s.io/kubelet/pkg/apis/stats/v1alpha1/types.go).
 
 10. How to Reconcile Kubernetes Ephemeral-Storage Accounting with Deleted but Open Files
 
@@ -15556,81 +12001,17 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Helm Charts
 
-1. How to Make Helm Chart JSON Schemas Self-Contained for Air-Gapped Validation
-
-    Research: [Source 1](https://github.com/immich-app/immich-charts/issues/387) · [Source 2](https://www.reddit.com/r/ArgoCD/comments/1i83bih) · [Documentation](https://helm.sh/docs/v3/topics/charts/).
-
-2. How to Prepare Disabled Helm Dependencies When Dependency Build Still Downloads Them
-
-    Research: [Source](https://stackoverflow.com/questions/54585489/helm-download-dependencies-based-on-a-condition) · [Documentation 1](https://helm.sh/docs/v3/topics/charts/) · [Documentation 2](https://helm.sh/docs/v3/helm/helm_dependency/).
-
-3. How to Package Helm Charts with Local Dependencies and No Repository Lookup
-
-    Research: [Source 1](https://stackoverflow.com/questions/50343089/how-to-use-helm-charts-without-internet-access/61581912) · [Source 2](https://www.reddit.com/r/kubernetes/comments/rlkpu4) · [Documentation 1](https://helm.sh/docs/v3/helm/helm_dependency/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
-
-4. How to Repair Chart.lock After Moving Helm Dependencies to an Internal Mirror
-
-    Research: [Source](https://stackoverflow.com/questions/54444092/error-requirements-lock-is-out-of-sync-with-requirements-yaml) · [Documentation 1](https://helm.sh/docs/v3/helm/helm_dependency/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
-
-5. How to Cache Vendored Helm Dependencies Using Chart.lock and the Helm Version
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1x1k1y8/any_way_to_speed_up_helm_dependency_builds/) · [Documentation 1](https://helm.sh/docs/v3/helm/helm_dependency/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
-
-6. How to Keep Explicit False Values from Being Replaced by True in Helm Templates
-
-    Research: [Source](https://stackoverflow.com/questions/74257084/how-to-pass-false-value-to-helm-default) · [Documentation](https://helm.sh/docs/chart_template_guide/function_list/).
-
-7. How to Guard Optional Nested Helm Values Before Applying Template Defaults
-
-    Research: [Source](https://github.com/helm/helm/issues/8026) · [Documentation](https://helm.sh/docs/chart_template_guide/function_list/).
-
 8. How to Route Helm Overrides to the Correct Aliased Subchart
 
     Research: [Source](https://stackoverflow.com/questions/75453240/helm-not-using-values-override) · [Documentation 1](https://helm.sh/docs/v3/topics/charts/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/subcharts_and_globals/).
-
-9. How to Find Subchart Images That Ignore a Helm Global Registry Override
-
-    Research: [Source](https://stackoverflow.com/questions/54961662/overriding-values-in-sub-charts-in-helm/77235480) · [Documentation](https://helm.sh/docs/chart_template_guide/subcharts_and_globals/).
 
 10. How to Make Helm Charts Render Offline When lookup Finds No Cluster Resources
 
     Research: [Source](https://stackoverflow.com/questions/65056754/helm-lookup-function-always-returns-empty-map) · [Documentation 1](https://helm.sh/docs/chart_template_guide/functions_and_pipelines/) · [Documentation 2](https://docs.helm.sh/docs/chart_template_guide/debugging/).
 
-11. How to Set the Intended Kubernetes Version for Offline Helm Template Checks
-
-    Research: [Source](https://github.com/helm/helm/issues/30997) · [Documentation 1](https://docs.helm.sh/docs/helm/helm_template/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
-
 12. How to Exercise CRD-Dependent Helm Template Branches Without a Live Cluster
 
     Research: [Source](https://stackoverflow.com/questions/76629888/helm-retrieve-the-version-of-a-plugin-in-a-template) · [Documentation 1](https://docs.helm.sh/docs/helm/helm_template/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
-
-13. How to Diagnose Files.Get Returning Empty After Helm Packaging
-
-    Research: [Source](https://stackoverflow.com/questions/74559255/how-to-ignore-certain-files-in-helm/74559256) · [Documentation 1](https://helm.sh/docs/chart_template_guide/helm_ignore_file/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/accessing_files/).
-
-14. How to Reduce Oversized Helm Release Secrets by Finding Accidentally Bundled Files
-
-    Research: [Source](https://stackoverflow.com/questions/64554717/helm-fails-with-failed-to-create-secret-sh-helm-release-v1-release-name-v1) · [Documentation 1](https://azure.github.io/azure-service-operator/design/adr-2023-02-helm-chart-size-limitations/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/helm_ignore_file/).
-
-15. How to Choose a Compatible GPG Keyring Format for Offline Helm Chart Verification
-
-    Research: [Source](https://github.com/helm/helm/issues/2843) · [Documentation 1](https://docs.helm.sh/docs/topics/provenance/) · [Documentation 2](https://github.com/helm/helm/blob/main/pkg/provenance/sign.go).
-
-16. How to Diagnose Helm Provenance Failures After Repacking an Upstream Chart
-
-    Research: [Source](https://github.com/helm/helm/issues/32546) · [Documentation](https://docs.helm.sh/docs/topics/provenance/).
-
-17. How to Diagnose Helm OCI Pull Errors from Mixed Chart and Container Image Indexes
-
-    Research: [Source](https://github.com/helm/helm/issues/31775) · [Documentation 1](https://helm.sh/docs/v3/topics/registries/) · [Documentation 2](https://github.com/helm/helm/blob/main/pkg/registry/client.go).
-
-18. How to Investigate Helm OCI Provenance Failures When Repository and Chart Names Differ
-
-    Research: [Source](https://github.com/helm/helm/issues/32546) · [Documentation 1](https://helm.sh/docs/v3/topics/registries/) · [Documentation 2](https://docs.helm.sh/docs/topics/provenance/).
-
-19. How to Give Helm Pre-Install Hook Pods Registry Credentials Before Other Resources Exist
-
-    Research: [Source](https://discourse.jupyter.org/t/helm-chart-wont-pull-private-image/9706) · [Documentation 1](https://helm.sh/docs/topics/charts_hooks/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/).
 
 20. How to Inventory Helm Hook and Init-Container Images Before an Offline Upgrade
 
@@ -15639,29 +12020,9 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Certificate Rotation
 
-1. How to Keep Certificate File Watchers Working After Kubernetes Secret Symlinks Change
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1l0n53w) · [Documentation 1](https://kubernetes.io/docs/concepts/configuration/secret/) · [Documentation 2](https://github.com/fsnotify/fsnotify).
-
 2. How to Diagnose Stale Twisted Server Certificates Cached by CertificateOptions
 
     Research: [Source](https://stackoverflow.com/questions/57812501/python-twisted-is-it-possible-to-reload-certificates-on-the-fly) · [Documentation 1](https://docs.twisted.org/en/latest/api/twisted.internet.ssl.CertificateOptions.html) · [Documentation 2](https://docs.twisted.org/en/latest/api/twisted.internet.interfaces.IOpenSSLContextFactory.html) · [Documentation 3](https://docs.twisted.org/en/latest/core/howto/ssl.html).
-
-3. How to Reject Mismatched Certificate and Private-Key Updates During a TLS Reload
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1l0n53w) · [Documentation 1](https://pkg.go.dev/crypto/tls) · [Documentation 2](https://kubernetes.io/docs/concepts/storage/projected-volumes/).
-
-4. How to Reload Go HTTPS Server Certificates with GetCertificate and a Synchronized Cache
-
-    Research: [Source](https://stackoverflow.com/questions/37473201/is-there-a-way-to-update-the-tls-certificates-in-a-net-http-server-without-any-d/40883377) · [Documentation](https://pkg.go.dev/crypto/tls).
-
-5. How to Rotate Go mTLS Client Certificates Without Rebuilding Every HTTP Client
-
-    Research: [Source](https://stackoverflow.com/questions/62887106/how-to-use-tls-config-getclientcertificate) · [Documentation 1](https://pkg.go.dev/crypto/tls) · [Documentation 2](https://pkg.go.dev/net/http).
-
-6. How to Roll Out a Rotated Node.js CA Bundle When NODE_EXTRA_CA_CERTS Is Loaded at Startup
-
-    Research: [Source](https://stackoverflow.com/questions/70198705/how-can-i-set-node-extra-ca-certs-on-node) · [Documentation](https://nodejs.org/api/cli.html#node_extra_ca_certsfile).
 
 7. How to Refresh Java TLS Trust After Updating a Truststore on Disk
 
@@ -15722,29 +12083,9 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Prometheus Federation
 
-1. How to Test Prometheus Federation with curl and Correctly Encoded match[] Parameters
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/tdg74m) · [Documentation](https://prometheus.io/docs/prometheus/latest/federation/).
-
-2. How to Include Recording Rules Without a Job Label in Prometheus Federation
-
-    Research: [Source](https://stackoverflow.com/questions/39249048/how-to-scrape-all-metrics-from-a-federate-endpoint/62982221) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/).
-
-3. How to Combine Namespace and Metric Filters in Prometheus Federation Without Expanding the Selection
-
-    Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/gt0jhb) · [Source 2](https://stackoverflow.com/questions/39249048/how-to-scrape-all-metrics-from-a-federate-endpoint/62982221) · [Documentation](https://prometheus.io/docs/prometheus/latest/federation/).
-
-4. How to Federate a PromQL Aggregation by Materializing It as a Recording Rule
-
-    Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/jwifa3) · [Source 2](https://www.reddit.com/r/PrometheusMonitoring/comments/gt0jhb) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/).
-
 5. How to Expose Remote-Write-Ingested Metrics Through a Prometheus Federation Endpoint
 
     Research: [Source](https://stackoverflow.com/questions/77080570/scrape-metrics-from-prometheus-that-were-written-with-remote-write) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
-
-6. How to Diagnose Empty Federation Results When Filtering on Prometheus External Labels
-
-    Research: [Source 1](https://github.com/prometheus/prometheus/issues/1811) · [Source 2](https://www.reddit.com/r/PrometheusMonitoring/comments/1ioivj7) · [Documentation 1](https://github.com/prometheus/prometheus/blob/main/web/federate.go) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
 
 7. How to Look Up Metric HELP and TYPE Metadata Missing from Prometheus Federation
 
@@ -15754,18 +12095,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/69493485/duplicated-metrics-using-prometheus-federation) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
 
-9. How to Configure Staleness Tracking for Timestamped Prometheus Federation Samples
-
-    Research: [Source](https://github.com/prometheus/prometheus/issues/5302) · [Documentation](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
-
-10. How to Alert on a Broken Federation Link Separately from Downstream Prometheus Targets
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/k9d9o7) · [Documentation 1](https://prometheus.io/docs/concepts/jobs_instances/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/).
-
-11. How to Identify Prometheus Federation Gaps That Will Not Replay After a Network Outage
-
-    Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/dwdv8e) · [Source 2](https://www.reddit.com/r/PrometheusMonitoring/comments/ggcg18) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/web/federate.go).
-
 12. How to Explain Different Series Counts at the Source and Destination of Prometheus Federation
 
     Research: [Source](https://stackoverflow.com/questions/65487007/prometheus-fedration-cluster-data-synchronization-logic) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/command-line/prometheus/).
@@ -15773,10 +12102,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 13. How to Reduce Federation Transfer Volume with Source Selectors Before Destination Relabeling
 
     Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/jwifa3) · [Source 2](https://stackoverflow.com/questions/39249048/how-to-scrape-all-metrics-from-a-federate-endpoint/62982221) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/documentation/internal_architecture.md).
-
-14. How to Diagnose an Entire Prometheus Federation Scrape Rejected by sample_limit
-
-    Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/jwifa3) · [Source 2](https://www.reddit.com/r/PrometheusMonitoring/comments/11qxazl) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/configuration/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/scrape/metrics.go).
 
 15. How to Estimate Daily Request Totals from Federated Rate Gauges and Account for Missing Samples
 
@@ -15797,10 +12122,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 19. How to Restrict a Prometheus Reverse Proxy to the Federation Endpoint
 
     Research: [Source 1](https://www.reddit.com/r/kubernetes/comments/10mcnpb) · [Source 2](https://www.reddit.com/r/selfhosted/comments/1u81i2x/how_do_you_secureconnect_to_prometheus_endpoints/) · [Documentation 1](https://prometheus.io/docs/operating/security/) · [Documentation 2](https://nginx.org/en/docs/http/ngx_http_core_module.html#location).
-
-20. How to Detect Aging Federated Samples While the Prometheus Federation Target Is Still Up
-
-    Research: [Source 1](https://github.com/prometheus/prometheus/issues/5302) · [Source 2](https://stackoverflow.com/questions/65487007/prometheus-fedration-cluster-data-synchronization-logic) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
 
 ## OTLP Exporters
 
@@ -15887,23 +12208,7 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Telemetry Routing
 
-1. How to Archive All Logs and Route Errors with Copy and Move Actions in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Source 2](https://www.reddit.com/r/Observability/comments/1kr1cz6) · [Source 3](https://stackoverflow.com/questions/76533269/can-i-configure-multiple-exporters-with-different-filters) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
-
 2. How to Migrate Removed match_once Settings in the Alpha OpenTelemetry Routing Connector Without Duplicating Default Streams
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
-
-3. How to Debug Route Ordering with Copy and Move Actions in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
-
-4. How to Send One Matching Batch to Multiple Pipelines in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30663) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector/discussions/12476) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
-
-5. How to Set an Explicit OTTL Context for Catch-All Conditions in the Alpha OpenTelemetry Routing Connector
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
 
@@ -15914,14 +12219,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 7. How to Share the Alpha OpenTelemetry Routing Connector Across Signals Without Crossing Pipeline Types
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/43897) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/35762) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector/blob/main/connector/README.md).
-
-8. How to Migrate request Header Conditions to otelcol Metadata Paths in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/20913) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
-
-9. How to Separate OTTL Evaluation Errors from Unmatched Records in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/27020) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
 
 10. How to Diagnose Missing service.name Retry Loops in Older OpenTelemetry Collector Metric Routing
 
@@ -15934,10 +12231,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 12. How to Detect Duplicate Logs on Healthy Backends During OpenTelemetry Load-Balancing Exporter Retries
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47600) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
-
-13. How to Test Whether One Failed Destination Blocks Other Routes in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/31775) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://opentelemetry.io/docs/collector/resiliency/).
 
 14. How to Measure the Memory Cost of Copy Actions in the Alpha OpenTelemetry Routing Connector
 
@@ -15955,60 +12248,8 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49725) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/41550) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
 
-18. How to Disambiguate Same-Named Log and Resource Attributes in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/27020) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/20298) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
-
-19. How to Compact Resource Groups Split by Fine-Grained Routes in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/groupbyattrsprocessor/README.md).
-
-20. How to Verify Destination Counts Before Changing Alpha OpenTelemetry Routing Connector Rules
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/28900) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30663) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/debugexporter/README.md).
-
 
 ## Log Sampling
-
-1. How to Find Logs Dropped by Zap Production Sampling Inside Fast Loops
-
-    Research: [Source](https://github.com/uber-go/zap/discussions/1113) · [Documentation](https://github.com/uber-go/zap/blob/master/FAQ.md).
-
-2. How to Diagnose Cross-Request Log Loss When Zap Samples Identical Messages
-
-    Research: [Source 1](https://github.com/uber-go/zap/discussions/1113) · [Source 2](https://stackoverflow.com/questions/51244871/how-to-add-new-columns-fields-to-a-zap-log-entry) · [Documentation 1](https://pkg.go.dev/go.uber.org/zap/zapcore) · [Documentation 2](https://github.com/uber-go/zap/blob/master/FAQ.md).
-
-3. How to Count Zap Sampling Drops with SamplerHook Without Re-Logging Each Dropped Entry
-
-    Research: [Source](https://github.com/uber-go/zap/discussions/1113) · [Documentation](https://pkg.go.dev/go.uber.org/zap/zapcore).
-
-4. How to Avoid Expensive Field Construction for Log Entries That Zap Will Sample Out
-
-    Research: [Source](https://github.com/uber-go/zap/discussions/1113) · [Documentation](https://pkg.go.dev/go.uber.org/zap).
-
-5. How to Keep Error Logs Unsampled While Applying Zerolog Burst Sampling to Debug Output
-
-    Research: [Source 1](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Source 2](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://github.com/rs/zerolog/blob/master/README.md).
-
-6. How to Temporarily Disable Zerolog Sampling During an Incident and Restore It Afterwards
-
-    Research: [Source](https://www.reddit.com/r/devops/comments/udgohy) · [Documentation](https://github.com/rs/zerolog/blob/master/README.md).
-
-7. How to Distinguish Zerolog Sampler Drops from a Full Nonblocking Writer Buffer
-
-    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://github.com/rs/zerolog/blob/master/README.md).
-
-8. How to Sample All Logs for a Transaction Together with Vector key_field
-
-    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
-
-9. How to Explain Why Vector Transaction Sampling Does Not Keep the Configured Percentage of Log Lines
-
-    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
-
-10. How to Keep Critical Events Out of Vector Sampling with an Explicit Exclusion Condition
-
-    Research: [Source](https://www.reddit.com/r/devops/comments/udgohy) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
 
 11. How to Record Vector Sampling Rates in Events for Downstream Count Estimates
 
@@ -16053,45 +12294,13 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Liveness Probes
 
-1. How to Fix Malformed HTTP POST Arguments in a Kubernetes Exec Liveness Probe
-
-    Research: [Source 1](https://stackoverflow.com/questions/75950328/why-curl-doesnt-work-in-livenessprobe-in-kubernetes) · [Source 2](https://stackoverflow.com/questions/53807528/liveness-probe-with-http-post) · [Documentation 1](https://curl.se/docs/manpage.html) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
-2. How to Preserve Failure Exit Codes in Kubernetes Exec Probes That Use Shell Pipelines
-
-    Research: [Source](https://stackoverflow.com/questions/67462890/kubernetes-how-to-write-livenessprobe-and-readinessprobe-with-exec-having-pipe) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
-3. How to Fix Django ALLOWED_HOSTS Errors in Kubernetes Liveness Probes
-
-    Research: [Source](https://stackoverflow.com/questions/72891864/my-k8s-liveness-probe-isnt-setting-the-host) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
-4. How to Stop Kubernetes HTTP Liveness Probes from Producing Broken-Pipe Logs on Large Responses
-
-    Research: [Source](https://stackoverflow.com/questions/75099674/kubernetes-liveness-httpget-probe-closes-the-connection-before-reading-the-ent) · [Documentation](https://github.com/kubernetes/kubernetes/blob/master/pkg/probe/http/http.go).
-
-5. How to Verify That a Changed Liveness Probe Reached Every StatefulSet Pod
-
-    Research: [Source](https://stackoverflow.com/questions/70836362/pods-in-statefulset-still-terminating-after-the-old-liveness-probe-time) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/).
-
-6. How to Monitor Certificate Expiry When an HTTPS Liveness Probe Still Passes
-
-    Research: [Source](https://stackoverflow.com/questions/53354180/how-to-prevent-kubernates-probing-https) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
 7. How to Combine Several In-Process Health Checks into One Kubernetes Liveness Result
 
     Research: [Source](https://stackoverflow.com/questions/49172671/multiple-liveness-probes-in-kuberenetes) · [Documentation 1](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) · [Documentation 2](https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/pod-v1/#Probe).
 
-8. How to Capture Failed Exec-Probe Output When It Is Missing from kubectl logs
-
-    Research: [Source](https://stackoverflow.com/questions/34455040/kubernetes-liveness-probe-logging) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
 9. How to Measure Liveness Probe Timing When timeoutSeconds Exceeds periodSeconds
 
     Research: [Source 1](https://stackoverflow.com/questions/66687912/kubernetes-health-check-timeoutseconds-exceeds-periodseconds/66688056) · [Source 2](https://stackoverflow.com/questions/77801283/kubernetes-health-probe-periodseconds-clarification) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/kubelet/prober/worker.go) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
-10. How to Tell Whether a Liveness Failure Restarted a Container or Recreated Its Pod
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1t72z3x/replacing_pods_which_are_failing_liveness_probes/) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/).
 
 11. How to Measure Liveness Recovery Time When CrashLoopBackOff Dominates the Probe Interval
 
@@ -16105,10 +12314,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/k3s-io/k3s/issues/5675) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-14. How to Correlate Liveness Probe Timeouts with Container CPU Throttling
-
-    Research: [Source](https://stackoverflow.com/questions/68007937/k8s-readiness-and-liveness-probes-failing-even-though-the-endpoints-are-working) · [Documentation 1](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
 15. How to Read a Kubernetes Probe Credential from a Mounted Secret Without Embedding It in httpHeaders
 
     Research: [Source](https://stackoverflow.com/questions/41774643/define-a-livenessprobe-with-secret-httpheaders) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
@@ -16121,10 +12326,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/141155) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-18. How to Reject Stale Heartbeat Files After a Kubernetes Container Restarts
-
-    Research: [Source](https://stackoverflow.com/questions/68695228/is-there-a-liveness-probe-in-kubernetes-that-can-catch-when-a-python-container-f) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
 19. How to Explain a Passing MySQL Liveness Probe That Logs Access Denied
 
     Research: [Source](https://stackoverflow.com/questions/77036325/mysql-container-liveness-and-readiness-probes-work-but-cause-a-lot-of-error-logs/77037403) · [Documentation 1](https://dev.mysql.com/doc/refman/8.4/en/mysqladmin.html) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
@@ -16136,22 +12337,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## DaemonSets
 
-1. How to Stage a DaemonSet First Install Across Node Cohorts Without an API Server Surge
-
-    Research: [Source](https://www.reddit.com/r/RedditEng/comments/1mhlq5t) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
-
-2. How to Choose a DaemonSet Surge Strategy When Old and New Pods Bind the Same Host Port
-
-    Research: [Source 1](https://www.reddit.com/r/kubernetes/comments/mn8909) · [Source 2](https://stackoverflow.com/questions/58807598/how-do-i-expose-each-individual-pod-in-a-daemonset-without-hostnetwork) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
-
-3. How to Prevent Old and New DaemonSet Agents from Sharing a Writable Cursor Directory During Surge
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/mn8909) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go) · [Documentation 2](https://docs.edgedelta.com/second-agent-same-cluster/).
-
-4. How to Diagnose a DaemonSet with DESIRED Zero Before Restarting Controllers
-
-    Research: [Source](https://stackoverflow.com/questions/36407449/daemonset-doesnt-create-any-pods) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
-
 5. How to Reconcile DaemonSet numberMisscheduled After Node Label Changes
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/118823) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Documentation 2](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go).
@@ -16159,26 +12344,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 6. How to Investigate Clock Skew When Ready DaemonSet Pods Never Become Available
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/29229) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
-
-7. How to Put a CI Timeout Around a DaemonSet Rollout That Has No Deployment Progress Deadline
-
-    Research: [Source](https://stackoverflow.com/questions/67281173/why-k8s-rolling-update-didnt-stop-update-when-crashloopbackoff-pods-more-than-m) · [Documentation 1](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_status/) · [Documentation 2](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
-
-8. How to Inspect DaemonSet ControllerRevisions Before Rolling Back a Broken Agent Image
-
-    Research: [Source](https://stackoverflow.com/questions/67281173/why-k8s-rolling-update-didnt-stop-update-when-crashloopbackoff-pods-more-than-m) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/rollback-daemon-set/).
-
-9. How to Find DaemonSet Pods Still Running an Old Image Under the OnDelete Strategy
-
-    Research: [Source](https://stackoverflow.com/questions/52866960/kubernetes-how-to-gracefully-delete-pods-in-daemonset) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Documentation 2](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
-
-10. How to Confirm Which DaemonSet Pods Remain After kubectl drain --ignore-daemonsets
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/12770yi) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
-
-11. How to Keep a DaemonSet Off a Maintenance Node When Cordon Alone Does Not Work
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/12770yi) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
 
 12. How to Make One-Time DaemonSet Node Initialization Safe to Repeat After Pod Recreation
 
@@ -16199,10 +12364,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 16. How to Exclude Fargate Virtual Nodes from DaemonSet Eligibility in a Hybrid EKS Cluster
 
     Research: [Source](https://stackoverflow.com/questions/78631383/how-to-prevent-daemonsets-scheduling-to-fargate-nodes) · [Documentation 1](https://docs.aws.amazon.com/eks/latest/userguide/fargate.html) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
-
-17. How to Diagnose Node-Local DaemonSet Service Failures When Other Nodes Still Have Healthy Endpoints
-
-    Research: [Source](https://stackoverflow.com/questions/63191191/do-services-send-traffic-to-local-pods-first) · [Documentation](https://kubernetes.io/docs/concepts/services-networking/service-traffic-policy/).
 
 18. How to Trace Simultaneous DaemonSet Restarts to a Template Change or Container Failure
 
@@ -16306,53 +12467,13 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/moby/buildkit/pull/7153#issuecomment-5785957508) · [Source 2](https://github.com/moby/buildkit/pull/7187) · [Documentation 1](https://docs.docker.com/build/cache/backends/local/) · [Documentation 2](https://github.com/moby/buildkit/releases/tag/v0.35.0).
 
-2. How to Mirror and Pin the Dockerfile Frontend Used by an Air-Gapped BuildKit Builder
-
-    Research: [Source](https://github.com/moby/buildkit/issues/5214) · [Documentation](https://docs.docker.com/build/buildkit/frontend/).
-
-3. How to Bootstrap a Buildx Builder from a Mirrored BuildKit Image Without Docker Hub Access
-
-    Research: [Source](https://github.com/moby/buildkit/issues/5214) · [Documentation](https://docs.docker.com/build/builders/drivers/docker-container/).
-
-4. How to Use a Local OCI Layout as a Named BuildKit Context for Disconnected Builds
-
-    Research: [Source](https://stackoverflow.com/questions/69008316/docker-use-local-image-with-buildx) · [Documentation](https://docs.docker.com/reference/cli/docker/buildx/build/).
-
-5. How to Verify Vendored Python Dependencies in a BuildKit Stage with Networking Disabled
-
-    Research: [Source](https://github.com/moby/buildkit/issues/5214) · [Documentation](https://github.com/moby/buildkit/blob/master/frontend/dockerfile/docs/reference.md).
-
 6. How to Diagnose Stale BuildKit COPY Cache Hits After Directory Permission Changes
 
     Research: [Source](https://github.com/moby/buildkit/issues/7176) · [Documentation 1](https://docs.docker.com/build/cache/invalidation/) · [Documentation 2](https://github.com/moby/buildkit/blob/master/cache/contenthash/checksum.go).
 
-7. How to Restore a Specific Local BuildKit Cache Manifest After an Offline Transfer
-
-    Research: [Source](https://github.com/moby/buildkit/issues/1474) · [Documentation](https://docs.docker.com/build/cache/backends/local/).
-
-8. How to Diagnose Slow BuildKit Cache Hits Caused by Layer Download and Extraction
-
-    Research: [Source 1](https://github.com/moby/buildkit/issues/6499) · [Source 2](https://www.reddit.com/r/devops/comments/ugz2b4) · [Documentation](https://github.com/moby/buildkit/blob/master/README.md).
-
-9. How to Load Internal Registry CA Certificates from the Correct Rootless BuildKit Configuration
-
-    Research: [Source 1](https://github.com/moby/buildkit/issues/6406) · [Source 2](https://github.com/moby/buildkit/issues/6068) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/buildkitd.toml.md).
-
-10. How to Diagnose BuildKit Registry Login Failures at a Separate OAuth Token Endpoint
-
-    Research: [Source 1](https://github.com/moby/buildkit/issues/6416) · [Source 2](https://github.com/moby/buildkit/issues/4808) · [Documentation 1](https://github.com/moby/buildkit/blob/master/docs/buildkitd.toml.md) · [Documentation 2](https://github.com/moby/buildkit/blob/master/docs/reference/buildctl.md).
-
-11. How to Configure an Internal HTTP Registry for Rootless BuildKit Without Mixing TLS Options
-
-    Research: [Source](https://github.com/moby/buildkit/issues/5429) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/buildkitd.toml.md).
-
 12. How to Diagnose BuildKit Proxy TLS Failures After Updating CA Certificates in a RUN Step
 
     Research: [Source](https://github.com/moby/buildkit/issues/7185) · [Documentation 1](https://github.com/moby/buildkit/blob/v0.35.0/docs/proxy.md) · [Documentation 2](https://github.com/moby/buildkit/releases/tag/v0.31.0).
-
-13. How to Diagnose Rootless BuildKit Failures Caused by Blocked User-Namespace Creation
-
-    Research: [Source 1](https://www.reddit.com/r/openshift/comments/1i6jlx6) · [Source 2](https://github.com/rootless-containers/rootlesskit/issues/198) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/rootless.md).
 
 14. How to Diagnose Rootless BuildKit proc Mount Errors When Process Sandboxing Is Enabled
 

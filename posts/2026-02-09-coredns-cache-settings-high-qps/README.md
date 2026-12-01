@@ -165,7 +165,7 @@ cluster.local in-addr.arpa ip6.arpa {
 }
 ```
 
-This configuration caches internal services for up to 1 hour but external domains for only 5 minutes, reflecting the different stability characteristics.
+The success cache has a one-hour ceiling for internal names, but `kubernetes { ttl 30 }` emits 30-second records, so those records remain cacheable for 30 seconds. External responses have a five-minute ceiling and still use shorter upstream TTLs. Raising a maximum does not extend a record’s TTL. [CoreDNS cache TTL behavior](https://coredns.io/plugins/cache/)
 
 ## Enabling Serve Stale on Upstream Failure
 
@@ -177,11 +177,11 @@ cache {
     denial 5000 30
     prefetch 10 60s 10%
     # Serve stale entries for up to 1 hour after expiry
-    serve_stale 3600
+    serve_stale 1h
 }
 ```
 
-This can keep your applications running during DNS outages. By default, CoreDNS serves expired entries with a TTL of 0 and asynchronously tries to refresh them.
+This can keep your applications running during DNS outages. By default, CoreDNS serves expired entries with a TTL of 0 and asynchronously tries to refresh them. `serve_stale` requires a duration unit: `1h` or `3600s` is valid; bare `3600` is not. The default `immediate` refresh mode can return an expired entry even when the upstream is healthy. Use stale serving only where that freshness tradeoff is acceptable. [Cache configuration](https://coredns.io/plugins/cache/), [CoreDNS 1.14.2 parser](https://github.com/coredns/coredns/blob/v1.14.2/plugin/cache/setup.go).
 
 ## Prefetch Configuration for Proactive Caching
 
@@ -274,7 +274,7 @@ During pod restarts or when many pods start simultaneously, they all query the s
         denial 5000 30
         prefetch 5 60s 20%
         # Serve stale entries while CoreDNS refreshes them
-        serve_stale 3600
+        serve_stale 1h
     }
     # Limit concurrent upstream queries
     forward . /etc/resolv.conf {

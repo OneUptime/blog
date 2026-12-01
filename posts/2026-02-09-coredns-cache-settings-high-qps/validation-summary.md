@@ -43,3 +43,43 @@ Technical guide
 
 ## Review Notes
 The examples remain intentionally generic. Operators should still validate CoreDNS Corefiles against the CoreDNS version bundled with their Kubernetes distribution or managed Kubernetes provider before applying them in production.
+
+---
+
+## December 2026 revision review
+
+Status: validated
+
+Post type: technical tutorial
+
+Technologies: Kubernetes, CoreDNS, Performance, Caching, DNS
+
+This publication retains the official-documentation review and focused checks recorded during drafting and recovery. The listed runtime checks cover their stated fixtures; they do not imply a production deployment test.
+
+## Sources consulted
+
+- https://coredns.io/plugins/cache/
+- https://github.com/coredns/coredns/blob/v1.14.2/plugin/cache/setup.go
+
+## Review and checks
+
+- Full comparison to active README and focused revision/source review.
+- Executed Go time.ParseDuration accepted1h at3600seconds and rejected original3600.
+- Metadata lengths checked.
+
+## Corrections
+
+- Apply two stale duration corrections:3600->1h.
+- Clarify native duration syntax and default immediate mode freshness tradeoff.
+- Correct existing claim that30-second Kubernetes answers become cached for one hour; maximumTTL does not extend theirTTL.
+
+## Limitations
+
+- Focused revision validation; unchanged legacy Kubernetes/load-test examples not executed.
+- No Kubernetes cluster/CoreDNS process started.
+
+## Publication formatting
+
+The final README metadata is synchronized with Blogs.json. Publication edits shorten overlong metadata, normalize quotes and em dashes where required, use absolute URLs for OneUptime article links, and identify JSON Lines output accurately.
+
+README SHA-256: `8edcb6c5c6961fef4b203c01226718d85e462059ecba8108da94a0f6cc7bb0e3`

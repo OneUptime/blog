@@ -1,0 +1,36 @@
+# Validation review
+
+Status: validated
+
+Post type: technical tutorial
+
+Technologies: Helm, Kubernetes, Security
+
+This publication retains the official-documentation review and focused checks recorded during drafting and recovery. The listed runtime checks cover their stated fixtures; they do not imply a production deployment test.
+
+## Sources consulted
+
+- https://helm.sh/docs/v3/topics/provenance/
+- https://www.gnupg.org/documentation/manuals/gnupg24/gpg.1.html
+- https://github.com/helm/helm/blob/v3.22.1/pkg/provenance/sign.go
+- https://github.com/helm/helm/blob/v4.3.2/pkg/provenance/sign.go
+- https://raw.githubusercontent.com/helm/helm/v3.22.1/pkg/provenance/sign.go
+- https://raw.githubusercontent.com/helm/helm/v4.3.2/pkg/provenance/sign.go
+
+## Review and checks
+
+- {"check": "Native signed-chart format compatibility matrix", "evidence": "test-35-results.json", "results": [{"tool": "GnuPG 2.5.21", "args": ["--pinentry-mode", "loopback", "--passphrase", "", "--quick-generate-key", "Helm Fixture <fixture@example.invalid>", "rsa2048", "sign", "1d"], "exit_code": 0, "stderr": "gpg: keybox '[local validation fixture]' created\ngpg: [local validation fixture] trustdb created\ngpg: directory '[local validation fixture]' created\ngpg: revocation certificate stored as '[local validation fixture]'\n"}, {"tool": "GnuPG 2.5.21", "args": ["--with-colons", "--list-keys"], "exit_code": 0, "stderr": "gpg: checking the trustdb\ngpg: marginals needed: 3  completes needed: 1  trust model: pgp\ngpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u\ngpg: next trustdb check due at 2026-11-30\n"}, {"tool": "GnuPG 2.5.21", "args": ["--export", "FE6EFC88DC66E33C2DCBFDAD1B970163CD171E13"], "exit_code": 0, "stderr": ""}, {"tool": "GnuPG 2.5.21", "args": ["--armor", "--export", "FE6EFC88DC66E33C2DCBFDAD1B970163CD171E13"], "exit_code": 0, "stderr": ""}, {"tool": "GnuPG 2.5.21", "args": ["--pinentry-mode", "loopback", "--passphrase", "", "--export-secret-keys", "FE6EFC88DC66E33C2DCBFDAD1B970163CD171E13"], "exit_code": 0, "stderr": ""}, {"version": "3.22.1", "args": ["package", "[local validation fixture]", "--sign", "--key", "Helm Fixture", "--keyring", "[local validation fixture]", "--destination", "[local validation fixture]"], "exit_code": 0, "stdout": "Successfully packaged chart and saved it to: [local validation fixture]", "stderr": ""}, {"version": "3.22.1", "args": ["verify", "[local validation fixture]", "--keyring", "[local validation fixture]"], "exit_code": 0, "stdout": "Signed by: Helm Fixture <fixture@example.invalid>\nUsing Key With Fingerprint: FE6EFC88DC66E33C2DCBFDAD1B970163CD171E13\nChart Hash Verified: sha256:d3e0657b4b389b0d3b4a618651980f29e510dc8fa0ed10734fbb1e023fadda4e\n", "stderr": ""}, {"version": "3.22.1", "args": ["verify", "[local validation fixture]", "--keyring", "[local validation fixture]"], "exit_code": 1, "stdout": "", "stderr": "Error: failed to load keyring: openpgp: invalid data: tag byte does not have MSB set\n"}, {"version": "3.22.1", "args": ["verify", "[local validation fixture]", "--keyring", "[local validation fixture]"], "exit_code": 1, "stdout": "", "stderr": "Error: failed to load keyring: openpgp: invalid data: tag byte does not have MSB set\n"}, {"version": "3.22.1", "args": ["verify", "[local validation fixture]", "--keyring", "[local validation fixture]"], "exit_code": 1, "stdout": "", "stderr": "Error: failed to load keyring: open [local validation fixture] no such file or directory\n"}, {"version": "4.3.2", "args": ["package", "[local validation fixture]", "--sign", "--key", "Helm Fixture", "--keyring", "[local validation fixture]", "--destination", "[local validation fixture]"], "exit_code": 0, "stdout": "Successfully packaged chart and saved it to: [local validation fixture]", "stderr": ""}, {"version": "4.3.2", "args": ["verify", "[local validation fixture]", "--keyring", "[local validation fixture]"], "exit_code": 0, "stdout": "Signed by: Helm Fixture <fixture@example.invalid>\nUsing Key With Fingerprint: FE6EFC88DC66E33C2DCBFDAD1B970163CD171E13\nChart Hash Verified: sha256:d400345a0c9e2588bb33f58d76595e2611ff9c1d5d39ca29779fcc55968c4f8b\n", "stderr": ""}, {"version": "4.3.2", "args": ["verify", "[local validation fixture]", "--keyring", "[local validation fixture]"], "exit_code": 0, "stdout": "Signed by: Helm Fixture <fixture@example.invalid>\nUsing Key With Fingerprint: FE6EFC88DC66E33C2DCBFDAD1B970163CD171E13\nChart Hash Verified: sha256:d400345a0c9e2588bb33f58d76595e2611ff9c1d5d39ca29779fcc55968c4f8b\n", "stderr": ""}, {"version": "4.3.2", "args": ["verify", "[local validation fixture]", "--keyring", "[local validation fixture]"], "exit_code": 0, "stdout": "Signed by: Helm Fixture <fixture@example.invalid>\nUsing Key With Fingerprint: FE6EFC88DC66E33C2DCBFDAD1B970163CD171E13\nChart Hash Verified: sha256:d400345a0c9e2588bb33f58d76595e2611ff9c1d5d39ca29779fcc55968c4f8b\n", "stderr": ""}, {"version": "4.3.2", "args": ["verify", "[local validation fixture]", "--keyring", "[local validation fixture]"], "exit_code": 1, "stdout": "", "stderr": "Error: failed to load keyring: open [local validation fixture] no such file or directory\n"}], "limitation": "Disposable RSA key; no claims for all OpenPGP algorithms/keyboxd databases"}
+- {"check": "Extracted Markdown JSON/Python/Bash syntax and fences", "result": {"bash": 4, "text": 1}, "limitation": "Template/YAML behavior checked separately in native fixtures"}
+- {"check": "Exact article shell blocks, substituting disposable approved fingerprint, isolated TMPDIR and gpg home", "exit_code": 0, "stdout": "v3.22.1+gd6c1a0e\npub   rsa2048 2026-11-29 [SC] [expires: 2026-11-30]\n      FE6E FC88 DC66 E33C 2DCB  FDAD 1B97 0163 CD17 1E13\nuid                      Helm Fixture <fixture@example.invalid>\n\npub   rsa2048 2026-11-29 [SC] [expires: 2026-11-30]\n      FE6E FC88 DC66 E33C 2DCB  FDAD 1B97 0163 CD17 1E13\nuid                      Helm Fixture <fixture@example.invalid>\n\nSigned by: Helm Fixture <fixture@example.invalid>\nUsing Key With Fingerprint: FE6EFC88DC66E33C2DCBFDAD1B970163CD171E13\nChart Hash Verified: sha256:d3e0657b4b389b0d3b4a618651980f29e510dc8fa0ed10734fbb1e023fadda4e\n", "stderr": "gpg: keybox '/var/folders/xf/2rym_s35729dm98c64sj5hy80000gn/T/tmp.PZ89DfkIt1/pubring.kbx' created\ngpg: /var/folders/xf/2rym_s35729dm98c64sj5hy80000gn/T/tmp.PZ89DfkIt1/trustdb.gpg: trustdb created\ngpg: key 1B970163CD171E13: public key \"Helm Fixture <fixture@example.invalid>\" imported\ngpg: Total number processed: 1\ngpg:               imported: 1\n"}
+- {"check": "Catalog tag integration", "initial_failure": "Airgap is not an allowed tag", "correction": "Removed Airgap, retained allowed Helm/Kubernetes/Security tags"}
+- Read full README/evidence/test and exact shell output. Final blocks equal tested draft; format failure cases preserved; source loader and current hash/catalog checked.
+
+## Limitations
+
+- Disposable RSA key only; not all algorithms, keyboxd or future formats tested.
+
+## Publication formatting
+
+The final README metadata is synchronized with Blogs.json. Publication edits shorten overlong metadata, normalize quotes and em dashes where required, use absolute URLs for OneUptime article links, and identify JSON Lines output accurately.
+
+README SHA-256: `df46741c809d43b0455fc13598e2a11a3062fc77e94c4db51b2093c66183abb7`
