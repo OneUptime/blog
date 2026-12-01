@@ -835584,5 +835584,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-alloy-loki-wal-experimental-stability-flag"
+  },
+  {
+    "title": "How to Diagnose Network-Device Syslog Messages That Grafana Alloy Receives but Cannot Parse",
+    "description": "Separate syslog transport, framing, header parsing, and Loki delivery failures when network-device logs reach Grafana Alloy but disappear.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Syslog",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-alloy-network-device-syslog-parse-errors"
   }
 ]

@@ -11784,10 +11784,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1fj4bl4) · [Documentation](https://grafana.com/docs/alloy/latest/configure/windows/).
 
-11. How to Diagnose Network-Device Syslog Messages That Grafana Alloy Receives but Cannot Parse
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1jbz9w0) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.syslog/).
-
 12. How to Give Grafana Alloy Read Access to Application Logs That Rotate Under Another User
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1lj9pyn) · [Documentation](https://grafana.com/docs/alloy/latest/access_permissions/linux/).
