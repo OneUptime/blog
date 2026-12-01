@@ -16104,10 +16104,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/29229) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
 
-7. How to Put a CI Timeout Around a DaemonSet Rollout That Has No Deployment Progress Deadline
-
-    Research: [Source](https://stackoverflow.com/questions/67281173/why-k8s-rolling-update-didnt-stop-update-when-crashloopbackoff-pods-more-than-m) · [Documentation 1](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_status/) · [Documentation 2](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
-
 8. How to Inspect DaemonSet ControllerRevisions Before Rolling Back a Broken Agent Image
 
     Research: [Source](https://stackoverflow.com/questions/67281173/why-k8s-rolling-update-didnt-stop-update-when-crashloopbackoff-pods-more-than-m) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/rollback-daemon-set/).

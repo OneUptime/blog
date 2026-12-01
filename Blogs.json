@@ -833974,5 +833974,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-diagnose-a-daemonset-with-desired-zero-before-restarting-controllers"
+  },
+  {
+    "title": "How to Put a CI Timeout Around a DaemonSet Rollout That Has No Deployment Progress Deadline",
+    "description": "Bound DaemonSet rollout waits in CI, retain diagnostic evidence on failure, and avoid treating a client timeout as a stopped or rolled-back update.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "CI/CD"
+    ],
+    "post": "2026-12-01-how-to-put-a-ci-timeout-around-a-daemonset-rollout-that-has-no-deployment-progress-deadline"
   }
 ]
