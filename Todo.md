@@ -117,7 +117,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 9. How to Replace Broad `nodes/proxy` RBAC with Fine-Grained Kubelet Permissions—and What Still Requires Proxy Access
 12. How to Set Pod-Level CPU and Memory Budgets Without Double-Counting Container Requests
 14. How to Prefer Same-Node Service Endpoints with `trafficDistribution` Without Assuming Guaranteed Locality
-15. How to Stop Unexpected Linux Group Membership with `supplementalGroupsPolicy: Strict`
 17. How to Change PVC IOPS or Throughput In Place with `VolumeAttributesClass`
 18. How to Recover from a Failed PVC Expansion by Retrying a Smaller—but Still Valid—Requested Size
 ## Infisical

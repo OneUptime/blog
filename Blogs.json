@@ -836666,5 +836666,17 @@
       "Secret"
     ],
     "post": "2026-11-29-kubernetes-storage-version-migration-secret-key-rotation"
+  },
+  {
+    "title": "How to Stop Unexpected Linux Group Membership with `supplementalGroupsPolicy: Strict`",
+    "description": "Stop image-defined Linux groups from being merged into container identities, verify node support for Strict policy, and inspect the resulting process groups.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Security",
+      "Linux",
+      "Pod Security"
+    ],
+    "post": "2026-11-29-kubernetes-supplemental-groups-policy-strict"
   }
 ]
