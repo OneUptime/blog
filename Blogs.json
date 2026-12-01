@@ -835460,5 +835460,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-26-how-to-find-mimir-tenant-overrides-that-prevent-exemplar-storage"
+  },
+  {
+    "title": "How to Interpret Exemplar Refreshes for Cumulative OpenTelemetry Counters",
+    "description": "Distinguish cumulative counter totals from exemplar reservoir refreshes and verify collection behavior with a reproducible Python SDK example.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Exemplars",
+      "Python",
+      "Observability",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-26-how-to-interpret-exemplar-refreshes-for-cumulative-opentelemetry-counters"
   }
 ]

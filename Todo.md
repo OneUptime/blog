@@ -11470,10 +11470,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/2922) · [Documentation](https://github.com/prometheus/client_java/blob/main/examples/example-exemplars-tail-sampling/README.md).
 
-7. How to Interpret Exemplar Refreshes for Cumulative OpenTelemetry Counters
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/3891) · [Documentation](https://opentelemetry.io/docs/specs/otel/metrics/sdk/).
-
 8. How to Size Prometheus Exemplar Storage from Ingestion Rate and Investigation Windows
 
     Research: [Source 1](https://groups.google.com/g/prometheus-developers/c/JELFPHd-oFM) · [Source 2](https://www.reddit.com/r/golang/comments/1haeewd) · [Documentation 1](https://github.com/prometheus/prometheus/blob/main/docs/feature_flags.md) · [Documentation 2](https://prometheus.io/docs/prometheus/3.9/configuration/configuration/).
