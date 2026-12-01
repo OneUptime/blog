@@ -836159,5 +836159,16 @@
       "Security"
     ],
     "post": "2026-11-29-diagnose-inconsistent-opentelemetry-hmac-pseudonyms"
+  },
+  {
+    "title": "How to Check Both Structured State and FormattedMessage in OpenTelemetry .NET Log Redaction",
+    "description": "Check structured attributes, FormattedMessage, and Body independently with an executable OpenTelemetry .NET redaction regression test.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-dotnet-log-redaction-state-formatted-message"
   }
 ]
