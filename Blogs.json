@@ -837634,5 +837634,17 @@
       "Routing"
     ],
     "post": "2026-12-01-how-to-verify-destination-counts-before-changing-alpha-opentelemetry-routing-connector-rules"
+  },
+  {
+    "title": "Set Pod CPU and Memory Budgets Without Double-Counting",
+    "description": "Set pod-level CPU and memory budgets, understand container request precedence, and check scheduling and dashboards without counting the same resources twice.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Resource Management",
+      "Kubernetes Scheduling",
+      "Observability"
+    ],
+    "post": "2026-12-01-pod-level-cpu-memory-budgets-without-double-counting"
   }
 ]
