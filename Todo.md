@@ -10142,10 +10142,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47534) · [Documentation](https://github.com/open-telemetry/opentelemetry-operator/blob/main/docs/auto-instrumentation/resource-attributes.md).
 
-14. How to Investigate service.name Changing After a k8sattributes Processor Upgrade
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47534) · [Documentation](https://opentelemetry.io/docs/specs/semconv/non-normative/k8s-attributes/).
-
 15. How to Make JavaScript Resource Detector Merge Order Deterministic After an SDK Upgrade
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/1533) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/upgrade-to-2.x.md).

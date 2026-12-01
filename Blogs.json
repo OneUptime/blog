@@ -835254,5 +835254,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-investigate-readiness-timeouts-during-cpu-intensive-spring-boot-workloads"
+  },
+  {
+    "title": "How to Investigate service.name Changing After a k8sattributes Processor Upgrade",
+    "description": "Locate unexpected service-name changes across Kubernetes metadata extraction, check the annotation-precedence regression, and verify a Collector upgrade with controlled telemetry.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Kubernetes",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-investigate-service-name-changing-after-a-k8sattributes-processor-upgrade"
   }
 ]
