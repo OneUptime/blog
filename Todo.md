@@ -157,10 +157,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## NetworkPolicy
 
-5. How to Allow an Ingress Controller Through NetworkPolicy Without Opening the Application Port to Every Pod
-6. An `ipBlock` Rule Matches Direct Traffic but Not LoadBalancer Traffic: How SNAT, `externalTrafficPolicy`, and CNI Order Change the Source IP
-7. How to Allow Egress to a Changing DNS Name When Native Kubernetes NetworkPolicy Accepts Only IP Blocks
-8. Does `ipBlock: 0.0.0.0/0` Include Cluster Traffic? How Pod CIDRs, `except`, NAT, and CNI Implementations Change the Answer
 9. Default-Deny Egress Blocked the Kubernetes API: How to Allow the Service VIP and Real Control-Plane Endpoints Safely
 10. How to Block Pod Access to `169.254.169.254` When Node Traffic, Metadata Proxies, and CNI Rules Interfere
 11. Why `hostNetwork` Pods Can Evade `podSelector` and `namespaceSelector` Rules—and Where to Enforce Host-Level Policy Instead

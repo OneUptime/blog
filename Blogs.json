@@ -837670,5 +837670,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-networkpolicy-service-port-versus-targetport"
+  },
+  {
+    "title": "Does NetworkPolicy ipBlock Include Cluster Traffic?",
+    "description": "Understand why a broad NetworkPolicy ipBlock behaves differently across network plugins, then test Pod and Service access before relying on CIDR exclusions.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Network Policies",
+      "Networking",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-networkpolicy-ipblock-cluster-traffic"
   }
 ]
