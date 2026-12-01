@@ -838359,5 +838359,17 @@
       "Distributed Tracing"
     ],
     "post": "2026-12-01-retain-logs-when-tail-sampling-decisions-are-separate"
+  },
+  {
+    "title": "Recalculate Tail-Sampling Rate and Cache Limits with num_shards",
+    "description": "Recalculate trace slots, decision caches, rates, and burst capacity when enabling tail-sampling shards, then test why spare capacity in another shard cannot help.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Distributed Tracing"
+    ],
+    "post": "2026-12-01-recalculate-tail-sampling-limits-num-shards"
   }
 ]

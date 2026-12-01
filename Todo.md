@@ -9481,22 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-6. How to Split Unbounded Streaming Traces into Bounded Units Before Tail Sampling
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/46642) · [Documentation](https://opentelemetry.io/docs/specs/otel/trace/api/).
-
-7. How to Reduce Repetitive Child Spans Separately from Tail-Sampling Decisions
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/4959) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
-
-8. How to Tune Tail-Sampling Token-Bucket Bursts for Traces Larger Than the Per-Second Rate
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/48226) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
-
-9. How to Recalculate Tail-Sampling Rate and Cache Limits When Enabling num_shards
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/48699) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
-
 10. How to Preserve Consistent Sampling Thresholds Through Tail-Sampling Rate Limiters
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49710) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
