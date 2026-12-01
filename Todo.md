@@ -132,7 +132,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 9. Infisical Universal Auth Fails: Separate 401 Credential or Lockout Errors from 403 Role and Scope Denials
 11. InfisicalSecret Reports “Unknown Field”: Repair Stale CRDs and Duplicate Operator Installations
 13. How to Render `kubernetes.io/dockerconfigjson`, TLS, and Basic-Auth Secrets with the Infisical Operator
-15. Infisical Operator Stops Syncing at Access-Token Max TTL: Diagnose Reauthentication and Version Support
 16. How to Structure Shared and Per-Application Secrets in Infisical Without Widening Machine-Identity Access
 17. How to Use Infisical Secret References Across Folders and Environments Without Permission Failures
 19. How to Use Infisical `value_wo` and Ephemeral Terraform Resources Without Writing Secrets to State

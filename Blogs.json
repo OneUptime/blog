@@ -836487,5 +836487,17 @@
       "Security"
     ],
     "post": "2026-11-29-infisical-nginx-traefik-site-url-trusted-proxies"
+  },
+  {
+    "title": "Infisical Operator Stops Syncing at Access-Token Max TTL: Diagnose Reauthentication and Version Support",
+    "description": "Diagnose Infisical operator sync failures around token expiry by checking the installed API generation, credential cache, fresh login prerequisites, and successful reconciliation after reauthentication.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Kubernetes",
+      "Authentication",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-infisical-operator-access-token-max-ttl-reauthentication"
   }
 ]
