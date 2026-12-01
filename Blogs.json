@@ -836949,5 +836949,17 @@
       "Security"
     ],
     "post": "2026-11-29-test-opentelemetry-redaction-string-map-log-bodies"
+  },
+  {
+    "title": "How to Redact Nested Windows Event Log Fields in Structured Bodies",
+    "description": "Redact exact Windows Event Log body paths, remove rendered and XML copies, and regression-test map versus legacy array event data.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security",
+      "Window"
+    ],
+    "post": "2026-11-29-windows-event-log-nested-body-redaction"
   }
 ]

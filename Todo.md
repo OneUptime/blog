@@ -11934,11 +11934,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Log Redaction
 
-20. How to Redact Nested Windows Event Log Fields in Structured Bodies
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37239) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/windowseventlogreceiver/README.md).
-
-
 ## Cardinality
 
 1. How to Adjust Route Error-Rate Alerts for OpenTelemetry Cardinality Overflow
