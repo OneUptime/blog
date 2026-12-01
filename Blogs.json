@@ -836643,5 +836643,16 @@
       "Certificate"
     ],
     "post": "2026-11-29-kubernetes-cluster-trust-bundle-projection-rotation"
+  },
+  {
+    "title": "How to Restart Only Selected Container Exit Codes with Kubernetes `restartPolicyRules`",
+    "description": "Use container-level restart rules with a Never fallback to retry selected exit codes, verify the actual termination state, and keep container retries separate from workload retries.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Container",
+      "Reliability"
+    ],
+    "post": "2026-11-29-kubernetes-restart-policy-rules-selected-exit-codes"
   }
 ]
