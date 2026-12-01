@@ -11847,10 +11847,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/3851) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/trace/sampling.py) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/_configuration/__init__.py).
 
-14. How to Measure a Head-Sampling Ratio Using Fresh Trace IDs Instead of Replaying One ID
-
-    Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/wac55q) · [Documentation](https://github.com/open-telemetry/opentelemetry-go/blob/main/sdk/trace/sampling.go).
-
 15. How to Investigate TraceIdRatioBased Boundary Drops When JavaScript Sampling Is Set to One
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/6890) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/CHANGELOG.md).

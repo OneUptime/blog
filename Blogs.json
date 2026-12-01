@@ -837312,5 +837312,17 @@
       "Package Management"
     ],
     "post": "2026-11-30-how-to-make-offline-apt-installations-fail-when-required-packages-are-missing-from-the-cache"
+  },
+  {
+    "title": "How to Measure a Head-Sampling Ratio Using Fresh Trace IDs Instead of Replaying One ID",
+    "description": "Measure a trace sampling ratio over independent root trace IDs, compare it with repeated-ID results, and separate parent decisions from exporter delivery.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Go",
+      "Sampling",
+      "Testing"
+    ],
+    "post": "2026-11-30-how-to-measure-a-head-sampling-ratio-using-fresh-trace-ids-instead-of-replaying-one-id"
   }
 ]
