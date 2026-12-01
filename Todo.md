@@ -157,8 +157,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## NetworkPolicy
 
-16. Existing Connections Survive a NetworkPolicy Change: How Conntrack and Plugin Behavior Can Mislead Your Test
-17. Can a New Pod Send Traffic Before Its NetworkPolicy Is Enforced? How to Close the Pod-Startup Isolation Window
 18. How to Target a Namespace by Name Without Mutable Tenant Labels—and Prevent Namespace Relabeling from Bypassing Policy
 19. Why NetworkPolicy Cannot Isolate Two Containers in the Same Pod: Shared `localhost` and Network Namespaces Explained
 20. `egress: []`, an Omitted `egress`, and `policyTypes`: Which Version Actually Isolates a Pod?

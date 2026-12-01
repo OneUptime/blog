@@ -837718,5 +837718,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-test-networkpolicy-without-relying-on-ping"
+  },
+  {
+    "title": "Prevent NetworkPolicy Gaps During Pod Startup",
+    "description": "Understand NetworkPolicy startup timing, configure supported default-deny initialization, and test early init-container traffic without trusting Pod readiness.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Network Policies",
+      "Networking",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-networkpolicy-pod-startup-isolation"
   }
 ]
