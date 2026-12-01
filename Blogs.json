@@ -834989,5 +834989,18 @@
       "Networking"
     ],
     "post": "2026-11-23-how-to-investigate-node-js-otlp-exports-that-outlast-timeoutmillis-during-tcp-connection-setup"
+  },
+  {
+    "title": "How to Measure Browser OTLP Payload Savings Before Switching from JSON to Protobuf",
+    "description": "Compare identical browser trace batches in OTLP JSON and Protobuf, separate raw bytes from gzip estimates, and verify delivery before switching exporters.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "JavaScript",
+      "Protobuf",
+      "Benchmarking"
+    ],
+    "post": "2026-11-23-how-to-measure-browser-otlp-payload-savings-before-switching-from-json-to-protobuf"
   }
 ]
