@@ -838256,5 +838256,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-reduce-explicit-histogram-buckets-ottl"
+  },
+  {
+    "title": "Inspect and Transform Metric Exemplars with OTTL",
+    "description": "Use OTTL exemplar context to select filtered attributes while preserving native trace links, measurement values, timestamps, and parent metric data.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Exemplars",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-inspect-transform-metric-exemplars-ottl"
   }
 ]

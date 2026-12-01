@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-17. How to Inspect and Transform Metric Exemplars Through the OTTL Exemplar Context
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/47490) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/contexts/ottlexemplar/README.md).
-
 18. How to Prevent OTTL ParseJSON from Losing Precision in Large Numeric Identifiers
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30800) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
