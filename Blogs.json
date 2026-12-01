@@ -836838,5 +836838,16 @@
       "Security"
     ],
     "post": "2026-11-29-python-urllib3-redact-logrecord-arguments"
+  },
+  {
+    "title": "How to Reconstruct Kubelet Eviction Order from Resource Requests and Pod Priority",
+    "description": "Reconstruct memory-pressure candidate order from working sets, effective requests, priorities, and the kubelet comparator instead of QoS guesses.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-reconstruct-kubelet-eviction-order-requests-priority"
   }
 ]

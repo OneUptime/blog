@@ -12144,10 +12144,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/107024) · [Documentation 1](https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/).
 
-7. How to Reconstruct Kubelet Eviction Order from Resource Requests and Pod Priority
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/129759) · [Documentation](https://github.com/kubernetes/kubernetes/blob/master/pkg/kubelet/eviction/helpers.go).
-
 10. How to Reconcile Kubernetes Ephemeral-Storage Accounting with Deleted but Open Files
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/83107) · [Documentation](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/).
