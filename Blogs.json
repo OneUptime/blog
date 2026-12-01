@@ -837999,5 +837999,17 @@
       "Tracing"
     ],
     "post": "2026-12-01-debug-otlp-http-200-no-received-spans"
+  },
+  {
+    "title": "Diagnose Collector Export Errors After the Backend Receives Data",
+    "description": "Explain Collector export errors after backend receipt, reproduce malformed acknowledgments, and distinguish retry attempts, failure counters, and confirmed delivery.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "Troubleshooting",
+      "Reliability"
+    ],
+    "post": "2026-12-01-diagnose-collector-export-errors-after-backend-receipt"
   }
 ]

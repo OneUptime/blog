@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-15. How to Diagnose Collector Export Failures After an OTLP Backend Already Accepted the Data
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/16389) · [Documentation](https://opentelemetry.io/docs/specs/otlp/).
-
 16. How to Keep Collector Pipeline Components from Disappearing When Config Files Are Merged
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/8754) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/confmap/README.md).
