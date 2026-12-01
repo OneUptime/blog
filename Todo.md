@@ -12278,10 +12278,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/65056754/helm-lookup-function-always-returns-empty-map) · [Documentation 1](https://helm.sh/docs/chart_template_guide/functions_and_pipelines/) · [Documentation 2](https://docs.helm.sh/docs/chart_template_guide/debugging/).
 
-11. How to Set the Intended Kubernetes Version for Offline Helm Template Checks
-
-    Research: [Source](https://github.com/helm/helm/issues/30997) · [Documentation 1](https://docs.helm.sh/docs/helm/helm_template/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
-
 12. How to Exercise CRD-Dependent Helm Template Branches Without a Live Cluster
 
     Research: [Source](https://stackoverflow.com/questions/76629888/helm-retrieve-the-version-of-a-plugin-in-a-template) · [Documentation 1](https://docs.helm.sh/docs/helm/helm_template/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
