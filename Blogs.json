@@ -837889,5 +837889,17 @@
       "Performance"
     ],
     "post": "2026-12-01-convert-collector-queue-capacity-units"
+  },
+  {
+    "title": "Separate Collector Enqueue Failures from Retry Exhaustion",
+    "description": "Diagnose Collector queue rejection, recovered retries, and terminal export failures with tested counters, error labels, and a local OTLP failure lab.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Troubleshooting",
+      "Reliability"
+    ],
+    "post": "2026-12-01-separate-collector-enqueue-failures-retry-exhaustion"
   }
 ]

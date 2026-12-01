@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-5. How to Separate Collector Enqueue Failures from Export Retry Exhaustion
-
-    Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1qq6hxr/otel_collector_elasticsearch_exporter_drops_logs/) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/exporterhelper/README.md).
-
 6. How to Diagnose Hours-Long Collector Restarts with Large Persistent Queue Backlogs
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52868) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/storage/filestorage/README.md).
