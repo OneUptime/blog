@@ -836749,5 +836749,17 @@
       "Cron"
     ],
     "post": "2026-11-29-oracle-ora-12154-cron-service-naming"
+  },
+  {
+    "title": "ORA-12514 After a PDB Restart: How to Trace Service Registration with `lsnrctl services`, `LOCAL_LISTENER`, and `ALTER SYSTEM REGISTER`",
+    "description": "Trace ORA-12514 after a PDB restart by checking the requested service, PDB state, active services, listener registration, and root or PDB LOCAL_LISTENER settings.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Oracle Database",
+      "Troubleshooting",
+      "Database Networking",
+      "DBA"
+    ],
+    "post": "2026-11-29-oracle-ora-12514-pdb-service-registration"
   }
 ]
