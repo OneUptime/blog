@@ -834712,5 +834712,16 @@
       "Monitoring"
     ],
     "post": "2026-11-21-prometheus-rule-group-query-offset"
+  },
+  {
+    "title": "How to Set Different Prometheus Alert Thresholds per Service Without Duplicating Rules",
+    "description": "Compare service metrics with threshold gauges using explicit PromQL matching, while detecting missing or conflicting threshold configuration.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Alerting"
+    ],
+    "post": "2026-11-21-prometheus-service-specific-alert-thresholds"
   }
 ]
