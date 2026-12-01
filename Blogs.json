@@ -835922,5 +835922,16 @@
       "Logging"
     ],
     "post": "2026-11-28-fluent-bit-s3-verify-delivery-counters"
+  },
+  {
+    "title": "How to Apply a Second Fluent Bit Rewrite-Tag Rule Using Record Fields Instead of a Tag as a Key",
+    "description": "Build two-stage Fluent Bit rewrite_tag routing by matching the current tag at the filter boundary and evaluating real record fields inside each rule.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Logging",
+      "Observability"
+    ],
+    "post": "2026-11-28-fluent-bit-second-rewrite-tag-record-fields"
   }
 ]
