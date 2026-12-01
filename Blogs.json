@@ -834889,5 +834889,17 @@
       "Proxy"
     ],
     "post": "2026-11-23-how-to-configure-a-node-js-otlp-http-exporter-with-a-custom-proxy-agent"
+  },
+  {
+    "title": "How to Detect OTLP Batches Lost Behind HTTP Redirects in Python Exporters",
+    "description": "Detect Python OTLP exports that appear successful behind redirects, inspect POST preservation, and verify delivery after correcting the endpoint.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "Python",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-23-how-to-detect-otlp-batches-lost-behind-http-redirects-in-python-exporters"
   }
 ]
