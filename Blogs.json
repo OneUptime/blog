@@ -834346,5 +834346,17 @@
       "Routing"
     ],
     "post": "2026-12-01-how-to-separate-ottl-evaluation-errors-from-unmatched-records-in-the-alpha-opentelemetry-routing-connector"
+  },
+  {
+    "title": "How to Test Whether One Failed Destination Blocks Other Routes in the Alpha OpenTelemetry Routing Connector",
+    "description": "Reproduce destination failures and delays in a local Collector, separate routing from delivery, and test how exporter queues change upstream responses.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "OTTL",
+      "Routing"
+    ],
+    "post": "2026-12-01-how-to-test-whether-one-failed-destination-blocks-other-routes-in-the-alpha-opentelemetry-routing-connector"
   }
 ]

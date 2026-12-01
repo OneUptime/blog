@@ -15911,10 +15911,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47600) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
 
-13. How to Test Whether One Failed Destination Blocks Other Routes in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/31775) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://opentelemetry.io/docs/collector/resiliency/).
-
 14. How to Measure the Memory Cost of Copy Actions in the Alpha OpenTelemetry Routing Connector
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/28900) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
