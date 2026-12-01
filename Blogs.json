@@ -834602,5 +834602,16 @@
       "Alerting"
     ],
     "post": "2026-11-21-debug-prometheus-alert-inactive-pending-never-firing"
+  },
+  {
+    "title": "Why a PodDisruptionBudget Did Not Protect a Pod from Scheduler Preemption—and What Protection Actually Works",
+    "description": "Explain why scheduler preemption can violate a PodDisruptionBudget, identify the disruption path, and choose priority, capacity, and placement controls that address the cause.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "High Availability"
+    ],
+    "post": "2026-11-21-pdb-scheduler-preemption-protection-limits"
   }
 ]
