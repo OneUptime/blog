@@ -834679,5 +834679,16 @@
       "Alerting"
     ],
     "post": "2026-11-21-prometheus-ratio-alert-label-matching"
+  },
+  {
+    "title": "How to Choose Prometheus Rule Group Intervals Without Skipped Evaluations",
+    "description": "Size rule-group intervals from observed runtime and freshness requirements, and diagnose skipped evaluations with per-group Prometheus metrics.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Monitoring",
+      "Alerting"
+    ],
+    "post": "2026-11-21-prometheus-rule-group-interval-skips"
   }
 ]
