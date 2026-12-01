@@ -837008,5 +837008,17 @@
       "Debugging"
     ],
     "post": "2026-11-30-how-to-avoid-event-enrichment-in-read-only-spanprocessor-onend-callbacks"
+  },
+  {
+    "title": "How to Avoid Recording the Same Exception in Both Manual and Automatic Span Events",
+    "description": "Identify competing exception-recording owners, reproduce duplicate Python span events, and preserve one sanitized event without losing failure status.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Python",
+      "Debugging",
+      "Tracing"
+    ],
+    "post": "2026-11-30-how-to-avoid-recording-the-same-exception-in-both-manual-and-automatic-span-events"
   }
 ]

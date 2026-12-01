@@ -11451,10 +11451,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/79090479/opentelemetry-span-recordexception-with-quarkus-rabbitmq) · [Documentation](https://opentelemetry.io/blog/2024/otel-errors/).
 
-7. How to Avoid Recording the Same Exception in Both Manual and Automatic Span Events
-
-    Research: [Source](https://www.reddit.com/r/mcp/comments/1w32u4v/my_scrubber_stripped_emails_from_error_messages/) · [Documentation](https://opentelemetry.io/docs/specs/semconv/general/recording-errors/).
-
 8. How to Redact Sensitive Span Event Attributes That Span-Level Rules Miss
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/36633) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
