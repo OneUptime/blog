@@ -838114,5 +838114,17 @@
       "Log Parsing"
     ],
     "post": "2026-12-01-parse-vendor-logs-ottl-grok-named-captures"
+  },
+  {
+    "title": "Lowercase OTTL Attribute Keys Without Losing Colliding Fields",
+    "description": "Lowercase attribute keys with OTTL converter functions, preserve typed values, and detect collisions before replacing the original attribute map.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Log Processing"
+    ],
+    "post": "2026-12-01-lowercase-ottl-attribute-keys-converter-functions"
   }
 ]

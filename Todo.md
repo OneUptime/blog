@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-5. How to Lowercase OTTL Attribute Keys with Converter Functions in replace_all_patterns
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/32342) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
-
 6. How to Extract URL Components with OTTL Without Publishing Embedded Credentials
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/32433) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
