@@ -2963,7 +2963,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 7. How to Template `$labels`, `$value`, External Labels, and Runbook URLs in Prometheus Alerts
 9. How to Set Different Prometheus Alert Thresholds per Service Without Duplicating Rules
 10. How to Exclude Maintenance Targets from a Prometheus Alerting Rule with `unless`
-11. How to Alert on Missing Metrics with `absent()` and `absent_over_time()`
 12. How to Write Prometheus Ratio Alerts When Numerator and Denominator Labels Differ
 13. How to Order Dependent Recording Rules for Same-Cycle Evaluation
 14. How to Choose Prometheus Rule Group Intervals Without Skipped Evaluations

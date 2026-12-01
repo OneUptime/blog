@@ -834624,5 +834624,16 @@
       "Alerting"
     ],
     "post": "2026-11-21-prevent-kubernetes-per-pod-prometheus-alert-flood"
+  },
+  {
+    "title": "How to Alert on Missing Metrics with `absent()` and `absent_over_time()`",
+    "description": "Choose instant or range-based absence detection, preserve useful alert labels, and test missing-metric timing without confusing absence with zero.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Alerting"
+    ],
+    "post": "2026-11-21-prometheus-absent-metric-alerts"
   }
 ]
