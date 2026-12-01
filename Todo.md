@@ -11764,10 +11764,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://www.reddit.com/r/grafana/comments/1fdcnni) · [Source 2](https://www.reddit.com/r/grafana/comments/1lsxkeg) · [Documentation](https://grafana.com/docs/alloy/latest/configure/clustering/configure-alloy/).
 
-5. How to Diagnose Nonsequential WAL Segment Errors in Grafana Alloy Remote Write
-
-    Research: [Source](https://github.com/grafana/alloy/issues/6165) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.remote_write/).
-
 6. How to Size Grafana Alloy Remote-Write Retention for Intermittently Connected Sites
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1fzndr5) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.remote_write/).

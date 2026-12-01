@@ -835595,5 +835595,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-alloy-network-device-syslog-parse-errors"
+  },
+  {
+    "title": "How to Diagnose Nonsequential WAL Segment Errors in Grafana Alloy Remote Write",
+    "description": "Investigate Alloy remote-write segment gaps without damaging the WAL, distinguish historical reports from current behavior, and choose a recovery path with explicit data-loss accounting.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Prometheus",
+      "WAL",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-alloy-nonsequential-wal-segments"
   }
 ]
