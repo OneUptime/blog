@@ -11685,10 +11685,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1ef5fee) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/opentelemetry).
 
-16. How to Diagnose Fluent Bit S3 Disk Growth When Generic Storage Limits Do Not Apply
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/7390) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/s3).
-
 18. How to Verify Fluent Bit S3 Delivery Independently of Generic Output Success Counters
 
     Research: [Source 1](https://github.com/aws/aws-for-fluent-bit/issues/254) · [Source 2](https://github.com/fluent/fluent-bit/issues/7390) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/s3).
