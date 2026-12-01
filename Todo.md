@@ -10114,10 +10114,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1fubpcp) · [Documentation](https://opentelemetry.io/docs/specs/otel/common/attribute-naming/).
 
-10. How to Verify That a Telemetry Backend Preserves Custom OpenTelemetry Resource Attributes
-
-    Research: [Source](https://stackoverflow.com/questions/79072721/do-the-opentelemetry-spec-docs-recommend-require-otlp-consumer-behavior-for-attr) · [Documentation](https://opentelemetry.io/docs/specs/otel/resource/data-model/).
-
 13. How to Opt In to Kubernetes Label-Based Resource Attributes with the OpenTelemetry Operator
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47534) · [Documentation](https://github.com/open-telemetry/opentelemetry-operator/blob/main/docs/auto-instrumentation/resource-attributes.md).

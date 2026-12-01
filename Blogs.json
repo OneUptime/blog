@@ -835387,5 +835387,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-test-what-happens-to-existing-connections-when-a-pod-becomes-unready"
+  },
+  {
+    "title": "How to Verify That a Telemetry Backend Preserves Custom OpenTelemetry Resource Attributes",
+    "description": "Send a typed OTLP canary and compare pipeline output, stored telemetry, and search behavior to verify custom resource attribute preservation.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Observability",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-verify-that-a-telemetry-backend-preserves-custom-opentelemetry-resource-attributes"
   }
 ]
