@@ -834098,5 +834098,17 @@
       "Air-Gapped"
     ],
     "post": "2026-12-01-how-to-restore-a-specific-local-buildkit-cache-manifest-after-an-offline-transfer"
+  },
+  {
+    "title": "How to Diagnose Slow BuildKit Cache Hits Caused by Layer Download and Extraction",
+    "description": "Separate cache-key reuse from blob transfer, snapshot extraction, and image export when a BuildKit build reports cache hits but still takes a long time.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Docker",
+      "BuildKit",
+      "Build Cache",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-diagnose-slow-buildkit-cache-hits-caused-by-layer-download-and-extraction"
   }
 ]

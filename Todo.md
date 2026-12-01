@@ -16230,10 +16230,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/moby/buildkit/issues/7176) · [Documentation 1](https://docs.docker.com/build/cache/invalidation/) · [Documentation 2](https://github.com/moby/buildkit/blob/master/cache/contenthash/checksum.go).
 
-8. How to Diagnose Slow BuildKit Cache Hits Caused by Layer Download and Extraction
-
-    Research: [Source 1](https://github.com/moby/buildkit/issues/6499) · [Source 2](https://www.reddit.com/r/devops/comments/ugz2b4) · [Documentation](https://github.com/moby/buildkit/blob/master/README.md).
-
 9. How to Load Internal Registry CA Certificates from the Correct Rootless BuildKit Configuration
 
     Research: [Source 1](https://github.com/moby/buildkit/issues/6406) · [Source 2](https://github.com/moby/buildkit/issues/6068) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/buildkitd.toml.md).
