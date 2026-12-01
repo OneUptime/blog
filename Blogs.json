@@ -835409,5 +835409,18 @@
       "JavaScript"
     ],
     "post": "2026-11-24-how-to-wait-for-asynchronous-resource-attributes-in-a-custom-javascript-opentelemetry-exporter"
+  },
+  {
+    "title": "How to Diagnose Missing Counter Exemplars in Google Managed Service for Prometheus",
+    "description": "Diagnose unsupported counter exemplar ingestion in Google Managed Service for Prometheus using OpenMetrics inspection, a histogram control, and direct API queries.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "GCP",
+      "Prometheus",
+      "Exemplars",
+      "Troubleshooting",
+      "Observability"
+    ],
+    "post": "2026-11-26-how-to-diagnose-missing-counter-exemplars-in-google-managed-service-for-prometheus"
   }
 ]

@@ -11494,10 +11494,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://community.grafana.com/t/exemplars-not-working/147674) · [Documentation](https://grafana.com/docs/mimir/latest/manage/use-exemplars/before-you-begin/).
 
-12. How to Diagnose Missing Counter Exemplars in Google Managed Service for Prometheus
-
-    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1ow8c61/opentelemetry_worth_the_effort/) · [Documentation](https://docs.cloud.google.com/stackdriver/docs/managed-prometheus/exemplars).
-
 13. How to Make Managed Prometheus Exemplars Resolve to the Correct Cloud Trace Project
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/z2xhk8) · [Documentation](https://docs.cloud.google.com/stackdriver/docs/managed-prometheus/exemplars).
