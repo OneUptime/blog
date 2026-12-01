@@ -837706,5 +837706,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-verify-networkpolicy-endport-enforcement"
+  },
+  {
+    "title": "Why Ping Is a Poor Test for Kubernetes NetworkPolicy",
+    "description": "Understand why ping and application requests can disagree after NetworkPolicy changes, then verify isolation with protocol-specific allowed and denied tests.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Network Policies",
+      "Networking",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-test-networkpolicy-without-relying-on-ping"
   }
 ]
