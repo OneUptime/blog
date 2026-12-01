@@ -10688,10 +10688,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/coredns/coredns/issues/4199) · [Documentation](https://coredns.io/plugins/kubernetes/).
 
-7. How to Check Upstream DNS Resolution When CoreDNS Health and Readiness Endpoints Are Green
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1l3taht) · [Documentation 1](https://coredns.io/plugins/health/) · [Documentation 2](https://coredns.io/plugins/ready/) · [Documentation 3](https://coredns.io/plugins/forward/).
-
 8. How to Make CoreDNS Retry a Second Upstream After a SERVFAIL Response
 
     Research: [Source](https://github.com/coredns/coredns/issues/7118) · [Documentation](https://coredns.io/plugins/forward/).

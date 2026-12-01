@@ -835088,5 +835088,16 @@
       "Collector"
     ],
     "post": "2026-11-24-how-to-avoid-assigning-collector-host-metadata-to-telemetry-from-remote-applications"
+  },
+  {
+    "title": "How to Check Upstream DNS Resolution When CoreDNS Health and Readiness Endpoints Are Green",
+    "description": "Separate CoreDNS process readiness from successful upstream DNS answers, then compare the same replica, query, and network path to locate resolution failures.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CoreDNS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-check-upstream-dns-resolution-when-coredns-health-and-readiness-endpoints-are-green"
   }
 ]
