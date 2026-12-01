@@ -836137,5 +836137,16 @@
       "Storage"
     ],
     "post": "2026-11-29-csi-driver-short-lived-serviceaccount-token-requests"
+  },
+  {
+    "title": "How to Detect Partial Log Redaction Caused by Overlapping blocked_values Patterns",
+    "description": "Reproduce partial masking from overlapping blocked_values patterns, check version-specific ordering, and assert that sensitive suffixes disappear.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-detect-overlapping-opentelemetry-redaction-patterns"
   }
 ]
