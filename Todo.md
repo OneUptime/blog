@@ -114,7 +114,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Kubernetes
 
-3. How to Diagnose Unhealthy GPUs and DRA Devices from `allocatedResourcesStatus` in Pod Status
 4. How to Use Kubelet PSI Metrics to Detect CPU, Memory, and I/O Stalls Before Node Evictions
 5. Kubernetes 1.36 SELinux Volume Mounts: Preventing Label Conflicts When Pods Share a Volume
 6. How to Recover from Stale CSI Attach Limits with Mutable `CSINode` Allocatable Counts

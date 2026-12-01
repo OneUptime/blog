@@ -834528,5 +834528,17 @@
       "Container"
     ],
     "post": "2026-11-29-kubernetes-136-image-volumes-models-static-assets"
+  },
+  {
+    "title": "How to Diagnose Unhealthy GPUs and DRA Devices from `allocatedResourcesStatus` in Pod Status",
+    "description": "Inspect per-container device health in Kubernetes Pod status, resolve DRA claim aliases, and distinguish unhealthy hardware reports from missing or stale health information.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "GPU",
+      "DRA",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-kubernetes-allocated-resources-status-device-health"
   }
 ]
