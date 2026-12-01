@@ -2956,7 +2956,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Prometheus Rules
 
-3. How to Validate Prometheus Rule YAML and PromQL with `promtool check rules`
 5. How to Use `for` and `keep_firing_for` to Prevent Flapping Prometheus Alerts
 7. How to Template `$labels`, `$value`, External Labels, and Runbook URLs in Prometheus Alerts
 17. How to Name Prometheus Recording Rules with the `level:metric:operations` Convention

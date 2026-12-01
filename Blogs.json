@@ -834734,5 +834734,16 @@
       "Kubernetes"
     ],
     "post": "2026-11-21-valid-prometheus-rule-missing-rules-page"
+  },
+  {
+    "title": "How to Validate Prometheus Rule YAML and PromQL with `promtool check rules`",
+    "description": "Build a reliable promtool validation gate that checks rule structure, PromQL, duplicate-rule lint, and the difference between syntax and alert behavior.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Monitoring",
+      "Alerting"
+    ],
+    "post": "2026-11-21-validate-prometheus-rule-yaml-promql-promtool"
   }
 ]
