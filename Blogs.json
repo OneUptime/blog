@@ -836237,5 +836237,16 @@
       "DevOps"
     ],
     "post": "2026-11-29-helm-disabled-dependencies-still-download"
+  },
+  {
+    "title": "How to Diagnose Files.Get Returning Empty After Helm Packaging",
+    "description": "Trace empty Files.Get results to archive contents, ignore rules, chart scope, and exact paths, then add a package-level regression check.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "DevOps"
+    ],
+    "post": "2026-11-29-helm-files-get-empty-after-packaging"
   }
 ]
