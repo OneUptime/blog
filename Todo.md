@@ -16124,10 +16124,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/78631383/how-to-prevent-daemonsets-scheduling-to-fargate-nodes) · [Documentation 1](https://docs.aws.amazon.com/eks/latest/userguide/fargate.html) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
 
-17. How to Diagnose Node-Local DaemonSet Service Failures When Other Nodes Still Have Healthy Endpoints
-
-    Research: [Source](https://stackoverflow.com/questions/63191191/do-services-send-traffic-to-local-pods-first) · [Documentation](https://kubernetes.io/docs/concepts/services-networking/service-traffic-policy/).
-
 18. How to Trace Simultaneous DaemonSet Restarts to a Template Change or Container Failure
 
     Research: [Source](https://stackoverflow.com/questions/78520845/kubernetes-daemonset-pods-getting-restarted-for-no-clear-reason) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) · [Documentation 2](https://kubernetes.io/docs/tasks/manage-daemon/rollback-daemon-set/).
