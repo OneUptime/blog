@@ -124,7 +124,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 3. ORA-12516 Under Load: How to Distinguish Exhausted `PROCESSES` and `SESSIONS` from Missing Listener Handlers and Connection Leaks
 4. ORA-65096 When Creating an Oracle User: Are You in `CDB$ROOT` Instead of the Target PDB?
 5. Oracle PDB Returns to `MOUNTED` After Every Restart: How to Use `SAVE STATE` and Verify Its Service
-7. ORA-01653 or ORA-01654 “Unable to Extend”: How to Check Autoextend, `MAXSIZE`, Free Extents, and User Quotas
 9. An Oracle Session Is Blocking Production: How to Find the Root Blocker and Choose `CANCEL SQL`, `DISCONNECT SESSION`, or `KILL SESSION`
 10. How to Restore an Oracle Database to a New Host When You Have RMAN Backups but No SPFILE or Control File
 11. An Oracle Table Was Dropped: When to Use Flashback Table, RMAN Table Recovery, or Database Point-in-Time Recovery
