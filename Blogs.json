@@ -834816,5 +834816,17 @@
       "Observability"
     ],
     "post": "2026-11-22-promql-labeled-boolean-aggregation-comparison"
+  },
+  {
+    "title": "How to Preserve the Winning Series Labels When Taking a PromQL Maximum",
+    "description": "Use topk or a comparison against a grouped maximum to identify the source series behind a maximum value without losing its diagnostic labels.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-11-22-promql-maximum-winning-series-labels"
   }
 ]

@@ -9793,10 +9793,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/71552862/prometheus-topk-function-returning-all-results) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/basics/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
 
-2. How to Preserve the Winning Series Labels When Taking a PromQL Maximum
-
-    Research: [Source](https://stackoverflow.com/questions/78026139/use-max-by-in-promql-query-while-keeping-a-label-that-is-not-part-of-the-by) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
 3. How to Distinguish PromQL Threshold-Breach Samples from Resampled Time Steps
 
     Research: [Source](https://stackoverflow.com/questions/78227695/how-to-list-all-the-missing-series-though-the-count-over-time-over-a-condition-i) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/basics/).
