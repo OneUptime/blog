@@ -836336,5 +836336,16 @@
       "DevOps"
     ],
     "post": "2026-11-29-helm-preserve-explicit-false-template-defaults"
+  },
+  {
+    "title": "How to Diagnose Helm Provenance Failures After Repacking an Upstream Chart",
+    "description": "Diagnose Helm provenance failures after repacking by separating signature validity, archive filenames, compressed bytes, and rendered-resource equivalence.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "Security"
+    ],
+    "post": "2026-11-29-helm-provenance-failure-repacked-chart"
   }
 ]
