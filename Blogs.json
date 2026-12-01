@@ -835691,5 +835691,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-alloy-spanmetrics-multiple-instance-collisions"
+  },
+  {
+    "title": "How to Use telemetrygen to Separate Missing Application Spans from a Broken Grafana Alloy Trace Pipeline",
+    "description": "Inject a small synthetic trace through the application's Alloy entry point and use receiver, processor, exporter, and backend evidence to locate missing spans.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "OpenTelemetry",
+      "Telemetrygen",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-alloy-telemetrygen-missing-spans-diagnosis"
   }
 ]
