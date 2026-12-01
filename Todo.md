@@ -11130,10 +11130,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/k3s-io/k3s/issues/15026) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://docs.k3s.io/installation/airgap).
 
-3. How to Diagnose K3s Air-Gap Import Errors Caused by Duplicate Registry Retagging
-
-    Research: [Source](https://github.com/k3s-io/k3s/issues/14482) · [Documentation 1](https://docs.k3s.io/installation/airgap) · [Documentation 2](https://github.com/k3s-io/k3s/blob/main/pkg/agent/containerd/containerd.go).
-
 4. How to Find Preloaded K3s Images Missing from the Kubernetes Containerd Namespace
 
     Research: [Source](https://github.com/k3s-io/k3s/discussions/10443) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://docs.k3s.io/advanced).

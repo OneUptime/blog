@@ -835967,5 +835967,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-how-to-diagnose-otlp-transport-and-port-mismatches-between-fluent-bit-and-an-opentelemetry-collector"
+  },
+  {
+    "title": "How to Diagnose K3s Air-Gap Import Errors Caused by Duplicate Registry Retagging",
+    "description": "Trace K3s air-gap already-exists errors to registry retagging, inspect archived references, and distinguish a historical collision from registry pull failures.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "k3s",
+      "Kubernetes",
+      "Air-Gapped",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-k3s-airgap-duplicate-registry-retagging"
   }
 ]
