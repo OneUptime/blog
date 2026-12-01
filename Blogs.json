@@ -836703,5 +836703,16 @@
       "Performance"
     ],
     "post": "2026-11-29-kubernetes-volume-attributes-class-iops-throughput"
+  },
+  {
+    "title": "How to Map Kubelet nodefs, imagefs, and containerfs Signals to the Correct Host Mounts",
+    "description": "Map nodefs, imagefs, and containerfs observations to runtime storage paths and actual host filesystems before diagnosing DiskPressure.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-map-kubelet-filesystem-signals-to-host-mounts"
   }
 ]

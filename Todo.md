@@ -12186,10 +12186,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/129759) · [Documentation](https://github.com/kubernetes/kubernetes/blob/master/pkg/kubelet/eviction/helpers.go).
 
-9. How to Map Kubelet nodefs, imagefs, and containerfs Signals to the Correct Host Mounts
-
-    Research: [Source 1](https://github.com/kubernetes/kubernetes/issues/52336) · [Source 2](https://stackoverflow.com/questions/57857884/disk-usage-in-kubernetes-pod) · [Documentation 1](https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/) · [Documentation 2](https://github.com/kubernetes/kubernetes/blob/master/staging/src/k8s.io/kubelet/pkg/apis/stats/v1alpha1/types.go).
-
 10. How to Reconcile Kubernetes Ephemeral-Storage Accounting with Deleted but Open Files
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/83107) · [Documentation](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/).
