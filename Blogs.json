@@ -835365,5 +835365,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-test-coredns-behavior-during-kubernetes-api-outages-without-restarting-its-pods"
+  },
+  {
+    "title": "How to Test Resource Attribute Types When Moving Configuration from Code to Environment Variables",
+    "description": "Compare resource values and types before moving configuration into environment variables, and preserve numeric and Boolean attributes when their types matter.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Observability",
+      "Python"
+    ],
+    "post": "2026-11-24-how-to-test-resource-attribute-types-when-moving-configuration-from-code-to-environment-variables"
   }
 ]

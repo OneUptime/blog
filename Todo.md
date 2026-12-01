@@ -10134,10 +10134,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1m79ia2) · [Documentation](https://prometheus.io/docs/guides/opentelemetry/).
 
-20. How to Test Resource Attribute Types When Moving Configuration from Code to Environment Variables
-
-    Research: [Source](https://stackoverflow.com/questions/79072721/do-the-opentelemetry-spec-docs-recommend-require-otlp-consumer-behavior-for-attr) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/resource/sdk.md).
-
 ## Span Links
 
 1. How to Evaluate Link-Aware Sampling for .NET Producer and Consumer Traces
