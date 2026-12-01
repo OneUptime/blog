@@ -157,10 +157,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## NetworkPolicy
 
-1. Default-Deny NetworkPolicy Broke DNS: How to Allow Both UDP and TCP to the Resolver Pods Your Workloads Actually Use
-2. `namespaceSelector` Plus `podSelector`: How One YAML Dash Changes a NetworkPolicy Rule from AND to OR
-3. Why One Kubernetes NetworkPolicy Cannot Override Another: How Additive Allow Rules Change “Deny Exception” Designs
-4. NetworkPolicy Allows a Service Port but Traffic Still Fails: Should the Rule Match `port` or `targetPort`?
 5. How to Allow an Ingress Controller Through NetworkPolicy Without Opening the Application Port to Every Pod
 6. An `ipBlock` Rule Matches Direct Traffic but Not LoadBalancer Traffic: How SNAT, `externalTrafficPolicy`, and CNI Order Change the Source IP
 7. How to Allow Egress to a Changing DNS Name When Native Kubernetes NetworkPolicy Accepts Only IP Blocks

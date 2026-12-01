@@ -837658,5 +837658,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-retry-failed-pvc-expansion-smaller-request"
+  },
+  {
+    "title": "NetworkPolicy: Service Port or Target Port?",
+    "description": "Debug NetworkPolicy port mismatches by tracing Service ports to backend ports, inspecting EndpointSlices, and testing direct Pod and Service connections.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Network Policies",
+      "Networking",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-networkpolicy-service-port-versus-targetport"
   }
 ]
