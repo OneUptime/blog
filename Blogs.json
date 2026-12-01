@@ -834939,5 +834939,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-23-how-to-diagnose-python-otlp-tls-failures-behind-corporate-certificate-inspection"
+  },
+  {
+    "title": "How to Encode Bearer Tokens in OTLP Header Environment Variables Without Double Encoding",
+    "description": "Encode OTLP environment header values once, preserve their separators, and distinguish environment serialization from ordinary exporter header maps.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "Python",
+      "Authentication"
+    ],
+    "post": "2026-11-23-how-to-encode-bearer-tokens-in-otlp-header-environment-variables-without-double-encoding"
   }
 ]

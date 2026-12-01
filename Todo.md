@@ -10084,10 +10084,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/77305777/opentelemetry-collector-failing-to-export-to-jaeger-via-otlp) · [Documentation 1](https://opentelemetry.io/docs/specs/otlp/) · [Documentation 2](https://www.jaegertracing.io/docs/latest/architecture/apis/).
 
-2. How to Encode Bearer Tokens in OTLP Header Environment Variables Without Double Encoding
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/4492) · [Documentation](https://opentelemetry.io/docs/specs/otel/protocol/exporter/).
-
 3. How to Refresh Short-Lived OTLP Authentication Tokens with JavaScript Header Callbacks
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/5994) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/experimental/CHANGELOG.md).
