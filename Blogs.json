@@ -835066,5 +835066,16 @@
       "Logging"
     ],
     "post": "2026-11-23-how-to-validate-bytesvalue-encoding-in-node-js-otlp-json-log-payloads"
+  },
+  {
+    "title": "How to Account for Readiness initialDelaySeconds After a Startup Probe Succeeds",
+    "description": "Diagnose readiness timing after startup success by separating the container-start clock, startup gate, probe execution, and reported readiness.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-account-for-readiness-initialdelayseconds-after-a-startup-probe-succeeds"
   }
 ]

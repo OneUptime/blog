@@ -10502,10 +10502,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/75367341/probes-not-found-on-path?noredirect=1) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
 
-20. How to Account for Readiness initialDelaySeconds After a Startup Probe Succeeds
-
-    Research: [Source](https://stackoverflow.com/questions/48572691/what-is-the-default-value-of-initialdelayseconds/56664299) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
 ## RKE2
 
 1. How to Disable Default Registry Fallback for Explicitly Mirrored Registries in Air-Gapped RKE2
