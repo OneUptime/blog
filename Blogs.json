@@ -835015,5 +835015,17 @@
       "Timestamp"
     ],
     "post": "2026-11-23-how-to-preserve-nanosecond-timestamps-when-building-otlp-json-requests-manually"
+  },
+  {
+    "title": "How to Refresh Short-Lived OTLP Authentication Tokens with JavaScript Header Callbacks",
+    "description": "Refresh expiring OTLP HTTP credentials with async JavaScript header callbacks, shared token caching, bounded requests, and explicit failure handling.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "JavaScript",
+      "Authentication"
+    ],
+    "post": "2026-11-23-how-to-refresh-short-lived-otlp-authentication-tokens-with-javascript-header-callbacks"
   }
 ]

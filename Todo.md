@@ -10084,10 +10084,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/77305777/opentelemetry-collector-failing-to-export-to-jaeger-via-otlp) · [Documentation 1](https://opentelemetry.io/docs/specs/otlp/) · [Documentation 2](https://www.jaegertracing.io/docs/latest/architecture/apis/).
 
-3. How to Refresh Short-Lived OTLP Authentication Tokens with JavaScript Header Callbacks
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/5994) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/experimental/CHANGELOG.md).
-
 10. How to Validate bytesValue Encoding in Node.js OTLP JSON Log Payloads
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/6190) · [Documentation](https://protobuf.dev/programming-guides/json/).
