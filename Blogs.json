@@ -835187,5 +835187,16 @@
       "Go"
     ],
     "post": "2026-11-24-how-to-diagnose-opentelemetry-go-resource-creation-errors-caused-by-conflicting-schema-urls"
+  },
+  {
+    "title": "How to Diagnose Single-Replica Rollout Downtime When Readiness Checks Pass",
+    "description": "Diagnose request failures during single-replica Kubernetes rollouts by comparing rollout budgets, readiness, EndpointSlice changes, and application shutdown.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-diagnose-single-replica-rollout-downtime-when-readiness-checks-pass"
   }
 ]

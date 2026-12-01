@@ -10454,10 +10454,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/11q6et5) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-15. How to Diagnose Single-Replica Rollout Downtime When Readiness Checks Pass
-
-    Research: [Source](https://stackoverflow.com/questions/53668964/kubernetes-0-downtime-using-readiness-probe-and-rollback-strategy-not-working) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).
-
 16. How to Test What Happens to Existing Connections When a Pod Becomes Unready
 
     Research: [Source](https://www.reddit.com/r/devops/comments/1bvujwp) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/pod-termination/).
