@@ -11843,10 +11843,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/Observability/comments/1rzk7hs/what_do_you_use_for_reducing_or_guardrails_for/) · [Documentation](https://github.com/open-telemetry/opentelemetry-rust/blob/main/docs/metrics.md).
 
-3. How to Verify OpenTelemetry Attribute Filtering Happens Before Cardinality Enforcement
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/3798) · [Documentation](https://opentelemetry.io/docs/specs/otel/metrics/sdk/).
-
 4. How to Scope a Java Metric Cardinality Limit to One Instrument with a View
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-java/issues/5489) · [Documentation](https://opentelemetry.io/docs/languages/java/sdk/).

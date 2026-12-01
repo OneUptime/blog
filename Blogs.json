@@ -837523,5 +837523,17 @@
       "Sampling"
     ],
     "post": "2026-11-30-how-to-test-that-a-custom-head-sampler-uses-the-original-span-name-before-instrumentation-renames-it"
+  },
+  {
+    "title": "How to Verify OpenTelemetry Attribute Filtering Happens Before Cardinality Enforcement",
+    "description": "Test that an OpenTelemetry SDK View removes unwanted attributes before cardinality enforcement using a pinned Go SDK, a negative control, and exact aggregation assertions.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Go",
+      "Metrics Cardinality",
+      "Metrics Filtering"
+    ],
+    "post": "2026-11-30-how-to-verify-opentelemetry-attribute-filtering-happens-before-cardinality-enforcement"
   }
 ]
