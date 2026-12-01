@@ -835121,5 +835121,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-compare-current-endpointslice-readiness-with-historical-probe-failure-events"
+  },
+  {
+    "title": "How to Correct a Readiness Probe That Uses a Service NodePort Instead of the Container Port",
+    "description": "Diagnose a readiness probe pointed at a Service NodePort, select the application's actual health-check port, and verify the corrected Pod and Service configuration.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-correct-a-readiness-probe-that-uses-a-service-nodeport-instead-of-the-container-port"
   }
 ]
