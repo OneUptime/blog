@@ -836535,5 +836535,17 @@
       "Secrets Management"
     ],
     "post": "2026-11-29-infisical-postgresql-dual-phase-credential-rotation"
+  },
+  {
+    "title": "Infisical Cannot Authenticate to Redis: Fix URI Encoding, TLS, ACLs, and Sentinel Settings",
+    "description": "Diagnose Infisical Redis connection failures by separating credentials, URI encoding, TLS trust, ACL permissions, and Sentinel discovery from data-node authentication.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Redis",
+      "Troubleshooting",
+      "Security"
+    ],
+    "post": "2026-11-29-infisical-redis-authentication-uri-tls-acl-sentinel"
   }
 ]
