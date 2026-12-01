@@ -835727,5 +835727,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-alloy-thread-growth-after-endpoint-outages"
+  },
+  {
+    "title": "How to Apply Custom Configuration Paths and Arguments to the Grafana Alloy Windows Service",
+    "description": "Set Alloy Windows service arguments as registry multi-string values, validate a custom configuration path, preserve storage settings, and verify service-account access.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "PowerShell",
+      "Configuration"
+    ],
+    "post": "2026-11-28-alloy-windows-service-custom-config-arguments"
   }
 ]
