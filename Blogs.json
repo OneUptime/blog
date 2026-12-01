@@ -838436,5 +838436,18 @@
       "OTTL"
     ],
     "post": "2026-12-01-adaptive-tail-sampling-any-span-same-span"
+  },
+  {
+    "title": "Prevent Catch-All Rules from Hiding Adaptive Tail-Sampling Error Rules",
+    "description": "Put error rules before an adaptive tail-sampling catch-all, verify startup warnings, and test the selected rule and threshold on retained traces.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Adaptive Sampling",
+      "OTTL"
+    ],
+    "post": "2026-12-01-prevent-adaptive-tail-sampling-catchall-shadowing"
   }
 ]
