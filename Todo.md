@@ -12075,10 +12075,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/57812501/python-twisted-is-it-possible-to-reload-certificates-on-the-fly) · [Documentation 1](https://docs.twisted.org/en/latest/api/twisted.internet.ssl.CertificateOptions.html) · [Documentation 2](https://docs.twisted.org/en/latest/api/twisted.internet.interfaces.IOpenSSLContextFactory.html) · [Documentation 3](https://docs.twisted.org/en/latest/core/howto/ssl.html).
 
-4. How to Reload Go HTTPS Server Certificates with GetCertificate and a Synchronized Cache
-
-    Research: [Source](https://stackoverflow.com/questions/37473201/is-there-a-way-to-update-the-tls-certificates-in-a-net-http-server-without-any-d/40883377) · [Documentation](https://pkg.go.dev/crypto/tls).
-
 5. How to Rotate Go mTLS Client Certificates Without Rebuilding Every HTTP Client
 
     Research: [Source](https://stackoverflow.com/questions/62887106/how-to-use-tls-config-getclientcertificate) · [Documentation 1](https://pkg.go.dev/crypto/tls) · [Documentation 2](https://pkg.go.dev/net/http).
