@@ -10140,10 +10140,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-go/issues/9471) · [Documentation](https://pkg.go.dev/go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp).
 
-16. How to Configure a Node.js OTLP HTTP Exporter with a Custom Proxy Agent
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/5719) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/experimental/CHANGELOG.md).
-
 18. How to Distinguish JavaScript OTLP JSON Exporter Packages from HTTP Protobuf Exporter Packages
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3118) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/3.x/migration-guide.md).

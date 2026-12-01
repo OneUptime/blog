@@ -834877,5 +834877,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-23-how-to-audit-per-signal-tls-and-compression-settings-when-javascript-traces-work-but-logs-fail"
+  },
+  {
+    "title": "How to Configure a Node.js OTLP HTTP Exporter with a Custom Proxy Agent",
+    "description": "Route Node.js OTLP HTTP exports through a custom proxy agent while preserving TLS verification and checking the complete export path.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Node.js",
+      "OTLP",
+      "Proxy"
+    ],
+    "post": "2026-11-23-how-to-configure-a-node-js-otlp-http-exporter-with-a-custom-proxy-agent"
   }
 ]
