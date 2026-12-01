@@ -834322,5 +834322,17 @@
       "Routing"
     ],
     "post": "2026-12-01-how-to-set-an-explicit-ottl-context-for-catch-all-conditions-in-the-alpha-opentelemetry-routing-connector"
+  },
+  {
+    "title": "How to Migrate request Header Conditions to otelcol Metadata Paths in the Alpha OpenTelemetry Routing Connector",
+    "description": "Migrate deprecated request-context routing to Collector metadata paths, handle multivalue headers explicitly, and verify matching, nonmatching, and missing HTTP metadata.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "OTTL",
+      "Routing"
+    ],
+    "post": "2026-12-01-how-to-migrate-request-header-conditions-to-otelcol-metadata-paths-in-the-alpha-opentelemetry-routing-connector"
   }
 ]
