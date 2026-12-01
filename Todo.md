@@ -11459,10 +11459,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/7017) · [Documentation 1](https://opentelemetry.io/docs/specs/otel/trace/api/) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-js/blob/main/CHANGELOG.md).
 
-11. How to Preserve Original Event Times When Importing Delayed Annotations into Recording Spans
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3279) · [Documentation 1](https://opentelemetry.io/docs/specs/otel/trace/api/) · [Documentation 2](https://opentelemetry-python.readthedocs.io/en/stable/api/trace.html).
-
 13. How to Decide Which Legacy Message-Publish Span Events Should Become Attributes
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/4184) · [Documentation 1](https://github.com/open-telemetry/opentelemetry.io/blob/main/content/en/docs/concepts/signals/traces.md) · [Documentation 2](https://opentelemetry.io/blog/2026/deprecating-span-events/).

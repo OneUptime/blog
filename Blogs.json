@@ -837335,5 +837335,17 @@
       "Observability"
     ],
     "post": "2026-11-30-how-to-measure-metric-relabeling-savings-using-prometheus-pre-and-post-relabel-sample-counts"
+  },
+  {
+    "title": "How to Preserve Original Event Times When Importing Delayed Annotations into Recording Spans",
+    "description": "Import delayed span annotations with their original Unix timestamps, preserve arrival order and source precision, and handle span lifetime and clock-skew boundaries explicitly.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Python",
+      "Tracing",
+      "Debugging"
+    ],
+    "post": "2026-11-30-how-to-preserve-original-event-times-when-importing-delayed-annotations-into-recording-spans"
   }
 ]
