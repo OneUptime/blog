@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-13. How to Diagnose Missing Exporter Authentication After Collector Persistent-Queue Replay
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/34257) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/exporterhelper/README.md).
-
 14. How to Debug OTLP HTTP 200 Responses That Contain No Received Spans
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/discussions/12913) · [Documentation](https://opentelemetry.io/docs/specs/otlp/).

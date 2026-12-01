@@ -837974,5 +837974,18 @@
       "Performance"
     ],
     "post": "2026-12-01-bound-tenant-batch-cardinality-collector"
+  },
+  {
+    "title": "Diagnose Collector Authentication Failures After Queue Replay",
+    "description": "Diagnose missing authentication context in persistent Collector queues, preserve queued records, and verify replay with current credentials and correct tenant routing.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Authentication",
+      "Persistent Queue",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-diagnose-collector-authentication-after-queue-replay"
   }
 ]
