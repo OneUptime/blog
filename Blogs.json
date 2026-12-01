@@ -834181,5 +834181,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-diagnose-cross-request-log-loss-when-zap-samples-identical-messages"
+  },
+  {
+    "title": "How to Count Zap Sampling Drops with SamplerHook Without Re-Logging Each Dropped Entry",
+    "description": "Instrument Zap sampling decisions with inexpensive concurrency-safe counters, interpret them correctly, and keep the sampling hook out of the logging path.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Go",
+      "Zap",
+      "Logging",
+      "Observability"
+    ],
+    "post": "2026-12-01-how-to-count-zap-sampling-drops-with-samplerhook-without-re-logging-each-dropped-entry"
   }
 ]
