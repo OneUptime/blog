@@ -833829,5 +833829,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-fix-malformed-http-post-arguments-in-a-kubernetes-exec-liveness-probe"
+  },
+  {
+    "title": "How to Preserve Failure Exit Codes in Kubernetes Exec Probes That Use Shell Pipelines",
+    "description": "Prevent shell pipelines and diagnostic commands from hiding failed Kubernetes exec health checks, with explicit status handling and practical failure tests.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Troubleshooting",
+      "Monitoring"
+    ],
+    "post": "2026-12-01-how-to-preserve-failure-exit-codes-in-kubernetes-exec-probes-that-use-shell-pipelines"
   }
 ]

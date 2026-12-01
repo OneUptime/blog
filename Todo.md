@@ -16053,10 +16053,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Liveness Probes
 
-2. How to Preserve Failure Exit Codes in Kubernetes Exec Probes That Use Shell Pipelines
-
-    Research: [Source](https://stackoverflow.com/questions/67462890/kubernetes-how-to-write-livenessprobe-and-readinessprobe-with-exec-having-pipe) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
 3. How to Fix Django ALLOWED_HOSTS Errors in Kubernetes Liveness Probes
 
     Research: [Source](https://stackoverflow.com/questions/72891864/my-k8s-liveness-probe-isnt-setting-the-host) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
