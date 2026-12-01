@@ -836499,5 +836499,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-infisical-operator-access-token-max-ttl-reauthentication"
+  },
+  {
+    "title": "How to Render `kubernetes.io/dockerconfigjson`, TLS, and Basic-Auth Secrets with the Infisical Operator",
+    "description": "Render Docker registry, TLS, and basic-auth Kubernetes Secrets with Infisical templates, correct output keys, explicit encoding, and checks that avoid printing credentials.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Kubernetes",
+      "Secret",
+      "Security"
+    ],
+    "post": "2026-11-29-infisical-operator-dockerconfigjson-tls-basic-auth-secrets"
   }
 ]
