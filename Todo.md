@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-17. How to Preserve Literal Dollar Signs in Collector Passwords and Prometheus Relabel Rules
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/8215) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/confmap/README.md).
-
 18. How to Diagnose Collector Startup Hangs After Kubernetes Metadata Initialization Fails
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/16309) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/k8sattributesprocessor/README.md).

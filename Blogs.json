@@ -838023,5 +838023,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-keep-collector-components-when-merging-configs"
+  },
+  {
+    "title": "Preserve Dollar Signs in Collector Passwords and Relabel Rules",
+    "description": "Preserve literal dollar signs through Collector configuration expansion, verify Prometheus capture groups, and test password-file authentication locally.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Prometheus",
+      "Configuration",
+      "Authentication"
+    ],
+    "post": "2026-12-01-preserve-dollar-signs-collector-config"
   }
 ]
