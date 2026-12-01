@@ -838152,5 +838152,18 @@
       "Data Quality"
     ],
     "post": "2026-12-01-handle-nan-metric-points-ottl-influxdb"
+  },
+  {
+    "title": "Pass Parsed OTTL Values Between Groups Without Mixing Records",
+    "description": "Understand OTTL shared_cache scope, avoid mixing parsed values across logs, and test safe handoffs between statement groups with multiple records.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Log Processing",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-pass-ottl-values-between-groups-shared-cache"
   }
 ]

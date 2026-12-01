@@ -9479,14 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-8. How to Change Metric Descriptions with OTTL While Preserving Names and Values
-
-    Research: [Source](https://stackoverflow.com/questions/78655292/using-transform-in-the-otel-collector) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
-
-9. How to Pass Parsed Values Between OTTL Statement Groups with shared_cache
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/50563) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
-
 10. How to Replace Removed Base64Decode Calls When Upgrading OTTL to v1
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/50875) · [Documentation](https://opentelemetry.io/blog/2026/ottl-v1/).
