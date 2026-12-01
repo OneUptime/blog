@@ -12306,10 +12306,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/64554717/helm-fails-with-failed-to-create-secret-sh-helm-release-v1-release-name-v1) · [Documentation 1](https://azure.github.io/azure-service-operator/design/adr-2023-02-helm-chart-size-limitations/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/helm_ignore_file/).
 
-15. How to Choose a Compatible GPG Keyring Format for Offline Helm Chart Verification
-
-    Research: [Source](https://github.com/helm/helm/issues/2843) · [Documentation 1](https://docs.helm.sh/docs/topics/provenance/) · [Documentation 2](https://github.com/helm/helm/blob/main/pkg/provenance/sign.go).
-
 16. How to Diagnose Helm Provenance Failures After Repacking an Upstream Chart
 
     Research: [Source](https://github.com/helm/helm/issues/32546) · [Documentation](https://docs.helm.sh/docs/topics/provenance/).

@@ -836292,5 +836292,16 @@
       "Security"
     ],
     "post": "2026-11-29-helm-oci-provenance-repository-chart-name-mismatch"
+  },
+  {
+    "title": "How to Choose a Compatible GPG Keyring Format for Offline Helm Chart Verification",
+    "description": "Choose a compatible public-key format for offline Helm verification, with tested Helm 3 and Helm 4 differences and a fingerprint-scoped export workflow.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "Security"
+    ],
+    "post": "2026-11-29-helm-offline-gpg-keyring-format"
   }
 ]
