@@ -11892,10 +11892,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1mbwd5o) · [Documentation](https://opentelemetry.io/docs/specs/semconv/non-normative/http-migration/).
 
-15. How to Separate Label-Count and Label-Length Failures from Prometheus Series Cardinality
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/twpqsz) · [Documentation](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
-
 17. How to Bound OpenTelemetry HTTP Method Labels While Preserving Approved Custom Methods
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/3545) · [Documentation](https://opentelemetry.io/docs/specs/semconv/http/http-metrics/).
