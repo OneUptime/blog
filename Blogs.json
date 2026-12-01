@@ -837489,5 +837489,17 @@
       "Testing"
     ],
     "post": "2026-11-30-how-to-test-all-five-parentbased-sampler-branches-with-local-and-remote-span-contexts"
+  },
+  {
+    "title": "How to Test Observable Metrics at the OpenTelemetry Cardinality Limit",
+    "description": "Test observable counters and gauges around a pinned OpenTelemetry cardinality limit, including callback order changes, overflow values, and recovery after the observed set shrinks.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Go",
+      "Metrics Cardinality",
+      "Monitoring"
+    ],
+    "post": "2026-11-30-how-to-test-observable-metrics-at-the-opentelemetry-cardinality-limit"
   }
 ]

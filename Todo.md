@@ -11860,10 +11860,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-java/issues/5489) · [Documentation](https://opentelemetry.io/docs/specs/otel/metrics/sdk/).
 
-6. How to Test Observable Metrics at the OpenTelemetry Cardinality Limit
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/9943) · [Documentation](https://opentelemetry.io/docs/specs/otel/metrics/sdk/).
-
 7. How to Diagnose OpenTelemetry Baggage Views That Reintroduce Unbounded HTTP Attributes
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-java/issues/7134) · [Documentation](https://github.com/open-telemetry/opentelemetry-java/blob/main/sdk/metrics/src/main/java/io/opentelemetry/sdk/metrics/View.java).
