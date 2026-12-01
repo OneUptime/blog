@@ -22,6 +22,11 @@ Guide / Tutorial
 - Docker Docs: `docker compose exec` - https://docs.docker.com/reference/cli/docker/compose/exec/
 - Docker Docs: `docker compose stop` - https://docs.docker.com/reference/cli/docker/compose/stop/
 - Docker Docs: Volumes / Back up, restore, or migrate data volumes - https://docs.docker.com/engine/storage/volumes/
+- Docker Docs: Compose volume external and name attributes - https://docs.docker.com/reference/compose-file/volumes/
+- Docker Docs: Specify a project name - https://docs.docker.com/compose/how-tos/project-name/
+- Docker Docs: Create a volume - https://docs.docker.com/reference/cli/docker/volume/create/
+- Docker Docs: List containers / volume filter - https://docs.docker.com/reference/cli/docker/container/ls/#volume
+- Docker Docs: Deploy a stack to a swarm - https://docs.docker.com/engine/swarm/stack-deploy/
 - PostgreSQL Docs: `pg_dump` - https://www.postgresql.org/docs/current/app-pgdump.html
 - PostgreSQL Docs: File System Level Backup - https://www.postgresql.org/docs/current/backup-file.html
 
@@ -35,4 +40,14 @@ Guide / Tutorial
 - The post is technically sound after the above corrections.
 - Manual export and redeploy is still a valid workflow even though Portainer now has a built-in stack migration action, because Portainer's migration does not copy persistent volume data.
 - For PostgreSQL specifically, raw file-level volume backups are more version-sensitive than logical backups. `pg_dump` is the safer choice when moving between differing PostgreSQL versions or machine architectures.
-- Docker CLI was not installed in this review workspace, so command validation was performed against official documentation rather than local `--help` output.
+- During the original April review, Docker CLI was not installed in the workspace, so command validation was performed against official documentation.
+
+## Issue 182 Follow-up - 2026-12-01
+
+- Confirmed that changing the Compose project name changes automatically generated volume names, which could leave the restored data unused by the deployed application.
+- Added target configuration inspection before restoration, explicit external-volume mappings, and checks that destination volumes are empty and have no writers. The guide explains that volume creation can reuse an existing volume.
+- Updated deployment verification to use the target project name, inspect actual volume names and mount destinations, and compare recovered database and upload data before switching traffic.
+- Scoped the commands to Docker Standalone with local named volumes, and clarified that source writes must remain stopped for final cutover or be synchronized after a rehearsal.
+- Rechecked the affected guidance against official Docker and Portainer documentation. An independent review found no material issues in the revised workflow.
+- Reproduced the naming behavior with Docker Compose v5.1.4 using `docker compose config --format json` and temporary two-service fixtures. Default mappings changed from `myapp_postgres_data` / `myapp_app_uploads` to `myapp-new_postgres_data` / `myapp-new_app_uploads` when the project changed. Explicit `external: true` plus `name` preserved both original names under either project, with service references retaining their logical keys.
+- These checks rendered Compose configuration only. They did not deploy Portainer, restore a database, or verify live container mounts; those operational checks remain part of the documented migration procedure.

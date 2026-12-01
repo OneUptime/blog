@@ -16,6 +16,8 @@ Moving a stack between environments - from development to staging, staging to pr
 - SSH access or shared storage between hosts
 - Docker CLI access on both hosts
 
+The commands below target Docker Standalone environments using Compose and local named volumes. Docker Swarm needs a separate migration plan for service placement and storage on the nodes that run each task; restoring a local volume on one node does not make its data available on other nodes.
+
 ## Migration Overview
 
 ```bash
@@ -55,7 +57,7 @@ cp docker-compose.yml myapp-stack.yml
 If the stack contains a live database or other write-heavy service, stop the stack first for a file-level backup, or use an application-native backup tool instead. For PostgreSQL, prefer `pg_dump` for a consistent logical backup while the database is running.
 
 ```bash
-# Optional but recommended for file-level backups of live data:
+# Stop all services writing to these volumes before a file-level backup:
 docker compose stop
 
 # List volumes used by the stack:
@@ -75,10 +77,9 @@ docker run --rm \
 
 # Verify backups were created:
 ls -lh /backup/
-
-# If you stopped the stack for backup and want to keep the source online:
-docker compose start
 ```
+
+For the final cutover, keep source writes stopped until the target has been verified and traffic has switched. You can restart the source with `docker compose start` after a rehearsal backup, but any later writes require a fresh consistent backup and restore, or an application-specific synchronization procedure, before cutover.
 
 ## Step 3: Transfer Files to Target Host
 
@@ -94,14 +95,38 @@ rsync -avz --progress /backup/ user@target-host:/backup/
 
 ## Step 4: Restore Volumes on the Target Host
 
-On the target host, before deploying the stack:
+Before restoring, choose the target stack/project name and identify the actual Docker volume names that the target Compose configuration will use. By default, Compose prefixes a logical volume key with the project name: `postgres_data` becomes `myapp_postgres_data` for project `myapp`, but `myapp-new_postgres_data` for project `myapp-new`. Restoring into the former does not populate the latter.
+
+The examples below retain `myapp_postgres_data` and `myapp_app_uploads` on the target host. Apply the explicit mappings in Step 5 to your target YAML **before restoring**, then render it with the project name and environment variables you will use in Portainer:
 
 ```bash
-# Create volumes (Docker creates them on stack deploy, but we need them first):
+cd /opt/stacks/myapp/
+TARGET_PROJECT=myapp-new # Replace with the target stack's Compose project name.
+docker compose -p "$TARGET_PROJECT" -f docker-compose.yml config
+```
+
+Check the resolved `volumes` entries and each service's volume references. Replace the example names throughout the restore commands and mappings if your application uses different volumes. See Docker's [project name rules](https://docs.docker.com/compose/how-tos/project-name/) and [`docker compose config` reference](https://docs.docker.com/reference/cli/docker/compose/config/).
+
+On the target host, create the selected volumes and inspect them before writing anything:
+
+```bash
 docker volume create myapp_postgres_data
 docker volume create myapp_app_uploads
 
-# Restore volume data:
+# Inspect the volumes, their container consumers, and their existing contents:
+for volume in myapp_postgres_data myapp_app_uploads; do
+  docker volume inspect "$volume"
+  docker ps -a --filter "volume=$volume"
+  docker run --rm \
+    --mount "type=volume,source=$volume,target=/target,readonly,volume-nocopy" \
+    alpine ls -la /target
+done
+```
+
+[`docker volume create`](https://docs.docker.com/reference/cli/docker/volume/create/) can reuse an existing volume, so success does not mean the volume is empty. Confirm the Docker host, names, drivers, and contents are correct. Proceed only when both are the intended empty destination volumes, with no target service writing to them. Stop any consumers and prevent restarts during restoration. If a volume already contains data, investigate or choose a new empty volume and update the mapping; do not extract an archive over it.
+
+```bash
+# Restore only after the checks above; replace filenames with your backup files:
 docker run --rm \
   -v myapp_postgres_data:/target \
   -v /backup:/backup:ro \
@@ -112,15 +137,29 @@ docker run --rm \
   -v /backup:/backup:ro \
   alpine tar xzf /backup/app_uploads_20240101.tar.gz -C /target
 
-# Verify contents:
+# Verify both restored volumes:
 docker run --rm -v myapp_postgres_data:/vol alpine ls -la /vol
+docker run --rm -v myapp_app_uploads:/vol alpine ls -la /vol
 ```
 
 ## Step 5: Deploy the Stack in Portainer (Target)
 
 1. In Portainer, select the target environment.
-2. Navigate to **Stacks** → **Add stack**.
-3. Paste the exported Compose YAML.
+2. Navigate to **Stacks** → **Add stack** and enter the target stack name chosen in Step 4.
+3. Paste the target Compose YAML, including the volume mappings checked before restoration. For the pre-created volumes in this example, merge these entries into its existing top-level `volumes` section:
+
+```yaml
+volumes:
+  postgres_data:
+    external: true
+    name: myapp_postgres_data
+  app_uploads:
+    external: true
+    name: myapp_app_uploads
+```
+
+The keys `postgres_data` and `app_uploads` must match the logical volume keys used by your services; keep their existing container mount paths. The `name` values must match the actual volumes restored in Step 4. Explicit names are independent of the project name. With `external: true`, Compose requires the named volumes to exist and fails if they are missing. Remove other attributes such as `driver`, `driver_opts`, or `labels` from these external entries; provision those settings when creating the volumes instead. See Docker's [`external` and `name` rules](https://docs.docker.com/reference/compose-file/volumes/).
+
 4. Configure environment variables for the target environment:
 
 ```text
@@ -133,24 +172,30 @@ DB_PASSWORD=production_password
 API_URL=https://api.example.com
 ```
 
-5. Click **Deploy the stack**.
+5. Confirm the YAML and environment values match the configuration checked in Step 4, then click **Deploy the stack**.
 
 ## Step 6: Verify the Migration
 
-```bash
-# Check all containers are running:
-docker ps --filter "label=com.docker.compose.project=myapp"
+On the target host, use the deployed stack's actual Compose project name and the same target YAML and environment values. Check every named mount, including both its Docker volume name and container destination, against the volumes restored in Step 4:
 
-# Test the application:
-curl https://api.example.com/health
+```bash
+cd /opt/stacks/myapp/
+TARGET_PROJECT=myapp-new # Replace with the deployed target project name.
+docker compose -p "$TARGET_PROJECT" -f docker-compose.yml ps -a
+
+docker compose -p "$TARGET_PROJECT" -f docker-compose.yml ps -aq | \
+  xargs docker inspect --format \
+  '{{.Name}}{{range .Mounts}}{{if eq .Type "volume"}}{{printf "\n  %s -> %s" .Name .Destination}}{{end}}{{end}}'
 
 # Check the database contains migrated data:
-cd /opt/stacks/myapp/
-docker compose exec -T postgres psql -U appuser -d myapp -c "SELECT count(*) FROM users;"
+docker compose -p "$TARGET_PROJECT" -f docker-compose.yml exec -T postgres \
+  psql -U appuser -d myapp -c "SELECT count(*) FROM users;"
 
-# Compare row counts with source:
-# (run same query on source and compare)
+# Test the target directly before changing production routing:
+curl https://target-api.example.com/health
 ```
+
+Use your target's test address and your application's service, database, and table names. If no containers are listed, confirm the environment and project name before continuing. The PostgreSQL data mount must use `myapp_postgres_data`, and the application's uploads mount must use `myapp_app_uploads` in this example. A healthy container alone does not prove that recovered data is present. Compare database counts and representative records, plus uploaded files or checksums, against the source at the backup/cutover point. Switch traffic only after both the mounted volumes and recovered application data have been verified.
 
 ## Step 7: Environment-Specific Configuration Changes
 
@@ -176,4 +221,4 @@ Set correct values in Portainer's environment variables for each stack.
 
 ## Conclusion
 
-Migrating a stack between Portainer environments requires three components: the Compose YAML configuration, environment-specific variable values, and volume data backups. Export the Compose file from the source, backup volumes using a temporary Alpine container, transfer both to the target host, restore volumes before deploying, and then create the stack in Portainer with target-appropriate environment variables. For stacks deployed from Git, only the volume data and environment variable changes are needed - the Compose file is already versioned in the repository.
+Migrating a stack between Portainer environments requires three components: the Compose YAML configuration, environment-specific variable values, and consistent volume data backups. Identify the target volume names before restoring, map the services to those volumes, and verify their actual mounts and recovered data before switching traffic. For stacks deployed from Git, commit any target-specific volume mappings to the Compose configuration used for deployment as well as transferring the data and environment settings.
