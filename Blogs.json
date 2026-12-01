@@ -837501,5 +837501,16 @@
       "Monitoring"
     ],
     "post": "2026-11-30-how-to-test-observable-metrics-at-the-opentelemetry-cardinality-limit"
+  },
+  {
+    "title": "How to Test Prometheus Federation with curl and Correctly Encoded match[] Parameters",
+    "description": "Test a Prometheus federation selector with correctly encoded curl requests, distinguish empty data from HTTP failures, and carry the verified selector into scrape configuration.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Observability",
+      "Monitoring"
+    ],
+    "post": "2026-11-30-how-to-test-prometheus-federation-with-curl-and-correctly-encoded-match-parameters"
   }
 ]

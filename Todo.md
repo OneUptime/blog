@@ -12106,10 +12106,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Prometheus Federation
 
-1. How to Test Prometheus Federation with curl and Correctly Encoded match[] Parameters
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/tdg74m) · [Documentation](https://prometheus.io/docs/prometheus/latest/federation/).
-
 5. How to Expose Remote-Write-Ingested Metrics Through a Prometheus Federation Endpoint
 
     Research: [Source](https://stackoverflow.com/questions/77080570/scrape-metrics-from-prometheus-that-were-written-with-remote-write) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
