@@ -16234,10 +16234,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/moby/buildkit/issues/7185) · [Documentation 1](https://github.com/moby/buildkit/blob/v0.35.0/docs/proxy.md) · [Documentation 2](https://github.com/moby/buildkit/releases/tag/v0.31.0).
 
-13. How to Diagnose Rootless BuildKit Failures Caused by Blocked User-Namespace Creation
-
-    Research: [Source 1](https://www.reddit.com/r/openshift/comments/1i6jlx6) · [Source 2](https://github.com/rootless-containers/rootlesskit/issues/198) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/rootless.md).
-
 14. How to Diagnose Rootless BuildKit proc Mount Errors When Process Sandboxing Is Enabled
 
     Research: [Source](https://github.com/moby/buildkit/issues/4073) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/rootless.md).

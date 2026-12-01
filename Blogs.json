@@ -834145,5 +834145,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-configure-an-internal-http-registry-for-rootless-buildkit-without-mixing-tls-options"
+  },
+  {
+    "title": "How to Diagnose Rootless BuildKit Failures Caused by Blocked User-Namespace Creation",
+    "description": "Locate rootless BuildKit startup failures at the namespace, UID mapping, or container policy layer before changing snapshotters or host security settings.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "BuildKit",
+      "Linux",
+      "Troubleshooting",
+      "Security"
+    ],
+    "post": "2026-12-01-how-to-diagnose-rootless-buildkit-failures-caused-by-blocked-user-namespace-creation"
   }
 ]
