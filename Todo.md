@@ -10110,10 +10110,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/77991192/how-to-retrieve-resource-attributes-whilst-using-opentelemetry-node-js-sdk) · [Documentation 1](https://open-telemetry.github.io/opentelemetry-js/interfaces/_opentelemetry_resources.Resource.html) · [Documentation 2](https://opentelemetry.io/docs/languages/js/resources/).
 
-7. How to Represent Multiple Monitored Hosts with Separate Python MeterProvider Resources
-
-    Research: [Source](https://stackoverflow.com/questions/77447399/how-to-implement-opentelemetry-resource-in-python) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/resource/sdk.md).
-
 8. How to Keep Request Tenant IDs Out of Process-Wide OpenTelemetry Resources
 
     Research: [Source](https://stackoverflow.com/questions/79072721/do-the-opentelemetry-spec-docs-recommend-require-otlp-consumer-behavior-for-attr) · [Documentation](https://opentelemetry.io/docs/specs/otel/resource/data-model/).

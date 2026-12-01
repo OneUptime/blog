@@ -835320,5 +835320,16 @@
       "Configuration"
     ],
     "post": "2026-11-24-how-to-percent-encode-commas-and-equals-signs-in-otel-resource-attributes"
+  },
+  {
+    "title": "How to Represent Multiple Monitored Hosts with Separate Python MeterProvider Resources",
+    "description": "Give each remotely monitored host its own Python MeterProvider resource, verify metric attribution in memory, and manage the providers across polling cycles.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Observability",
+      "Python"
+    ],
+    "post": "2026-11-24-how-to-represent-multiple-monitored-hosts-with-separate-python-meterprovider-resources"
   }
 ]
