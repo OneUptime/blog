@@ -11454,10 +11454,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://community.grafana.com/t/exemplars-not-working/147674) · [Documentation 1](https://grafana.com/docs/mimir/latest/manage/use-exemplars/before-you-begin/) · [Documentation 2](https://github.com/prometheus/client_python/blob/master/docs/content/instrumenting/exemplars.md).
 
-2. How to Keep Grafana Exemplar Markers Aligned When Displaying Latency in Milliseconds
-
-    Research: [Source](https://community.grafana.com/t/grafana-exemplars-scale/69301) · [Documentation](https://grafana.com/docs/grafana/latest/datasources/prometheus/query-editor/).
-
 4. How to Verify That the OpenTelemetry Java Agent Generates Exemplars Before Debugging Grafana
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-java-instrumentation/discussions/13698) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-java-instrumentation) · [Documentation 2](https://opentelemetry.io/docs/specs/otel/metrics/data-model/).

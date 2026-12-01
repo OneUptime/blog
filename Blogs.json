@@ -835473,5 +835473,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-26-how-to-interpret-exemplar-refreshes-for-cumulative-opentelemetry-counters"
+  },
+  {
+    "title": "How to Keep Grafana Exemplar Markers Aligned When Displaying Latency in Milliseconds",
+    "description": "Keep latency queries and exemplar observations in the same unit, then use Grafana formatting to show subsecond durations in milliseconds.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana",
+      "Prometheus",
+      "Exemplars",
+      "Observability"
+    ],
+    "post": "2026-11-26-how-to-keep-grafana-exemplar-markers-aligned-when-displaying-latency-in-milliseconds"
   }
 ]
