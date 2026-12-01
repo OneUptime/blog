@@ -838295,5 +838295,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-fix-ottl-extractpatterns-map-string-errors"
+  },
+  {
+    "title": "Diagnose OTTL Collection Comparisons That Crash the Collector",
+    "description": "Diagnose OTTL collection comparison panics, distinguish runtime failures from valid configuration, and test a cache-based workaround on Collector 0.166.0.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-diagnose-ottl-collection-comparison-crashes"
   }
 ]

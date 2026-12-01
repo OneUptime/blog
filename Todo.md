@@ -9479,11 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-20. How to Diagnose OTTL Collection Comparisons That Crash the Collector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52946) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/README.md).
-
-
 ## Tail Sampling
 
 1. How to Keep Traces Based on One Slow Database Span Instead of Total Trace Duration
