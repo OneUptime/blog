@@ -11777,10 +11777,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://askubuntu.com/questions/1431940/what-are-phased-updates-and-why-does-ubuntu-use-them/1450794) · [Source 2](https://www.reddit.com/r/Ubuntu/comments/1j06byc/the_following_upgrades_have_been_deferred_due_to/) · [Documentation](https://ubuntu.com/server/docs/explanation/software/about-apt-upgrade-and-phased-updates/).
 
-17. How to Store Private APT Repository Credentials in auth.conf Instead of Source URLs
-
-    Research: [Source](https://unix.stackexchange.com/questions/800627/apt-auth-conf-file-with-machine-login-password-fails-on-an-not-findable-extra-ju) · [Documentation](https://manpages.debian.org/trixie/apt/apt_auth.conf.5.en.html).
-
 18. How to Diagnose APT Authentication Failures Caused by Protocol and Path Matching
 
     Research: [Source](https://www.reddit.com/r/debian/comments/l19q1i) · [Documentation](https://manpages.debian.org/trixie/apt/apt_auth.conf.5.en.html).
