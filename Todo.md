@@ -16230,10 +16230,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/moby/buildkit/issues/7176) · [Documentation 1](https://docs.docker.com/build/cache/invalidation/) · [Documentation 2](https://github.com/moby/buildkit/blob/master/cache/contenthash/checksum.go).
 
-10. How to Diagnose BuildKit Registry Login Failures at a Separate OAuth Token Endpoint
-
-    Research: [Source 1](https://github.com/moby/buildkit/issues/6416) · [Source 2](https://github.com/moby/buildkit/issues/4808) · [Documentation 1](https://github.com/moby/buildkit/blob/master/docs/buildkitd.toml.md) · [Documentation 2](https://github.com/moby/buildkit/blob/master/docs/reference/buildctl.md).
-
 11. How to Configure an Internal HTTP Registry for Rootless BuildKit Without Mixing TLS Options
 
     Research: [Source](https://github.com/moby/buildkit/issues/5429) · [Documentation](https://github.com/moby/buildkit/blob/master/docs/buildkitd.toml.md).

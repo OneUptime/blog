@@ -834122,5 +834122,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-load-internal-registry-ca-certificates-from-the-correct-rootless-buildkit-configuration"
+  },
+  {
+    "title": "How to Diagnose BuildKit Registry Login Failures at a Separate OAuth Token Endpoint",
+    "description": "Trace BuildKit token-fetch failures to the correct client process and authorization hostname, including the registry-keyed TLS configuration used by buildctl.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "BuildKit",
+      "Docker",
+      "Authentication",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-diagnose-buildkit-registry-login-failures-at-a-separate-oauth-token-endpoint"
   }
 ]
