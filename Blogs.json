@@ -837370,5 +837370,17 @@
       "Package Management"
     ],
     "post": "2026-11-30-how-to-refresh-offline-apt-indexes-before-requesting-newly-available-packages"
+  },
+  {
+    "title": "How to Reject Mismatched Certificate and Private-Key Updates During a TLS Reload",
+    "description": "Validate a complete certificate generation before publishing it to a Go TLS cache, reject mismatched keys, and preserve the last usable pair when reloads fail.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Go",
+      "TLS",
+      "Kubernetes",
+      "Certificate Rotation"
+    ],
+    "post": "2026-11-30-how-to-reject-mismatched-certificate-and-private-key-updates-during-a-tls-reload"
   }
 ]
