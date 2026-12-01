@@ -114,7 +114,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Kubernetes
 
-1. How to Fix Kubernetes 1.36 Rejections of Non-Canonical IP Addresses and CIDRs
 2. How to Mount Models and Static Assets from an OCI Registry with Kubernetes 1.36 Image Volumes
 3. How to Diagnose Unhealthy GPUs and DRA Devices from `allocatedResourcesStatus` in Pod Status
 4. How to Use Kubelet PSI Metrics to Detect CPU, Memory, and I/O Stalls Before Node Evictions

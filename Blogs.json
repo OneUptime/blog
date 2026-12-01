@@ -834504,5 +834504,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-pgbadger-tools-explain-slowest-query-scripts"
+  },
+  {
+    "title": "How to Fix Kubernetes 1.36 Rejections of Non-Canonical IP Addresses and CIDRs",
+    "description": "Diagnose Kubernetes 1.36 IP and CIDR validation failures, correct manifests without changing network intent, and distinguish legacy update allowances from new-object validation.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Networking",
+      "CIDR",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-kubernetes-136-strict-ip-cidr-validation"
   }
 ]
