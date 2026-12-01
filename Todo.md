@@ -112,7 +112,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## pgBadger
 
-33. How to Troubleshoot Truncated Multiline SQL in pgBadger Reports
 34. How to Produce pgBadger HTML and JSON Reports from One Saved Binary Analysis
 35. How to Resolve Perl 5.42 Precedence Errors When Running pgBadger
 36. How to Configure PostgreSQL Log Message Language for pgBadger Compatibility

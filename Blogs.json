@@ -834430,5 +834430,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-pgbadger-connection-counts-concurrent-sessions"
+  },
+  {
+    "title": "How to Troubleshoot Truncated Multiline SQL in pgBadger Reports",
+    "description": "Distinguish lost SQL continuation lines from query-length clipping in pgBadger, verify retained samples, and rebuild reports from complete raw logs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "PostgreSQL",
+      "PgBadger",
+      "Troubleshooting",
+      "Logging"
+    ],
+    "post": "2026-11-29-pgbadger-truncated-multiline-sql"
   }
 ]
