@@ -834229,5 +834229,17 @@
       "Incident Management"
     ],
     "post": "2026-12-01-how-to-temporarily-disable-zerolog-sampling-during-an-incident-and-restore-it-afterwards"
+  },
+  {
+    "title": "How to Distinguish Zerolog Sampler Drops from a Full Nonblocking Writer Buffer",
+    "description": "Measure intentional Zerolog sampling separately from diode writer overwrites and downstream write errors, using counters at the stage where each loss occurs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Go",
+      "Zerolog",
+      "Logging",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-distinguish-zerolog-sampler-drops-from-a-full-nonblocking-writer-buffer"
   }
 ]
