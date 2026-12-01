@@ -833996,5 +833996,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-inspect-daemonset-controllerrevisions-before-rolling-back-a-broken-agent-image"
+  },
+  {
+    "title": "How to Find DaemonSet Pods Still Running an Old Image Under the OnDelete Strategy",
+    "description": "Audit DaemonSet Pod images against the saved template under OnDelete and verify controlled replacements without confusing readiness with version convergence.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-find-daemonset-pods-still-running-an-old-image-under-the-ondelete-strategy"
   }
 ]

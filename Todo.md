@@ -16104,10 +16104,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/29229) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
 
-9. How to Find DaemonSet Pods Still Running an Old Image Under the OnDelete Strategy
-
-    Research: [Source](https://stackoverflow.com/questions/52866960/kubernetes-how-to-gracefully-delete-pods-in-daemonset) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Documentation 2](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
-
 10. How to Confirm Which DaemonSet Pods Remain After kubectl drain --ignore-daemonsets
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/12770yi) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
