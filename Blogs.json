@@ -836678,5 +836678,17 @@
       "Pod Security"
     ],
     "post": "2026-11-29-kubernetes-supplemental-groups-policy-strict"
+  },
+  {
+    "title": "How to Prefer Same-Node Service Endpoints with `trafficDistribution` Without Assuming Guaranteed Locality",
+    "description": "Configure PreferSameNode Service routing, inspect EndpointSlice hints, and test node, zone, and cluster fallback without treating a preference as a locality guarantee.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Networking",
+      "Service",
+      "Performance"
+    ],
+    "post": "2026-11-29-kubernetes-traffic-distribution-prefer-same-node"
   }
 ]
