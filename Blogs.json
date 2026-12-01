@@ -834193,5 +834193,17 @@
       "Observability"
     ],
     "post": "2026-12-01-how-to-count-zap-sampling-drops-with-samplerhook-without-re-logging-each-dropped-entry"
+  },
+  {
+    "title": "How to Avoid Expensive Field Construction for Log Entries That Zap Will Sample Out",
+    "description": "Use Zap Logger.Check and CheckedEntry.Write to avoid expensive field work for sampled-out entries, and test the difference from a level-only guard.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Go",
+      "Zap",
+      "Logging",
+      "Performance"
+    ],
+    "post": "2026-12-01-how-to-avoid-expensive-field-construction-for-log-entries-that-zap-will-sample-out"
   }
 ]

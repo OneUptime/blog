@@ -15970,10 +15970,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Log Sampling
 
-4. How to Avoid Expensive Field Construction for Log Entries That Zap Will Sample Out
-
-    Research: [Source](https://github.com/uber-go/zap/discussions/1113) · [Documentation](https://pkg.go.dev/go.uber.org/zap).
-
 5. How to Keep Error Logs Unsampled While Applying Zerolog Burst Sampling to Debug Output
 
     Research: [Source 1](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Source 2](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://github.com/rs/zerolog/blob/master/README.md).
