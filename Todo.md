@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-6. How to Extract URL Components with OTTL Without Publishing Embedded Credentials
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/32433) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
-
 7. How to Handle NaN Metric Points in OTTL Before Exporting to InfluxDB
 
     Research: [Source](https://stackoverflow.com/questions/79862853/opentelemetry-collector-with-prometheus-receiver-nan-values-to-influxdb-exporter) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).

@@ -838126,5 +838126,18 @@
       "Log Processing"
     ],
     "post": "2026-12-01-lowercase-ottl-attribute-keys-converter-functions"
+  },
+  {
+    "title": "Extract URL Components with OTTL Without Exporting Credentials",
+    "description": "Extract selected URL components with OTTL while removing raw copies, suppressing credential-bearing parse errors, and testing exported records.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Data Privacy",
+      "URL Parsing"
+    ],
+    "post": "2026-12-01-extract-ottl-url-components-without-credentials"
   }
 ]
