@@ -837265,5 +837265,16 @@
       "Monitoring"
     ],
     "post": "2026-11-30-how-to-identify-prometheus-federation-gaps-that-will-not-replay-after-a-network-outage"
+  },
+  {
+    "title": "How to Include Recording Rules Without a Job Label in Prometheus Federation",
+    "description": "Find recording-rule results excluded by job-based federation selectors, inspect their stored labels, and include the intended aggregates without broadening the scrape unnecessarily.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Observability"
+    ],
+    "post": "2026-11-30-how-to-include-recording-rules-without-a-job-label-in-prometheus-federation"
   }
 ]

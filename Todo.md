@@ -12186,10 +12186,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/tdg74m) · [Documentation](https://prometheus.io/docs/prometheus/latest/federation/).
 
-2. How to Include Recording Rules Without a Job Label in Prometheus Federation
-
-    Research: [Source](https://stackoverflow.com/questions/39249048/how-to-scrape-all-metrics-from-a-federate-endpoint/62982221) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/).
-
 5. How to Expose Remote-Write-Ingested Metrics Through a Prometheus Federation Endpoint
 
     Research: [Source](https://stackoverflow.com/questions/77080570/scrape-metrics-from-prometheus-that-were-written-with-remote-write) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
