@@ -9481,10 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-3. How to Test Tail-Sampling Latency Boundaries at Both Thresholds
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/43948) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
-
 4. How to Keep Debug-Flagged Requests with Tail Sampling Without Changing Every Service
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1vk2v5t/how_do_you_debug_a_specific_request_when_the/) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).

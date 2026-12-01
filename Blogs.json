@@ -838333,5 +838333,18 @@
       "Distributed Tracing"
     ],
     "post": "2026-12-01-exclude-async-work-tail-sampling-latency"
+  },
+  {
+    "title": "Test Tail-Sampling Latency Boundaries and Span Order",
+    "description": "Test both latency thresholds with nanosecond fixtures and span permutations, exposing millisecond truncation and an upper-bound defect in Collector 0.166.0.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Distributed Tracing",
+      "Latency"
+    ],
+    "post": "2026-12-01-test-tail-sampling-latency-threshold-boundaries"
   }
 ]
