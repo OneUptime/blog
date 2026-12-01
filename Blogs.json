@@ -834063,5 +834063,16 @@
       "Air-Gapped"
     ],
     "post": "2026-12-01-how-to-bootstrap-a-buildx-builder-from-a-mirrored-buildkit-image-without-docker-hub-access"
+  },
+  {
+    "title": "How to Use a Local OCI Layout as a Named BuildKit Context for Disconnected Builds",
+    "description": "Supply a transferred OCI image layout to Buildx as a digest-pinned named context, avoiding assumptions about images loaded into a separate Docker image store.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Docker",
+      "BuildKit",
+      "Air-Gapped"
+    ],
+    "post": "2026-12-01-how-to-use-a-local-oci-layout-as-a-named-buildkit-context-for-disconnected-builds"
   }
 ]
