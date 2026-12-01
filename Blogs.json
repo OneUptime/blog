@@ -837125,5 +837125,16 @@
       "Monitoring"
     ],
     "post": "2026-11-30-how-to-diagnose-an-entire-prometheus-federation-scrape-rejected-by-sample-limit"
+  },
+  {
+    "title": "How to Diagnose an OpenTelemetry Sampling Environment Variable Overridden by Go WithSampler",
+    "description": "Reproduce why Go WithSampler takes precedence over OTEL_TRACES_SAMPLER, distinguish startup configuration from live updates, and verify the effective root-span decision locally.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Go",
+      "Sampling"
+    ],
+    "post": "2026-11-30-how-to-diagnose-an-opentelemetry-sampling-environment-variable-overridden-by-go-withsampler"
   }
 ]

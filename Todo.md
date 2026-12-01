@@ -11871,10 +11871,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/issues/6058) · [Documentation](https://github.com/open-telemetry/opentelemetry-go/blob/main/sdk/trace/sampling.go).
 
-12. How to Diagnose an OpenTelemetry Sampling Environment Variable Overridden by Go WithSampler
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/3851) · [Documentation](https://github.com/open-telemetry/opentelemetry-go/blob/main/sdk/trace/provider.go).
-
 13. How to Verify a Python Custom Sampler Entry Point Is Loaded by opentelemetry-instrument
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/3851) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/trace/sampling.py) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/_configuration/__init__.py).
