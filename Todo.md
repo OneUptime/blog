@@ -11831,10 +11831,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Head Sampling
 
-1. How to Diagnose Python Spans That Disappear Only When curl Sends traceparent Ending in 00
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/4430) · [Documentation](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/trace/sampling.py).
-
 2. How to Stop Sampling New Root Traces While Continuing Sampled Upstream Traces
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/5884) · [Documentation](https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/).
