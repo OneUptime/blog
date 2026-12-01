@@ -10600,10 +10600,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/coredns/coredns/issues/5035) · [Documentation](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/).
 
-6. How to Test CoreDNS Behavior During Kubernetes API Outages Without Restarting Its Pods
-
-    Research: [Source](https://github.com/coredns/coredns/issues/4199) · [Documentation](https://coredns.io/plugins/kubernetes/).
-
 10. How to Bound Stale CoreDNS Answers During an Upstream DNS Outage
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1l3taht) · [Documentation](https://coredns.io/plugins/cache/).

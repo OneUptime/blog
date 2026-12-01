@@ -835354,5 +835354,16 @@
       "JavaScript"
     ],
     "post": "2026-11-24-how-to-share-opentelemetry-resource-metadata-with-application-logging-without-a-global-getresource-api"
+  },
+  {
+    "title": "How to Test CoreDNS Behavior During Kubernetes API Outages Without Restarting Its Pods",
+    "description": "Test a synchronized CoreDNS replica through an API interruption, distinguish watched objects from DNS response caching, and verify recovery without replacing the process.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CoreDNS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-test-coredns-behavior-during-kubernetes-api-outages-without-restarting-its-pods"
   }
 ]
