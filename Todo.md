@@ -16053,10 +16053,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Liveness Probes
 
-4. How to Stop Kubernetes HTTP Liveness Probes from Producing Broken-Pipe Logs on Large Responses
-
-    Research: [Source](https://stackoverflow.com/questions/75099674/kubernetes-liveness-httpget-probe-closes-the-connection-before-reading-the-ent) · [Documentation](https://github.com/kubernetes/kubernetes/blob/master/pkg/probe/http/http.go).
-
 5. How to Verify That a Changed Liveness Probe Reached Every StatefulSet Pod
 
     Research: [Source](https://stackoverflow.com/questions/70836362/pods-in-statefulset-still-terminating-after-the-old-liveness-probe-time) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/).
