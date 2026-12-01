@@ -834840,5 +834840,17 @@
       "Observability"
     ],
     "post": "2026-11-22-promql-preserve-unmatched-hardware-sensors"
+  },
+  {
+    "title": "How to Distinguish PromQL Threshold-Breach Samples from Resampled Time Steps",
+    "description": "Separate counts of stored threshold-breaching samples from counts of PromQL evaluation steps, and choose an appropriate query or raw-sample calculation.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-11-22-promql-threshold-samples-versus-time-steps"
   }
 ]
