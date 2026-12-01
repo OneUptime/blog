@@ -837596,5 +837596,18 @@
       "DBA"
     ],
     "post": "2026-11-30-oracle-ora-12516-processes-sessions-handlers-leaks"
+  },
+  {
+    "title": "ORA-65096 When Creating an Oracle User: Are You in `CDB$ROOT` Instead of the Target PDB?",
+    "description": "Diagnose ORA-65096 by checking the current Oracle container, choosing a local or common user deliberately, and creating a minimally privileged account in the target PDB.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Oracle Database",
+      "Troubleshooting",
+      "User Management",
+      "PDB",
+      "DBA"
+    ],
+    "post": "2026-11-30-oracle-ora-65096-root-target-pdb"
   }
 ]
