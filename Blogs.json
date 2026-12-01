@@ -834205,5 +834205,17 @@
       "Performance"
     ],
     "post": "2026-12-01-how-to-avoid-expensive-field-construction-for-log-entries-that-zap-will-sample-out"
+  },
+  {
+    "title": "How to Keep Error Logs Unsampled While Applying Zerolog Burst Sampling to Debug Output",
+    "description": "Apply a Zerolog burst sampler only to Debug events, preserve Error events at the sampling stage, and verify the policy with an executable mixed-severity fixture.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Go",
+      "Zerolog",
+      "Logging",
+      "Observability"
+    ],
+    "post": "2026-12-01-how-to-keep-error-logs-unsampled-while-applying-zerolog-burst-sampling-to-debug-output"
   }
 ]

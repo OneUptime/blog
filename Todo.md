@@ -15970,10 +15970,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Log Sampling
 
-5. How to Keep Error Logs Unsampled While Applying Zerolog Burst Sampling to Debug Output
-
-    Research: [Source 1](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Source 2](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://github.com/rs/zerolog/blob/master/README.md).
-
 6. How to Temporarily Disable Zerolog Sampling During an Incident and Restore It Afterwards
 
     Research: [Source](https://www.reddit.com/r/devops/comments/udgohy) · [Documentation](https://github.com/rs/zerolog/blob/master/README.md).
