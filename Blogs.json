@@ -838423,5 +838423,18 @@
       "Distributed Tracing"
     ],
     "post": "2026-12-01-preserve-rare-trace-patterns-adaptive-fingerprints"
+  },
+  {
+    "title": "Choose any_span or same_span in Adaptive Tail Sampling",
+    "description": "Test whether adaptive tail-sampling conditions may match different spans or must match one span, using a payment-error fixture with exact output checks.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Adaptive Sampling",
+      "OTTL"
+    ],
+    "post": "2026-12-01-adaptive-tail-sampling-any-span-same-span"
   }
 ]
