@@ -838307,5 +838307,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-diagnose-ottl-collection-comparison-crashes"
+  },
+  {
+    "title": "Keep Traces with One Slow Database Span Using OTTL",
+    "description": "Retain traces when one PostgreSQL client span takes at least 250ms, using a same-span OTTL condition and tests that reject slow unrelated work.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Tail Sampling",
+      "Tracing"
+    ],
+    "post": "2026-12-01-tail-sample-traces-one-slow-database-span"
   }
 ]

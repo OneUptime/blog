@@ -9481,10 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-1. How to Keep Traces Based on One Slow Database Span Instead of Total Trace Duration
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/33034) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
-
 2. How to Exclude Asynchronous Follow-Up Work from Tail-Sampling Latency Decisions
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/24912) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
