@@ -834657,5 +834657,16 @@
       "Monitoring"
     ],
     "post": "2026-11-21-prometheus-dependent-recording-rule-order"
+  },
+  {
+    "title": "How to Exclude Maintenance Targets from a Prometheus Alerting Rule with `unless`",
+    "description": "Exclude explicitly marked maintenance targets with PromQL unless while preserving target identity and testing maintenance state transitions.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Alerting"
+    ],
+    "post": "2026-11-21-prometheus-maintenance-unless"
   }
 ]
