@@ -834745,5 +834745,16 @@
       "Alerting"
     ],
     "post": "2026-11-21-validate-prometheus-rule-yaml-promql-promtool"
+  },
+  {
+    "title": "How to Find Operator-Created Images That Zarf Cannot Discover by Rendering Helm Charts",
+    "description": "Build a complete Zarf image inventory by combining rendered-chart discovery with Operator configuration, observed Pods, lifecycle tests, and offline verification.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Helm",
+      "Air-Gapped"
+    ],
+    "post": "2026-11-21-zarf-discover-operator-created-images"
   }
 ]
