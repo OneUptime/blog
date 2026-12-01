@@ -837300,5 +837300,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-30-how-to-make-apt-update-jobs-return-a-failure-when-any-repository-refresh-fails"
+  },
+  {
+    "title": "How to Make Offline APT Installations Fail When Required Packages Are Missing from the Cache",
+    "description": "Use APT's no-download mode with missing-package recovery disabled to reject incomplete offline installations, preserve failure status, and distinguish a cache check from a simulated dependency plan.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "APT",
+      "Debian",
+      "Linux",
+      "Package Management"
+    ],
+    "post": "2026-11-30-how-to-make-offline-apt-installations-fail-when-required-packages-are-missing-from-the-cache"
   }
 ]
