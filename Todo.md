@@ -15970,10 +15970,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Log Sampling
 
-9. How to Explain Why Vector Transaction Sampling Does Not Keep the Configured Percentage of Log Lines
-
-    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
-
 10. How to Keep Critical Events Out of Vector Sampling with an Explicit Exclusion Condition
 
     Research: [Source](https://www.reddit.com/r/devops/comments/udgohy) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).

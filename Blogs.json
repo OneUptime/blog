@@ -834252,5 +834252,16 @@
       "Observability"
     ],
     "post": "2026-12-01-how-to-sample-all-logs-for-a-transaction-together-with-vector-key-field"
+  },
+  {
+    "title": "How to Explain Why Vector Transaction Sampling Does Not Keep the Configured Percentage of Log Lines",
+    "description": "Explain the difference between transaction retention and log-line retention in Vector key-based sampling, and measure the effect of uneven transaction sizes with a reproducible fixture.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Vector",
+      "Logging",
+      "Observability"
+    ],
+    "post": "2026-12-01-how-to-explain-why-vector-transaction-sampling-does-not-keep-the-configured-percentage-of-log-lines"
   }
 ]
