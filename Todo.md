@@ -12287,10 +12287,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://www.reddit.com/r/kubernetes/comments/10mcnpb) · [Source 2](https://www.reddit.com/r/selfhosted/comments/1u81i2x/how_do_you_secureconnect_to_prometheus_endpoints/) · [Documentation 1](https://prometheus.io/docs/operating/security/) · [Documentation 2](https://nginx.org/en/docs/http/ngx_http_core_module.html#location).
 
-20. How to Detect Aging Federated Samples While the Prometheus Federation Target Is Still Up
-
-    Research: [Source 1](https://github.com/prometheus/prometheus/issues/5302) · [Source 2](https://stackoverflow.com/questions/65487007/prometheus-fedration-cluster-data-synchronization-logic) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
-
 ## OTLP Exporters
 
 1. How to Fix Ignored Signal-Specific OTLP Environment Variables in Manually Configured .NET SDKs

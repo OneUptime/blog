@@ -837089,5 +837089,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-30-how-to-configure-staleness-tracking-for-timestamped-prometheus-federation-samples"
+  },
+  {
+    "title": "How to Detect Aging Federated Samples While the Prometheus Federation Target Is Still Up",
+    "description": "Measure the age of preserved federation sample timestamps, gate freshness alerts on link health, and cover the missing-series state when old samples leave query results.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Federation",
+      "Alerting",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-30-how-to-detect-aging-federated-samples-while-the-prometheus-federation-target-is-still-up"
   }
 ]
