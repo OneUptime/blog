@@ -836772,5 +836772,16 @@
       "Security"
     ],
     "post": "2026-11-29-pino-redact-hyphenated-case-sensitive-headers"
+  },
+  {
+    "title": "How to Verify Pino Redaction Covers Child Logger Bindings as Well as Per-Call Objects",
+    "description": "Test inherited Pino redaction across child bindings, per-call objects, and grandchildren, including raw-line checks and child policy override pitfalls.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Node.js",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-pino-redaction-child-bindings-per-call-objects"
   }
 ]

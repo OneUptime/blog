@@ -11963,10 +11963,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/pinojs/pino/issues/1815) · [Documentation 1](https://github.com/pinojs/pino/blob/main/docs/redaction.md) · [Documentation 2](https://github.com/pinojs/pino/blob/main/docs/api.md).
 
-14. How to Verify Pino Redaction Covers Child Logger Bindings as Well as Per-Call Objects
-
-    Research: [Source](https://github.com/pinojs/pino/issues/847) · [Documentation 1](https://github.com/pinojs/pino/blob/main/docs/redaction.md) · [Documentation 2](https://github.com/pinojs/pino/blob/main/docs/api.md).
-
 15. How to Redact urllib3 URL Secrets Stored in Python LogRecord.args
 
     Research: [Source](https://stackoverflow.com/questions/75929920/redact-sensitive-info-from-urllib3-logger) · [Documentation](https://docs.python.org/3/library/logging.html).
