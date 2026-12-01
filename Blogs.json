@@ -837430,5 +837430,17 @@
       "Certificate Rotation"
     ],
     "post": "2026-11-30-how-to-rotate-go-mtls-client-certificates-without-rebuilding-every-http-client"
+  },
+  {
+    "title": "How to Separate HTTPS Certificate Failures from APT Repository Signature Errors",
+    "description": "Identify whether an APT refresh failed during HTTPS certificate verification or archive authentication, then repair the correct trust configuration without disabling either check.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "APT",
+      "Debian",
+      "TLS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-30-how-to-separate-https-certificate-failures-from-apt-repository-signature-errors"
   }
 ]

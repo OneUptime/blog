@@ -11753,10 +11753,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://www.reddit.com/r/debian/comments/usbwqr) · [Source 2](https://www.reddit.com/r/debian/comments/1li26fk) · [Documentation](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html).
 
-8. How to Separate HTTPS Certificate Failures from APT Repository Signature Errors
-
-    Research: [Source](https://www.reddit.com/r/debian/comments/1g8mdeu) · [Documentation 1](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html).
-
 10. How to Diagnose APT Release Files That Are Not Valid Yet by Checking System Time
 
     Research: [Source 1](https://askubuntu.com/questions/1513255/problem-with-update-archive-ubuntu) · [Source 2](https://askubuntu.com/questions/1569138/ubuntu-server-26-04-install-cant-get-past-mirror-configuration) · [Documentation](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html).
