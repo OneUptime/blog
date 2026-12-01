@@ -834418,5 +834418,17 @@
       "Monitoring"
     ],
     "post": "2026-11-29-pgbadger-query-session-duration-histogram-buckets"
+  },
+  {
+    "title": "Interpret pgBadger Connection Counts and Concurrent Sessions",
+    "description": "Distinguish pgBadger connection events from concurrent database sessions, reproduce a session-peak limitation, and verify current occupancy with pg_stat_activity.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "PostgreSQL",
+      "PgBadger",
+      "Database Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-pgbadger-connection-counts-concurrent-sessions"
   }
 ]
