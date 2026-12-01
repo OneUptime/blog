@@ -836170,5 +836170,16 @@
       "Security"
     ],
     "post": "2026-11-29-dotnet-log-redaction-state-formatted-message"
+  },
+  {
+    "title": "How to Configure DRA Prioritized Alternatives When the Preferred GPU or Device Class Is Unavailable",
+    "description": "Configure ordered DRA device alternatives, distinguish exhausted capacity from a missing DeviceClass, and verify which GPU request Kubernetes allocated.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "GPU",
+      "DRA"
+    ],
+    "post": "2026-11-29-dra-prioritized-alternatives-gpu-device-class"
   }
 ]
