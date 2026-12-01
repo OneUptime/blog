@@ -837694,5 +837694,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-networkpolicy-named-ports-mismatched-workloads"
+  },
+  {
+    "title": "Verify NetworkPolicy endPort Range Enforcement",
+    "description": "Check whether NetworkPolicy port ranges are enforced by validating numeric bounds, checking provider support, and testing allowed and denied destination ports.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Network Policies",
+      "Networking",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-verify-networkpolicy-endport-enforcement"
   }
 ]

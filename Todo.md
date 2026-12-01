@@ -157,7 +157,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## NetworkPolicy
 
-14. NetworkPolicy `endPort` Is Accepted but the Port Range Is Not Enforced: How to Verify CNI Support and Numeric Port Requirements
 15. `curl` Works but `ping` Fails After NetworkPolicy: Why ICMP Is a Bad Test for TCP, UDP, and SCTP Policy
 16. Existing Connections Survive a NetworkPolicy Change: How Conntrack and Plugin Behavior Can Mislead Your Test
 17. Can a New Pod Send Traffic Before Its NetworkPolicy Is Enforced? How to Close the Pod-Startup Isolation Window
