@@ -131,7 +131,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 5. Infisical Cannot Authenticate to Redis: Fix URI Encoding, TLS, ACLs, and Sentinel Settings
 6. How to Put Infisical Behind NGINX or Traefik with the Correct `SITE_URL`, TLS Headers, and Trusted Proxy CIDRs
 7. Self-Hosted Infisical Sends No Invite or MFA Emails: How to Configure and Test SMTP
-8. How to Authenticate the Infisical CLI in Headless CI with Universal Auth and No Browser Login
 9. Infisical Universal Auth Fails: Separate 401 Credential or Lockout Errors from 403 Role and Scope Denials
 10. How to Use Infisical Kubernetes Auth Without Storing a Machine-Identity Client Secret in the Cluster
 11. InfisicalSecret Reports “Unknown Field”: Repair Stale CRDs and Duplicate Operator Installations

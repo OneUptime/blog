@@ -836414,5 +836414,17 @@
       "Migration"
     ],
     "post": "2026-11-29-infisical-boot-migration-failed-diagnostics"
+  },
+  {
+    "title": "How to Authenticate the Infisical CLI in Headless CI with Universal Auth and No Browser Login",
+    "description": "Authenticate the Infisical CLI in CI with machine identity Universal Auth, capture the access token safely, and verify project access without browser login or printing secrets.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "CI/CD",
+      "Security",
+      "DevOps"
+    ],
+    "post": "2026-11-29-infisical-cli-headless-ci-universal-auth"
   }
 ]
