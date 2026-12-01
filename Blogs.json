@@ -836571,5 +836571,17 @@
       "DevOps"
     ],
     "post": "2026-11-29-infisical-shared-per-application-secret-access"
+  },
+  {
+    "title": "Self-Hosted Infisical Sends No Invite or MFA Emails: How to Configure and Test SMTP",
+    "description": "Diagnose missing Infisical invitation and email MFA messages by checking effective SMTP settings, TLS, authentication, sender acceptance, and the application workflow separately.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "SMTP",
+      "Email",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-infisical-smtp-invite-mfa-email-diagnostics"
   }
 ]
