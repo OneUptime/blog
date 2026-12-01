@@ -833963,5 +833963,16 @@
       "Logging"
     ],
     "post": "2026-12-01-how-to-prevent-old-and-new-daemonset-agents-from-sharing-a-writable-cursor-directory-during-surge"
+  },
+  {
+    "title": "How to Diagnose a DaemonSet with DESIRED Zero Before Restarting Controllers",
+    "description": "Separate node eligibility, stale controller status, and Pod creation failures when a Kubernetes DaemonSet reports DESIRED zero.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-diagnose-a-daemonset-with-desired-zero-before-restarting-controllers"
   }
 ]

@@ -16096,10 +16096,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## DaemonSets
 
-4. How to Diagnose a DaemonSet with DESIRED Zero Before Restarting Controllers
-
-    Research: [Source](https://stackoverflow.com/questions/36407449/daemonset-doesnt-create-any-pods) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
-
 5. How to Reconcile DaemonSet numberMisscheduled After Node Label Changes
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/118823) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Documentation 2](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go).
