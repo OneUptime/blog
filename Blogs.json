@@ -836595,5 +836595,17 @@
       "Migration"
     ],
     "post": "2026-11-29-infisical-startup-schema-migration-upgrade"
+  },
+  {
+    "title": "How to Use Infisical `value_wo` and Ephemeral Terraform Resources Without Writing Secrets to State",
+    "description": "Keep Infisical secret values out of Terraform plans and state with ephemeral inputs, ephemeral secret reads, write-only destinations, and explicit rotation revisions.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Terraform",
+      "Security",
+      "Secrets Management"
+    ],
+    "post": "2026-11-29-infisical-terraform-write-only-ephemeral-state"
   }
 ]
