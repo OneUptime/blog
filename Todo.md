@@ -12286,10 +12286,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/54444092/error-requirements-lock-is-out-of-sync-with-requirements-yaml) · [Documentation 1](https://helm.sh/docs/v3/helm/helm_dependency/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
 
-5. How to Cache Vendored Helm Dependencies Using Chart.lock and the Helm Version
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1x1k1y8/any_way_to_speed_up_helm_dependency_builds/) · [Documentation 1](https://helm.sh/docs/v3/helm/helm_dependency/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
-
 6. How to Keep Explicit False Values from Being Replaced by True in Helm Templates
 
     Research: [Source](https://stackoverflow.com/questions/74257084/how-to-pass-false-value-to-helm-default) · [Documentation](https://helm.sh/docs/chart_template_guide/function_list/).
