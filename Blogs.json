@@ -835154,5 +835154,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-detect-readiness-probe-false-positives-caused-by-cross-host-redirects"
+  },
+  {
+    "title": "How to Diagnose CoreDNS Waiting on Kubernetes by Separating API Routing from RBAC Failures",
+    "description": "Separate CoreDNS API connectivity, certificate, authentication, and RBAC problems before changing permissions or restarting DNS.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CoreDNS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-diagnose-coredns-waiting-on-kubernetes-by-separating-api-routing-from-rbac-failures"
   }
 ]

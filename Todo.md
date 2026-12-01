@@ -10656,10 +10656,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/coredns/coredns/issues/8390) · [Documentation 1](https://coredns.io/plugins/log/) · [Documentation 2](https://coredns.io/plugins/cache/).
 
-4. How to Diagnose CoreDNS Waiting on Kubernetes by Separating API Routing from RBAC Failures
-
-    Research: [Source](https://github.com/coredns/coredns/issues/5035) · [Documentation 1](https://coredns.io/plugins/kubernetes/) · [Documentation 2](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/).
-
 5. How to Restore CoreDNS Service Discovery When EndpointSlice List and Watch Permissions Are Missing
 
     Research: [Source](https://github.com/coredns/coredns/issues/5035) · [Documentation](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/).
