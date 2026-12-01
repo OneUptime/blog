@@ -53,7 +53,7 @@ groups:
 
 `unless` keeps left-side elements that have no matching element on the right. It preserves the left-side values and labels, including the scrape address useful for investigation. The `== 1` comparison first removes inactive maintenance markers. These behaviors follow the [PromQL set and comparison operator definitions](https://prometheus.io/docs/prometheus/latest/querying/operators/).
 
-For the samples above, only worker-13 remains. A bare `unless target_maintenance` would also exclude worker-13 because set operators inspect membership, not numeric values. Similarly, `== bool 1` retains zero-valued results and is wrong for this filter.
+For the samples above, only worker-13 remains. Using `unless on (cluster, target) target_maintenance` without filtering the marker value would also exclude worker-13, because set operators inspect membership, not numeric values. Similarly, `== bool 1` retains zero-valued results and is wrong for this filter.
 
 Do not add `group_left` or `group_right`. Set operators already support matching against all matching elements; grouping modifiers apply to arithmetic and comparisons. Multiple maintenance records can therefore suppress the same target without a cardinality error. That does not make contradictory controller records safe: investigate disagreement, since any matching active marker is enough to exclude the target.
 
