@@ -836583,5 +836583,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-infisical-smtp-invite-mfa-email-diagnostics"
+  },
+  {
+    "title": "How to Upgrade Self-Hosted Infisical Safely When Schema Migrations Run at Startup",
+    "description": "Plan a self-hosted Infisical upgrade around startup migrations, rehearse against a restored database, control the application rollout, and recover with a matched image and backup.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "PostgreSQL",
+      "Docker",
+      "Migration"
+    ],
+    "post": "2026-11-29-infisical-startup-schema-migration-upgrade"
   }
 ]

@@ -125,7 +125,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 19. Kubernetes `StorageVersionMigration`: Rewrite Secrets Before Retiring an At-Rest Encryption Key
 ## Infisical
 
-2. How to Upgrade Self-Hosted Infisical Safely When Schema Migrations Run at Startup
 9. Infisical Universal Auth Fails: Separate 401 Credential or Lockout Errors from 403 Role and Scope Denials
 11. InfisicalSecret Reports “Unknown Field”: Repair Stale CRDs and Duplicate Operator Installations
 19. How to Use Infisical `value_wo` and Ephemeral Terraform Resources Without Writing Secrets to State
