@@ -12111,10 +12111,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Node Pressure
 
-1. How to Reproduce Kubelet memory.available from Cgroup Statistics When free Shows Spare RAM
-
-    Research: [Source 1](https://github.com/kubernetes/kubernetes/issues/52386) · [Source 2](https://www.reddit.com/r/kubernetes/comments/1qq8lf7/question_about_eviction_thresholds_and/) · [Documentation](https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/).
-
 3. How to Preserve Default Kubelet Eviction Signals When Overriding One evictionHard Threshold
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/119985) · [Documentation](https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/).

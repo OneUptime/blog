@@ -836916,5 +836916,16 @@
       "Kubernetes Security"
     ],
     "post": "2026-11-29-replace-nodes-proxy-fine-grained-kubelet-permissions"
+  },
+  {
+    "title": "How to Reproduce Kubelet memory.available from Cgroup Statistics When free Shows Spare RAM",
+    "description": "Reconcile kubelet memory.available with cgroup working sets, matching scopes, and the Kubernetes 1.37 huge-page adjustment.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-reproduce-kubelet-memory-available-cgroup-statistics"
   }
 ]
