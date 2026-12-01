@@ -2963,7 +2963,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 9. How to Set Different Prometheus Alert Thresholds per Service Without Duplicating Rules
 10. How to Exclude Maintenance Targets from a Prometheus Alerting Rule with `unless`
 12. How to Write Prometheus Ratio Alerts When Numerator and Denominator Labels Differ
-13. How to Order Dependent Recording Rules for Same-Cycle Evaluation
 14. How to Choose Prometheus Rule Group Intervals Without Skipped Evaluations
 15. How to Use Rule Group `query_offset` When Metrics Arrive Late
 16. How to Cap Alerts and Recorded Series with a Prometheus Rule Group `limit`

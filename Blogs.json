@@ -834646,5 +834646,16 @@
       "Alerting"
     ],
     "post": "2026-11-21-prometheus-alert-many-to-many-vector-matching"
+  },
+  {
+    "title": "How to Order Dependent Recording Rules for Same-Cycle Evaluation",
+    "description": "Put recording-rule producers before consumers in one group and test changing inputs to detect accidental one-cycle lag.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring"
+    ],
+    "post": "2026-11-21-prometheus-dependent-recording-rule-order"
   }
 ]
