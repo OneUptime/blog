@@ -834310,5 +834310,17 @@
       "Logging"
     ],
     "post": "2026-12-01-how-to-send-one-matching-batch-to-multiple-pipelines-in-the-alpha-opentelemetry-routing-connector"
+  },
+  {
+    "title": "How to Set an Explicit OTTL Context for Catch-All Conditions in the Alpha OpenTelemetry Routing Connector",
+    "description": "Make constant catch-all routing conditions explicit about their evaluation context, understand the resource fallback in Collector v0.166.0, and verify the resulting record membership.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "OTTL",
+      "Routing"
+    ],
+    "post": "2026-12-01-how-to-set-an-explicit-ottl-context-for-catch-all-conditions-in-the-alpha-opentelemetry-routing-connector"
   }
 ]
