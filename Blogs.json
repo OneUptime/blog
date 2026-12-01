@@ -833941,5 +833941,16 @@
       "Observability"
     ],
     "post": "2026-12-01-how-to-stage-a-daemonset-first-install-across-node-cohorts-without-an-api-server-surge"
+  },
+  {
+    "title": "How to Choose a DaemonSet Surge Strategy When Old and New Pods Bind the Same Host Port",
+    "description": "Diagnose host-port conflicts during a DaemonSet surge rollout and choose an update strategy that matches the agent's ability to run twice on one node.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-choose-a-daemonset-surge-strategy-when-old-and-new-pods-bind-the-same-host-port"
   }
 ]

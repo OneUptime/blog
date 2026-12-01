@@ -16096,10 +16096,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## DaemonSets
 
-2. How to Choose a DaemonSet Surge Strategy When Old and New Pods Bind the Same Host Port
-
-    Research: [Source 1](https://www.reddit.com/r/kubernetes/comments/mn8909) · [Source 2](https://stackoverflow.com/questions/58807598/how-do-i-expose-each-individual-pod-in-a-daemonset-without-hostnetwork) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
-
 3. How to Prevent Old and New DaemonSet Agents from Sharing a Writable Cursor Directory During Surge
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/mn8909) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go) · [Documentation 2](https://docs.edgedelta.com/second-agent-same-cluster/).
