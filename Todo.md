@@ -12294,10 +12294,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/75453240/helm-not-using-values-override) · [Documentation 1](https://helm.sh/docs/v3/topics/charts/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/subcharts_and_globals/).
 
-9. How to Find Subchart Images That Ignore a Helm Global Registry Override
-
-    Research: [Source](https://stackoverflow.com/questions/54961662/overriding-values-in-sub-charts-in-helm/77235480) · [Documentation](https://helm.sh/docs/chart_template_guide/subcharts_and_globals/).
-
 10. How to Make Helm Charts Render Offline When lookup Finds No Cluster Resources
 
     Research: [Source](https://stackoverflow.com/questions/65056754/helm-lookup-function-always-returns-empty-map) · [Documentation 1](https://helm.sh/docs/chart_template_guide/functions_and_pipelines/) · [Documentation 2](https://docs.helm.sh/docs/chart_template_guide/debugging/).
