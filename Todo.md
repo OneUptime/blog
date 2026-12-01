@@ -2961,7 +2961,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 5. How to Use `for` and `keep_firing_for` to Prevent Flapping Prometheus Alerts
 7. How to Template `$labels`, `$value`, External Labels, and Runbook URLs in Prometheus Alerts
 9. How to Set Different Prometheus Alert Thresholds per Service Without Duplicating Rules
-12. How to Write Prometheus Ratio Alerts When Numerator and Denominator Labels Differ
 14. How to Choose Prometheus Rule Group Intervals Without Skipped Evaluations
 15. How to Use Rule Group `query_offset` When Metrics Arrive Late
 16. How to Cap Alerts and Recorded Series with a Prometheus Rule Group `limit`

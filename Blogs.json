@@ -834668,5 +834668,16 @@
       "Alerting"
     ],
     "post": "2026-11-21-prometheus-maintenance-unless"
+  },
+  {
+    "title": "How to Write Prometheus Ratio Alerts When Numerator and Denominator Labels Differ",
+    "description": "Align ratio populations and label sets with aggregation or explicit many-to-one matching, while preserving meaningful traffic and missing-data policies.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Alerting"
+    ],
+    "post": "2026-11-21-prometheus-ratio-alert-label-matching"
   }
 ]
