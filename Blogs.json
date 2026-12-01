@@ -835875,5 +835875,16 @@
       "Logging"
     ],
     "post": "2026-11-28-fluent-bit-parser-preserve-kubernetes-metadata"
+  },
+  {
+    "title": "How to Prevent Fluent Bit Rewrite-Tag Rules from Reprocessing Their Own Emitted Records",
+    "description": "Prevent Fluent Bit rewrite_tag filter loops with disjoint input and output tag patterns, then verify re-emission and KEEP behavior using a one-record fixture.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Logging",
+      "Observability"
+    ],
+    "post": "2026-11-28-fluent-bit-rewrite-tag-prevent-reemission-loops"
   }
 ]

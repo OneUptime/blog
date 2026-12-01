@@ -11673,10 +11673,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/78928089/simple-parsing-of-json-timestamp-not-working-in-fluentbit) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/filters/parser) · [Documentation 2](https://docs.fluentbit.io/manual/data-pipeline/parsers/configuring-parser).
 
-7. How to Prevent Fluent Bit Rewrite-Tag Rules from Reprocessing Their Own Emitted Records
-
-    Research: [Source 1](https://stackoverflow.com/questions/64459784/how-to-overwrite-a-rewrite-tag-in-fluent-bit) · [Source 2](https://www.reddit.com/r/devops/comments/iyiwz4) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/rewrite-tag).
-
 8. How to Apply a Second Fluent Bit Rewrite-Tag Rule Using Record Fields Instead of a Tag as a Key
 
     Research: [Source](https://stackoverflow.com/questions/64459784/how-to-overwrite-a-rewrite-tag-in-fluent-bit) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/rewrite-tag).
