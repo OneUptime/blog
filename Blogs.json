@@ -836303,5 +836303,16 @@
       "Security"
     ],
     "post": "2026-11-29-helm-offline-gpg-keyring-format"
+  },
+  {
+    "title": "How to Package Helm Charts with Local Dependencies and No Repository Lookup",
+    "description": "Build and package Helm charts with local file dependencies, then verify that the finished archive renders without the original sibling source directories.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "DevOps"
+    ],
+    "post": "2026-11-29-helm-package-local-dependencies-offline"
   }
 ]

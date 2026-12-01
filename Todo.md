@@ -12274,10 +12274,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/immich-app/immich-charts/issues/387) · [Source 2](https://www.reddit.com/r/ArgoCD/comments/1i83bih) · [Documentation](https://helm.sh/docs/v3/topics/charts/).
 
-3. How to Package Helm Charts with Local Dependencies and No Repository Lookup
-
-    Research: [Source 1](https://stackoverflow.com/questions/50343089/how-to-use-helm-charts-without-internet-access/61581912) · [Source 2](https://www.reddit.com/r/kubernetes/comments/rlkpu4) · [Documentation 1](https://helm.sh/docs/v3/helm/helm_dependency/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
-
 4. How to Repair Chart.lock After Moving Helm Dependencies to an Internal Mirror
 
     Research: [Source](https://stackoverflow.com/questions/54444092/error-requirements-lock-is-out-of-sync-with-requirements-yaml) · [Documentation 1](https://helm.sh/docs/v3/helm/helm_dependency/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
