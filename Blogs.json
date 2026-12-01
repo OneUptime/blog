@@ -834553,5 +834553,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-kubelet-psi-stalls-before-node-evictions"
+  },
+  {
+    "title": "Kubernetes 1.36 SELinux Volume Mounts: Preventing Label Conflicts When Pods Share a Volume",
+    "description": "Audit shared-volume SELinux conflicts in Kubernetes 1.36, distinguish mount-label feature gates, and coordinate Recursive policy changes across workload templates.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "SELinux",
+      "Security",
+      "Storage",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-kubernetes-136-selinux-shared-volume-conflicts"
   }
 ]

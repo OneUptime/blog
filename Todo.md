@@ -114,7 +114,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Kubernetes
 
-5. Kubernetes 1.36 SELinux Volume Mounts: Preventing Label Conflicts When Pods Share a Volume
 6. How to Recover from Stale CSI Attach Limits with Mutable `CSINode` Allocatable Counts
 7. How to Query Kubelet and System Service Logs Through the Kubernetes Node Logs API Without SSH
 8. How to Externalize Kubernetes ServiceAccount Token Signing Without Distributing the Private Key to Every API Server
