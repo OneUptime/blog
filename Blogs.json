@@ -836103,5 +836103,16 @@
       "Security"
     ],
     "post": "2026-11-29-audit-opentelemetry-allowed-values-redaction-bypass"
+  },
+  {
+    "title": "How to Check Whether ignored_keys Lets Sensitive Log Attributes Bypass Every Redaction Rule",
+    "description": "Expose ignored_keys and ignored_key_patterns bypasses with synthetic log attributes, then choose between retaining, masking, and removing each field.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-audit-opentelemetry-ignored-keys-redaction-bypass"
   }
 ]
