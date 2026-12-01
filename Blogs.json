@@ -836607,5 +836607,17 @@
       "Secrets Management"
     ],
     "post": "2026-11-29-infisical-terraform-write-only-ephemeral-state"
+  },
+  {
+    "title": "InfisicalSecret Reports “Unknown Field”: Repair Stale CRDs and Duplicate Operator Installations",
+    "description": "Diagnose InfisicalSecret unknown-field errors by comparing the installed CRD schema, API generation, Helm ownership, and operator watch scopes before repairing the owning release.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Kubernetes",
+      "Helm",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-infisicalsecret-unknown-field-stale-crd-operators"
   }
 ]
