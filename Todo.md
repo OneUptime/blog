@@ -9805,10 +9805,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/71323993/prometheus-query-to-count-unique-label-values-over-a-period/71332369) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
 
-6. How to Combine PromQL Alert Conditions When One Side Has No Labels
-
-    Research: [Source](https://stackoverflow.com/questions/74489544/how-do-i-perform-a-logical-and-between-two-expressions-for-a-prometheus-alert) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
 7. How to Return a Labeled 0 or 1 When Comparing Two PromQL Aggregations
 
     Research: [Source](https://stackoverflow.com/questions/78385233/return-1-or-0-from-promql-query-if-the-output-out-both-promql-result-are-same) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
