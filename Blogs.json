@@ -837171,5 +837171,17 @@
       "Distributed Tracing"
     ],
     "post": "2026-11-30-how-to-diagnose-python-spans-that-disappear-only-when-curl-sends-traceparent-ending-in-00"
+  },
+  {
+    "title": "How to Diagnose Span Events That Appear Only After Long-Running Operations Finish",
+    "description": "Separate active-span lifetime from batching and backend delay, prove why force_flush does not stream span events, and choose useful progress signals for long-running work.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Python",
+      "Observability",
+      "Debugging"
+    ],
+    "post": "2026-11-30-how-to-diagnose-span-events-that-appear-only-after-long-running-operations-finish"
   }
 ]
