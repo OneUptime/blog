@@ -835002,5 +835002,18 @@
       "Benchmarking"
     ],
     "post": "2026-11-23-how-to-measure-browser-otlp-payload-savings-before-switching-from-json-to-protobuf"
+  },
+  {
+    "title": "How to Preserve Nanosecond Timestamps When Building OTLP JSON Requests Manually",
+    "description": "Build OTLP JSON timestamps with exact integer arithmetic, preserve them as decimal strings, and verify precision without overstating clock resolution.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "JSON",
+      "JavaScript",
+      "Timestamp"
+    ],
+    "post": "2026-11-23-how-to-preserve-nanosecond-timestamps-when-building-otlp-json-requests-manually"
   }
 ]

@@ -10092,10 +10092,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/6190) · [Documentation](https://protobuf.dev/programming-guides/json/).
 
-11. How to Preserve Nanosecond Timestamps When Building OTLP JSON Requests Manually
-
-    Research: [Source](https://stackoverflow.com/questions/72719361/send-traces-to-opentelemetry-collector) · [Documentation](https://opentelemetry.io/docs/specs/otlp/).
-
 13. How to Replay Saved OTLP JSON Files with the Alpha File Receiver for Offline Investigation
 
     Research: [Source](https://stackoverflow.com/questions/78563671/read-otlp-from-a-file-instead-of-http-grpc) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/otlpjsonfilereceiver/README.md).
