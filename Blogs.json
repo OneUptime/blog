@@ -834298,5 +834298,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-debug-route-ordering-with-copy-and-move-actions-in-the-alpha-opentelemetry-routing-connector"
+  },
+  {
+    "title": "How to Send One Matching Batch to Multiple Pipelines in the Alpha OpenTelemetry Routing Connector",
+    "description": "Send a routing match to multiple destination pipelines with one pipelines list, distinguish fan-out from fallback, and verify a mixed-resource OTLP batch.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Routing",
+      "Logging"
+    ],
+    "post": "2026-12-01-how-to-send-one-matching-batch-to-multiple-pipelines-in-the-alpha-opentelemetry-routing-connector"
   }
 ]
