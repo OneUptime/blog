@@ -834334,5 +834334,17 @@
       "Routing"
     ],
     "post": "2026-12-01-how-to-migrate-request-header-conditions-to-otelcol-metadata-paths-in-the-alpha-opentelemetry-routing-connector"
+  },
+  {
+    "title": "How to Separate OTTL Evaluation Errors from Unmatched Records in the Alpha OpenTelemetry Routing Connector",
+    "description": "Test false routing conditions separately from OTTL runtime failures, verify later-route behavior, and understand propagation with mixed log payloads.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "OTTL",
+      "Routing"
+    ],
+    "post": "2026-12-01-how-to-separate-ottl-evaluation-errors-from-unmatched-records-in-the-alpha-opentelemetry-routing-connector"
   }
 ]
