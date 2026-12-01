@@ -2961,7 +2961,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 5. How to Use `for` and `keep_firing_for` to Prevent Flapping Prometheus Alerts
 6. How to Prevent Prometheus Alert Rules from Failing with Many-to-Many Vector Matching Errors
 7. How to Template `$labels`, `$value`, External Labels, and Runbook URLs in Prometheus Alerts
-8. How to Prevent One Kubernetes Incident from Creating Hundreds of Per-Pod Prometheus Alerts
 9. How to Set Different Prometheus Alert Thresholds per Service Without Duplicating Rules
 10. How to Exclude Maintenance Targets from a Prometheus Alerting Rule with `unless`
 11. How to Alert on Missing Metrics with `absent()` and `absent_over_time()`

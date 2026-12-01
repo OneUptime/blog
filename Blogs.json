@@ -834613,5 +834613,16 @@
       "High Availability"
     ],
     "post": "2026-11-21-pdb-scheduler-preemption-protection-limits"
+  },
+  {
+    "title": "How to Prevent One Kubernetes Incident from Creating Hundreds of Per-Pod Prometheus Alerts",
+    "description": "Reduce Kubernetes alert cardinality with workload-level rules, then group notifications without losing the Pod details needed for diagnosis.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Kubernetes",
+      "Alerting"
+    ],
+    "post": "2026-11-21-prevent-kubernetes-per-pod-prometheus-alert-flood"
   }
 ]
