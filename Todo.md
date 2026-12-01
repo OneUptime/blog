@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-16. How to Reduce Explicit Histogram Bucket Counts with OTTL for Backend Limits
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48527) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
-
 17. How to Inspect and Transform Metric Exemplars Through the OTTL Exemplar Context
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/47490) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/contexts/ottlexemplar/README.md).

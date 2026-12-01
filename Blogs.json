@@ -838243,5 +838243,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-extract-average-metrics-histograms-ottl"
+  },
+  {
+    "title": "Reduce Explicit Histogram Buckets with OTTL for Backend Limits",
+    "description": "Cap explicit histogram buckets with OTTL, understand uniform coarsening, and verify preserved counts, metadata, and backend compatibility.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Observability",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-reduce-explicit-histogram-buckets-ottl"
   }
 ]
