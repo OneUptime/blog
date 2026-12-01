@@ -834217,5 +834217,17 @@
       "Observability"
     ],
     "post": "2026-12-01-how-to-keep-error-logs-unsampled-while-applying-zerolog-burst-sampling-to-debug-output"
+  },
+  {
+    "title": "How to Temporarily Disable Zerolog Sampling During an Incident and Restore It Afterwards",
+    "description": "Use Zerolog's process-wide sampling override during a bounded investigation, restore the intended baseline, and verify what the override does and does not change.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Go",
+      "Zerolog",
+      "Logging",
+      "Incident Management"
+    ],
+    "post": "2026-12-01-how-to-temporarily-disable-zerolog-sampling-during-an-incident-and-restore-it-afterwards"
   }
 ]
