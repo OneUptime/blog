@@ -834007,5 +834007,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-find-daemonset-pods-still-running-an-old-image-under-the-ondelete-strategy"
+  },
+  {
+    "title": "How to Confirm Which DaemonSet Pods Remain After kubectl drain --ignore-daemonsets",
+    "description": "Inventory the Pods left on a drained Kubernetes node, identify DaemonSet ownership precisely, and distinguish expected agents from unfinished workload evacuation.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-confirm-which-daemonset-pods-remain-after-kubectl-drain-ignore-daemonsets"
   }
 ]
