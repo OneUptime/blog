@@ -837219,5 +837219,16 @@
       "Capacity Planning"
     ],
     "post": "2026-11-30-how-to-estimate-per-tenant-metric-cardinality-from-actual-label-combinations"
+  },
+  {
+    "title": "How to Estimate the Series Added by One New Classic Histogram Bucket Across All Label Sets",
+    "description": "Calculate the marginal series and sample cost of a new classic histogram boundary using observed label combinations, target counts, scrape intervals, and explicit optional-series accounting.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-11-30-how-to-estimate-the-series-added-by-one-new-classic-histogram-bucket-across-all-label-sets"
   }
 ]

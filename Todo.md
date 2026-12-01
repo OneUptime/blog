@@ -11924,10 +11924,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1v2o121/prometheus_failed_compation/) · [Documentation](https://prometheus.io/docs/prometheus/latest/command-line/promtool/).
 
-13. How to Estimate the Series Added by One New Classic Histogram Bucket Across All Label Sets
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1pp1h0a/trying_to_do_capacity_planning_for_prometheus/) · [Documentation](https://prometheus.io/docs/practices/histograms/).
-
 14. How to Prevent Semantic-Convention Dual Emission from Doubling HTTP Metric Series
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1mbwd5o) · [Documentation](https://opentelemetry.io/docs/specs/semconv/non-normative/http-migration/).
