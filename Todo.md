@@ -12294,10 +12294,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/76629888/helm-retrieve-the-version-of-a-plugin-in-a-template) · [Documentation 1](https://docs.helm.sh/docs/helm/helm_template/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
 
-14. How to Reduce Oversized Helm Release Secrets by Finding Accidentally Bundled Files
-
-    Research: [Source](https://stackoverflow.com/questions/64554717/helm-fails-with-failed-to-create-secret-sh-helm-release-v1-release-name-v1) · [Documentation 1](https://azure.github.io/azure-service-operator/design/adr-2023-02-helm-chart-size-limitations/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/helm_ignore_file/).
-
 20. How to Inventory Helm Hook and Init-Container Images Before an Offline Upgrade
 
     Research: [Source 1](https://discourse.jupyter.org/t/helm-chart-wont-pull-private-image/9706) · [Source 2](https://github.com/bitnami/charts/issues/36357) · [Documentation 1](https://helm.sh/docs/topics/charts_hooks/) · [Documentation 2](https://docs.helm.sh/docs/helm/helm_template/).
