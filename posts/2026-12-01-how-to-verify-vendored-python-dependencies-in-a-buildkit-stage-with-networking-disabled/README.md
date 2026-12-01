@@ -48,6 +48,7 @@ RUN --network=none python -m venv /opt/venv
 RUN --network=none /opt/venv/bin/python -m pip install \
     --disable-pip-version-check \
     --no-cache-dir \
+    --ignore-installed \
     --no-index \
     --find-links=/verify/wheelhouse \
     --only-binary=:all: \
@@ -67,8 +68,11 @@ The pip flags serve different purposes:
 | `--only-binary=:all:` | Refuses source distributions |
 | `--require-hashes` | Requires approved hashes and pinned dependency inputs |
 | `--no-cache-dir` | Avoids pip's persistent cache masking missing artifacts |
+| `--ignore-installed` | Requires candidates even for packages seeded into the fresh environment |
 
 These options are defined in the [pip install reference](https://pip.pypa.io/en/stable/cli/pip_install/) and [secure-install guidance](https://pip.pypa.io/en/stable/topics/secure-installs/).
+
+A fresh virtual environment can still contain seeded packages such as pip, and setuptools with some Python versions. `--ignore-installed` prevents those installed distributions from satisfying the requirements without a wheelhouse candidate. Use this flag only in the disposable verification environment shown here.
 
 Review the lockfile itself. `--no-index` does not turn a direct HTTPS or VCS requirement into a local file. Network isolation makes an attempted remote fetch fail, but removing such references from the intended offline input is clearer.
 
