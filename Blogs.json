@@ -837682,5 +837682,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-networkpolicy-ipblock-cluster-traffic"
+  },
+  {
+    "title": "Fix Named-Port NetworkPolicy Rules That Match Only Some Pods",
+    "description": "Diagnose named-port NetworkPolicy failures by comparing Pod port declarations, testing real listeners, and checking the network plugin's installed version.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Network Policies",
+      "Networking",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-networkpolicy-named-ports-mismatched-workloads"
   }
 ]

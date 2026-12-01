@@ -157,11 +157,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## NetworkPolicy
 
-9. Default-Deny Egress Blocked the Kubernetes API: How to Allow the Service VIP and Real Control-Plane Endpoints Safely
-10. How to Block Pod Access to `169.254.169.254` When Node Traffic, Metadata Proxies, and CNI Rules Interfere
-11. Why `hostNetwork` Pods Can Evade `podSelector` and `namespaceSelector` Rules—and Where to Enforce Host-Level Policy Instead
-12. Readiness Probes Fail After NetworkPolicy: Why Standard Policy Allows Node-Origin Traffic and What Else to Check
-13. A Named-Port NetworkPolicy Works for One Deployment but Not Another: How Container Port Names and CNI Support Affect Matching
 14. NetworkPolicy `endPort` Is Accepted but the Port Range Is Not Enforced: How to Verify CNI Support and Numeric Port Requirements
 15. `curl` Works but `ping` Fails After NetworkPolicy: Why ICMP Is a Bad Test for TCP, UDP, and SCTP Policy
 16. Existing Connections Survive a NetworkPolicy Change: How Conntrack and Plugin Behavior Can Mislead Your Test
