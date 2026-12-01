@@ -833840,5 +833840,16 @@
       "Monitoring"
     ],
     "post": "2026-12-01-how-to-preserve-failure-exit-codes-in-kubernetes-exec-probes-that-use-shell-pipelines"
+  },
+  {
+    "title": "How to Fix Django ALLOWED_HOSTS Errors in Kubernetes Liveness Probes",
+    "description": "Fix Django DisallowedHost failures from Kubernetes HTTP probes by separating the Pod IP connection target from the accepted HTTP Host header.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Django",
+      "Kubernetes",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-fix-django-allowed-hosts-errors-in-kubernetes-liveness-probes"
   }
 ]

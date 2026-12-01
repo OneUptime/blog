@@ -16053,10 +16053,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Liveness Probes
 
-3. How to Fix Django ALLOWED_HOSTS Errors in Kubernetes Liveness Probes
-
-    Research: [Source](https://stackoverflow.com/questions/72891864/my-k8s-liveness-probe-isnt-setting-the-host) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
 4. How to Stop Kubernetes HTTP Liveness Probes from Producing Broken-Pipe Logs on Large Responses
 
     Research: [Source](https://stackoverflow.com/questions/75099674/kubernetes-liveness-httpget-probe-closes-the-connection-before-reading-the-ent) · [Documentation](https://github.com/kubernetes/kubernetes/blob/master/pkg/probe/http/http.go).
