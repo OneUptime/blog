@@ -836794,5 +836794,16 @@
       "Security"
     ],
     "post": "2026-11-29-pino-serializer-remove-headers-mask-authorization"
+  },
+  {
+    "title": "How to Test That Python Exception Formatting Does Not Reintroduce Redacted Secrets",
+    "description": "Test Python redaction after complete exception formatting, including chained exceptions, cached traceback text, and both handler orders.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Python",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-python-exception-formatting-redaction-regression"
   }
 ]

@@ -11971,10 +11971,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/34904946/how-to-filter-stdout-in-python-logging/63662744) · [Documentation](https://docs.python.org/3/library/logging.html).
 
-18. How to Test That Python Exception Formatting Does Not Reintroduce Redacted Secrets
-
-    Research: [Source](https://stackoverflow.com/questions/75929920/redact-sensitive-info-from-urllib3-logger) · [Documentation](https://docs.python.org/3/library/logging.html).
-
 20. How to Redact Nested Windows Event Log Fields in Structured Bodies
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37239) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/windowseventlogreceiver/README.md).
