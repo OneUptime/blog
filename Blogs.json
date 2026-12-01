@@ -835376,5 +835376,16 @@
       "Python"
     ],
     "post": "2026-11-24-how-to-test-resource-attribute-types-when-moving-configuration-from-code-to-environment-variables"
+  },
+  {
+    "title": "How to Test What Happens to Existing Connections When a Pod Becomes Unready",
+    "description": "Isolate a readiness failure from Pod termination, compare existing and fresh connections, and verify the behavior of your actual Kubernetes traffic path.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-test-what-happens-to-existing-connections-when-a-pod-becomes-unready"
   }
 ]

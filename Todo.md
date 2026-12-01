@@ -10414,10 +10414,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/11q6et5) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-16. How to Test What Happens to Existing Connections When a Pod Becomes Unready
-
-    Research: [Source](https://www.reddit.com/r/devops/comments/1bvujwp) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/pod-termination/).
-
 17. How to Inspect Ready and Serving EndpointSlice Conditions During Pod Termination
 
     Research: [Source](https://www.reddit.com/r/devops/comments/1bvujwp) · [Documentation 1](https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/pod-termination/).
