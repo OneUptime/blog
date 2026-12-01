@@ -835886,5 +835886,17 @@
       "Observability"
     ],
     "post": "2026-11-28-fluent-bit-rewrite-tag-prevent-reemission-loops"
+  },
+  {
+    "title": "How to Investigate Fluent Bit S3 Buffer Full Errors When the Spool Directory Is Empty",
+    "description": "Investigate Fluent Bit S3 buffer-full errors by comparing the reported byte counters, incoming chunk size, mounted spool contents, and version-specific accounting behavior.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "AWS S3",
+      "Logging",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-fluent-bit-s3-buffer-full-empty-spool"
   }
 ]

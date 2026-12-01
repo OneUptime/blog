@@ -11689,10 +11689,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/fluent/fluent-bit/issues/7390) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/s3).
 
-17. How to Investigate Fluent Bit S3 Buffer Full Errors When the Spool Directory Is Empty
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/12149) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/s3).
-
 18. How to Verify Fluent Bit S3 Delivery Independently of Generic Output Success Counters
 
     Research: [Source 1](https://github.com/aws/aws-for-fluent-bit/issues/254) · [Source 2](https://github.com/fluent/fluent-bit/issues/7390) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/s3).
