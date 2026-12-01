@@ -9856,18 +9856,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Air-Gapped Backups
 
-6. How to Add an Existing ext4 or XFS Disk as a Removable Proxmox Backup Datastore
-
-    Research: [Source](https://www.reddit.com/r/Proxmox/comments/1t8sr5b/how_to_add_a_usb_drive_as_a_datastore_for_pbs/) · [Documentation](https://pbs.proxmox.com/docs/storage.html).
-
-7. How to Disconnect a Proxmox Backup Datastore After Running Jobs Have Finished
-
-    Research: [Source](https://forum.proxmox.com/threads/how-to-properly-disable-temporarerly-a-datastore.168409/) · [Documentation](https://pbs.proxmox.com/docs/storage.html).
-
-8. How to Reattach an Offline Proxmox Backup Disk to a Replacement Server Without Reinitializing It
-
-    Research: [Source 1](https://www.reddit.com/r/Proxmox/comments/1u7yfbn/pbs_backup_recovery_os_drive_died_but_backups/) · [Source 2](https://www.reddit.com/r/Proxmox/comments/1feq6bw) · [Documentation](https://pbs.proxmox.com/docs/storage.html).
-
 9. How to Test an Encrypted Proxmox Tape Restore into a Separate Empty Datastore
 
     Research: [Source](https://forum.proxmox.com/threads/tape-encryption-keys-testing-restore.103847/) · [Documentation](https://pbs.proxmox.com/docs/tape-backup.html).

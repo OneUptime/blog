@@ -837816,5 +837816,17 @@
       "Disaster Recovery"
     ],
     "post": "2026-12-01-rotate-proxmox-usb-removable-datastores"
+  },
+  {
+    "title": "Reattach a Proxmox Backup Disk to a Replacement Server",
+    "description": "Recover access to an offline Proxmox datastore by identifying its filesystem and existing directory, registering it for reuse, and testing restores on a replacement server.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Proxmox",
+      "Backup",
+      "Air-Gapped",
+      "Disaster Recovery"
+    ],
+    "post": "2026-12-01-reattach-proxmox-backup-disk-replacement-server"
   }
 ]
