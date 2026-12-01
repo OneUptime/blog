@@ -128,7 +128,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 1. How to Back Up and Restore Self-Hosted Infisical: PostgreSQL, `ENCRYPTION_KEY`, and `AUTH_SECRET`
 2. How to Upgrade Self-Hosted Infisical Safely When Schema Migrations Run at Startup
 5. Infisical Cannot Authenticate to Redis: Fix URI Encoding, TLS, ACLs, and Sentinel Settings
-6. How to Put Infisical Behind NGINX or Traefik with the Correct `SITE_URL`, TLS Headers, and Trusted Proxy CIDRs
 7. Self-Hosted Infisical Sends No Invite or MFA Emails: How to Configure and Test SMTP
 9. Infisical Universal Auth Fails: Separate 401 Credential or Lockout Errors from 403 Role and Scope Denials
 11. InfisicalSecret Reports “Unknown Field”: Repair Stale CRDs and Duplicate Operator Installations

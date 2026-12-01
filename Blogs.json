@@ -836475,5 +836475,17 @@
       "Security"
     ],
     "post": "2026-11-29-infisical-multiple-namespaces-scoped-operator-rbac"
+  },
+  {
+    "title": "How to Put Infisical Behind NGINX or Traefik with the Correct `SITE_URL`, TLS Headers, and Trusted Proxy CIDRs",
+    "description": "Configure Infisical behind a TLS-terminating NGINX or Traefik proxy with the public SITE_URL, explicit trusted proxy CIDRs, and headers that clients cannot choose.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Nginx",
+      "Traefik",
+      "Security"
+    ],
+    "post": "2026-11-29-infisical-nginx-traefik-site-url-trusted-proxies"
   }
 ]
