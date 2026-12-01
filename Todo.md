@@ -16057,10 +16057,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/49172671/multiple-liveness-probes-in-kuberenetes) · [Documentation 1](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) · [Documentation 2](https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/pod-v1/#Probe).
 
-8. How to Capture Failed Exec-Probe Output When It Is Missing from kubectl logs
-
-    Research: [Source](https://stackoverflow.com/questions/34455040/kubernetes-liveness-probe-logging) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
 9. How to Measure Liveness Probe Timing When timeoutSeconds Exceeds periodSeconds
 
     Research: [Source 1](https://stackoverflow.com/questions/66687912/kubernetes-health-check-timeoutseconds-exceeds-periodseconds/66688056) · [Source 2](https://stackoverflow.com/questions/77801283/kubernetes-health-probe-periodseconds-clarification) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/kubelet/prober/worker.go) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).

@@ -833885,5 +833885,16 @@
       "Monitoring"
     ],
     "post": "2026-12-01-how-to-monitor-certificate-expiry-when-an-https-liveness-probe-still-passes"
+  },
+  {
+    "title": "How to Capture Failed Exec-Probe Output When It Is Missing from kubectl logs",
+    "description": "Find exec-probe diagnostics in Pod events, reproduce the probe with its exit code intact, and keep bounded failure evidence without assuming it appears in application logs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Logging",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-capture-failed-exec-probe-output-when-it-is-missing-from-kubectl-logs"
   }
 ]
