@@ -132,7 +132,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 7. Self-Hosted Infisical Sends No Invite or MFA Emails: How to Configure and Test SMTP
 9. Infisical Universal Auth Fails: Separate 401 Credential or Lockout Errors from 403 Role and Scope Denials
 11. InfisicalSecret Reports “Unknown Field”: Repair Stale CRDs and Duplicate Operator Installations
-12. How to Sync Infisical Secrets Across Kubernetes Namespaces with Least-Privilege Operator RBAC
 13. How to Render `kubernetes.io/dockerconfigjson`, TLS, and Basic-Auth Secrets with the Infisical Operator
 15. Infisical Operator Stops Syncing at Access-Token Max TTL: Diagnose Reauthentication and Version Support
 16. How to Structure Shared and Per-Application Secrets in Infisical Without Widening Machine-Identity Access

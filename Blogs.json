@@ -836463,5 +836463,17 @@
       "DevOps"
     ],
     "post": "2026-11-29-infisical-kubernetes-auth-projected-service-account"
+  },
+  {
+    "title": "How to Sync Infisical Secrets Across Kubernetes Namespaces with Least-Privilege Operator RBAC",
+    "description": "Sync Infisical secrets into two Kubernetes namespaces with explicit operator watch scopes, namespace-local authentication resources, and verified RBAC boundaries.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Kubernetes",
+      "Helm",
+      "Security"
+    ],
+    "post": "2026-11-29-infisical-multiple-namespaces-scoped-operator-rbac"
   }
 ]
