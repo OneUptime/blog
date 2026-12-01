@@ -837195,5 +837195,17 @@
       "Tracing"
     ],
     "post": "2026-11-30-how-to-diagnose-why-exception-span-events-do-not-set-an-opentelemetry-span-to-error"
+  },
+  {
+    "title": "How to Distinguish Prometheus Series Churn from a Large Stable Active-Series Set",
+    "description": "Distinguish a large stable Prometheus series population from churn by comparing current visibility, sample-backed window counts, and exact identity changes between snapshots.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Metrics Cardinality",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-30-how-to-distinguish-prometheus-series-churn-from-a-large-stable-active-series-set"
   }
 ]

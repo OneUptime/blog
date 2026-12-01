@@ -11920,10 +11920,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-go-contrib/issues/3071) · [Documentation 1](https://opentelemetry.io/docs/languages/go/instrumentation/) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/4322) · [Documentation 3](https://github.com/open-telemetry/opentelemetry-go-contrib/blob/main/CHANGELOG.md).
 
-10. How to Distinguish Prometheus Series Churn from a Large Stable Active-Series Set
-
-    Research: [Source](https://www.reddit.com/r/devops/comments/12aygos) · [Documentation 1](https://prometheus.io/docs/concepts/jobs_instances/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
-
 11. How to Compare Prometheus TSDB Blocks to Find Cardinality Growth Across Deployments
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1v2o121/prometheus_failed_compation/) · [Documentation](https://prometheus.io/docs/prometheus/latest/command-line/promtool/).
