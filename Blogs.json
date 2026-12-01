@@ -837877,5 +837877,17 @@
       "Reliability"
     ],
     "post": "2026-12-01-choose-otlp-acknowledgment-wait-for-result"
+  },
+  {
+    "title": "Convert Collector Queue Capacity Between Requests, Items, and Bytes",
+    "description": "Convert Collector queue limits using measured request sizes, distinguish serialized bytes from memory and wire traffic, and test admission and in-flight accounting.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Collector Configuration",
+      "Performance"
+    ],
+    "post": "2026-12-01-convert-collector-queue-capacity-units"
   }
 ]
