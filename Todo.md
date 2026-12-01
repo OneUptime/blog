@@ -9856,10 +9856,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Air-Gapped Backups
 
-4. How to Set an Offline Backup Rotation Schedule from the Maximum Acceptable Data Loss
-
-    Research: [Source 1](https://www.reddit.com/r/sysadmin/comments/o27hbj) · [Source 2](https://www.reddit.com/r/Proxmox/comments/1k9o4bg) · [Documentation](https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf).
-
 5. How to Rotate Proxmox Backup USB Drives with Separate Removable Datastores
 
     Research: [Source](https://forum.proxmox.com/threads/rotate-removable-hdd.159694/) · [Documentation](https://pbs.proxmox.com/docs/storage.html).

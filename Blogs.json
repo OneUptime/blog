@@ -837792,5 +837792,17 @@
       "Backup Testing"
     ],
     "post": "2026-12-01-choose-usb-or-lto-by-recovery-time"
+  },
+  {
+    "title": "Set Offline Backup Rotations from Your Data-Loss Budget",
+    "description": "Derive an offline backup rotation interval from recovery-point age, transfer and verification delays, missed runs, and the copies that remain protected.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Backup",
+      "Air-Gapped",
+      "Disaster Recovery",
+      "Backup Planning"
+    ],
+    "post": "2026-12-01-offline-backup-rotation-data-loss-budget"
   }
 ]
