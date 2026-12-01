@@ -835524,5 +835524,17 @@
       "Alerting"
     ],
     "post": "2026-11-28-alloy-alert-hosts-stop-sending-metrics"
+  },
+  {
+    "title": "How to Diagnose cAdvisor Permission Errors in Grafana Alloy Running as a systemd Service",
+    "description": "Trace Alloy cAdvisor failures through service identity, Docker socket access, storage metadata permissions, and systemd restrictions on Linux.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Docker",
+      "Linux",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-alloy-cadvisor-systemd-permission-errors"
   }
 ]

@@ -11800,10 +11800,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1lsxkeg) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.journal/) · [Documentation 2](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.process/).
 
-14. How to Diagnose cAdvisor Permission Errors in Grafana Alloy Running as a systemd Service
-
-    Research: [Source](https://github.com/grafana/alloy/issues/4068) · [Documentation 1](https://grafana.com/docs/alloy/latest/access_permissions/linux/) · [Documentation 2](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.exporter.cadvisor/).
-
 15. How to Fix Unknown TraceService Errors When Grafana Alloy Exports to the Wrong Tempo Port
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1irxqer) · [Documentation 1](https://grafana.com/docs/tempo/latest/troubleshooting/send-traces/alloy/) · [Documentation 2](https://grafana.com/docs/alloy/latest/access_permissions/).
