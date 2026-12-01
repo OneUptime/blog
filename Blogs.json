@@ -837230,5 +837230,16 @@
       "Observability"
     ],
     "post": "2026-11-30-how-to-estimate-the-series-added-by-one-new-classic-histogram-bucket-across-all-label-sets"
+  },
+  {
+    "title": "How to Federate a PromQL Aggregation by Materializing It as a Recording Rule",
+    "description": "Turn a PromQL aggregation into a stored recording-rule result, federate the named series, and verify labels, units, evaluation timing, and destination queries.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Observability"
+    ],
+    "post": "2026-11-30-how-to-federate-a-promql-aggregation-by-materializing-it-as-a-recording-rule"
   }
 ]
