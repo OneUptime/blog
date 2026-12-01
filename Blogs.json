@@ -837253,5 +837253,17 @@
       "Security"
     ],
     "post": "2026-11-30-how-to-handle-expired-apt-release-metadata-on-one-offline-mirror-without-disabling-all-expiry-checks"
+  },
+  {
+    "title": "How to Identify Prometheus Federation Gaps That Will Not Replay After a Network Outage",
+    "description": "Prove whether a federation outage left permanent gaps in the destination by comparing stored source timestamps, transport health, and post-recovery samples.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Federation",
+      "Troubleshooting",
+      "Monitoring"
+    ],
+    "post": "2026-11-30-how-to-identify-prometheus-federation-gaps-that-will-not-replay-after-a-network-outage"
   }
 ]
