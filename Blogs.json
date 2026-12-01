@@ -833873,5 +833873,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-verify-that-a-changed-liveness-probe-reached-every-statefulset-pod"
+  },
+  {
+    "title": "How to Monitor Certificate Expiry When an HTTPS Liveness Probe Still Passes",
+    "description": "Close the certificate-validation gap in Kubernetes HTTPS probes with a separate verified TLS check and alerts for expiry, probe failure, and scrape failure.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Prometheus",
+      "TLS",
+      "Monitoring"
+    ],
+    "post": "2026-12-01-how-to-monitor-certificate-expiry-when-an-https-liveness-probe-still-passes"
   }
 ]

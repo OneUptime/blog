@@ -16053,10 +16053,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Liveness Probes
 
-6. How to Monitor Certificate Expiry When an HTTPS Liveness Probe Still Passes
-
-    Research: [Source](https://stackoverflow.com/questions/53354180/how-to-prevent-kubernates-probing-https) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
 7. How to Combine Several In-Process Health Checks into One Kubernetes Liveness Result
 
     Research: [Source](https://stackoverflow.com/questions/49172671/multiple-liveness-probes-in-kuberenetes) · [Documentation 1](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) · [Documentation 2](https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/pod-v1/#Probe).
