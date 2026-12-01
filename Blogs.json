@@ -835053,5 +835053,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-23-how-to-test-an-otlp-grpc-endpoint-with-explicit-protobuf-descriptors-when-reflection-is-disabled"
+  },
+  {
+    "title": "How to Validate bytesValue Encoding in Node.js OTLP JSON Log Payloads",
+    "description": "Verify that Node.js OTLP JSON exporters encode binary log values as Base64 strings and preserve the original bytes with a local HTTP probe.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "Node.js",
+      "JSON",
+      "Logging"
+    ],
+    "post": "2026-11-23-how-to-validate-bytesvalue-encoding-in-node-js-otlp-json-log-payloads"
   }
 ]
