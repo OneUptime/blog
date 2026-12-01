@@ -835841,5 +835841,16 @@
       "Kubernetes"
     ],
     "post": "2026-11-28-fluent-bit-large-tail-records-cpu-memory-limits"
+  },
+  {
+    "title": "How to Convert Millisecond Unix Timestamps into Fluent Bit Event Time with Lua",
+    "description": "Convert numeric Unix milliseconds to Fluent Bit event timestamps with a Lua filter, preserving millisecond precision and handling invalid values explicitly.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Logging",
+      "Lua"
+    ],
+    "post": "2026-11-28-fluent-bit-millisecond-unix-timestamps-lua"
   }
 ]
