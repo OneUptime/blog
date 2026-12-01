@@ -835298,5 +835298,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-make-coredns-retry-a-second-upstream-after-a-servfail-response"
+  },
+  {
+    "title": "How to Migrate JavaScript Resource Construction to resourceFromAttributes in OpenTelemetry 2.x",
+    "description": "Replace JavaScript Resource constructors with OpenTelemetry 2.x factories, preserve default metadata, and verify the resulting resource before deployment.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Observability",
+      "JavaScript"
+    ],
+    "post": "2026-11-24-how-to-migrate-javascript-resource-construction-to-resourcefromattributes-in-opentelemetry-2-x"
   }
 ]
