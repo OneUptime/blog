@@ -2958,7 +2958,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 2. How to Fix a Valid Prometheus Rule File That Does Not Appear on the `/rules` Page
 3. How to Validate Prometheus Rule YAML and PromQL with `promtool check rules`
-4. How to Debug an Alerting Rule That Stays Inactive, Pending, or Never Reaches Firing
 5. How to Use `for` and `keep_firing_for` to Prevent Flapping Prometheus Alerts
 6. How to Prevent Prometheus Alert Rules from Failing with Many-to-Many Vector Matching Errors
 7. How to Template `$labels`, `$value`, External Labels, and Runbook URLs in Prometheus Alerts

@@ -834591,5 +834591,16 @@
       "Monitoring"
     ],
     "post": "2026-11-29-query-kubelet-system-service-node-logs-api"
+  },
+  {
+    "title": "How to Debug an Alerting Rule That Stays Inactive, Pending, or Never Reaches Firing",
+    "description": "Diagnose Prometheus alert state by checking the exact expression result, stable alert labels, evaluation health, pending duration, and notification delivery separately.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Monitoring",
+      "Alerting"
+    ],
+    "post": "2026-11-21-debug-prometheus-alert-inactive-pending-never-firing"
   }
 ]
