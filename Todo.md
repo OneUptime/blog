@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-1. How to Migrate Collector Batching into Exporter Sending Queues Without Changing Flush Behavior
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/42718) · [Documentation](https://opentelemetry.io/blog/2026/collector-batching-migration/).
-
 2. How to Give Each Collector Pipeline Its Own Persistent queue_batch Processor
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/16398) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/processor/queuebatchprocessor/README.md).

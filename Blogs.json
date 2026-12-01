@@ -837841,5 +837841,17 @@
       "Encrypted Backups"
     ],
     "post": "2026-12-01-test-encrypted-proxmox-tape-restore-empty-datastore"
+  },
+  {
+    "title": "Migrate Collector Batching into Exporter Sending Queues",
+    "description": "Move OpenTelemetry Collector batching into exporter queues while preserving size and timeout settings, checking queue capacity, and testing actual flush behavior.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Collector Configuration",
+      "Performance"
+    ],
+    "post": "2026-12-01-migrate-collector-batching-exporter-sending-queues"
   }
 ]
