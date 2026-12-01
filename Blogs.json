@@ -835655,5 +835655,17 @@
       "WAL"
     ],
     "post": "2026-11-28-alloy-remote-write-retention-intermittent-sites"
+  },
+  {
+    "title": "How to Reduce Grafana Alloy Scrape Memory by Verifying Target Sharding Across Cluster Peers",
+    "description": "Verify Alloy cluster membership, shared target identity, and actual scrape ownership before using more replicas to reduce per-process memory.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Prometheus",
+      "Monitoring",
+      "Memory"
+    ],
+    "post": "2026-11-28-alloy-scrape-memory-target-sharding"
   }
 ]

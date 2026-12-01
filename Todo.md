@@ -11756,10 +11756,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1hrcn0l) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.exporter.unix/).
 
-3. How to Reduce Grafana Alloy Scrape Memory by Verifying Target Sharding Across Cluster Peers
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1hv4kpr) · [Documentation](https://grafana.com/docs/alloy/latest/configure/clustering/configure-alloy/).
-
 8. How to Send Script Output to Grafana Alloy Through the Loki Push API
 
     Research: [Source](https://www.reddit.com/r/devops/comments/1nloznd) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.api/).
