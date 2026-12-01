@@ -11447,10 +11447,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/78046144/how-to-register-custom-events-in-application-insights-by-using-opentelemetry-ne) · [Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-add-modify?tabs=aspnetcore#send-custom-events).
 
-6. How to Diagnose Why Exception Span Events Do Not Set an OpenTelemetry Span to Error
-
-    Research: [Source](https://stackoverflow.com/questions/79090479/opentelemetry-span-recordexception-with-quarkus-rabbitmq) · [Documentation](https://opentelemetry.io/blog/2024/otel-errors/).
-
 8. How to Redact Sensitive Span Event Attributes That Span-Level Rules Miss
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/36633) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
