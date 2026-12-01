@@ -837276,5 +837276,17 @@
       "Observability"
     ],
     "post": "2026-11-30-how-to-include-recording-rules-without-a-job-label-in-prometheus-federation"
+  },
+  {
+    "title": "How to Keep Certificate File Watchers Working After Kubernetes Secret Symlinks Change",
+    "description": "Keep TLS reloads working across repeated Kubernetes Secret updates by watching the mounted directory, reconciling changes, and reading a coherent certificate generation.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Go",
+      "TLS",
+      "Certificate Rotation"
+    ],
+    "post": "2026-11-30-how-to-keep-certificate-file-watchers-working-after-kubernetes-secret-symlinks-change"
   }
 ]

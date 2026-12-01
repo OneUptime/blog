@@ -12099,10 +12099,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Certificate Rotation
 
-1. How to Keep Certificate File Watchers Working After Kubernetes Secret Symlinks Change
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1l0n53w) · [Documentation 1](https://kubernetes.io/docs/concepts/configuration/secret/) · [Documentation 2](https://github.com/fsnotify/fsnotify).
-
 2. How to Diagnose Stale Twisted Server Certificates Cached by CertificateOptions
 
     Research: [Source](https://stackoverflow.com/questions/57812501/python-twisted-is-it-possible-to-reload-certificates-on-the-fly) · [Documentation 1](https://docs.twisted.org/en/latest/api/twisted.internet.ssl.CertificateOptions.html) · [Documentation 2](https://docs.twisted.org/en/latest/api/twisted.internet.interfaces.IOpenSSLContextFactory.html) · [Documentation 3](https://docs.twisted.org/en/latest/core/howto/ssl.html).
