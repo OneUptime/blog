@@ -11768,10 +11768,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/79400979/cannot-see-any-traces-from-alloy-in-grafana) · [Documentation 1](https://grafana.com/docs/learning-paths/send-traces-alloy/view-traces/) · [Documentation 2](https://grafana.com/docs/tempo/latest/troubleshooting/send-traces/alloy/).
 
-17. How to Avoid Span-Metric Counter Collisions Across Multiple Grafana Alloy Instances
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1q7l2u6/issues_with_metric_values/) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/otelcol/otelcol.connector.spanmetrics/).
-
 20. How to Investigate Grafana Alloy Thread Growth After Prometheus or Loki Endpoint Outages
 
     Research: [Source](https://github.com/grafana/alloy/issues/7019) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.remote_write/) · [Documentation 2](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.write/).

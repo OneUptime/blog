@@ -835679,5 +835679,17 @@
       "Logging"
     ],
     "post": "2026-11-28-alloy-script-output-loki-push-api"
+  },
+  {
+    "title": "How to Avoid Span-Metric Counter Collisions Across Multiple Grafana Alloy Instances",
+    "description": "Preserve a distinct identity for each Alloy span-metric writer, aggregate rates correctly, and distinguish counter collisions from duplicated span ingestion.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Span Metrics",
+      "Prometheus",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-alloy-spanmetrics-multiple-instance-collisions"
   }
 ]
