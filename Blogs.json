@@ -836849,5 +836849,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-reconstruct-kubelet-eviction-order-requests-priority"
+  },
+  {
+    "title": "How to Keep Raw Logs Out of a Persistent Export Queue by Ordering Redaction Before Export",
+    "description": "Place redaction before the exporter queue, test sanitized replay after a Collector restart, and account for raw copies stored earlier in the logging path.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-redact-logs-before-persistent-export-queue"
   }
 ]
