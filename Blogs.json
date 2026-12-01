@@ -835703,5 +835703,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-alloy-telemetrygen-missing-spans-diagnosis"
+  },
+  {
+    "title": "How to Fix Unknown TraceService Errors When Grafana Alloy Exports to the Wrong Tempo Port",
+    "description": "Identify Tempo's OTLP ingestion endpoint and fix Alloy exports that reach a gRPC server without the OpenTelemetry TraceService.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Grafana Tempo",
+      "OTLP",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-alloy-tempo-unknown-traceservice-wrong-port"
   }
 ]
