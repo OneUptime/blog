@@ -835864,5 +835864,16 @@
       "Kubernetes"
     ],
     "post": "2026-11-28-fluent-bit-parser-paths-hot-reload-older-releases"
+  },
+  {
+    "title": "How to Preserve Kubernetes Metadata When Applying a Fluent Bit Parser Filter",
+    "description": "Keep Kubernetes metadata through Fluent Bit parser filters by choosing reserve_data and preserve_key deliberately and checking the record before and after parsing.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Kubernetes",
+      "Logging"
+    ],
+    "post": "2026-11-28-fluent-bit-parser-preserve-kubernetes-metadata"
   }
 ]

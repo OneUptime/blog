@@ -11673,10 +11673,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/78928089/simple-parsing-of-json-timestamp-not-working-in-fluentbit) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/filters/parser) · [Documentation 2](https://docs.fluentbit.io/manual/data-pipeline/parsers/configuring-parser).
 
-5. How to Preserve Kubernetes Metadata When Applying a Fluent Bit Parser Filter
-
-    Research: [Source 1](https://stackoverflow.com/questions/79843982/how-to-parse-an-escaped-json-string-into-a-json-object-and-use-it-as-an-object-i) · [Source 2](https://stackoverflow.com/questions/69581731/fluent-bit-kubernetes-annotation-does-not-work) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/parser).
-
 7. How to Prevent Fluent Bit Rewrite-Tag Rules from Reprocessing Their Own Emitted Records
 
     Research: [Source 1](https://stackoverflow.com/questions/64459784/how-to-overwrite-a-rewrite-tag-in-fluent-bit) · [Source 2](https://www.reddit.com/r/devops/comments/iyiwz4) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/rewrite-tag).
