@@ -838217,5 +838217,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-preserve-correlation-fields-ottl-attribute-limits"
+  },
+  {
+    "title": "Flatten OTTL Log Maps While Preserving Original Dotted Keys",
+    "description": "Flatten a copied log map, test dotted-key and numeric-suffix collisions, and preserve the original structured body when resolveConflicts is insufficient.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Log Processing",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-flatten-ottl-log-maps-preserve-dotted-keys"
   }
 ]
