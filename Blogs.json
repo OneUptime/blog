@@ -214578,7 +214578,7 @@
   },
   {
     "title": "How to Configure Access Transparency Logs for Regulatory Compliance",
-    "description": "Learn how to configure and use Google Cloud Access Transparency logs to track when Google personnel access your data, meeting regulatory audit requirements.",
+    "description": "Learn how to configure and use Google Cloud Access Transparency logs to track when Google personnel access your data, supporting regulatory audits with documented coverage and approval controls.",
     "authorGitHubUsername": "nawazdhandala",
     "tags": [
       "GCP",
