@@ -11130,10 +11130,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/k3s-io/k3s/discussions/10443) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://docs.k3s.io/advanced).
 
-6. How to Stage K3s System Images Before an Offline system-upgrade-controller Rollout
-
-    Research: [Source](https://github.com/k3s-io/k3s/issues/12022) · [Documentation 1](https://docs.k3s.io/installation/airgap) · [Documentation 2](https://docs.k3s.io/upgrades/automated).
-
 7. How to Pin Offline K3s Upgrade Plans Without Depending on an Internet Release Channel
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1foobm6) · [Documentation 1](https://docs.k3s.io/upgrades/automated) · [Documentation 2](https://docs.k3s.io/installation/airgap).

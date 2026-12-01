@@ -836042,5 +836042,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-k3s-offline-upgrade-previous-binary"
+  },
+  {
+    "title": "How to Stage K3s System Images Before an Offline system-upgrade-controller Rollout",
+    "description": "Stage target-release system images and upgrade-job dependencies on every K3s node before allowing an offline system-upgrade-controller rollout to begin.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "k3s",
+      "Kubernetes",
+      "Air-Gapped",
+      "Upgrade",
+      "System Upgrade Controller"
+    ],
+    "post": "2026-11-28-k3s-offline-upgrade-system-image-staging"
   }
 ]
