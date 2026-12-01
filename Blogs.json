@@ -834951,5 +834951,18 @@
       "Authentication"
     ],
     "post": "2026-11-23-how-to-encode-bearer-tokens-in-otlp-header-environment-variables-without-double-encoding"
+  },
+  {
+    "title": "How to Encode Trace IDs and Span IDs Correctly in a Custom OTLP JSON Client",
+    "description": "Validate hexadecimal trace and span identifiers, preserve their original bytes, and verify parent and link relationships in custom OTLP JSON requests.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "JSON",
+      "Node.js",
+      "Distributed Tracing"
+    ],
+    "post": "2026-11-23-how-to-encode-trace-ids-and-span-ids-correctly-in-a-custom-otlp-json-client"
   }
 ]
