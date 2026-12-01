@@ -834926,5 +834926,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-23-how-to-diagnose-go-otlp-log-exporter-trust-failures-with-a-private-certificate-authority"
+  },
+  {
+    "title": "How to Diagnose Python OTLP TLS Failures Behind Corporate Certificate Inspection",
+    "description": "Diagnose Python OTLP certificate failures on inspected corporate networks and restore verified HTTPS export with an explicit CA bundle.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "Python",
+      "TLS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-23-how-to-diagnose-python-otlp-tls-failures-behind-corporate-certificate-inspection"
   }
 ]

@@ -10092,10 +10092,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/5994) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/experimental/CHANGELOG.md).
 
-5. How to Diagnose Python OTLP TLS Failures Behind Corporate Certificate Inspection
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/5880) · [Documentation](https://opentelemetry-python.readthedocs.io/en/latest/exporter/otlp/otlp.html).
-
 7. How to Investigate Node.js OTLP Exports That Outlast timeoutMillis During TCP Connection Setup
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/7243) · [Documentation](https://opentelemetry.io/docs/specs/otel/protocol/exporter/).
