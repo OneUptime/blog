@@ -835448,5 +835448,17 @@
       "Observability"
     ],
     "post": "2026-11-26-how-to-disable-exemplar-queries-in-provisioned-grafana-panels-for-unsupported-prometheus-proxies"
+  },
+  {
+    "title": "How to Find Mimir Tenant Overrides That Prevent Exemplar Storage",
+    "description": "Inspect Mimir's effective tenant limits and loaded runtime configuration to find overrides that disable exemplar storage, then verify recovery.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Mimir",
+      "Prometheus",
+      "Exemplars",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-26-how-to-find-mimir-tenant-overrides-that-prevent-exemplar-storage"
   }
 ]
