@@ -838449,5 +838449,18 @@
       "OTTL"
     ],
     "post": "2026-12-01-prevent-adaptive-tail-sampling-catchall-shadowing"
+  },
+  {
+    "title": "Trigger Adaptive Tail Sampling for Spans with External Parents",
+    "description": "Recognize an inbound span as an adaptive sampling trigger, preserve external parent IDs, and verify root-triggered versus timeout decisions.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Adaptive Sampling",
+      "Distributed Tracing"
+    ],
+    "post": "2026-12-01-adaptive-tail-sampling-external-parent-root-trigger"
   }
 ]

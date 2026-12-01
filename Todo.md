@@ -9481,10 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-16. How to Recognize Root Spans from External Parents in Alpha Adaptive Tail Sampling
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49311) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/adaptivetailsamplingprocessor/README.md).
-
 17. How to Measure Tail-Sampling Keep Rates Without Double-Counting Policy Votes
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/38142) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/documentation.md).
