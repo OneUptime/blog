@@ -835077,5 +835077,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-account-for-readiness-initialdelayseconds-after-a-startup-probe-succeeds"
+  },
+  {
+    "title": "How to Avoid Assigning Collector Host Metadata to Telemetry from Remote Applications",
+    "description": "Separate local host enrichment from forwarded telemetry so a gateway Collector does not attach its own machine identity to remote applications.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Observability",
+      "Collector"
+    ],
+    "post": "2026-11-24-how-to-avoid-assigning-collector-host-metadata-to-telemetry-from-remote-applications"
   }
 ]
