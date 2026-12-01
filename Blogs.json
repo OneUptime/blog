@@ -834110,5 +834110,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-diagnose-slow-buildkit-cache-hits-caused-by-layer-download-and-extraction"
+  },
+  {
+    "title": "How to Load Internal Registry CA Certificates from the Correct Rootless BuildKit Configuration",
+    "description": "Locate the configuration read by a rootless BuildKit daemon, make registry CA files visible to that process, and verify trust through the actual build path.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "BuildKit",
+      "Docker",
+      "Security",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-load-internal-registry-ca-certificates-from-the-correct-rootless-buildkit-configuration"
   }
 ]
