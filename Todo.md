@@ -9481,14 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-4. How to Keep Debug-Flagged Requests with Tail Sampling Without Changing Every Service
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1vk2v5t/how_do_you_debug_a_specific_request_when_the/) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
-
-5. How to Retain Logs for Sampled Traces When Collector Pipelines Do Not Share Decisions
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation](https://opentelemetry.io/docs/collector/architecture/).
-
 6. How to Split Unbounded Streaming Traces into Bounded Units Before Tail Sampling
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/46642) · [Documentation](https://opentelemetry.io/docs/specs/otel/trace/api/).

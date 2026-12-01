@@ -838346,5 +838346,18 @@
       "Latency"
     ],
     "post": "2026-12-01-test-tail-sampling-latency-threshold-boundaries"
+  },
+  {
+    "title": "Retain Logs When Tail-Sampling Decisions Are Separate",
+    "description": "Retain logs independently of tail-sampled traces, verify both pipelines with exact identities, and understand why trace flags cannot share a later keep decision.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Logging",
+      "Distributed Tracing"
+    ],
+    "post": "2026-12-01-retain-logs-when-tail-sampling-decisions-are-separate"
   }
 ]
