@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-6. How to Diagnose Hours-Long Collector Restarts with Large Persistent Queue Backlogs
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52868) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/storage/filestorage/README.md).
-
 7. How to Reserve Temporary Disk Space for Collector File Storage Compaction
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/26256) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/storage/filestorage/README.md).

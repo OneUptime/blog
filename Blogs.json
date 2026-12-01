@@ -837901,5 +837901,17 @@
       "Reliability"
     ],
     "post": "2026-12-01-separate-collector-enqueue-failures-retry-exhaustion"
+  },
+  {
+    "title": "Diagnose Slow Collector Restarts with Persistent Queue Backlogs",
+    "description": "Separate Collector database opening, compaction, queue recovery, and backlog delivery using startup logs, profiles, health checks, and a bounded local test.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Persistent Queue",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-diagnose-collector-restarts-persistent-backlogs"
   }
 ]
