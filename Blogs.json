@@ -837054,5 +837054,16 @@
       "Sampling"
     ],
     "post": "2026-11-30-how-to-change-a-javascript-head-sampling-ratio-through-a-delegating-sampler-at-runtime"
+  },
+  {
+    "title": "How to Check Label Uniqueness Before a Prometheus labeldrop Rule Creates Colliding Series",
+    "description": "Project complete Prometheus series identities through a proposed labeldrop rule, detect collisions before rollout, and distinguish label removal from aggregation.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Observability",
+      "Python"
+    ],
+    "post": "2026-11-30-how-to-check-label-uniqueness-before-a-prometheus-labeldrop-rule-creates-colliding-series"
   }
 ]

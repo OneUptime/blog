@@ -11952,10 +11952,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1v2o121/prometheus_failed_compation/) · [Documentation](https://prometheus.io/docs/prometheus/latest/command-line/promtool/).
 
-12. How to Check Label Uniqueness Before a Prometheus labeldrop Rule Creates Colliding Series
-
-    Research: [Source](https://stackoverflow.com/questions/62383398/metric-relabel-configs-what-happens-if-labels-become-non-unique) · [Documentation](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
-
 13. How to Estimate the Series Added by One New Classic Histogram Bucket Across All Label Sets
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1pp1h0a/trying_to_do_capacity_planning_for_prometheus/) · [Documentation](https://prometheus.io/docs/practices/histograms/).
