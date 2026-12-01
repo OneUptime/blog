@@ -10438,10 +10438,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/74265227/kubernetes-health-probes-with-wildcard-hosts-and-certificates) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-7. How to Detect Readiness Probe False Positives Caused by Cross-Host Redirects
-
-    Research: [Source](https://stackoverflow.com/questions/56539630/kubernetes-readiness-check-does-not-correctly-set-http-host-header) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
 8. How to Fix HTTP-to-HTTPS Scheme Mismatches in Kubernetes Readiness Probes
 
     Research: [Source](https://stackoverflow.com/questions/57225183/kubernetes-http-health-check-fails-with-http-server-gave-http-response-to-http) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).

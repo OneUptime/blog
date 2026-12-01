@@ -835143,5 +835143,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-debug-resource-attribute-precedence-between-operator-environment-variables-annotations-and-labels"
+  },
+  {
+    "title": "How to Detect Readiness Probe False Positives Caused by Cross-Host Redirects",
+    "description": "Detect HTTP readiness probes that pass after a cross-host redirect, inspect the first response, and verify a direct readiness endpoint that fails correctly.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-detect-readiness-probe-false-positives-caused-by-cross-host-redirects"
   }
 ]
