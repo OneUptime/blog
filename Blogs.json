@@ -834086,5 +834086,17 @@
       "Air-Gapped"
     ],
     "post": "2026-12-01-how-to-verify-vendored-python-dependencies-in-a-buildkit-stage-with-networking-disabled"
+  },
+  {
+    "title": "How to Restore a Specific Local BuildKit Cache Manifest After an Offline Transfer",
+    "description": "Restore the intended generation of a transferred BuildKit local cache by manifest digest, verify its presence, and distinguish successful cache import from actual cache reuse.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Docker",
+      "BuildKit",
+      "Build Cache",
+      "Air-Gapped"
+    ],
+    "post": "2026-12-01-how-to-restore-a-specific-local-buildkit-cache-manifest-after-an-offline-transfer"
   }
 ]
