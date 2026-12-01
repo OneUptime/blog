@@ -119,7 +119,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 13. How to Restart Only Selected Container Exit Codes with Kubernetes `restartPolicyRules`
 14. How to Prefer Same-Node Service Endpoints with `trafficDistribution` Without Assuming Guaranteed Locality
 15. How to Stop Unexpected Linux Group Membership with `supplementalGroupsPolicy: Strict`
-16. How to Project and Rotate Cluster CA Trust with `ClusterTrustBundle` Instead of Copying CA Secrets
 17. How to Change PVC IOPS or Throughput In Place with `VolumeAttributesClass`
 18. How to Recover from a Failed PVC Expansion by Retrying a Smaller—but Still Valid—Requested Size
 19. Kubernetes `StorageVersionMigration`: Rewrite Secrets Before Retiring an At-Rest Encryption Key

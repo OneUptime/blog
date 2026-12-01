@@ -836630,5 +836630,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-investigate-high-priority-daemonset-disk-pressure-evictions"
+  },
+  {
+    "title": "How to Project and Rotate Cluster CA Trust with `ClusterTrustBundle` Instead of Copying CA Secrets",
+    "description": "Publish public CA certificates once, project them into Pods with ClusterTrustBundle, and rotate trust through an overlap period while verifying application reloads.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "ClusterTrustBundle",
+      "TLS",
+      "Security",
+      "Certificate"
+    ],
+    "post": "2026-11-29-kubernetes-cluster-trust-bundle-projection-rotation"
   }
 ]
