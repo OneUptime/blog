@@ -836547,5 +836547,17 @@
       "Security"
     ],
     "post": "2026-11-29-infisical-redis-authentication-uri-tls-acl-sentinel"
+  },
+  {
+    "title": "How to Use Infisical Secret References Across Folders and Environments Without Permission Failures",
+    "description": "Trace Infisical secret references across folders and environments, grant access to their dependencies, and compare raw and expanded values without printing credentials.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Security",
+      "Secret",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-infisical-secret-references-folder-environment-permissions"
   }
 ]
