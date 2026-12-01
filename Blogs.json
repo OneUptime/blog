@@ -835852,5 +835852,17 @@
       "Lua"
     ],
     "post": "2026-11-28-fluent-bit-millisecond-unix-timestamps-lua"
+  },
+  {
+    "title": "How to Fix Fluent Bit Parser File Resolution During Hot Reload on Older Releases",
+    "description": "Fix parser files that load at startup but fail during Fluent Bit hot reload by checking version-specific path resolution and using stable absolute references.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Configuration",
+      "Troubleshooting",
+      "Kubernetes"
+    ],
+    "post": "2026-11-28-fluent-bit-parser-paths-hot-reload-older-releases"
   }
 ]

@@ -11705,10 +11705,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/aws/aws-for-fluent-bit/issues/254) · [Source 2](https://github.com/fluent/fluent-bit/issues/7390) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/s3).
 
-19. How to Fix Fluent Bit Parser File Resolution During Hot Reload on Older Releases
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/8918) · [Documentation](https://github.com/fluent/fluent-bit-docs/blob/master/administration/hot-reload.md).
-
 ## Grafana Alloy
 
 2. How to Connect Grafana Alloy Embedded Unix Exporter Targets to a Prometheus Scrape Pipeline
