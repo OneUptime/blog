@@ -838088,5 +838088,18 @@
       "Log Processing"
     ],
     "post": "2026-12-01-serialize-ottl-maps-json-without-double-escaping"
+  },
+  {
+    "title": "Parse Custom-Delimited Key-Value Log Fields with OTTL",
+    "description": "Parse custom key-value log separators with OTTL, preserve existing attributes, and test quoting, duplicate keys, malformed pairs, and empty inputs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Log Processing",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-parse-custom-delimited-key-value-logs-ottl"
   }
 ]
