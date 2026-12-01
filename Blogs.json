@@ -836438,5 +836438,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-infisical-deployment-reload-without-restart-loop"
+  },
+  {
+    "title": "How to Run Infisical Highly Available with Multiple App Replicas, PostgreSQL, and Redis Sentinel",
+    "description": "Configure multiple Infisical application replicas against shared HA PostgreSQL and Redis Sentinel, with consistent keys, separate credentials, placement controls, and realistic failover checks.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Kubernetes",
+      "PostgreSQL",
+      "Redis",
+      "High Availability"
+    ],
+    "post": "2026-11-29-infisical-ha-replicas-postgresql-redis-sentinel"
   }
 ]
