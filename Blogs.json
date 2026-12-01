@@ -837622,5 +837622,17 @@
       "Compatibility"
     ],
     "post": "2026-11-23-how-to-test-otlp-json-forward-compatibility-with-unknown-fields-and-integer-enum-values"
+  },
+  {
+    "title": "Find Oracle Root Blockers and Choose Cancel, Disconnect, or Kill",
+    "description": "Trace Oracle blocking chains across RAC instances, identify the transaction owner, and choose a session action with explicit rollback, replay, and recovery checks.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Oracle Database",
+      "Troubleshooting",
+      "Database Administration",
+      "SQL"
+    ],
+    "post": "2026-11-30-oracle-root-blocker-cancel-disconnect-kill-session"
   }
 ]

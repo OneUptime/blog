@@ -122,7 +122,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 ## Oracle Database
 
 5. Oracle PDB Returns to `MOUNTED` After Every Restart: How to Use `SAVE STATE` and Verify Its Service
-9. An Oracle Session Is Blocking Production: How to Find the Root Blocker and Choose `CANCEL SQL`, `DISCONNECT SESSION`, or `KILL SESSION`
 10. How to Restore an Oracle Database to a New Host When You Have RMAN Backups but No SPFILE or Control File
 11. An Oracle Table Was Dropped: When to Use Flashback Table, RMAN Table Recovery, or Database Point-in-Time Recovery
 12. How to Prove an Oracle RMAN Backup Is Recoverable with `RESTORE VALIDATE`, Logical Checks, and an Isolated Restore Drill
