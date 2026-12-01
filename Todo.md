@@ -112,7 +112,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## pgBadger
 
-30. How to Customize Query and Session Duration Histogram Buckets in pgBadger
 31. How to Interpret pgBadger Connection Counts Without Mistaking Them for Concurrent Sessions
 32. How to Retain More Slow Query Examples per Normalized Statement in pgBadger
 33. How to Troubleshoot Truncated Multiline SQL in pgBadger Reports

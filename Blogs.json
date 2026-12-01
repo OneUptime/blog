@@ -834406,5 +834406,17 @@
       "Logging"
     ],
     "post": "2026-11-29-pgbadger-log-timestamps-javascript-time-zones"
+  },
+  {
+    "title": "Customize Query and Session Duration Buckets in pgBadger",
+    "description": "Choose pgBadger duration histogram boundaries, verify query and session counts at exact thresholds, and avoid mixing incompatible bucket definitions in saved reports.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "PostgreSQL",
+      "PgBadger",
+      "Performance",
+      "Monitoring"
+    ],
+    "post": "2026-11-29-pgbadger-query-session-duration-histogram-buckets"
   }
 ]
