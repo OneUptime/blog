@@ -835910,5 +835910,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-fluent-bit-s3-disk-growth-storage-limits"
+  },
+  {
+    "title": "How to Verify Fluent Bit S3 Delivery Independently of Generic Output Success Counters",
+    "description": "Verify Fluent Bit S3 delivery with unique canary records, completed-object inspection, and content checks instead of relying on generic output success metrics.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "AWS S3",
+      "Monitoring",
+      "Logging"
+    ],
+    "post": "2026-11-28-fluent-bit-s3-verify-delivery-counters"
   }
 ]
