@@ -12259,10 +12259,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/jwifa3) · [Source 2](https://stackoverflow.com/questions/39249048/how-to-scrape-all-metrics-from-a-federate-endpoint/62982221) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/documentation/internal_architecture.md).
 
-14. How to Diagnose an Entire Prometheus Federation Scrape Rejected by sample_limit
-
-    Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/jwifa3) · [Source 2](https://www.reddit.com/r/PrometheusMonitoring/comments/11qxazl) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/configuration/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/scrape/metrics.go).
-
 15. How to Estimate Daily Request Totals from Federated Rate Gauges and Account for Missing Samples
 
     Research: [Source](https://stackoverflow.com/questions/63893730/summarize-a-metric-thats-already-a-rate) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/functions/).

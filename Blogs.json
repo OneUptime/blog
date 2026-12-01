@@ -837113,5 +837113,17 @@
       "Python"
     ],
     "post": "2026-11-30-how-to-detect-incomplete-apt-offline-bundles-before-transferring-them-to-disconnected-servers"
+  },
+  {
+    "title": "How to Diagnose an Entire Prometheus Federation Scrape Rejected by sample_limit",
+    "description": "Identify federation scrapes rejected by sample_limit, interpret scrape counters correctly, and reduce the post-relabel sample set before restoring ingestion.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Federation",
+      "Troubleshooting",
+      "Monitoring"
+    ],
+    "post": "2026-11-30-how-to-diagnose-an-entire-prometheus-federation-scrape-rejected-by-sample-limit"
   }
 ]
