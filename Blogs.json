@@ -838011,5 +838011,17 @@
       "Reliability"
     ],
     "post": "2026-12-01-diagnose-collector-export-errors-after-backend-receipt"
+  },
+  {
+    "title": "Keep Collector Pipeline Components When Merging Config Files",
+    "description": "Diagnose Collector config merges that replace pipeline lists or clear component maps, then verify the resolved configuration and actual processing behavior.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Configuration",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-keep-collector-components-when-merging-configs"
   }
 ]

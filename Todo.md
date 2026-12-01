@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-16. How to Keep Collector Pipeline Components from Disappearing When Config Files Are Merged
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/8754) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/confmap/README.md).
-
 17. How to Preserve Literal Dollar Signs in Collector Passwords and Prometheus Relabel Rules
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/8215) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/confmap/README.md).
