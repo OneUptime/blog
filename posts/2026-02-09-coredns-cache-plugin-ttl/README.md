@@ -138,7 +138,7 @@ Negative caching prevents repeated queries for non-existent domains:
         denial 4096 30
 
         # Serve stale entries for up to 1 hour while refreshing them
-        serve_stale 3600
+        serve_stale 1h
     }
 
     prometheus :9153
@@ -148,7 +148,7 @@ Negative caching prevents repeated queries for non-existent domains:
 }
 ```
 
-The `serve_stale` directive can return expired cache entries for the configured duration while CoreDNS refreshes them, improving resilience. Stale responses are returned with a TTL of 0.
+The `serve_stale` directive can return expired cache entries for the configured duration while CoreDNS refreshes them, improving resilience. Stale responses are returned with a TTL of 0. Unlike the numeric TTL limits, its duration needs a unit: use `1h` or `3600s`, not bare `3600`. CoreDNS parses this value as a Go duration. [Cache syntax](https://coredns.io/plugins/cache/), [CoreDNS 1.14.2 parser](https://github.com/coredns/coredns/blob/v1.14.2/plugin/cache/setup.go).
 
 ## Environment-Specific Cache Tuning
 
@@ -200,7 +200,7 @@ Different environments benefit from different cache strategies:
         success 32768 900
         denial 8192 300
         prefetch 20 120m 10%
-        serve_stale 7200
+        serve_stale 2h
     }
 
     prometheus :9153
