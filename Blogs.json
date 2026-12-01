@@ -833930,5 +833930,16 @@
       "Health Check"
     ],
     "post": "2026-12-01-how-to-reject-stale-heartbeat-files-after-a-kubernetes-container-restarts"
+  },
+  {
+    "title": "How to Stage a DaemonSet First Install Across Node Cohorts Without an API Server Surge",
+    "description": "Introduce a new node agent in controlled cohorts by expanding DaemonSet node eligibility and checking API load, readiness, and telemetry delivery between cohorts.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "Observability"
+    ],
+    "post": "2026-12-01-how-to-stage-a-daemonset-first-install-across-node-cohorts-without-an-api-server-surge"
   }
 ]
