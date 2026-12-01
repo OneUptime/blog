@@ -837288,5 +837288,17 @@
       "Certificate Rotation"
     ],
     "post": "2026-11-30-how-to-keep-certificate-file-watchers-working-after-kubernetes-secret-symlinks-change"
+  },
+  {
+    "title": "How to Make APT Update Jobs Return a Failure When Any Repository Refresh Fails",
+    "description": "Make Debian APT refresh jobs fail on transient repository errors, preserve the exit status through logging, and gate installation or success reporting on the completed refresh.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "APT",
+      "Debian",
+      "Automation",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-30-how-to-make-apt-update-jobs-return-a-failure-when-any-repository-refresh-fails"
   }
 ]

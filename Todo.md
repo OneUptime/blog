@@ -11781,10 +11781,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/debian/comments/usbwqr) · [Documentation 1](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/sources.list.5.en.html).
 
-12. How to Make APT Update Jobs Return a Failure When Any Repository Refresh Fails
-
-    Research: [Source](https://lists.ubuntu.com/archives/foundations-bugs/2021-March/446279.html) · [Documentation](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).
-
 13. How to Bound APT Lock Waits in Cloud-Init and Provisioning Scripts
 
     Research: [Source](https://lists.ubuntu.com/archives/foundations-bugs/2021-December/465376.html) · [Documentation](https://github.com/Debian/apt/blob/main/apt-pkg/deb/debsystem.cc).
