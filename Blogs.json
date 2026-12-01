@@ -836451,5 +836451,17 @@
       "High Availability"
     ],
     "post": "2026-11-29-infisical-ha-replicas-postgresql-redis-sentinel"
+  },
+  {
+    "title": "How to Use Infisical Kubernetes Auth Without Storing a Machine-Identity Client Secret in the Cluster",
+    "description": "Authenticate a Kubernetes workload to Infisical with a projected ServiceAccount token, scoped TokenReview permissions, and explicit identity restrictions instead of a stored Client Secret.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Kubernetes",
+      "Security",
+      "DevOps"
+    ],
+    "post": "2026-11-29-infisical-kubernetes-auth-projected-service-account"
   }
 ]
