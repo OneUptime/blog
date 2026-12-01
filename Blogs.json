@@ -836871,5 +836871,16 @@
       "Security"
     ],
     "post": "2026-11-29-redact-multiline-secrets-opentelemetry"
+  },
+  {
+    "title": "How to Regression-Test Deep Wildcard Redaction After a Pino Redaction Dependency Upgrade",
+    "description": "Build a Pino upgrade regression corpus for deep wildcard paths, arrays, repeated calls, output preservation, and the resolved redaction dependency.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Node.js",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-regression-test-pino-deep-wildcard-redaction"
   }
 ]
