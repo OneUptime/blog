@@ -120,7 +120,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 15. How to Stop Unexpected Linux Group Membership with `supplementalGroupsPolicy: Strict`
 17. How to Change PVC IOPS or Throughput In Place with `VolumeAttributesClass`
 18. How to Recover from a Failed PVC Expansion by Retrying a Smaller—but Still Valid—Requested Size
-19. Kubernetes `StorageVersionMigration`: Rewrite Secrets Before Retiring an At-Rest Encryption Key
 ## Infisical
 
 9. Infisical Universal Auth Fails: Separate 401 Credential or Lockout Errors from 403 Role and Scope Denials

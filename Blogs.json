@@ -836654,5 +836654,17 @@
       "Reliability"
     ],
     "post": "2026-11-29-kubernetes-restart-policy-rules-selected-exit-codes"
+  },
+  {
+    "title": "Kubernetes `StorageVersionMigration`: Rewrite Secrets Before Retiring an At-Rest Encryption Key",
+    "description": "Rewrite stored Secrets with StorageVersionMigration, verify the new encryption key is in use, and retire the old live key without breaking recovery.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Security",
+      "Encryption",
+      "Secret"
+    ],
+    "post": "2026-11-29-kubernetes-storage-version-migration-secret-key-rotation"
   }
 ]
