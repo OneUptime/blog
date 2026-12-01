@@ -9856,10 +9856,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Air-Gapped Backups
 
-3. How to Choose USB Disks or LTO Tape for Air-Gapped Backups Based on Restore Time
-
-    Research: [Source](https://www.reddit.com/r/sysadmin/comments/o27hbj) · [Documentation](https://pbs.proxmox.com/docs/tape-backup.html).
-
 4. How to Set an Offline Backup Rotation Schedule from the Maximum Acceptable Data Loss
 
     Research: [Source 1](https://www.reddit.com/r/sysadmin/comments/o27hbj) · [Source 2](https://www.reddit.com/r/Proxmox/comments/1k9o4bg) · [Documentation](https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf).

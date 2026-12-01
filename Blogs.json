@@ -837780,5 +837780,17 @@
       "Security"
     ],
     "post": "2026-12-01-verify-offline-backup-physical-disconnection"
+  },
+  {
+    "title": "Choose USB Disks or LTO Tape by Tested Recovery Time",
+    "description": "Compare offline USB and LTO backups using retrieval, compatible hardware, catalog recovery, data restoration, and application verification time.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Backup",
+      "Air-Gapped",
+      "Disaster Recovery",
+      "Backup Testing"
+    ],
+    "post": "2026-12-01-choose-usb-or-lto-by-recovery-time"
   }
 ]
