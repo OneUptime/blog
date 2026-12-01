@@ -836068,5 +836068,17 @@
       "System Upgrade Controller"
     ],
     "post": "2026-11-28-k3s-pinned-offline-upgrade-plans"
+  },
+  {
+    "title": "How to Find Preloaded K3s Images Missing from the Kubernetes Containerd Namespace",
+    "description": "Locate preloaded images by node, containerd socket, namespace, and exact reference before repairing K3s image availability without another registry pull.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "k3s",
+      "Kubernetes",
+      "Containerd",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-k3s-preloaded-images-containerd-namespace"
   }
 ]

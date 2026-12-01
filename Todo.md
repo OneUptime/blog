@@ -11126,10 +11126,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/k3s-io/k3s/issues/15026) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://docs.k3s.io/installation/airgap).
 
-4. How to Find Preloaded K3s Images Missing from the Kubernetes Containerd Namespace
-
-    Research: [Source](https://github.com/k3s-io/k3s/discussions/10443) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://docs.k3s.io/advanced).
-
 11. How to Separate Registry CA Trust Errors from Authentication Failures in K3s
 
     Research: [Source](https://github.com/k3s-io/k3s/discussions/3830) · [Documentation](https://docs.k3s.io/installation/private-registry).
