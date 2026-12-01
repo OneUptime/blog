@@ -11122,10 +11122,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## K3s
 
-2. How to Reimport Pruned K3s Images When an Unchanged Air-Gap Archive Is Skipped
-
-    Research: [Source](https://github.com/k3s-io/k3s/issues/15026) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://docs.k3s.io/installation/airgap).
-
 11. How to Separate Registry CA Trust Errors from Authentication Failures in K3s
 
     Research: [Source](https://github.com/k3s-io/k3s/discussions/3830) · [Documentation](https://docs.k3s.io/installation/private-registry).

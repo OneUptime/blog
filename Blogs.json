@@ -836080,5 +836080,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-k3s-preloaded-images-containerd-namespace"
+  },
+  {
+    "title": "How to Reimport Pruned K3s Images When an Unchanged Air-Gap Archive Is Skipped",
+    "description": "Recover missing K3s images after pruning by distinguishing archive cache state from containerd inventory and forcing a verified offline reimport.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "k3s",
+      "Kubernetes",
+      "Air-Gapped",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-k3s-reimport-pruned-airgap-images"
   }
 ]
