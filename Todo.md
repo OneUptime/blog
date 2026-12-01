@@ -127,7 +127,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 1. How to Back Up and Restore Self-Hosted Infisical: PostgreSQL, `ENCRYPTION_KEY`, and `AUTH_SECRET`
 2. How to Upgrade Self-Hosted Infisical Safely When Schema Migrations Run at Startup
-3. Infisical Is Stuck on “Boot up migration failed”: Check Database Privileges, Locks, and Version Jumps
 4. How to Run Infisical Highly Available with Multiple App Replicas, PostgreSQL, and Redis Sentinel
 5. Infisical Cannot Authenticate to Redis: Fix URI Encoding, TLS, ACLs, and Sentinel Settings
 6. How to Put Infisical Behind NGINX or Traefik with the Correct `SITE_URL`, TLS Headers, and Trusted Proxy CIDRs

@@ -836402,5 +836402,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-identify-active-page-cache-kubernetes-memorypressure"
+  },
+  {
+    "title": "Infisical Is Stuck on “Boot up migration failed”: Check Database Privileges, Locks, and Version Jumps",
+    "description": "Diagnose Infisical startup migration failures with read-only checks for database identity, schema privileges, object ownership, PostgreSQL blockers, migration locks, and image history.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "PostgreSQL",
+      "Troubleshooting",
+      "Migration"
+    ],
+    "post": "2026-11-29-infisical-boot-migration-failed-diagnostics"
   }
 ]
