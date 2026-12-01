@@ -133,8 +133,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 16. How to Structure Shared and Per-Application Secrets in Infisical Without Widening Machine-Identity Access
 17. How to Use Infisical Secret References Across Folders and Environments Without Permission Failures
 19. How to Use Infisical `value_wo` and Ephemeral Terraform Resources Without Writing Secrets to State
-20. How to Rotate PostgreSQL Credentials with Infisical’s Dual-Phase User Pattern Without Downtime
-
 ## Oracle Database
 
 1. ORA-12514 After a PDB Restart: How to Trace Service Registration with `lsnrctl services`, `LOCAL_LISTENER`, and `ALTER SYSTEM REGISTER`

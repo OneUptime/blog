@@ -836523,5 +836523,17 @@
       "Security"
     ],
     "post": "2026-11-29-infisical-postgresql-backup-restore-keys"
+  },
+  {
+    "title": "How to Rotate PostgreSQL Credentials with Infisical’s Dual-Phase User Pattern Without Downtime",
+    "description": "Rotate PostgreSQL passwords through Infisical's two-user pattern, with equivalent privileges, complete credential delivery, fresh-connection checks, and a measured application cutover.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "PostgreSQL",
+      "Security",
+      "Secrets Management"
+    ],
+    "post": "2026-11-29-infisical-postgresql-dual-phase-credential-rotation"
   }
 ]
