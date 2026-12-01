@@ -11681,10 +11681,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://stackoverflow.com/questions/79843982/how-to-parse-an-escaped-json-string-into-a-json-object-and-use-it-as-an-object-i) · [Source 2](https://stackoverflow.com/questions/69581731/fluent-bit-kubernetes-annotation-does-not-work) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/parser).
 
-6. How to Filter Fluent Bit Logs by Severity When the Level Is Inside a JSON String
-
-    Research: [Source](https://stackoverflow.com/questions/75737734/fluent-bit-grep-filter-not-working-as-expected) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/filters/grep) · [Documentation 2](https://docs.fluentbit.io/manual/data-pipeline/filters/parser).
-
 7. How to Prevent Fluent Bit Rewrite-Tag Rules from Reprocessing Their Own Emitted Records
 
     Research: [Source 1](https://stackoverflow.com/questions/64459784/how-to-overwrite-a-rewrite-tag-in-fluent-bit) · [Source 2](https://www.reddit.com/r/devops/comments/iyiwz4) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/rewrite-tag).

@@ -835796,5 +835796,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-fluent-bit-different-parsers-stdout-stderr"
+  },
+  {
+    "title": "How to Filter Fluent Bit Logs by Severity When the Level Is Inside a JSON String",
+    "description": "Parse a JSON message before applying Fluent Bit severity filters, and verify how missing, malformed, and differently cased levels are handled.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Logging",
+      "Observability"
+    ],
+    "post": "2026-11-28-fluent-bit-filter-severity-inside-json-string"
   }
 ]
