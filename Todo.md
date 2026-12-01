@@ -11142,10 +11142,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://slack-archive.rancher.com/t/34413414/hi-everyone-i-have-a-question-regarding-upgrading-our-k3s-se) · [Documentation 1](https://docs.k3s.io/upgrades/manual) · [Documentation 2](https://docs.k3s.io/installation/configuration).
 
-10. How to Diagnose Internal DNS Failures on K3s Hosts Without Upstream Nameservers
-
-    Research: [Source](https://github.com/k3s-io/k3s/discussions/7306) · [Documentation 1](https://docs.k3s.io/installation/airgap) · [Documentation 2](https://docs.k3s.io/advanced).
-
 11. How to Separate Registry CA Trust Errors from Authentication Failures in K3s
 
     Research: [Source](https://github.com/k3s-io/k3s/discussions/3830) · [Documentation](https://docs.k3s.io/installation/private-registry).

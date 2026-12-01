@@ -836016,5 +836016,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-k3s-default-route-isolated-network"
+  },
+  {
+    "title": "How to Diagnose Internal DNS Failures on K3s Hosts Without Upstream Nameservers",
+    "description": "Separate host DNS, Pod service discovery, and CoreDNS forwarding when isolated K3s nodes have no usable upstream resolver configuration.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "k3s",
+      "Kubernetes",
+      "DNS",
+      "Networking",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-k3s-internal-dns-without-upstream-nameservers"
   }
 ]
