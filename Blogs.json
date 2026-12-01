@@ -838049,5 +838049,18 @@
       "Debugging"
     ],
     "post": "2026-12-01-diagnose-collector-startup-kubernetes-metadata-hangs"
+  },
+  {
+    "title": "Investigate Profile Attribute Corruption After Collector Queue Batching",
+    "description": "Diagnose profile attribute corruption by comparing decoded resource and scope attributes across exporter queue batching, with a versioned local regression check.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Profiling",
+      "Troubleshooting",
+      "OTLP"
+    ],
+    "post": "2026-12-01-investigate-profile-attributes-after-collector-queue-batching"
   }
 ]

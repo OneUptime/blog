@@ -9477,15 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-19. How to Verify a Collector Binary Includes Every Component Before Reusing a Config
-
-    Research: [Source](https://stackoverflow.com/questions/78655292/using-transform-in-the-otel-collector) · [Documentation](https://opentelemetry.io/docs/collector/distributions/).
-
-20. How to Investigate Corrupted Profile Resource Attributes After Collector Queue Batching
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/15084) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/exporterhelper/README.md).
-
-
 ## OTTL
 
 1. How to Replace StatsD Exporter Name Mappings with OTTL Attribute Extraction
