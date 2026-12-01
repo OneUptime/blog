@@ -837865,5 +837865,17 @@
       "Reliability"
     ],
     "post": "2026-12-01-persistent-queue-batch-per-collector-pipeline"
+  },
+  {
+    "title": "Choose OTLP Acknowledgment Timing with wait_for_result",
+    "description": "Choose between Collector queue admission and downstream completion, then test how buffering, retries, cancellation, and partial success affect OTLP acknowledgments.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "OTLP",
+      "Reliability"
+    ],
+    "post": "2026-12-01-choose-otlp-acknowledgment-wait-for-result"
   }
 ]
