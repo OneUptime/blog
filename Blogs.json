@@ -834864,5 +834864,18 @@
       "Observability"
     ],
     "post": "2026-11-22-promql-topk-fixed-series-at-modifier"
+  },
+  {
+    "title": "How to Audit Per-Signal TLS and Compression Settings When JavaScript Traces Work but Logs Fail",
+    "description": "Audit JavaScript OTLP exporter versions, signal overrides, TLS credentials, and compression when traces arrive but logs fail.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "JavaScript",
+      "TLS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-23-how-to-audit-per-signal-tls-and-compression-settings-when-javascript-traces-work-but-logs-fail"
   }
 ]
