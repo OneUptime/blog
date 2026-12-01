@@ -834157,5 +834157,17 @@
       "Security"
     ],
     "post": "2026-12-01-how-to-diagnose-rootless-buildkit-failures-caused-by-blocked-user-namespace-creation"
+  },
+  {
+    "title": "How to Find Logs Dropped by Zap Production Sampling Inside Fast Loops",
+    "description": "Reproduce missing fast-loop logs in Zap, distinguish production sampling from downstream loss, and verify the effect of changing Sampling in the logger configuration.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Go",
+      "Zap",
+      "Logging",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-find-logs-dropped-by-zap-production-sampling-inside-fast-loops"
   }
 ]
