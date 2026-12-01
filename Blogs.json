@@ -834690,5 +834690,16 @@
       "Alerting"
     ],
     "post": "2026-11-21-prometheus-rule-group-interval-skips"
+  },
+  {
+    "title": "How to Cap Alerts and Recorded Series with a Prometheus Rule Group `limit`",
+    "description": "Bound each rule's output with a group limit and handle the evaluation failures, cleared alerts, and old recording samples that an exceeded limit causes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Monitoring",
+      "Alerting"
+    ],
+    "post": "2026-11-21-prometheus-rule-group-output-limit"
   }
 ]

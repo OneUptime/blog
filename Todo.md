@@ -2962,7 +2962,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 7. How to Template `$labels`, `$value`, External Labels, and Runbook URLs in Prometheus Alerts
 9. How to Set Different Prometheus Alert Thresholds per Service Without Duplicating Rules
 15. How to Use Rule Group `query_offset` When Metrics Arrive Late
-16. How to Cap Alerts and Recorded Series with a Prometheus Rule Group `limit`
 17. How to Name Prometheus Recording Rules with the `level:metric:operations` Convention
 18. How to Remove Stale Recording Rules After Deleting a `PrometheusRule` Resource
 19. How to Make Prometheus Operator Select `PrometheusRule` Resources Across Namespaces
