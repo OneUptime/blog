@@ -12115,10 +12115,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/119985) · [Documentation](https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/).
 
-4. How to Give Soft Node-Pressure Evictions a Termination Window for preStop Hooks
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/107024) · [Documentation 1](https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/).
-
 10. How to Reconcile Kubernetes Ephemeral-Storage Accounting with Deleted but Open Files
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/83107) · [Documentation](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/).

@@ -836927,5 +836927,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-reproduce-kubelet-memory-available-cgroup-statistics"
+  },
+  {
+    "title": "How to Give Soft Node-Pressure Evictions a Termination Window for preStop Hooks",
+    "description": "Configure and verify the separate soft-eviction hold and termination timers so preStop hooks have a realistic shutdown budget.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-soft-node-pressure-eviction-prestop-termination-window"
   }
 ]
