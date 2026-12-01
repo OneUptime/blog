@@ -834041,5 +834041,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-diagnose-node-local-daemonset-service-failures-when-other-nodes-still-have-healthy-endpoints"
+  },
+  {
+    "title": "How to Mirror and Pin the Dockerfile Frontend Used by an Air-Gapped BuildKit Builder",
+    "description": "Mirror the Dockerfile frontend as an explicit build dependency, pin its internal registry digest, and verify that disconnected builds do not resolve syntax from Docker Hub.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Docker",
+      "BuildKit",
+      "Air-Gapped"
+    ],
+    "post": "2026-12-01-how-to-mirror-and-pin-the-dockerfile-frontend-used-by-an-air-gapped-buildkit-builder"
   }
 ]
