@@ -834540,5 +834540,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-kubernetes-allocated-resources-status-device-health"
+  },
+  {
+    "title": "How to Use Kubelet PSI Metrics to Detect CPU, Memory, and I/O Stalls Before Node Evictions",
+    "description": "Collect kubelet PSI statistics, query CPU, memory, and I/O stall time, and correlate sustained contention with the separate signals that drive node-pressure eviction.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Prometheus",
+      "Monitoring",
+      "Linux",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-kubelet-psi-stalls-before-node-evictions"
   }
 ]
