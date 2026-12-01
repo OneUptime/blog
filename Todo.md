@@ -11835,10 +11835,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/3145) · [Documentation](https://opentelemetry.io/docs/specs/otel/trace/sdk/).
 
-11. How to Preserve Parent TraceState When a Custom Go Sampler Returns Its SamplingResult
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/issues/6058) · [Documentation](https://github.com/open-telemetry/opentelemetry-go/blob/main/sdk/trace/sampling.go).
-
 13. How to Verify a Python Custom Sampler Entry Point Is Loaded by opentelemetry-instrument
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/3851) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/trace/sampling.py) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/_configuration/__init__.py).
