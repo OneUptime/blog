@@ -835165,5 +835165,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-diagnose-coredns-waiting-on-kubernetes-by-separating-api-routing-from-rbac-failures"
+  },
+  {
+    "title": "How to Diagnose Missing Prometheus target_info Series from OpenTelemetry Resource Identity",
+    "description": "Diagnose missing target_info series by checking OTLP resource identity, metadata generation rules, translated labels, and query timestamps.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Prometheus",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-diagnose-missing-prometheus-target-info-series-from-opentelemetry-resource-identity"
   }
 ]

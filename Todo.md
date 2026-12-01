@@ -10158,10 +10158,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-go/issues/9430) · [Documentation](https://opentelemetry.io/docs/languages/sdk-configuration/declarative-configuration/).
 
-17. How to Diagnose Missing Prometheus target_info Series from OpenTelemetry Resource Identity
-
-    Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1m79ia2) · [Documentation](https://prometheus.io/docs/guides/opentelemetry/).
-
 18. How to Preserve Original OpenTelemetry Service Identity Labels Alongside Prometheus job and instance
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1m79ia2) · [Documentation](https://prometheus.io/docs/guides/opentelemetry/).
