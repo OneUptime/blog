@@ -11749,10 +11749,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## APT
 
-1. How to Refresh Offline APT Indexes Before Requesting Newly Available Packages
-
-    Research: [Source](https://askubuntu.com/questions/1144640/how-to-escape-dependency-hell) · [Documentation 1](https://manpages.ubuntu.com/manpages/jammy/man8/apt-offline.8.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).
-
 5. How to Bootstrap Updated Debian Archive Keys on a Disconnected Server
 
     Research: [Source 1](https://www.reddit.com/r/debian/comments/usbwqr) · [Source 2](https://www.reddit.com/r/debian/comments/1li26fk) · [Documentation](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html).
