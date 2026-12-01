@@ -835343,5 +835343,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-reproduce-coredns-a-and-aaaa-lookup-failures-that-nslookup-does-not-show"
+  },
+  {
+    "title": "How to Share OpenTelemetry Resource Metadata with Application Logging Without a Global getResource API",
+    "description": "Assemble a JavaScript OpenTelemetry resource once, share approved metadata with application logging, and avoid private SDK state or mismatched service identity.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Observability",
+      "JavaScript"
+    ],
+    "post": "2026-11-24-how-to-share-opentelemetry-resource-metadata-with-application-logging-without-a-global-getresource-api"
   }
 ]
