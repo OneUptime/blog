@@ -836961,5 +836961,17 @@
       "Window"
     ],
     "post": "2026-11-29-windows-event-log-nested-body-redaction"
+  },
+  {
+    "title": "How to Adjust Route Error-Rate Alerts for OpenTelemetry Cardinality Overflow",
+    "description": "Make route error-rate alerts explicitly detect incomplete dimensions caused by OpenTelemetry cardinality overflow, and test the behavior before restoring normal paging.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Prometheus",
+      "Metrics Cardinality",
+      "Monitoring"
+    ],
+    "post": "2026-11-30-how-to-adjust-route-error-rate-alerts-for-opentelemetry-cardinality-overflow"
   }
 ]

@@ -11936,10 +11936,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Cardinality
 
-1. How to Adjust Route Error-Rate Alerts for OpenTelemetry Cardinality Overflow
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/9943) · [Documentation](https://opentelemetry.io/blog/2026/cardinality-limits-in-opentelemetry/).
-
 2. How to Budget Backend Series Across Replicas When Each OpenTelemetry SDK Has Its Own Cardinality Cap
 
     Research: [Source](https://www.reddit.com/r/Observability/comments/1rzk7hs/what_do_you_use_for_reducing_or_guardrails_for/) · [Documentation](https://github.com/open-telemetry/opentelemetry-rust/blob/main/docs/metrics.md).
