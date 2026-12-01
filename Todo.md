@@ -11967,10 +11967,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/34904946/how-to-filter-stdout-in-python-logging/63662744) · [Documentation](https://docs.python.org/3/library/logging.html).
 
-17. How to Redact One Log Handler in Python 3.12+ Without Mutating Records Sent to Another
-
-    Research: [Source](https://stackoverflow.com/questions/34904946/how-to-filter-stdout-in-python-logging/63662744) · [Documentation](https://docs.python.org/3/library/logging.html).
-
 20. How to Redact Nested Windows Event Log Fields in Structured Bodies
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37239) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/windowseventlogreceiver/README.md).

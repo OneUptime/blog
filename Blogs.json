@@ -836805,5 +836805,16 @@
       "Security"
     ],
     "post": "2026-11-29-python-exception-formatting-redaction-regression"
+  },
+  {
+    "title": "How to Redact One Log Handler in Python 3.12+ Without Mutating Records Sent to Another",
+    "description": "Use Python 3.12+ handler filters to return a sanitized LogRecord copy, test both handler orders, and avoid shared nested-data mutations.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Python",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-python-handler-redaction-replacement-record"
   }
 ]
