@@ -835435,5 +835435,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-26-how-to-diagnose-out-of-order-exemplar-errors-after-scrape-ownership-changes"
+  },
+  {
+    "title": "How to Disable Exemplar Queries in Provisioned Grafana Panels for Unsupported Prometheus Proxies",
+    "description": "Disable per-query exemplar requests in provisioned Grafana dashboards while preserving ordinary Prometheus queries and recognizing capability probes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana",
+      "Prometheus",
+      "Exemplars",
+      "Troubleshooting",
+      "Observability"
+    ],
+    "post": "2026-11-26-how-to-disable-exemplar-queries-in-provisioned-grafana-panels-for-unsupported-prometheus-proxies"
   }
 ]

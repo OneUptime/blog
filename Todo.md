@@ -11458,10 +11458,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://community.grafana.com/t/grafana-exemplars-scale/69301) · [Documentation](https://grafana.com/docs/grafana/latest/datasources/prometheus/query-editor/).
 
-3. How to Disable Exemplar Queries in Provisioned Grafana Panels for Unsupported Prometheus Proxies
-
-    Research: [Source 1](https://community.grafana.com/t/disable-exemplars-for-prometheus-dashboards/56012) · [Source 2](https://community.grafana.com/t/issue-error-log-spam-with-exemplar-query-failed-exemplars-are-not-even-enabled/57958) · [Documentation](https://grafana.com/docs/grafana/latest/datasources/prometheus/query-editor/).
-
 4. How to Verify That the OpenTelemetry Java Agent Generates Exemplars Before Debugging Grafana
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-java-instrumentation/discussions/13698) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-java-instrumentation) · [Documentation 2](https://opentelemetry.io/docs/specs/otel/metrics/data-model/).
