@@ -835643,5 +835643,17 @@
       "Monitoring"
     ],
     "post": "2026-11-28-alloy-reduce-startup-duplicate-scrapes"
+  },
+  {
+    "title": "How to Size Grafana Alloy Remote-Write Retention for Intermittently Connected Sites",
+    "description": "Plan Alloy buffering for intermittent links using segment truncation, measured disk growth, recovery throughput, and receiver acceptance instead of a retention-duration promise.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Prometheus",
+      "Remote Write",
+      "WAL"
+    ],
+    "post": "2026-11-28-alloy-remote-write-retention-intermittent-sites"
   }
 ]
