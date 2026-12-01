@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-11. How to Audit OTTL set Statements After Nil Values Stop Being Ignored
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48714) · [Documentation](https://opentelemetry.io/blog/2026/ottl-v1/).
-
 12. How to Build an OTTL Attribute Allowlist from a Runtime Slice
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45980) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).

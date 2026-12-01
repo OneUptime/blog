@@ -838178,5 +838178,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-replace-base64decode-ottl-v1"
+  },
+  {
+    "title": "Audit OTTL set Statements After Nil Values Stop Being Ignored",
+    "description": "Audit OTTL nil assignments by target type, preserve existing values when sources are missing, and test empty values, deletion, and scalar errors.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Log Processing",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-audit-ottl-set-nil-values"
   }
 ]
