@@ -834780,5 +834780,17 @@
       "Monitoring"
     ],
     "post": "2026-11-22-promql-alert-global-unlabeled-condition"
+  },
+  {
+    "title": "How to Find Applications That Never Expose a Tenant Label Using PromQL",
+    "description": "Find applications with no tenant-labeled series by subtracting application identities, and distinguish current missing labels from absence throughout a chosen time window.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-11-22-promql-applications-never-expose-tenant-label"
   }
 ]

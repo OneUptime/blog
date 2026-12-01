@@ -9809,10 +9809,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/78385233/return-1-or-0-from-promql-query-if-the-output-out-both-promql-result-are-same) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
 
-8. How to Find Applications That Never Expose a Tenant Label Using PromQL
-
-    Research: [Source](https://stackoverflow.com/questions/79061700/prometheus-list-labels-for-all-metrics-not-having-a-label) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/operators/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/basics/).
-
 9. How to Preserve Unmatched Hardware Sensors When Enriching PromQL Labels
 
     Research: [Source](https://stackoverflow.com/questions/72217597/prometheus-queries-how-to-give-a-default-label-when-it-is-missing/72218915) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/operators/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/functions/).
