@@ -838269,5 +838269,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-inspect-transform-metric-exemplars-ottl"
+  },
+  {
+    "title": "Preserve Large Identifiers When Using OTTL ParseJSON",
+    "description": "Preserve large JSON identifiers in OTTL by emitting strings at source, retaining raw log bodies, and verifying nested values and exact OTLP types.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "JSON",
+      "Log Processing"
+    ],
+    "post": "2026-12-01-preserve-large-identifiers-ottl-parsejson"
   }
 ]

@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-18. How to Prevent OTTL ParseJSON from Losing Precision in Large Numeric Identifiers
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30800) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
-
 19. How to Fix OTTL ExtractPatterns Statements That Return Maps Where Strings Are Required
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/29435) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
