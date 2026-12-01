@@ -834792,5 +834792,17 @@
       "Observability"
     ],
     "post": "2026-11-22-promql-applications-never-expose-tenant-label"
+  },
+  {
+    "title": "How to Apply label_replace to Counter Rates Without an Unnecessary PromQL Subquery",
+    "description": "Calculate counter rates before rewriting labels so PromQL uses stored counter samples directly and preserves reset handling before aggregation.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-11-22-promql-label-replace-counter-rates"
   }
 ]
