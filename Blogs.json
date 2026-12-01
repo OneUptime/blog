@@ -838165,5 +838165,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-pass-ottl-values-between-groups-shared-cache"
+  },
+  {
+    "title": "Replace Base64Decode When Upgrading OTTL to v1",
+    "description": "Migrate Base64Decode to Decode in OTTL, choose the correct alphabet and padding, and verify text output, errors, and binary-data boundaries.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Log Processing",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-replace-base64decode-ottl-v1"
   }
 ]

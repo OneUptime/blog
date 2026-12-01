@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-10. How to Replace Removed Base64Decode Calls When Upgrading OTTL to v1
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/50875) · [Documentation](https://opentelemetry.io/blog/2026/ottl-v1/).
-
 11. How to Audit OTTL set Statements After Nil Values Stop Being Ignored
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48714) · [Documentation](https://opentelemetry.io/blog/2026/ottl-v1/).
