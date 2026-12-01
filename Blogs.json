@@ -836619,5 +836619,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-infisicalsecret-unknown-field-stale-crd-operators"
+  },
+  {
+    "title": "How to Investigate High-Priority DaemonSet Evictions During Kubernetes Disk Pressure",
+    "description": "Distinguish DaemonSet admission rejection, ordinary disk-pressure victim ranking, and built-in critical Pod handling before changing priority.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-investigate-high-priority-daemonset-disk-pressure-evictions"
   }
 ]
