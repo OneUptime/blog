@@ -10402,10 +10402,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Readiness Probes
 
-3. How to Make an Exec Readiness Probe Fail When curl Receives an HTTP Error
-
-    Research: [Source](https://stackoverflow.com/questions/66064514/kubernetes-http-health-check-not-working-as-expected-500-response-is-ignored) · [Documentation 1](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) · [Documentation 2](https://curl.se/docs/manpage.html).
-
 4. How to Use Pipes in Exec Readiness Probes Without Passing Shell Syntax to curl
 
     Research: [Source](https://stackoverflow.com/questions/58932210/kubernetes-how-to-pass-pipe-character-in-readiness-probe-command/58932820) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).

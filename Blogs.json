@@ -835276,5 +835276,16 @@
       "JavaScript"
     ],
     "post": "2026-11-24-how-to-investigate-unhandled-resource-detector-rejections-after-upgrading-to-opentelemetry-javascript-2-0"
+  },
+  {
+    "title": "How to Make an Exec Readiness Probe Fail When curl Receives an HTTP Error",
+    "description": "Make curl-based exec readiness probes report HTTP errors as failures, preserve the command exit status, and verify the resulting container readiness.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-make-an-exec-readiness-probe-fail-when-curl-receives-an-http-error"
   }
 ]
