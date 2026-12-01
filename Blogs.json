@@ -835422,5 +835422,18 @@
       "Observability"
     ],
     "post": "2026-11-26-how-to-diagnose-missing-counter-exemplars-in-google-managed-service-for-prometheus"
+  },
+  {
+    "title": "How to Diagnose Out-of-Order Exemplar Errors After Scrape Ownership Changes",
+    "description": "Diagnose exemplar rejection during scraper handoffs by checking receiver versions, write protocols, target ownership, and retained trace IDs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Alloy",
+      "Exemplars",
+      "Observability",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-26-how-to-diagnose-out-of-order-exemplar-errors-after-scrape-ownership-changes"
   }
 ]
