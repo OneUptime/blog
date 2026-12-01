@@ -125,7 +125,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 19. Kubernetes `StorageVersionMigration`: Rewrite Secrets Before Retiring an At-Rest Encryption Key
 ## Infisical
 
-1. How to Back Up and Restore Self-Hosted Infisical: PostgreSQL, `ENCRYPTION_KEY`, and `AUTH_SECRET`
 2. How to Upgrade Self-Hosted Infisical Safely When Schema Migrations Run at Startup
 5. Infisical Cannot Authenticate to Redis: Fix URI Encoding, TLS, ACLs, and Sentinel Settings
 7. Self-Hosted Infisical Sends No Invite or MFA Emails: How to Configure and Test SMTP

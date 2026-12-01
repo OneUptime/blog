@@ -836511,5 +836511,17 @@
       "Security"
     ],
     "post": "2026-11-29-infisical-operator-dockerconfigjson-tls-basic-auth-secrets"
+  },
+  {
+    "title": "How to Back Up and Restore Self-Hosted Infisical: PostgreSQL, `ENCRYPTION_KEY`, and `AUTH_SECRET`",
+    "description": "Build a recoverable Infisical backup by preserving PostgreSQL data, the original encryption and authentication keys, deployment settings, and a tested restore procedure.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "PostgreSQL",
+      "Backup",
+      "Security"
+    ],
+    "post": "2026-11-29-infisical-postgresql-backup-restore-keys"
   }
 ]
