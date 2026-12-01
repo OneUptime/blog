@@ -835572,5 +835572,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-alloy-drop-stale-journal-entries"
+  },
+  {
+    "title": "How to Restore Grafana Alloy Configuration Loading When Experimental Loki WAL Requires a Stability Flag",
+    "description": "Resolve the Loki WAL stability error after an Alloy upgrade, apply the flag to the actual service, and verify startup separately from static validation.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Loki",
+      "WAL",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-alloy-loki-wal-experimental-stability-flag"
   }
 ]
