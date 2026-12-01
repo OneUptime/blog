@@ -11669,10 +11669,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Fluent Bit
 
-1. How to Use Application Event Time in Fluent Bit Without Losing the Original Timestamp Field
-
-    Research: [Source](https://stackoverflow.com/questions/75762348/whats-the-purpose-of-time-key-in-fluent-bit-parsers) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/parsers/configuring-parser).
-
 2. How to Diagnose Fluent Bit Timestamp Parsing When the Parser Targets a Missing Record Key
 
     Research: [Source](https://stackoverflow.com/questions/78928089/simple-parsing-of-json-timestamp-not-working-in-fluentbit) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/filters/parser) · [Documentation 2](https://docs.fluentbit.io/manual/data-pipeline/parsers/configuring-parser).

@@ -835738,5 +835738,16 @@
       "Configuration"
     ],
     "post": "2026-11-28-alloy-windows-service-custom-config-arguments"
+  },
+  {
+    "title": "How to Use Application Event Time in Fluent Bit Without Losing the Original Timestamp Field",
+    "description": "Parse application timestamps into Fluent Bit event time, preserve the original timestamp field, and verify both values before forwarding logs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Logging",
+      "Observability"
+    ],
+    "post": "2026-11-28-fluent-bit-application-event-time-preserve-timestamp"
   }
 ]
