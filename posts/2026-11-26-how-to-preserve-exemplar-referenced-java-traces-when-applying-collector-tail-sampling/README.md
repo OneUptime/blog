@@ -1,4 +1,4 @@
-# How to Preserve Exemplar-Referenced Java Traces When Applying Collector Tail Sampling
+# Preserve Java Traces Referenced by Exemplars During Tail Sampling
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

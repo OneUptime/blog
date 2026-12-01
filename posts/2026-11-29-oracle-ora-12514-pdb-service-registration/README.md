@@ -1,4 +1,4 @@
-# ORA-12514 After a PDB Restart: How to Trace Service Registration with `lsnrctl services`, `LOCAL_LISTENER`, and `ALTER SYSTEM REGISTER`
+# Diagnose ORA-12514 Service Registration After a PDB Restart
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

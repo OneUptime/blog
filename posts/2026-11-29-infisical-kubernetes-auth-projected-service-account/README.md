@@ -1,4 +1,4 @@
-# How to Use Infisical Kubernetes Auth Without Storing a Machine-Identity Client Secret in the Cluster
+# Use Infisical Kubernetes Auth Without a Stored Client Secret
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

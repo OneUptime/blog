@@ -1,4 +1,4 @@
-# How to Restart Only Selected Container Exit Codes with Kubernetes `restartPolicyRules`
+# Restart Selected Container Exit Codes with Kubernetes restartPolicyRules
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

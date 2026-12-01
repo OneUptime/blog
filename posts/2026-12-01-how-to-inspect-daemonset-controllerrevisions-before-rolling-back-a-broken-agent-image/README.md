@@ -1,4 +1,4 @@
-# How to Inspect DaemonSet ControllerRevisions Before Rolling Back a Broken Agent Image
+# Inspect DaemonSet ControllerRevisions Before Rolling Back an Agent
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

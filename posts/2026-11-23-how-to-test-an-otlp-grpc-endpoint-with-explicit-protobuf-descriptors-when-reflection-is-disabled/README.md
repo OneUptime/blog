@@ -1,4 +1,4 @@
-# How to Test an OTLP gRPC Endpoint with Explicit Protobuf Descriptors When Reflection Is Disabled
+# Test OTLP gRPC Without Reflection Using Protobuf Descriptors
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

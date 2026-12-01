@@ -83,4 +83,4 @@ Recheck routes to the API server, registry, DNS server, and peer nodes. Confirm 
 
 The `ip` commands above modify runtime state. Persist the chosen interface and routes through the network manager that already owns the host, with ordering that makes them available before K3s starts. Test after a planned reboot, not just immediately after applying the commands.
 
-Keep the route change and its purpose in node provisioning configuration. Your acceptance criteria are correct node addresses, working internal cluster traffic, and the intended isolation policy—not successful access to a public website.
+Keep the route change and its purpose in node provisioning configuration. Your acceptance criteria are correct node addresses, working internal cluster traffic, and the intended isolation policy-not successful access to a public website.

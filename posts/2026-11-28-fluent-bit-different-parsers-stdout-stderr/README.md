@@ -1,4 +1,4 @@
-# How to Apply Different Fluent Bit Parsers to stdout and stderr in the Same Kubernetes Pod
+# Apply Different Fluent Bit Parsers to Pod stdout and stderr
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

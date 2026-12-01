@@ -1,4 +1,4 @@
-# How to Put Infisical Behind NGINX or Traefik with the Correct `SITE_URL`, TLS Headers, and Trusted Proxy CIDRs
+# Configure Infisical Proxy URLs, TLS Headers, and Trusted CIDRs
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

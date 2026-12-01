@@ -1,4 +1,4 @@
-# How to Investigate High-Priority DaemonSet Evictions During Kubernetes Disk Pressure
+# Investigate High-Priority DaemonSet Evictions During Disk Pressure
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

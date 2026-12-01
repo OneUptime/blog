@@ -1,4 +1,4 @@
-# How to Diagnose Browser OTLP Batches Lost When Page-Hide Exports Exceed the Keepalive Budget
+# Diagnose Browser OTLP Loss at the Page-Hide Keepalive Limit
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

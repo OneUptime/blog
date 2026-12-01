@@ -1,4 +1,4 @@
-# How to Decode Escaped JSON into a Nested Fluent Bit Field Without Flattening the Record
+# Decode Escaped JSON into a Nested Fluent Bit Field
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

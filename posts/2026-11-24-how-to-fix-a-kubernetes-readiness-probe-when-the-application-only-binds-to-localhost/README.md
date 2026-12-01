@@ -1,4 +1,4 @@
-# How to Fix a Kubernetes Readiness Probe When the Application Only Binds to localhost
+# Fix Kubernetes Readiness Probes for Apps Bound to localhost
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

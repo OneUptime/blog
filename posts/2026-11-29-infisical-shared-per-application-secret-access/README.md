@@ -1,4 +1,4 @@
-# How to Structure Shared and Per-Application Secrets in Infisical Without Widening Machine-Identity Access
+# Structure Shared Infisical Secrets Without Widening Application Access
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -100,7 +100,7 @@ For the initial configuration, keep the values literal and disable expansion in 
 
 ## Verify the machine identity, including missing access
 
-Have an administrator create the four harmless, nonempty `*_SCOPE_CHECK` markers in the folders shown above. These markers are test data, not credentials. Obtain a fresh token for **billing-prod**, using its real authentication method rather than an administrator's saved login. The [headless CLI authentication guide](/blog/post/2026-11-29-infisical-cli-headless-ci-universal-auth/view) covers Universal Auth token capture.
+Have an administrator create the four harmless, nonempty `*_SCOPE_CHECK` markers in the folders shown above. These markers are test data, not credentials. Obtain a fresh token for **billing-prod**, using its real authentication method rather than an administrator's saved login. The [headless CLI authentication guide](https://oneuptime.com/blog/post/2026-11-29-infisical-cli-headless-ci-universal-auth/view) covers Universal Auth token capture.
 
 Supply `INFISICAL_TOKEN`, `INFISICAL_DOMAIN`, and `INFISICAL_PROJECT_ID` through your trusted runtime configuration. Use the correct HTTPS base URL for your instance or Cloud region. Run this Bash script with CLI v0.45.15:
 

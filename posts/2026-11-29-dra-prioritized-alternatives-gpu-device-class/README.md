@@ -1,4 +1,4 @@
-# How to Configure DRA Prioritized Alternatives When the Preferred GPU or Device Class Is Unavailable
+# Configure DRA Alternatives When Preferred GPUs Are Unavailable
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -133,7 +133,7 @@ For the preferred allocation, expect one result with `request: "compute/premium"
 
 An empty array means this snapshot has no allocation results. It does not prove that the fallback branch was selected or that there are zero devices in the cluster.
 
-## Understand what preference does—and does not—guarantee
+## Understand what preference does-and does not-guarantee
 
 Within an allocation attempt, the list orders acceptable choices. Across eligible nodes, the chosen alternative's rank contributes to the DRA scheduling score. Other scheduling constraints and scores also influence placement, so this is not an absolute guarantee that every Pod receives the cluster's most preferred GPU. Replicas can receive different alternatives, as the [DRA prioritized-list documentation](https://v1-36.docs.kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/#prioritized-list) explains.
 

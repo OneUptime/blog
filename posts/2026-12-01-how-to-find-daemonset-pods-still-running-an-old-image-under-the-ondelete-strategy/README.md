@@ -1,4 +1,4 @@
-# How to Find DaemonSet Pods Still Running an Old Image Under the OnDelete Strategy
+# Find DaemonSet Pods with Old Images Under OnDelete
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Estimate the Series Added by One New Classic Histogram Bucket Across All Label Sets
+# Estimate Series Added by a Classic Histogram Bucket Across Label Sets
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

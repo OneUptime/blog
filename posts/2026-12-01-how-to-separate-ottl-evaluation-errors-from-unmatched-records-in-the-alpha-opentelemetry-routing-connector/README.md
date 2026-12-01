@@ -1,4 +1,4 @@
-# How to Separate OTTL Evaluation Errors from Unmatched Records in the Alpha OpenTelemetry Routing Connector
+# Distinguish OTTL Errors from Unmatched Records in Alpha OTel Routing
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

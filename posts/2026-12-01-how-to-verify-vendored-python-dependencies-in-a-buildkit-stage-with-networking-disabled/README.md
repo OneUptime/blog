@@ -1,4 +1,4 @@
-# How to Verify Vendored Python Dependencies in a BuildKit Stage with Networking Disabled
+# Verify Vendored Python Dependencies in BuildKit Without Networking
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Regression-Test Deep Wildcard Redaction After a Pino Redaction Dependency Upgrade
+# Regression-Test Pino Deep Wildcard Redaction After Dependency Upgrades
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Externalize Kubernetes ServiceAccount Token Signing Without Distributing the Private Key to Every API Server
+# Externalize Kubernetes ServiceAccount Signing Without Sharing Private Keys
 
 Author: [nawazdhandala](https://github.com/nawazdhandala)
 

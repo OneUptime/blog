@@ -1,4 +1,4 @@
-# How to Give a CSI Driver Short-Lived ServiceAccount Tokens with `CSIDriver.spec.tokenRequests`
+# Give CSI Drivers Short-Lived ServiceAccount Tokens with tokenRequests
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

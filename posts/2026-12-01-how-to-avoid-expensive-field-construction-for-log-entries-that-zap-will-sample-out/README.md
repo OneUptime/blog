@@ -1,4 +1,4 @@
-# How to Avoid Expensive Field Construction for Log Entries That Zap Will Sample Out
+# Avoid Expensive Field Construction for Logs That Zap Samples Out
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

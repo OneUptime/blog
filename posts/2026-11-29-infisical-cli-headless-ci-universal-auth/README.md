@@ -1,4 +1,4 @@
-# How to Authenticate the Infisical CLI in Headless CI with Universal Auth and No Browser Login
+# Authenticate the Infisical CLI in Headless CI with Universal Auth
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

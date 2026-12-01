@@ -1,4 +1,4 @@
-# How to Diagnose BuildKit Registry Login Failures at a Separate OAuth Token Endpoint
+# Diagnose BuildKit Registry Login Failures at OAuth Token Endpoints
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

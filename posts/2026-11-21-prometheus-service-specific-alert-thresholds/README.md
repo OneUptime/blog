@@ -1,4 +1,4 @@
-# How to Set Different Prometheus Alert Thresholds per Service Without Duplicating Rules
+# Set Prometheus Alert Thresholds per Service Without Duplicating Rules
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

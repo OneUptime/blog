@@ -1,4 +1,4 @@
-# How to Use a Local OCI Layout as a Named BuildKit Context for Disconnected Builds
+# Use Local OCI Layouts as BuildKit Contexts for Disconnected Builds
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Diagnose Grafana Alloy Docker Log Streams That Disconnect Every Refresh Interval
+# Diagnose Alloy Docker Log Streams Disconnecting at Each Refresh
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

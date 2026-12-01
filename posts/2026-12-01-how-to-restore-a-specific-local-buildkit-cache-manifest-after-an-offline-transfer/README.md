@@ -1,4 +1,4 @@
-# How to Restore a Specific Local BuildKit Cache Manifest After an Offline Transfer
+# Restore a Specific BuildKit Cache Manifest After Offline Transfer
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

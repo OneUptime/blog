@@ -1,4 +1,4 @@
-# How to Diagnose Python Spans That Disappear Only When curl Sends traceparent Ending in 00
+# Diagnose Missing Python Spans with Unsampled traceparent Headers
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Remove a Secret from Both Parsed Log Attributes and the Original JSON Body
+# Remove Secrets from Parsed Attributes and the Original JSON Log Body
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

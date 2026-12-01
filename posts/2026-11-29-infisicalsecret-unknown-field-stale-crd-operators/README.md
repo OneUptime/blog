@@ -1,4 +1,4 @@
-# InfisicalSecret Reports “Unknown Field”: Repair Stale CRDs and Duplicate Operator Installations
+# Fix InfisicalSecret Unknown Fields from Stale CRDs and Duplicate Operators
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

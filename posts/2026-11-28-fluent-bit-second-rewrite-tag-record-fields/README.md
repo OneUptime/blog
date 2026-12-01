@@ -1,4 +1,4 @@
-# How to Apply a Second Fluent Bit Rewrite-Tag Rule Using Record Fields Instead of a Tag as a Key
+# Apply a Second Fluent Bit Rewrite-Tag Rule Using Record Fields
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

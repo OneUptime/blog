@@ -1,4 +1,4 @@
-# How to Preserve Parent TraceState When a Custom Go Sampler Returns Its SamplingResult
+# Preserve Parent TraceState in a Custom Go Sampler
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

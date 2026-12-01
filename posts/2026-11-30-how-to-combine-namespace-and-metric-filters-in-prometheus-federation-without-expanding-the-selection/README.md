@@ -1,4 +1,4 @@
-# How to Combine Namespace and Metric Filters in Prometheus Federation Without Expanding the Selection
+# Combine Namespace and Metric Filters in Prometheus Federation
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

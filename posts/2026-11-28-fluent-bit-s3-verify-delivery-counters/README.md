@@ -1,4 +1,4 @@
-# How to Verify Fluent Bit S3 Delivery Independently of Generic Output Success Counters
+# Verify Fluent Bit S3 Delivery Independently of Output Success Counters
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

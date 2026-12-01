@@ -1,4 +1,4 @@
-# How to Confirm Which DaemonSet Pods Remain After kubectl drain --ignore-daemonsets
+# Check Which DaemonSet Pods Remain After Drain with --ignore-daemonsets
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

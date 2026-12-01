@@ -1,4 +1,4 @@
-# How to Correct a Readiness Probe That Uses a Service NodePort Instead of the Container Port
+# Fix Readiness Probes That Use a NodePort Instead of the Container Port
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Apply Python Log Redaction to Propagated Child Records with Handler Filters
+# Redact Propagated Python Child Logs with Handler Filters
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

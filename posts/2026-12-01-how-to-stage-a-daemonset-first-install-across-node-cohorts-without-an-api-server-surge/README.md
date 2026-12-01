@@ -1,4 +1,4 @@
-# How to Stage a DaemonSet First Install Across Node Cohorts Without an API Server Surge
+# Stage DaemonSet Installation Across Node Cohorts to Limit API Load
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

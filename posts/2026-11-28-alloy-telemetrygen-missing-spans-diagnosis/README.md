@@ -1,4 +1,4 @@
-# How to Use telemetrygen to Separate Missing Application Spans from a Broken Grafana Alloy Trace Pipeline
+# Use telemetrygen to Diagnose Missing Spans in Grafana Alloy
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

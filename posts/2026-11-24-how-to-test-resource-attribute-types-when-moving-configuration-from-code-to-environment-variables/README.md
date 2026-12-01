@@ -1,4 +1,4 @@
-# How to Test Resource Attribute Types When Moving Configuration from Code to Environment Variables
+# Test OTel Resource Attribute Types When Moving to Environment Variables
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Reload Go HTTPS Server Certificates with GetCertificate and a Synchronized Cache
+# Reload Go HTTPS Certificates with GetCertificate and a Synchronized Cache
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

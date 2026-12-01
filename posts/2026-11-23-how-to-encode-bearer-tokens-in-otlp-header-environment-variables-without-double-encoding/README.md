@@ -1,4 +1,4 @@
-# How to Encode Bearer Tokens in OTLP Header Environment Variables Without Double Encoding
+# Encode Bearer Tokens in OTLP Headers Without Double Encoding
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Reduce Grafana Alloy Scrape Memory by Verifying Target Sharding Across Cluster Peers
+# Reduce Alloy Scrape Memory by Checking Target Sharding
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

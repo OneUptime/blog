@@ -1,4 +1,4 @@
-# How to Apply Custom Configuration Paths and Arguments to the Grafana Alloy Windows Service
+# Configure Custom Paths and Arguments for the Alloy Windows Service
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

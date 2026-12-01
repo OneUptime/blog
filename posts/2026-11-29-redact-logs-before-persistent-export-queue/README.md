@@ -1,4 +1,4 @@
-# How to Keep Raw Logs Out of a Persistent Export Queue by Ordering Redaction Before Export
+# Redact Logs Before They Enter a Persistent Export Queue
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

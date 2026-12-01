@@ -1,4 +1,4 @@
-# How to Diagnose Missing Counter Exemplars in Google Managed Service for Prometheus
+# Diagnose Missing Counter Exemplars in Google Managed Prometheus
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

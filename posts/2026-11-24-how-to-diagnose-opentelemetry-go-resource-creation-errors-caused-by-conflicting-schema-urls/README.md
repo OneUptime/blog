@@ -1,4 +1,4 @@
-# How to Diagnose OpenTelemetry Go Resource Creation Errors Caused by Conflicting Schema URLs
+# Fix OpenTelemetry Go Resource Errors from Conflicting Schema URLs
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

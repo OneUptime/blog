@@ -1,4 +1,4 @@
-# How to Analyze PgBouncer Pool Activity Alongside PostgreSQL Queries with pgBadger
+# Analyze PgBouncer Pools Alongside PostgreSQL Queries with pgBadger
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

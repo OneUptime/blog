@@ -1,4 +1,4 @@
-# How to Keep Critical Events Out of Vector Sampling with an Explicit Exclusion Condition
+# Exclude Critical Events from Vector Sampling
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

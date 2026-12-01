@@ -1,4 +1,4 @@
-# How to Migrate JavaScript Resource Construction to resourceFromAttributes in OpenTelemetry 2.x
+# Migrate to resourceFromAttributes in OpenTelemetry JavaScript 2.x
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

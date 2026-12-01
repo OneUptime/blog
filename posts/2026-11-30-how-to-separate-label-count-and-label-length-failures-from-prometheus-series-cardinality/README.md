@@ -1,4 +1,4 @@
-# How to Separate Label-Count and Label-Length Failures from Prometheus Series Cardinality
+# Distinguish Prometheus Label Limits from Series Cardinality
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

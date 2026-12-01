@@ -1,4 +1,4 @@
-# How to Give Grafana Alloy Read Access to Application Logs That Rotate Under Another User
+# Give Grafana Alloy Read Access to Logs Rotated by Another User
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

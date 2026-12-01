@@ -1,4 +1,4 @@
-# How to Diagnose Fluent Bit CPU Spikes from Very Large Tail Records Under Tight Memory Limits
+# Diagnose Fluent Bit CPU Spikes from Large Tail Records with Limited Memory
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

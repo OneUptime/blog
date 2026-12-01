@@ -1,4 +1,4 @@
-# How to Handle Expired APT Release Metadata on One Offline Mirror Without Disabling All Expiry Checks
+# Handle Expired APT Metadata on One Offline Mirror
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

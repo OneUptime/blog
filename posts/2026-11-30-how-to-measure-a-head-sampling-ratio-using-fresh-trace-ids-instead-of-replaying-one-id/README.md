@@ -1,4 +1,4 @@
-# How to Measure a Head-Sampling Ratio Using Fresh Trace IDs Instead of Replaying One ID
+# Measure Head-Sampling Ratios with Fresh Trace IDs
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

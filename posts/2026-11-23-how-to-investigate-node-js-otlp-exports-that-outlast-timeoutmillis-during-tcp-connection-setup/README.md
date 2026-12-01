@@ -1,4 +1,4 @@
-# How to Investigate Node.js OTLP Exports That Outlast timeoutMillis During TCP Connection Setup
+# Investigate Node.js OTLP Connection Setup That Exceeds timeoutMillis
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

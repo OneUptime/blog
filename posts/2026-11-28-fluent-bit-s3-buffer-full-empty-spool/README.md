@@ -1,4 +1,4 @@
-# How to Investigate Fluent Bit S3 Buffer Full Errors When the Spool Directory Is Empty
+# Investigate Fluent Bit S3 Buffer Full Errors with an Empty Spool
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

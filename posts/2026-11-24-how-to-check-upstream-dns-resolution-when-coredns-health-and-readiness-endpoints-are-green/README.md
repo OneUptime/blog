@@ -1,4 +1,4 @@
-# How to Check Upstream DNS Resolution When CoreDNS Health and Readiness Endpoints Are Green
+# Check Upstream DNS When CoreDNS Health and Readiness Are Green
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

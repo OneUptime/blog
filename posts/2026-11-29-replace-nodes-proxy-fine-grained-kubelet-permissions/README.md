@@ -1,4 +1,4 @@
-# How to Replace Broad `nodes/proxy` RBAC with Fine-Grained Kubelet Permissions—and What Still Requires Proxy Access
+# Replace Broad nodes/proxy RBAC with Fine-Grained Kubelet Permissions
 
 Author: [nawazdhandala](https://github.com/nawazdhandala)
 

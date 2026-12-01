@@ -1,4 +1,4 @@
-# How to Keep Grafana Exemplar Markers Aligned When Displaying Latency in Milliseconds
+# Keep Grafana Exemplars Aligned with Latency in Milliseconds
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

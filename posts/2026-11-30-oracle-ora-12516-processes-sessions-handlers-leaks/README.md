@@ -1,4 +1,4 @@
-# ORA-12516 Under Load: How to Distinguish Exhausted `PROCESSES` and `SESSIONS` from Missing Listener Handlers and Connection Leaks
+# Diagnose ORA-12516: Process Limits, Listener Handlers, and Connection Leaks
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Compact Resource Groups Split by Fine-Grained Routes in the Alpha OpenTelemetry Routing Connector
+# Compact Resource Groups Split by Alpha OTel Routing Rules
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

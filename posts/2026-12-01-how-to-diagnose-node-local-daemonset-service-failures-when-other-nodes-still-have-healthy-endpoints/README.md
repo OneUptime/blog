@@ -1,4 +1,4 @@
-# How to Diagnose Node-Local DaemonSet Service Failures When Other Nodes Still Have Healthy Endpoints
+# Diagnose Node-Local DaemonSet Service Failures Despite Healthy Remote Pods
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

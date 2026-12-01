@@ -1,4 +1,4 @@
-# How to Roll Out a Rotated Node.js CA Bundle When NODE_EXTRA_CA_CERTS Is Loaded at Startup
+# Roll Out Node.js CA Changes When NODE_EXTRA_CA_CERTS Loads at Startup
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

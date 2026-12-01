@@ -60,7 +60,7 @@ for pod in "$BAD" "$GOOD"; do
 done
 ```
 
-`+ignore` keeps a truncated UDP response from silently becoming a TCP retry; inspect the `tc` flag before interpreting an incomplete answer. The TCP pass tests that transport explicitly. Read the DNS status, answer, responding server, and timing—not merely the command's exit code. These options are documented in the [BIND dig reference](https://bind9.readthedocs.io/en/v9.20.15/manpages.html#dig-dns-lookup-utility). [`kubectl exec`](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_exec/) runs each query in the selected container.
+`+ignore` keeps a truncated UDP response from silently becoming a TCP retry; inspect the `tc` flag before interpreting an incomplete answer. The TCP pass tests that transport explicitly. Read the DNS status, answer, responding server, and timing-not merely the command's exit code. These options are documented in the [BIND dig reference](https://bind9.readthedocs.io/en/v9.20.15/manpages.html#dig-dns-lookup-utility). [`kubectl exec`](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_exec/) runs each query in the selected container.
 
 Repeat a small number of times, then test the failing external name and relevant record type. Keep the question identical across destinations. A cache hit can mask an upstream problem, so record TTLs and compare repeated observations rather than restarting every replica to clear caches.
 

@@ -1,4 +1,4 @@
-# How to Identify CoreDNS REFUSED Responses Caused by Forwarding Concurrency Limits
+# Diagnose CoreDNS REFUSED Responses from Forwarding Concurrency Limits
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Avoid Assigning Collector Host Metadata to Telemetry from Remote Applications
+# Avoid Assigning Collector Host Metadata to Remote Application Telemetry
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

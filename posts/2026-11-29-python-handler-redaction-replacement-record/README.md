@@ -1,4 +1,4 @@
-# How to Redact One Log Handler in Python 3.12+ Without Mutating Records Sent to Another
+# Redact One Python 3.12 Log Handler Without Changing Other Handlers' Records
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

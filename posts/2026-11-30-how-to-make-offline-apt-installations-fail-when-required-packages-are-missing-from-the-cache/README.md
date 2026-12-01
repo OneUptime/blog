@@ -1,4 +1,4 @@
-# How to Make Offline APT Installations Fail When Required Packages Are Missing from the Cache
+# Make Offline APT Fail When Required Packages Are Missing
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Mirror and Pin the Dockerfile Frontend Used by an Air-Gapped BuildKit Builder
+# Mirror and Pin the Dockerfile Frontend for Air-Gapped BuildKit
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

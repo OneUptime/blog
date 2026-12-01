@@ -1,4 +1,4 @@
-# How to Capture the Sender IP for Syslog Devices That Omit Hostnames in Fluent Bit
+# Capture Syslog Sender IPs When Hostnames Are Missing in Fluent Bit
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

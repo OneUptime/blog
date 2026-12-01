@@ -1,4 +1,4 @@
-# How to Diagnose Go OTLP Log Exporter Trust Failures with a Private Certificate Authority
+# Fix Go OTLP Log Exporter Trust Failures with a Private CA
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Disable Exemplar Queries in Provisioned Grafana Panels for Unsupported Prometheus Proxies
+# Disable Grafana Exemplar Queries for Unsupported Prometheus Proxies
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Migrate request Header Conditions to otelcol Metadata Paths in the Alpha OpenTelemetry Routing Connector
+# Migrate Request Header Routes to otelcol Metadata in Alpha OTel Routing
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

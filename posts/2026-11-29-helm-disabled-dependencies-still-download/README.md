@@ -1,4 +1,4 @@
-# How to Prepare Disabled Helm Dependencies When Dependency Build Still Downloads Them
+# Prepare Disabled Helm Dependencies That Still Need Downloading
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

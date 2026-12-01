@@ -1,4 +1,4 @@
-# ORA-12154 Works in SQL Developer but Fails in Cron or a Service: How to Trace `TNS_ADMIN`, Oracle Home, and Naming Resolution
+# Trace Oracle ORA-12154 Naming Failures in Cron and Services
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

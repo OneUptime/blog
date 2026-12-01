@@ -1,4 +1,4 @@
-# How to Reduce Oversized Helm Release Secrets by Finding Accidentally Bundled Files
+# Reduce Helm Release Secrets by Removing Accidentally Bundled Files
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

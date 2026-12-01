@@ -1,4 +1,4 @@
-# How to Apply label_replace to Counter Rates Without an Unnecessary PromQL Subquery
+# Apply label_replace to Counter Rates Without a PromQL Subquery
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

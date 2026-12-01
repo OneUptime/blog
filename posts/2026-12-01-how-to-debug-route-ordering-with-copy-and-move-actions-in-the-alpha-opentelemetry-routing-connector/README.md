@@ -1,4 +1,4 @@
-# How to Debug Route Ordering with Copy and Move Actions in the Alpha OpenTelemetry Routing Connector
+# Debug Copy and Move Route Ordering in the Alpha OTel Routing Connector
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

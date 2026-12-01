@@ -1,4 +1,4 @@
-# How to Prevent Old and New DaemonSet Agents from Sharing a Writable Cursor Directory During Surge
+# Prevent DaemonSet Surge Pods from Sharing Writable Cursor Directories
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

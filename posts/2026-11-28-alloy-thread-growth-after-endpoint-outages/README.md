@@ -1,4 +1,4 @@
-# How to Investigate Grafana Alloy Thread Growth After Prometheus or Loki Endpoint Outages
+# Investigate Alloy Thread Growth After Prometheus or Loki Outages
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Alert on a Broken Federation Link Separately from Downstream Prometheus Targets
+# Alert on Broken Federation Links Separately from Prometheus Targets
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

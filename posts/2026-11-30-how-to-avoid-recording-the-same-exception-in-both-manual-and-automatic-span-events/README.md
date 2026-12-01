@@ -1,4 +1,4 @@
-# How to Avoid Recording the Same Exception in Both Manual and Automatic Span Events
+# Avoid Duplicate Exception Events from Manual and Automatic Instrumentation
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

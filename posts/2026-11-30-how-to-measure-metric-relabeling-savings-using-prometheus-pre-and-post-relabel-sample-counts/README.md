@@ -1,4 +1,4 @@
-# How to Measure Metric Relabeling Savings Using Prometheus Pre- and Post-Relabel Sample Counts
+# Measure Prometheus Metric Relabeling Savings with Sample Counts
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

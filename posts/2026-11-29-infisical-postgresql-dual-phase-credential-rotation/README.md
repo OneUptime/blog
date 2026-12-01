@@ -1,4 +1,4 @@
-# How to Rotate PostgreSQL Credentials with Infisical’s Dual-Phase User Pattern Without Downtime
+# Rotate PostgreSQL Credentials with Infisical's Dual-Phase User Pattern
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Diagnose cAdvisor Permission Errors in Grafana Alloy Running as a systemd Service
+# Diagnose cAdvisor Permission Errors in Alloy Running Under systemd
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Diagnose Why Exception Span Events Do Not Set an OpenTelemetry Span to Error
+# Why Exception Events Do Not Set OpenTelemetry Span Status to Error
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

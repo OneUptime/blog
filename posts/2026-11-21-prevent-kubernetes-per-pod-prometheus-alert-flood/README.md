@@ -1,4 +1,4 @@
-# How to Prevent One Kubernetes Incident from Creating Hundreds of Per-Pod Prometheus Alerts
+# Prevent a Kubernetes Incident from Flooding Prometheus with Per-Pod Alerts
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

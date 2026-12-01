@@ -1,4 +1,4 @@
-# How to Diagnose Fluent Bit S3 Disk Growth When Generic Storage Limits Do Not Apply
+# Diagnose Fluent Bit S3 Disk Growth Beyond Generic Storage Limits
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Diagnose Network-Device Syslog Messages That Grafana Alloy Receives but Cannot Parse
+# Diagnose Network Syslog Messages That Alloy Cannot Parse
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

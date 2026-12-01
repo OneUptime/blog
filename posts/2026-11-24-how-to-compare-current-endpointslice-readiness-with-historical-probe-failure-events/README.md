@@ -1,4 +1,4 @@
-# How to Compare Current EndpointSlice Readiness with Historical Probe Failure Events
+# Compare EndpointSlice Readiness with Historical Probe Failures
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

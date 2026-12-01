@@ -1,4 +1,4 @@
-# How to Prevent Fluent Bit Rewrite-Tag Rules from Reprocessing Their Own Emitted Records
+# Prevent Fluent Bit Rewrite-Tag Re-Emission Loops
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

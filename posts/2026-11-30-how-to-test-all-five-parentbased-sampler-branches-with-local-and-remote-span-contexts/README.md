@@ -1,4 +1,4 @@
-# How to Test All Five ParentBased Sampler Branches with Local and Remote Span Contexts
+# Test All Five ParentBased Sampler Branches with Local and Remote Parents
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

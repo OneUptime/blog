@@ -1,4 +1,4 @@
-# How to Investigate Helm OCI Provenance Failures When Repository and Chart Names Differ
+# Investigate Helm OCI Provenance Failures from Chart Name Mismatches
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Detect Fluent Bit Collectors That Stop Forwarding After a Certificate-Triggered Hot Reload
+# Detect Fluent Bit Forwarding Stalls After Certificate Hot Reload
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

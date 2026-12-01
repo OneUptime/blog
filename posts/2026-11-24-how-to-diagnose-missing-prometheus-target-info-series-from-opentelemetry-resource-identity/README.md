@@ -1,4 +1,4 @@
-# How to Diagnose Missing Prometheus target_info Series from OpenTelemetry Resource Identity
+# Diagnose Missing Prometheus target_info from OTel Resource Identity
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

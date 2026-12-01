@@ -1,4 +1,4 @@
-# How to Verify OpenTelemetry Attribute Filtering Happens Before Cardinality Enforcement
+# Verify OTel Attribute Filtering Before Cardinality Enforcement
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

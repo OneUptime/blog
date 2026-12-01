@@ -1,4 +1,4 @@
-# How to Find Operator-Created Images That Zarf Cannot Discover by Rendering Helm Charts
+# Find Operator-Created Images Missing from Zarf Helm Discovery
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

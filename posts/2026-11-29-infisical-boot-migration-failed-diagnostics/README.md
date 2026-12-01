@@ -1,4 +1,4 @@
-# Infisical Is Stuck on “Boot up migration failed”: Check Database Privileges, Locks, and Version Jumps
+# Diagnose Infisical Boot Migration Failures: Privileges, Locks, and Versions
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -8,7 +8,7 @@ Description: Diagnose Infisical startup migration failures with read-only checks
 
 `Boot up migration failed` is a wrapper message, not a diagnosis. In Infisical **v0.167.17**, the startup migration handler logs the underlying error with that message and exits. The useful evidence is the database error, failed migration name, or version-history explanation immediately around it.
 
-This guide focuses on collecting that evidence. It does not clear locks, change ownership, or rewrite migration history. For a planned rollout or recovery to a previous release, use the [startup-migration upgrade guide](/blog/post/2026-11-29-infisical-startup-schema-migration-upgrade/view).
+This guide focuses on collecting that evidence. It does not clear locks, change ownership, or rewrite migration history. For a planned rollout or recovery to a previous release, use the [startup-migration upgrade guide](https://oneuptime.com/blog/post/2026-11-29-infisical-startup-schema-migration-upgrade/view).
 
 ## Capture the underlying error first
 

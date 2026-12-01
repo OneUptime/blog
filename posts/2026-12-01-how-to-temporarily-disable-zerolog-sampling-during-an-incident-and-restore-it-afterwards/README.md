@@ -1,4 +1,4 @@
-# How to Temporarily Disable Zerolog Sampling During an Incident and Restore It Afterwards
+# Temporarily Disable and Restore Zerolog Sampling During Incidents
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

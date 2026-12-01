@@ -1,4 +1,4 @@
-# How to Find Preloaded K3s Images Missing from the Kubernetes Containerd Namespace
+# Find Preloaded K3s Images in the Correct Containerd Namespace
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

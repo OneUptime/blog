@@ -1,4 +1,4 @@
-# How to Test That a Custom Head Sampler Uses the Original Span Name Before Instrumentation Renames It
+# Test the Original Span Name Seen by a Custom Head Sampler
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -91,7 +91,7 @@ async function runCase(rule, shouldExport) {
 
 Run `node rename-check.cjs`. The expected output is:
 
-```json
+```jsonl
 {"rule":"GET /checkout","samplerSaw":"GET","exported":[]}
 {"rule":"GET","samplerSaw":"GET","exported":["GET /checkout"]}
 ```

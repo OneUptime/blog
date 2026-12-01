@@ -1,4 +1,4 @@
-# How to Explain DiskPressure That Persists After Freeing Disk Space on a Kubernetes Node
+# Explain DiskPressure After Freeing Space on a Kubernetes Node
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

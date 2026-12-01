@@ -1,4 +1,4 @@
-# How to Catch Cardinality Regressions in a Metrics Endpoint Before a Kubernetes Rollout
+# Catch Metric Cardinality Regressions Before a Kubernetes Rollout
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

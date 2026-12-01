@@ -1,4 +1,4 @@
-# ORA-65096 When Creating an Oracle User: Are You in `CDB$ROOT` Instead of the Target PDB?
+# Fix ORA-65096 by Checking CDB Root and Target PDB
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Put a CI Timeout Around a DaemonSet Rollout That Has No Deployment Progress Deadline
+# Add a CI Timeout to DaemonSet Rollouts Without a Progress Deadline
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

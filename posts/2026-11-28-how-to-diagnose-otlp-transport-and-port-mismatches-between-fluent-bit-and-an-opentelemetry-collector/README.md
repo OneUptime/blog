@@ -1,4 +1,4 @@
-# How to Diagnose OTLP Transport and Port Mismatches Between Fluent Bit and an OpenTelemetry Collector
+# Diagnose Fluent Bit to OTel Collector Transport and Port Mismatches
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

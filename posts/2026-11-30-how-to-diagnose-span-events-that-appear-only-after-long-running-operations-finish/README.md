@@ -1,4 +1,4 @@
-# How to Diagnose Span Events That Appear Only After Long-Running Operations Finish
+# Diagnose Span Events Delayed Until Long Operations Finish
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

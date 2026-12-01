@@ -1,10 +1,10 @@
-# ORA-01653 or ORA-01654 “Unable to Extend”: How to Check Autoextend, `MAXSIZE`, Free Extents, and User Quotas
+# Diagnose ORA-01653 and ORA-01654: Autoextend, MAXSIZE, and Free Space
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
 Tags: Oracle Database, Troubleshooting, DBA, Storage Management
 
-Description: Diagnose Oracle extent allocation failures by checking the correct PDB and segment, per-file free extents, autoextend limits, backing storage, and the segment owner's quota before applying a bounded repair.
+Description: Diagnose Oracle extent allocation failures by checking the PDB, segment, per-file free extents, autoextend limits, storage, and owner quota before a bounded repair.
 
 An insert can fail even when a dashboard says the tablespace has free space. Oracle needs space suitable for the next extent, and the file that could supply it may have reached its growth limit.
 

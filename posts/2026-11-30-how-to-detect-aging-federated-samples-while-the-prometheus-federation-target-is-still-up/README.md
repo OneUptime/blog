@@ -1,4 +1,4 @@
-# How to Detect Aging Federated Samples While the Prometheus Federation Target Is Still Up
+# Detect Aging Federated Samples While the Prometheus Target Is Up
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Investigate Unhandled Resource Detector Rejections After Upgrading to OpenTelemetry JavaScript 2.0
+# Investigate Resource Detector Rejections in OpenTelemetry JavaScript 2.0
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

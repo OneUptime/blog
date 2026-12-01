@@ -1,4 +1,4 @@
-# ORA-01555 “Snapshot Too Old”: How to Separate Undersized Undo from Fetch-Across-Commit and Slow-Query Problems
+# Diagnose ORA-01555: Undo Sizing, Fetch Across Commit, and Slow Queries
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

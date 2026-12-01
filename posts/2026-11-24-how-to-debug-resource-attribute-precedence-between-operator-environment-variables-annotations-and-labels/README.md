@@ -1,4 +1,4 @@
-# How to Debug Resource Attribute Precedence Between Operator Environment Variables, Annotations, and Labels
+# Debug OTel Operator Resource Attributes from Environment and Metadata
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

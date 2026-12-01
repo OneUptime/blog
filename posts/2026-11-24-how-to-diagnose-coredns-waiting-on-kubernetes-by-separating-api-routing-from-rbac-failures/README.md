@@ -1,4 +1,4 @@
-# How to Diagnose CoreDNS Waiting on Kubernetes by Separating API Routing from RBAC Failures
+# Diagnose CoreDNS API Routing and RBAC Failures
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Reload Deployments After an Infisical Secret Change Without Creating a Restart Loop
+# Reload Deployments After Infisical Changes Without Restart Loops
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -24,7 +24,7 @@ Use either Infisical's native reload feature or another controller for this work
 
 ## Keep the rendered output stable
 
-Assume a working `InfisicalAuth` named `app-auth` exists in `team-a`, the operator watches that namespace, and its identity can read `/apps/web/runtime` in the project's `prod` environment. The [scoped operator setup guide](/blog/post/2026-11-29-infisical-multiple-namespaces-scoped-operator-rbac/view) covers those prerequisites.
+Assume a working `InfisicalAuth` named `app-auth` exists in `team-a`, the operator watches that namespace, and its identity can read `/apps/web/runtime` in the project's `prod` environment. The [scoped operator setup guide](https://oneuptime.com/blog/post/2026-11-29-infisical-multiple-namespaces-scoped-operator-rbac/view) covers those prerequisites.
 
 Store `DB_PASSWORD` in that Infisical folder. Save the following as `web-reload.yaml`, replacing the project ID and image. The image must be your tested application, accept `DB_PASSWORD`, and expose the readiness endpoint shown here; adjust the port and path to its actual contract. Use names that are not already owned by another sync process.
 
@@ -99,7 +99,7 @@ spec:
             periodSeconds: 5
 ```
 
-The template emits only `DB_PASSWORD`. An unrelated source key therefore does not change this target's data. Avoid timestamps, random values, or generated credentials in an output template that is reevaluated on every sync. Those bytes can change even when the stored password does not. See the [typed Secret template guide](/blog/post/2026-11-29-infisical-operator-dockerconfigjson-tls-basic-auth-secrets/view) for Infisical's value access and encoding rules.
+The template emits only `DB_PASSWORD`. An unrelated source key therefore does not change this target's data. Avoid timestamps, random values, or generated credentials in an output template that is reevaluated on every sync. Those bytes can change even when the stored password does not. See the [typed Secret template guide](https://oneuptime.com/blog/post/2026-11-29-infisical-operator-dockerconfigjson-tls-basic-auth-secrets/view) for Infisical's value access and encoding rules.
 
 `maxUnavailable: 0` and the readiness probe help control rollout progress; they do not guarantee availability if the application rejects the new credential or the cluster cannot schedule the surge Pod. Plan a credential overlap window when the backing service supports one. Also remember that `Owner` permits garbage collection of the target Secret when its `InfisicalStaticSecret` is deleted.
 

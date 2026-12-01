@@ -1,4 +1,4 @@
-# How to Stop Unexpected Linux Group Membership with `supplementalGroupsPolicy: Strict`
+# Stop Unexpected Groups with Kubernetes supplementalGroupsPolicy: Strict
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

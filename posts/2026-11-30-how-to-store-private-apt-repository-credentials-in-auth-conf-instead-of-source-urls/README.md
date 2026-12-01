@@ -1,4 +1,4 @@
-# How to Store Private APT Repository Credentials in auth.conf Instead of Source URLs
+# Store Private APT Credentials in auth.conf
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

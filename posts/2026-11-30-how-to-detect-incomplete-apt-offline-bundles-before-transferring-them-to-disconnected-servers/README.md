@@ -1,4 +1,4 @@
-# How to Detect Incomplete apt-offline Bundles Before Transferring Them to Disconnected Servers
+# Detect Incomplete apt-offline Bundles Before Transfer
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

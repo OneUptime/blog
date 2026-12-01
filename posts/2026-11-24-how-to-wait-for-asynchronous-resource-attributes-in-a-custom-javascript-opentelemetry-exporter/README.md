@@ -1,4 +1,4 @@
-# How to Wait for Asynchronous Resource Attributes in a Custom JavaScript OpenTelemetry Exporter
+# Wait for Async Resource Attributes in JavaScript OTel Exporters
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

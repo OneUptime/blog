@@ -1,4 +1,4 @@
-# How to Check Both Structured State and FormattedMessage in OpenTelemetry .NET Log Redaction
+# Check Structured State and FormattedMessage in OTel .NET Log Redaction
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

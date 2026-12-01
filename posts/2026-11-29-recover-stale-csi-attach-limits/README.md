@@ -1,4 +1,4 @@
-# How to Recover from Stale CSI Attach Limits with Mutable `CSINode` Allocatable Counts
+# Recover from Stale CSI Attach Limits with Mutable CSINode Counts
 
 Author: [nawazdhandala](https://github.com/nawazdhandala)
 

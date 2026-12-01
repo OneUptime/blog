@@ -1,4 +1,4 @@
-# Kubernetes 1.36 SELinux Volume Mounts: Preventing Label Conflicts When Pods Share a Volume
+# Prevent SELinux Label Conflicts on Shared Volumes in Kubernetes 1.36
 
 Author: [nawazdhandala](https://github.com/nawazdhandala)
 

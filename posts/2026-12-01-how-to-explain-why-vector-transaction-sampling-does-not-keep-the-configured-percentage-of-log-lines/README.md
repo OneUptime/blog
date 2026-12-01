@@ -1,4 +1,4 @@
-# How to Explain Why Vector Transaction Sampling Does Not Keep the Configured Percentage of Log Lines
+# Why Vector Transaction Sampling Does Not Keep a Fixed Percentage of Lines
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

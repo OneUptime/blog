@@ -33,3 +33,42 @@ Tutorial / Guide
 
 ## Review Notes
 The Kubernetes manifests and kubectl commands are syntactically plausible. The Grafana dashboard ConfigMap is illustrative rather than a complete deployable Grafana dashboard resource, but the embedded PromQL examples are technically valid after the miss-rate correction.
+
+---
+
+## December 2026 revision review
+
+Status: validated
+
+Post type: technical tutorial
+
+Technologies: Kubernetes, CoreDNS, Performance, DNS
+
+This publication retains the official-documentation review and focused checks recorded during drafting and recovery. The listed runtime checks cover their stated fixtures; they do not imply a production deployment test.
+
+## Sources consulted
+
+- https://coredns.io/plugins/cache/
+- https://github.com/coredns/coredns/blob/v1.14.2/plugin/cache/setup.go
+
+## Review and checks
+
+- Compared full source revision to current active README; only original two lines changed before added explanation.
+- Executed Go time.ParseDuration used by pinned CoreDNS parser:1h,2h,3600s accepted at expected durations;3600,7200 rejected.
+- Title and description length checked.
+
+## Corrections
+
+- Apply two stale duration corrections:3600->1h and7200->2h.
+- Add official duration syntax/source citation.
+
+## Limitations
+
+- Focused review of existing revision; other unchanged legacy tutorial commands not re-executed.
+- No Kubernetes cluster or CoreDNS process started; parser source and actual Go duration parser tested, not whole server configuration.
+
+## Publication formatting
+
+The final README metadata is synchronized with Blogs.json. Publication edits shorten overlong metadata, normalize quotes and em dashes where required, use absolute URLs for OneUptime article links, and identify JSON Lines output accurately.
+
+README SHA-256: `33d4f012f9e625ade5291b7c59ceec9e15e1ef4a6b3651d783b469cb84fa3b58`

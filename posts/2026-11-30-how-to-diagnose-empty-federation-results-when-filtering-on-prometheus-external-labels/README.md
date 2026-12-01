@@ -1,4 +1,4 @@
-# How to Diagnose Empty Federation Results When Filtering on Prometheus External Labels
+# Diagnose Empty Federation Results from Prometheus External-Label Filters
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Count Zap Sampling Drops with SamplerHook Without Re-Logging Each Dropped Entry
+# Count Zap Sampling Drops with SamplerHook Without Re-Logging Them
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

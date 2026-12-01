@@ -1,4 +1,4 @@
-# How to Load Internal Registry CA Certificates from the Correct Rootless BuildKit Configuration
+# Load Registry CA Certificates in Rootless BuildKit's Configuration
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

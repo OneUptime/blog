@@ -1,4 +1,4 @@
-# Infisical Cannot Authenticate to Redis: Fix URI Encoding, TLS, ACLs, and Sentinel Settings
+# Fix Infisical Redis Authentication: URI Encoding, TLS, ACLs, and Sentinel
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -154,7 +154,7 @@ Expect a host and port. An empty result can mean that this Sentinel does not kno
 
 Next, test the returned Redis address with the **data-node** username and password, using the appropriate transport from the earlier `PING` check. Confirm that address is reachable from the application network. A successful Sentinel login does not authenticate the later connection to Redis, and Sentinel's own credentials for monitoring Redis are another server-side configuration.
 
-For the pinned Infisical release, `REDIS_SENTINEL_ENABLE_TLS=true` alone does **not** enable TLS on either the discovery or data connection: the builder omits the `sentinelTLS` and `tls` options required by its locked client. The [HA guide](/blog/post/2026-11-29-infisical-ha-replicas-postgresql-redis-sentinel/view) explains the source-level limitation. Do not interpret a separately successful TLS CLI probe as proof that Infisical's Sentinel path uses TLS; resolve that release-specific requirement before deployment.
+For the pinned Infisical release, `REDIS_SENTINEL_ENABLE_TLS=true` alone does **not** enable TLS on either the discovery or data connection: the builder omits the `sentinelTLS` and `tls` options required by its locked client. The [HA guide](https://oneuptime.com/blog/post/2026-11-29-infisical-ha-replicas-postgresql-redis-sentinel/view) explains the source-level limitation. Do not interpret a separately successful TLS CLI probe as proof that Infisical's Sentinel path uses TLS; resolve that release-specific requirement before deployment.
 
 After applying the specific correction, restart the affected application processes through your normal rollout procedure. Verify an authenticated Infisical secret operation and any required background job, then confirm the corresponding Redis errors stop. Direct Redis connectivity is useful evidence, but the application workflow is the final check.
 

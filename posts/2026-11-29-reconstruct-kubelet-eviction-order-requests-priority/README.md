@@ -1,4 +1,4 @@
-# How to Reconstruct Kubelet Eviction Order from Resource Requests and Pod Priority
+# Reconstruct Kubelet Eviction Order from Requests and Pod Priority
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -101,4 +101,4 @@ There are no Pod requests for inodes or PIDs. Those pressure paths cannot be rec
 
 The [Pod priority documentation](https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/) explains scheduler behavior, but scheduler preemption and kubelet eviction are distinct decisions. A higher priority can reduce eviction risk within the relevant comparison group; it does not turn an ordinary Pod into a node-capacity guarantee.
 
-The Python example was executed against the worked table and additional equality, below-request, missing-data, and ratio-versus-difference fixtures. No live eviction was induced. A useful incident conclusion states the selected resource, candidate UID, request, usage, priority, and sample time—and identifies any missing input that prevents an exact reconstruction.
+The Python example was executed against the worked table and additional equality, below-request, missing-data, and ratio-versus-difference fixtures. No live eviction was induced. A useful incident conclusion states the selected resource, candidate UID, request, usage, priority, and sample time-and identifies any missing input that prevents an exact reconstruction.

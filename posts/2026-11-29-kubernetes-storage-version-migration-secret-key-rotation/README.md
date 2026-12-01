@@ -1,4 +1,4 @@
-# Kubernetes `StorageVersionMigration`: Rewrite Secrets Before Retiring an At-Rest Encryption Key
+# Rewrite Kubernetes Secrets with StorageVersionMigration Before Key Retirement
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

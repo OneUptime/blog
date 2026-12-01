@@ -1,4 +1,4 @@
-# How to Tell Whether a Liveness Failure Restarted a Container or Recreated Its Pod
+# Distinguish Container Restarts from Pod Recreation After Liveness Failures
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

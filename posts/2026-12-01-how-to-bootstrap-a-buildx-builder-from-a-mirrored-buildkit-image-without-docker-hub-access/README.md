@@ -1,4 +1,4 @@
-# How to Bootstrap a Buildx Builder from a Mirrored BuildKit Image Without Docker Hub Access
+# Bootstrap Buildx from a Mirrored BuildKit Image Without Docker Hub
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

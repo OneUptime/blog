@@ -1,4 +1,4 @@
-# How to Verify Destination Counts Before Changing Alpha OpenTelemetry Routing Connector Rules
+# Verify Destination Counts Before Changing Alpha OTel Routing Rules
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Use Infisical Secret References Across Folders and Environments Without Permission Failures
+# Use Infisical Secret References Across Folders and Environments
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -87,7 +87,7 @@ Review the identity's other roles and additional privileges. Project roles combi
 
 ## Compare raw and expanded results with the workload token
 
-Use a fresh token for the billing machine identity, not an administrator's browser session. Supply `INFISICAL_TOKEN`, `INFISICAL_DOMAIN`, and `INFISICAL_PROJECT_ID` through trusted runtime configuration. The domain must be the correct HTTPS base URL for your instance or Cloud region. The [headless CLI guide](/blog/post/2026-11-29-infisical-cli-headless-ci-universal-auth/view) explains Universal Auth token capture.
+Use a fresh token for the billing machine identity, not an administrator's browser session. Supply `INFISICAL_TOKEN`, `INFISICAL_DOMAIN`, and `INFISICAL_PROJECT_ID` through trusted runtime configuration. The domain must be the correct HTTPS base URL for your instance or Cloud region. The [headless CLI guide](https://oneuptime.com/blog/post/2026-11-29-infisical-cli-headless-ci-universal-auth/view) explains Universal Auth token capture.
 
 Run this Bash script after creating the exact markers above:
 

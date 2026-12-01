@@ -1,4 +1,4 @@
-# How to Verify Pino Redaction Covers Child Logger Bindings as Well as Per-Call Objects
+# Verify Pino Redaction for Child Bindings and Per-Call Objects
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

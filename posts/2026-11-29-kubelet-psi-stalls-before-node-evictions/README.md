@@ -1,4 +1,4 @@
-# How to Use Kubelet PSI Metrics to Detect CPU, Memory, and I/O Stalls Before Node Evictions
+# Use Kubelet PSI Metrics to Detect CPU, Memory, and I/O Stalls
 
 Author: [nawazdhandala](https://github.com/nawazdhandala)
 

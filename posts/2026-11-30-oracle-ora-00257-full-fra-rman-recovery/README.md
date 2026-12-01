@@ -1,4 +1,4 @@
-# ORA-00257 Archiver Error: How to Recover a Full Fast Recovery Area Without Deleting Archive Logs Behind RMAN’s Back
+# Recover a Full Oracle Fast Recovery Area from ORA-00257 with RMAN
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# Self-Hosted Infisical Sends No Invite or MFA Emails: How to Configure and Test SMTP
+# Configure and Test SMTP for Infisical Invite and MFA Emails
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

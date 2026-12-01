@@ -1,4 +1,4 @@
-# How to Pin Offline K3s Upgrade Plans Without Depending on an Internet Release Channel
+# Pin Offline K3s Upgrade Plans Without an Internet Release Channel
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

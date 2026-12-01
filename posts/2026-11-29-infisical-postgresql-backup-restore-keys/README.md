@@ -1,4 +1,4 @@
-# How to Back Up and Restore Self-Hosted Infisical: PostgreSQL, `ENCRYPTION_KEY`, and `AUTH_SECRET`
+# Back Up Infisical PostgreSQL Data, ENCRYPTION_KEY, and AUTH_SECRET
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

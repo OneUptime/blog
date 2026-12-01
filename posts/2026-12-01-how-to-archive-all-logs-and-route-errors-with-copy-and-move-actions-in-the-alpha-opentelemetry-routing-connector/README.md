@@ -1,4 +1,4 @@
-# How to Archive All Logs and Route Errors with Copy and Move Actions in the Alpha OpenTelemetry Routing Connector
+# Archive All Logs and Route Errors with OTel Routing Copy and Move Actions
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

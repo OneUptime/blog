@@ -1,4 +1,4 @@
-# How to Configure an Internal HTTP Registry for Rootless BuildKit Without Mixing TLS Options
+# Configure an Internal HTTP Registry for Rootless BuildKit
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

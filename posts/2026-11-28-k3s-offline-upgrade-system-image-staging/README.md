@@ -1,4 +1,4 @@
-# How to Stage K3s System Images Before an Offline system-upgrade-controller Rollout
+# Stage K3s Images for Offline system-upgrade-controller Rollouts
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

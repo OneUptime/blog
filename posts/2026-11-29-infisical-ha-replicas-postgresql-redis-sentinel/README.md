@@ -1,4 +1,4 @@
-# How to Run Infisical Highly Available with Multiple App Replicas, PostgreSQL, and Redis Sentinel
+# Run Infisical with App Replicas, PostgreSQL, and Redis Sentinel
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -44,7 +44,7 @@ Use the credentials appropriate to your Redis authentication configuration. Sent
 
 Preserve any other instance-specific settings, such as an explicitly configured `COOKIE_SECRET_SIGN_KEY`, consistently across replicas. Keep this Secret limited to the intended runtime settings. The example uses the default combined API and worker run modes; do not inject a worker-only `INFISICAL_RUN_MODES` value into these API pods.
 
-Copy the existing instance keys when adding replicas. Generating a different encryption key or authentication secret for each pod creates inconsistent access to shared data and tokens. Keep recoverable copies outside the cluster as described in the [backup and restore guide](/blog/post/2026-11-29-infisical-postgresql-backup-restore-keys/view).
+Copy the existing instance keys when adding replicas. Generating a different encryption key or authentication secret for each pod creates inconsistent access to shared data and tokens. Keep recoverable copies outside the cluster as described in the [backup and restore guide](https://oneuptime.com/blog/post/2026-11-29-infisical-postgresql-backup-restore-keys/view).
 
 ## Deploy the application replicas
 
@@ -160,7 +160,7 @@ Hard pod anti-affinity places the three replicas on different nodes. It requires
 
 The rolling-update settings permit one unavailable replica and no surge. This avoids requiring a fourth node merely to place a surge pod beside three replicas with hard anti-affinity. The PDB separately requests two available replicas for voluntary evictions through the eviction API. It does not prevent node failures, and it does not constrain Deployment rolling updates. See Kubernetes' [disruption rules](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/).
 
-These replica settings do not make mixed application versions safe. Infisical runs schema migrations at startup; plan image upgrades separately using the [migration-aware upgrade procedure](/blog/post/2026-11-29-infisical-startup-schema-migration-upgrade/view). A migration lock coordinates migration work, not application compatibility or zero-downtime upgrades.
+These replica settings do not make mixed application versions safe. Infisical runs schema migrations at startup; plan image upgrades separately using the [migration-aware upgrade procedure](https://oneuptime.com/blog/post/2026-11-29-infisical-startup-schema-migration-upgrade/view). A migration lock coordinates migration work, not application compatibility or zero-downtime upgrades.
 
 ## Verify readiness and the real application path
 

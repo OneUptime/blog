@@ -1,4 +1,4 @@
-# Why a PodDisruptionBudget Did Not Protect a Pod from Scheduler Preemption—and What Protection Actually Works
+# Why PodDisruptionBudgets Do Not Guarantee Protection from Preemption
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

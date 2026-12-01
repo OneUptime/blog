@@ -1,4 +1,4 @@
-# How to Debug an Alerting Rule That Stays Inactive, Pending, or Never Reaches Firing
+# Debug Prometheus Alerts Stuck Inactive or Pending
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

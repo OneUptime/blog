@@ -1,4 +1,4 @@
-# How to Choose a Compatible GPG Keyring Format for Offline Helm Chart Verification
+# Choose a GPG Keyring Format for Offline Helm Verification
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Test That Python Exception Formatting Does Not Reintroduce Redacted Secrets
+# Test That Python Exception Formatting Does Not Restore Redacted Secrets
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

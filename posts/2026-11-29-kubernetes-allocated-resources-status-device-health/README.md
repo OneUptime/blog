@@ -1,4 +1,4 @@
-# How to Diagnose Unhealthy GPUs and DRA Devices from `allocatedResourcesStatus` in Pod Status
+# Diagnose GPU and DRA Health with Pod allocatedResourcesStatus
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

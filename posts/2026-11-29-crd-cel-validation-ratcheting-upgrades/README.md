@@ -1,4 +1,4 @@
-# Why Existing Custom Resources Fail New CEL Rules—and How CRD Validation Ratcheting Changes Upgrades
+# Understand CEL Validation Ratcheting During CRD Upgrades
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

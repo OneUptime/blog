@@ -1,4 +1,4 @@
-# How to Mount Models and Static Assets from an OCI Registry with Kubernetes 1.36 Image Volumes
+# Mount Models and Assets with Kubernetes 1.36 Image Volumes
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

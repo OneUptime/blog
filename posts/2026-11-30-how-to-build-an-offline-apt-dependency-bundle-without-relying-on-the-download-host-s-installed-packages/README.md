@@ -1,10 +1,10 @@
-# How to Build an Offline APT Dependency Bundle Without Relying on the Download Host's Installed Packages
+# Build Complete Offline APT Bundles Independently of Installed Packages
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
 Tags: APT, Debian, Linux, Package Management
 
-Description: Generate an apt-offline package request from the disconnected target so dependency selection reflects that server's installed packages, architecture, repositories, and policy rather than the download laptop.
+Description: Build an apt-offline package request on the disconnected target so dependency selection matches its installed packages, architecture, repositories, and policy.
 
 An administrator runs `apt-get --download-only install` on a connected workstation, copies the resulting archives to a disconnected server, and discovers a missing library. The workstation already had that dependency installed. Its installation plan never needed to fetch it.
 

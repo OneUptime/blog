@@ -105,4 +105,4 @@ readinessProbe:
 
 The application must implement both endpoints. Setting the delay to zero permits checks after the startup gate; it does not make a failing readiness endpoint succeed. If the service needs warm-up after initialization, represent that state in `/ready` rather than assuming a fixed post-startup pause. Kubernetes continues readiness checks after failures and may probe more frequently while a container is unready. [Probe configuration and results](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-Roll out the changed workload template in staging and repeat the timeline capture. Keep the old configuration available for rollback. Compare the first readiness request, its first success, and the observed Ready state—not just the time when the startup endpoint first returned 200.
+Roll out the changed workload template in staging and repeat the timeline capture. Keep the old configuration available for rollback. Compare the first readiness request, its first success, and the observed Ready state-not just the time when the startup endpoint first returned 200.

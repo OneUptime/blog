@@ -1,4 +1,4 @@
-# How to Prevent Prometheus Alert Rules from Failing with Many-to-Many Vector Matching Errors
+# Fix Many-to-Many Vector Matching Errors in Prometheus Alert Rules
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

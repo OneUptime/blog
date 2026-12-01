@@ -1,4 +1,4 @@
-# How to Give Helm Pre-Install Hook Pods Registry Credentials Before Other Resources Exist
+# Give Helm Pre-Install Hooks Private Registry Credentials
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

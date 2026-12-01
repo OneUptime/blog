@@ -1,4 +1,4 @@
-# How to Disambiguate Same-Named Log and Resource Attributes in the Alpha OpenTelemetry Routing Connector
+# Distinguish Log and Resource Attributes in Alpha OTel Routing Conditions
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

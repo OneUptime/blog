@@ -1,4 +1,4 @@
-# How to Remove Noisy Pino Headers While Masking Authorization with a Custom Serializer
+# Remove Noisy Pino Headers While Masking Authorization
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Test Prometheus Federation with curl and Correctly Encoded match[] Parameters
+# Test Prometheus Federation with curl and Encoded match[] Parameters
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

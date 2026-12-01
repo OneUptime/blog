@@ -1,4 +1,4 @@
-# How to Stop Kubernetes HTTP Liveness Probes from Producing Broken-Pipe Logs on Large Responses
+# Stop Kubernetes HTTP Probe Broken-Pipe Logs from Large Responses
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

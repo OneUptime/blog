@@ -1,4 +1,4 @@
-# How to Use Infisical `value_wo` and Ephemeral Terraform Resources Without Writing Secrets to State
+# Keep Infisical Secrets Out of Terraform State with Write-Only Resources
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

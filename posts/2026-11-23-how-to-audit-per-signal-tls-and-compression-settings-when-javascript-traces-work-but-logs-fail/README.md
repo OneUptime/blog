@@ -1,4 +1,4 @@
-# How to Audit Per-Signal TLS and Compression Settings When JavaScript Traces Work but Logs Fail
+# Audit JavaScript OTLP TLS and Compression When Only Logs Fail
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

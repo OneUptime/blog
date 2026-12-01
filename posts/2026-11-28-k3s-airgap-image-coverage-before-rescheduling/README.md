@@ -1,4 +1,4 @@
-# How to Verify Air-Gap Image Coverage Before Rescheduling K3s Pods to Another Node
+# Verify Air-Gap Image Coverage Before Rescheduling K3s Pods
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Share OpenTelemetry Resource Metadata with Application Logging Without a Global getResource API
+# Share OpenTelemetry Resource Metadata with Application Logs
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

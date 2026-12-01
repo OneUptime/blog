@@ -1,10 +1,10 @@
-# Infisical Operator Stops Syncing at Access-Token Max TTL: Diagnose Reauthentication and Version Support
+# Diagnose Infisical Operator Sync Failure at Access-Token Max TTL
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
 Tags: Infisical, Kubernetes, Authentication, Troubleshooting
 
-Description: Diagnose Infisical operator sync failures around token expiry by checking the installed API generation, credential cache, fresh login prerequisites, and successful reconciliation after reauthentication.
+Description: Diagnose Infisical sync failures at token expiry by checking the API generation, credential cache, fresh login requirements, and successful reconciliation after reauthentication.
 
 A Secret that synchronizes after an operator restart and stops updating hours later suggests an authentication lifecycle problem. The elapsed time alone does not prove that Access Token Max TTL is the cause. A failed fresh login, a revoked credential, or a permission change can look similar from the application.
 
@@ -33,7 +33,7 @@ kubectl get pods -n "$OP_NS" -o json |
   }'
 ```
 
-Record the running image digest as well as its tag. A chart version, an overridden operator image, the Infisical server version, and a locally installed CLI version describe different components. Check the owning Helm or GitOps release against the running image and installed CRDs. The [CRD and operator ownership guide](/blog/post/2026-11-29-infisicalsecret-unknown-field-stale-crd-operators/view) covers mismatched installations.
+Record the running image digest as well as its tag. A chart version, an overridden operator image, the Infisical server version, and a locally installed CLI version describe different components. Check the owning Helm or GitOps release against the running image and installed CRDs. The [CRD and operator ownership guide](https://oneuptime.com/blog/post/2026-11-29-infisicalsecret-unknown-field-stale-crd-operators/view) covers mismatched installations.
 
 For the examples below, replace `team-a` and `web-runtime` with the namespace and name of the failing beta resource:
 

@@ -1,4 +1,4 @@
-# How to Avoid Span-Metric Counter Collisions Across Multiple Grafana Alloy Instances
+# Avoid Span-Metric Counter Collisions Across Grafana Alloy Instances
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

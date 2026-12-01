@@ -110,4 +110,4 @@ Keep the original Corefile and observe normal cache aging before restarting anyt
 
 There is a historical example: upstream regression tests reproduced search-expanded A failures with `autopath @kubernetes` and background cache refresh in versions 1.14.3 and 1.14.6. The tested path passes in 1.14.7 after an ordering fix. This is a specific historical result, not proof that every IPv6-only lookup has that cause. [Upstream regression tests and version comparisons](https://github.com/coredns/coredns/pull/8528).
 
-Evaluate your supported release or configuration change on a canary using the same runtime lookup, names, query load, and observation window. Success means the previously failing application-shaped path recovers, with the expected address families and usable connections—not merely that a one-off DNS command prints an address.
+Evaluate your supported release or configuration change on a canary using the same runtime lookup, names, query load, and observation window. Success means the previously failing application-shaped path recovers, with the expected address families and usable connections-not merely that a one-off DNS command prints an address.

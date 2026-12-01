@@ -1,4 +1,4 @@
-# How to Change a JavaScript Head-Sampling Ratio Through a Delegating Sampler at Runtime
+# Change JavaScript Head Sampling at Runtime with a Delegating Sampler
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

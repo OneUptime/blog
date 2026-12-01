@@ -1,4 +1,4 @@
-# How to Write Prometheus Ratio Alerts When Numerator and Denominator Labels Differ
+# Write Prometheus Ratio Alerts When Labels Differ
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

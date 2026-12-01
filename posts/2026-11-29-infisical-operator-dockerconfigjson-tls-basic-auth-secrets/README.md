@@ -1,4 +1,4 @@
-# How to Render `kubernetes.io/dockerconfigjson`, TLS, and Basic-Auth Secrets with the Infisical Operator
+# Render Registry, TLS, and Basic-Auth Secrets with the Infisical Operator
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -8,7 +8,7 @@ Description: Render Docker registry, TLS, and basic-auth Kubernetes Secrets with
 
 Setting a Kubernetes Secret's type does not transform its contents. A registry pull Secret needs a `.dockerconfigjson` entry, a TLS Secret needs `tls.crt` and `tls.key`, and a basic-auth consumer normally needs `username` and `password`. Infisical secret names often follow a different naming convention, so the operator needs an explicit output template.
 
-These examples use **Infisical secrets-operator 0.11.19** and `secrets.infisical.com/v1beta1`, with the `InfisicalStaticSecret` resource. They assume the operator already watches `team-a`, can manage Secrets there, and has a working namespace-local `InfisicalAuth` named `app-auth`. The [namespace-scoped operator guide](/blog/post/2026-11-29-infisical-multiple-namespaces-scoped-operator-rbac/view) covers that setup. Give its Infisical identity read access to the three source folders below before continuing.
+These examples use **Infisical secrets-operator 0.11.19** and `secrets.infisical.com/v1beta1`, with the `InfisicalStaticSecret` resource. They assume the operator already watches `team-a`, can manage Secrets there, and has a working namespace-local `InfisicalAuth` named `app-auth`. The [namespace-scoped operator guide](https://oneuptime.com/blog/post/2026-11-29-infisical-multiple-namespaces-scoped-operator-rbac/view) covers that setup. Give its Infisical identity read access to the three source folders below before continuing.
 
 ## Put the type on the target and the keys in the template
 

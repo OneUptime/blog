@@ -1,4 +1,4 @@
-# How to Size Grafana Alloy Remote-Write Retention for Intermittently Connected Sites
+# Size Alloy Remote-Write Retention for Intermittent Connections
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

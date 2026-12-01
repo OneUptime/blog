@@ -1,4 +1,4 @@
-# How to Prefer Same-Node Service Endpoints with `trafficDistribution` Without Assuming Guaranteed Locality
+# Prefer Same-Node Service Endpoints with Kubernetes trafficDistribution
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Configure Staleness Tracking for Timestamped Prometheus Federation Samples
+# Track Staleness of Timestamped Prometheus Federation Samples
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

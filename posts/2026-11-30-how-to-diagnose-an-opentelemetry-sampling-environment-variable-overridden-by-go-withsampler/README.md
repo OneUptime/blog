@@ -1,4 +1,4 @@
-# How to Diagnose an OpenTelemetry Sampling Environment Variable Overridden by Go WithSampler
+# Diagnose Go WithSampler Overriding OTel Sampling Environment Variables
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

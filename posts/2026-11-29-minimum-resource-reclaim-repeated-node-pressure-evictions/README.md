@@ -1,4 +1,4 @@
-# How to Reduce Repeated Node-Pressure Evictions by Configuring Minimum Resource Reclaim
+# Reduce Repeated Node Evictions with Minimum Resource Reclaim
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Represent Multiple Monitored Hosts with Separate Python MeterProvider Resources
+# Represent Multiple Hosts with Separate Python MeterProvider Resources
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

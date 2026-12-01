@@ -1,4 +1,4 @@
-# How to Replay Saved OTLP JSON Files with the Alpha File Receiver for Offline Investigation
+# Replay Saved OTLP JSON with the Alpha File Receiver
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

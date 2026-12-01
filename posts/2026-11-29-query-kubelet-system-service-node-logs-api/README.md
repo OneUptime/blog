@@ -1,4 +1,4 @@
-# How to Query Kubelet and System Service Logs Through the Kubernetes Node Logs API Without SSH
+# Query Kubelet and System Service Logs Through the Node Logs API
 
 Author: [nawazdhandala](https://github.com/nawazdhandala)
 

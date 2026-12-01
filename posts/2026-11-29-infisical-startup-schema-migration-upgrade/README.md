@@ -1,4 +1,4 @@
-# How to Upgrade Self-Hosted Infisical Safely When Schema Migrations Run at Startup
+# Upgrade Infisical with Startup Schema Migrations
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -24,7 +24,7 @@ For the walkthrough below, use a **single-backend Docker Compose deployment with
 
 Before changing production, record the current application image tag and digest, database version, deployment configuration, and the target image. Pin PostgreSQL and Redis independently; do not turn an application upgrade into an accidental dependency upgrade.
 
-Create a recoverable backup of the current database and its matching encryption and authentication configuration. The [Infisical backup and restore guide](/blog/post/2026-11-29-infisical-postgresql-backup-restore-keys/view) covers why the original keys and a successful application-level recovery test matter. Include additional databases and external state used by your deployment.
+Create a recoverable backup of the current database and its matching encryption and authentication configuration. The [Infisical backup and restore guide](https://oneuptime.com/blog/post/2026-11-29-infisical-postgresql-backup-restore-keys/view) covers why the original keys and a successful application-level recovery test matter. Include additional databases and external state used by your deployment.
 
 Restore that backup into an isolated staging environment, start the recorded old application version, and confirm that it works. Then apply the proposed target image and observe the migration. Restrict outbound integrations so the rehearsal cannot rotate production credentials, send notifications, or synchronize secrets into production systems.
 

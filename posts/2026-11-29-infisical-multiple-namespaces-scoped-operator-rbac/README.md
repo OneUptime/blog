@@ -1,4 +1,4 @@
-# How to Sync Infisical Secrets Across Kubernetes Namespaces with Least-Privilege Operator RBAC
+# Sync Infisical Secrets Across Namespaces with Scoped Operator RBAC
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -28,7 +28,7 @@ Namespace isolation is a reconciliation check, not a cross-namespace admission p
 
 ## Install one scoped controller
 
-Use the following commands for a **fresh, first operator installation**. If an operator already owns the CRDs, review that release and its watch scope first. This chart renders CRDs as Helm templates: changing an existing owner's `installCRDs` to false or uninstalling it can remove CRDs and their custom resources. Follow the [CRD and duplicate-operator diagnostic guide](/blog/post/2026-11-29-infisicalsecret-unknown-field-stale-crd-operators/view) before changing ownership.
+Use the following commands for a **fresh, first operator installation**. If an operator already owns the CRDs, review that release and its watch scope first. This chart renders CRDs as Helm templates: changing an existing owner's `installCRDs` to false or uninstalling it can remove CRDs and their custom resources. Follow the [CRD and duplicate-operator diagnostic guide](https://oneuptime.com/blog/post/2026-11-29-infisicalsecret-unknown-field-stale-crd-operators/view) before changing ownership.
 
 Create the two application namespaces if they do not already exist:
 

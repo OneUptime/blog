@@ -1,4 +1,4 @@
-# How to Send One Matching Batch to Multiple Pipelines in the Alpha OpenTelemetry Routing Connector
+# Send Matching Batches to Multiple Pipelines with Alpha OTel Routing
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

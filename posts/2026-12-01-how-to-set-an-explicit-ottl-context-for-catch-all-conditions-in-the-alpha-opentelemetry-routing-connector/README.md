@@ -1,4 +1,4 @@
-# How to Set an Explicit OTTL Context for Catch-All Conditions in the Alpha OpenTelemetry Routing Connector
+# Set OTTL Context for Catch-All Conditions in Alpha OTel Routing
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

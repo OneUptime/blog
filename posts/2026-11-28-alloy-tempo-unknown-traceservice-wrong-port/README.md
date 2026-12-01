@@ -1,4 +1,4 @@
-# How to Fix Unknown TraceService Errors When Grafana Alloy Exports to the Wrong Tempo Port
+# Fix Alloy TraceService Errors from the Wrong Tempo Port
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

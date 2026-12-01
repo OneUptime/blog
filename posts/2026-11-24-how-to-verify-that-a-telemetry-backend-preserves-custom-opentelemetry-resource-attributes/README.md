@@ -1,4 +1,4 @@
-# How to Verify That a Telemetry Backend Preserves Custom OpenTelemetry Resource Attributes
+# Verify Backend Support for Custom OpenTelemetry Resource Attributes
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

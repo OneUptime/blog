@@ -1,4 +1,4 @@
-# How to Preserve Failure Exit Codes in Kubernetes Exec Probes That Use Shell Pipelines
+# Preserve Failure Exit Codes in Kubernetes Exec Probe Pipelines
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

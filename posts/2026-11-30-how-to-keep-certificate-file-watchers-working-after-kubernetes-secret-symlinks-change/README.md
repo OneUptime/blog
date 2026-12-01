@@ -1,4 +1,4 @@
-# How to Keep Certificate File Watchers Working After Kubernetes Secret Symlinks Change
+# Keep Certificate Watchers Working After Kubernetes Secret Symlink Changes
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

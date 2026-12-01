@@ -1,4 +1,4 @@
-# How to Diagnose Fluent Bit Timestamp Parsing When the Parser Targets a Missing Record Key
+# Diagnose Fluent Bit Timestamp Parsing with Missing Record Keys
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

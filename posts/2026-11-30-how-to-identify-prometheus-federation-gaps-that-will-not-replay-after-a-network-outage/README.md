@@ -1,4 +1,4 @@
-# How to Identify Prometheus Federation Gaps That Will Not Replay After a Network Outage
+# Identify Prometheus Federation Gaps That Cannot Replay After Outages
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

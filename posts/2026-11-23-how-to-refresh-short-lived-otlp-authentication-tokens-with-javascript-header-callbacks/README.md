@@ -1,4 +1,4 @@
-# How to Refresh Short-Lived OTLP Authentication Tokens with JavaScript Header Callbacks
+# Refresh OTLP Tokens with JavaScript Header Callbacks
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

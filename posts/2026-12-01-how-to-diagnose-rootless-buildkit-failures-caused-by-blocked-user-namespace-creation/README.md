@@ -1,4 +1,4 @@
-# How to Diagnose Rootless BuildKit Failures Caused by Blocked User-Namespace Creation
+# Diagnose Rootless BuildKit Failures from Blocked User Namespaces
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

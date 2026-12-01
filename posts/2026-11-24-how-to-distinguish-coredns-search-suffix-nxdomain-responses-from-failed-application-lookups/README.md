@@ -1,4 +1,4 @@
-# How to Distinguish CoreDNS Search-Suffix NXDOMAIN Responses from Failed Application Lookups
+# Distinguish CoreDNS Search-Suffix NXDOMAIN from Failed Lookups
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

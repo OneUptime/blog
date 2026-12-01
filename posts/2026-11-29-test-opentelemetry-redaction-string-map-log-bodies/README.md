@@ -1,4 +1,4 @@
-# How to Test String and Map Log Bodies with the Alpha OpenTelemetry Redaction Processor
+# Test String and Map Bodies with the Alpha OTel Redaction Processor
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

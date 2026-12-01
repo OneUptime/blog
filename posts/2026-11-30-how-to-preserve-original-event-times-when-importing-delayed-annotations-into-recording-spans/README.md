@@ -1,4 +1,4 @@
-# How to Preserve Original Event Times When Importing Delayed Annotations into Recording Spans
+# Preserve Event Times When Adding Delayed Annotations to Spans
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

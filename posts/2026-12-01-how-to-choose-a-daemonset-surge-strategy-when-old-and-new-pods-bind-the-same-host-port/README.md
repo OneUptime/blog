@@ -1,4 +1,4 @@
-# How to Choose a DaemonSet Surge Strategy When Old and New Pods Bind the Same Host Port
+# Choose a DaemonSet Surge Strategy for Pods Sharing a Host Port
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

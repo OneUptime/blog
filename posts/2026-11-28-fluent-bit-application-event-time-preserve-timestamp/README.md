@@ -1,4 +1,4 @@
-# How to Use Application Event Time in Fluent Bit Without Losing the Original Timestamp Field
+# Use Event Time in Fluent Bit While Preserving the Timestamp Field
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

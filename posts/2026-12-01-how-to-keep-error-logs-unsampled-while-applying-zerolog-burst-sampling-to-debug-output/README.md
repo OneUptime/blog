@@ -1,4 +1,4 @@
-# How to Keep Error Logs Unsampled While Applying Zerolog Burst Sampling to Debug Output
+# Keep Errors Unsampled While Burst-Sampling Zerolog Debug Logs
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

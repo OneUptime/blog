@@ -1,4 +1,4 @@
-# How to Fix a Valid Prometheus Rule File That Does Not Appear on the `/rules` Page
+# Find Valid Prometheus Rules Missing from the Rules Page
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Measure Browser OTLP Payload Savings Before Switching from JSON to Protobuf
+# Measure Browser OTLP Payload Savings from JSON to Protobuf
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

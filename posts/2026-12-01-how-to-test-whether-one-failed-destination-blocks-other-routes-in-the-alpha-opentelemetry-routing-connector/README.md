@@ -1,4 +1,4 @@
-# How to Test Whether One Failed Destination Blocks Other Routes in the Alpha OpenTelemetry Routing Connector
+# Test Destination Failures Across Alpha OTel Routing Pipelines
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

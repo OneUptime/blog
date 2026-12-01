@@ -1,4 +1,4 @@
-# How to Authenticate GitHub Actions to Infisical with OIDC Instead of a Long-Lived Client Secret
+# Authenticate GitHub Actions to Infisical with OIDC
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
@@ -58,7 +58,7 @@ Determine the actual subject before configuring it. A job using `environment: pr
 
 GitHub.com repositories created after July 15, 2026 use the immutable default format; renames and transfers after that date also switch formats. Older repositories can opt in, and organization templates can replace the default subject structure. GitHub Enterprise Server is outside this rollout. Copy the exact configured or observed subject, including case and escaping, rather than substituting names into a remembered example. See [GitHub's subject reference](https://docs.github.com/en/actions/reference/security/oidc#immutable-subject-claims).
 
-For an uncertain subject, use the selected-claims procedure in [Debug GitHub OIDC Cloud Login](/blog/post/2026-11-20-debug-github-oidc-cloud-login-claims/view) inside the same job before the fetch step, with `OIDC_AUDIENCE=infisical-billing-prod`. Inspect only the necessary claims; decoding them does not verify the signature. Do not paste the encoded JWT into a public decoder.
+For an uncertain subject, use the selected-claims procedure in [Debug GitHub OIDC Cloud Login](https://oneuptime.com/blog/post/2026-11-20-debug-github-oidc-cloud-login-claims/view) inside the same job before the fetch step, with `OIDC_AUDIENCE=infisical-billing-prod`. Inspect only the necessary claims; decoding them does not verify the signature. Do not paste the encoded JWT into a public decoder.
 
 Add these bound claims, replacing the two numeric placeholders with your actual repository and owner IDs:
 

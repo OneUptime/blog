@@ -1,4 +1,4 @@
-# How to Diagnose Helm OCI Pull Errors from Mixed Chart and Container Image Indexes
+# Diagnose Helm OCI Pull Errors from Mixed Chart and Image Indexes
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

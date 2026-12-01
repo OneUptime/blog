@@ -1,4 +1,4 @@
-# How to Check Whether ignored_keys Lets Sensitive Log Attributes Bypass Every Redaction Rule
+# Check Whether OTel ignored_keys Bypasses Log Redaction Rules
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

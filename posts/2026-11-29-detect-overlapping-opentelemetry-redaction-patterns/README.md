@@ -1,4 +1,4 @@
-# How to Detect Partial Log Redaction Caused by Overlapping blocked_values Patterns
+# Detect Partial OTel Redaction from Overlapping blocked_values Patterns
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

@@ -1,4 +1,4 @@
-# How to Test CoreDNS Behavior During Kubernetes API Outages Without Restarting Its Pods
+# Test CoreDNS During Kubernetes API Outages Without Restarting Pods
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

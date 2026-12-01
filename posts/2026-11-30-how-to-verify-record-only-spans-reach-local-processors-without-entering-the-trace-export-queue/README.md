@@ -1,4 +1,4 @@
-# How to Verify RECORD_ONLY Spans Reach Local Processors Without Entering the Trace Export Queue
+# Verify RECORD_ONLY Spans Reach Processors but Skip the Export Queue
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

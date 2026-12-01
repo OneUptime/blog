@@ -1,4 +1,4 @@
-# How to Map Kubelet nodefs, imagefs, and containerfs Signals to the Correct Host Mounts
+# Map Kubelet nodefs, imagefs, and containerfs Signals to Host Mounts
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

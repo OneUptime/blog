@@ -1,4 +1,4 @@
-# How to Project and Rotate Cluster CA Trust with `ClusterTrustBundle` Instead of Copying CA Secrets
+# Project and Rotate Cluster CA Trust with ClusterTrustBundle
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 

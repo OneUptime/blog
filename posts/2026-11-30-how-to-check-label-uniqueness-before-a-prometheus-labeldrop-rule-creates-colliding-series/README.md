@@ -1,4 +1,4 @@
-# How to Check Label Uniqueness Before a Prometheus labeldrop Rule Creates Colliding Series
+# Check Prometheus Label Uniqueness Before Applying labeldrop
 
 Author: [nawazdhandala](https://www.github.com/nawazdhandala)
 
