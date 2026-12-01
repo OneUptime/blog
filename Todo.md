@@ -12227,10 +12227,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/77080570/scrape-metrics-from-prometheus-that-were-written-with-remote-write) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
 
-6. How to Diagnose Empty Federation Results When Filtering on Prometheus External Labels
-
-    Research: [Source 1](https://github.com/prometheus/prometheus/issues/1811) · [Source 2](https://www.reddit.com/r/PrometheusMonitoring/comments/1ioivj7) · [Documentation 1](https://github.com/prometheus/prometheus/blob/main/web/federate.go) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
-
 7. How to Look Up Metric HELP and TYPE Metadata Missing from Prometheus Federation
 
     Research: [Source](https://stackoverflow.com/questions/68609858/promtheus-federation-ignoring-dropping-help-line-from-metrics) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/api/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/web/federate.go).

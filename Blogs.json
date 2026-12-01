@@ -837148,5 +837148,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-30-how-to-diagnose-apt-no-pubkey-errors-caused-by-unreadable-keyring-files"
+  },
+  {
+    "title": "How to Diagnose Empty Federation Results When Filtering on Prometheus External Labels",
+    "description": "Explain why a cluster label visible in a federation response may not work in match[] selectors, and distinguish stored labels from external labels before changing configuration.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Observability"
+    ],
+    "post": "2026-11-30-how-to-diagnose-empty-federation-results-when-filtering-on-prometheus-external-labels"
   }
 ]
