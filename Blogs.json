@@ -835099,5 +835099,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-check-upstream-dns-resolution-when-coredns-health-and-readiness-endpoints-are-green"
+  },
+  {
+    "title": "How to Compare CoreDNS Replicas to Isolate DNS Failures to One Kubernetes Node",
+    "description": "Compare DNS queries from affected and healthy nodes against individual CoreDNS replicas to separate client-node, server-node, and Service-path failures.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CoreDNS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-compare-coredns-replicas-to-isolate-dns-failures-to-one-kubernetes-node"
   }
 ]

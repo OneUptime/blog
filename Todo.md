@@ -10672,10 +10672,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/coredns/coredns/issues/8390) · [Documentation 1](https://coredns.io/plugins/log/) · [Documentation 2](https://coredns.io/plugins/cache/).
 
-3. How to Compare CoreDNS Replicas to Isolate DNS Failures to One Kubernetes Node
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/16xqs0w) · [Documentation](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/).
-
 4. How to Diagnose CoreDNS Waiting on Kubernetes by Separating API Routing from RBAC Failures
 
     Research: [Source](https://github.com/coredns/coredns/issues/5035) · [Documentation 1](https://coredns.io/plugins/kubernetes/) · [Documentation 2](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/).
