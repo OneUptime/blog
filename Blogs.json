@@ -834964,5 +834964,17 @@
       "Distributed Tracing"
     ],
     "post": "2026-11-23-how-to-encode-trace-ids-and-span-ids-correctly-in-a-custom-otlp-json-client"
+  },
+  {
+    "title": "How to Investigate Go OTLP Metric Loss After Transient EOF Errors",
+    "description": "Diagnose Go OTLP metric EOF failures by checking retry classification, collection temporality, and receiver evidence before choosing a remedy.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Go",
+      "OpenTelemetry",
+      "OTLP",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-23-how-to-investigate-go-otlp-metric-loss-after-transient-eof-errors"
   }
 ]
