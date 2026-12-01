@@ -114,7 +114,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Kubernetes
 
-8. How to Externalize Kubernetes ServiceAccount Token Signing Without Distributing the Private Key to Every API Server
 9. How to Replace Broad `nodes/proxy` RBAC with Fine-Grained Kubelet Permissions—and What Still Requires Proxy Access
 12. How to Set Pod-Level CPU and Memory Budgets Without Double-Counting Container Requests
 13. How to Restart Only Selected Container Exit Codes with Kubernetes `restartPolicyRules`

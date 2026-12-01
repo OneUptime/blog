@@ -836192,5 +836192,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-explain-diskpressure-after-freeing-node-disk-space"
+  },
+  {
+    "title": "How to Externalize Kubernetes ServiceAccount Token Signing Without Distributing the Private Key to Every API Server",
+    "description": "Configure external ServiceAccount JWT signing through a local socket, migrate public-key trust across API servers, and verify issuance without copying private keys.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Kubernetes Security",
+      "Authentication"
+    ],
+    "post": "2026-11-29-externalize-kubernetes-serviceaccount-token-signing"
   }
 ]
