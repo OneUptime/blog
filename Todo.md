@@ -16104,10 +16104,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/29229) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
 
-8. How to Inspect DaemonSet ControllerRevisions Before Rolling Back a Broken Agent Image
-
-    Research: [Source](https://stackoverflow.com/questions/67281173/why-k8s-rolling-update-didnt-stop-update-when-crashloopbackoff-pods-more-than-m) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/rollback-daemon-set/).
-
 9. How to Find DaemonSet Pods Still Running an Old Image Under the OnDelete Strategy
 
     Research: [Source](https://stackoverflow.com/questions/52866960/kubernetes-how-to-gracefully-delete-pods-in-daemonset) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Documentation 2](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).

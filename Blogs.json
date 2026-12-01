@@ -833985,5 +833985,16 @@
       "CI/CD"
     ],
     "post": "2026-12-01-how-to-put-a-ci-timeout-around-a-daemonset-rollout-that-has-no-deployment-progress-deadline"
+  },
+  {
+    "title": "How to Inspect DaemonSet ControllerRevisions Before Rolling Back a Broken Agent Image",
+    "description": "Identify the correct DaemonSet ControllerRevision, inspect its saved Pod template, and verify the scope and result of an agent rollback.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-inspect-daemonset-controllerrevisions-before-rolling-back-a-broken-agent-image"
   }
 ]
