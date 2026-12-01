@@ -836882,5 +836882,16 @@
       "Security"
     ],
     "post": "2026-11-29-regression-test-pino-deep-wildcard-redaction"
+  },
+  {
+    "title": "How to Remove Redaction Audit Key Names Before Logs Leave an Internal Collector",
+    "description": "Remove redaction audit attributes at the egress boundary, distinguish summary suppression from cleanup, and verify that sensitive field names do not leave the Collector.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-remove-opentelemetry-redaction-audit-key-names"
   }
 ]
