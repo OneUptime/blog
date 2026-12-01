@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-12. How to Bound Per-Tenant Batch Cardinality in a Shared OpenTelemetry Collector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/29676) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/processor/batchprocessor/README.md).
-
 13. How to Diagnose Missing Exporter Authentication After Collector Persistent-Queue Replay
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/34257) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/exporterhelper/README.md).

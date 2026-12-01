@@ -837961,5 +837961,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-collector-headers-setter-auth-versus-resource-attributes"
+  },
+  {
+    "title": "Bound Tenant Batch Cardinality in the OpenTelemetry Collector",
+    "description": "Bound tenant batch groups in the Collector, test lifetime cardinality limits, and account for metadata combinations, idle groups, and memory overhead.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Batch Processor",
+      "Multi-Tenant",
+      "Performance"
+    ],
+    "post": "2026-12-01-bound-tenant-batch-cardinality-collector"
   }
 ]
