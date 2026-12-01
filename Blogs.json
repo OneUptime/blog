@@ -836325,5 +836325,16 @@
       "DevOps"
     ],
     "post": "2026-11-29-helm-preinstall-hook-private-registry-credentials"
+  },
+  {
+    "title": "How to Keep Explicit False Values from Being Replaced by True in Helm Templates",
+    "description": "Preserve explicit false Helm values with presence and type checks, and test missing, true, false, and string inputs in rendered manifests.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "DevOps"
+    ],
+    "post": "2026-11-29-helm-preserve-explicit-false-template-defaults"
   }
 ]
