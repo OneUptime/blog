@@ -837913,5 +837913,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-diagnose-collector-restarts-persistent-backlogs"
+  },
+  {
+    "title": "Reserve Disk Space for Collector File Storage Compaction",
+    "description": "Budget temporary space for Collector database compaction, verify filesystem placement, and distinguish disk requirements from transaction and memory limits.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Persistent Queue",
+      "Storage"
+    ],
+    "post": "2026-12-01-reserve-collector-compaction-disk-space"
   }
 ]
