@@ -836904,5 +836904,17 @@
       "Security"
     ],
     "post": "2026-11-29-remove-secrets-parsed-attributes-original-json-body"
+  },
+  {
+    "title": "How to Replace Broad `nodes/proxy` RBAC with Fine-Grained Kubelet Permissions—and What Still Requires Proxy Access",
+    "description": "Replace broad node proxy grants with endpoint-specific kubelet RBAC, verify direct HTTPS access, and identify routes that still need proxy authorization.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Kubelet",
+      "RBAC",
+      "Kubernetes Security"
+    ],
+    "post": "2026-11-29-replace-nodes-proxy-fine-grained-kubelet-permissions"
   }
 ]
