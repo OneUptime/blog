@@ -837949,5 +837949,17 @@
       "Reliability"
     ],
     "post": "2026-12-01-diagnose-stalled-collector-queue-healthy-checks"
+  },
+  {
+    "title": "Distinguish Auth and Resource Attributes in Collector headers_setter",
+    "description": "Use a local Collector test to distinguish authentication attributes, request metadata, and resource attributes before configuring outbound headers.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Authentication",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-collector-headers-setter-auth-versus-resource-attributes"
   }
 ]
