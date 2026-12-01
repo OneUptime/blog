@@ -836761,5 +836761,16 @@
       "DBA"
     ],
     "post": "2026-11-29-oracle-ora-12514-pdb-service-registration"
+  },
+  {
+    "title": "How to Redact Hyphenated and Case-Sensitive Header Keys in Pino Logs",
+    "description": "Match Pino redaction paths to hyphenated and case-sensitive header properties, then assert that emitted JSON masks secrets and preserves useful fields.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Node.js",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-pino-redact-hyphenated-case-sensitive-headers"
   }
 ]

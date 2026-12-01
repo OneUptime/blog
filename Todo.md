@@ -11955,10 +11955,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/76572244/opentelemetry-collector-redact-log-content) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector/tree/main/exporter/exporterhelper).
 
-11. How to Redact Hyphenated and Case-Sensitive Header Keys in Pino Logs
-
-    Research: [Source](https://github.com/pinojs/pino/issues/847) · [Documentation](https://github.com/pinojs/pino/blob/main/docs/redaction.md).
-
 12. How to Regression-Test Deep Wildcard Redaction After a Pino Redaction Dependency Upgrade
 
     Research: [Source](https://github.com/pinojs/redact/issues/19) · [Documentation](https://github.com/pinojs/redact/blob/main/README.md).
