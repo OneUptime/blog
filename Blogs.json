@@ -836148,5 +836148,16 @@
       "Security"
     ],
     "post": "2026-11-29-detect-overlapping-opentelemetry-redaction-patterns"
+  },
+  {
+    "title": "How to Diagnose Inconsistent HMAC Log Pseudonyms Across OpenTelemetry Collectors",
+    "description": "Compare HMAC algorithms, key versions, exact input bytes, and pipeline order to explain why identical-looking identifiers produce different log pseudonyms.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-diagnose-inconsistent-opentelemetry-hmac-pseudonyms"
   }
 ]
