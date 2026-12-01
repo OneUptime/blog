@@ -11791,10 +11791,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Head Sampling
 
-3. How to Test All Five ParentBased Sampler Branches with Local and Remote Span Contexts
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/5884) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/packages/sdk-trace/README.md).
-
 6. How to Validate OTEL_TRACES_SAMPLER_ARG and Detect Unsafe Fallback Sampling
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/3851) · [Documentation 1](https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/_configuration/__init__.py).

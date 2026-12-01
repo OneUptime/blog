@@ -837477,5 +837477,17 @@
       "Security"
     ],
     "post": "2026-11-30-how-to-store-private-apt-repository-credentials-in-auth-conf-instead-of-source-urls"
+  },
+  {
+    "title": "How to Test All Five ParentBased Sampler Branches with Local and Remote Span Contexts",
+    "description": "Build a deterministic JavaScript test matrix for all five ParentBased sampler branches, including invalid-parent and sampled-link controls.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "JavaScript",
+      "Sampling",
+      "Testing"
+    ],
+    "post": "2026-11-30-how-to-test-all-five-parentbased-sampler-branches-with-local-and-remote-span-contexts"
   }
 ]
