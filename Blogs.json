@@ -835818,5 +835818,16 @@
       "Logging"
     ],
     "post": "2026-11-28-fluent-bit-gelf-map-host-short-message"
+  },
+  {
+    "title": "How to Keep Fluent Bit Tailing a File After an Oversized Log Line",
+    "description": "Configure Fluent Bit Tail to skip oversized physical lines, preserve collection of later records, and verify the behavior with a controlled file fixture.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Logging",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-fluent-bit-keep-tailing-after-oversized-line"
   }
 ]

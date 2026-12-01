@@ -11697,10 +11697,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1ef5fee) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/opentelemetry).
 
-12. How to Keep Fluent Bit Tailing a File After an Oversized Log Line
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/10435) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/inputs/tail).
-
 13. How to Diagnose Fluent Bit CPU Spikes from Very Large Tail Records Under Tight Memory Limits
 
     Research: [Source](https://github.com/fluent/fluent-bit/issues/9903) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/inputs/tail) · [Documentation 2](https://github.com/aws/aws-for-fluent-bit/blob/mainline/troubleshooting/debugging.md).
