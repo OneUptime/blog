@@ -126,8 +126,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 17. How to Change PVC IOPS or Throughput In Place with `VolumeAttributesClass`
 18. How to Recover from a Failed PVC Expansion by Retrying a Smaller—but Still Valid—Requested Size
 19. Kubernetes `StorageVersionMigration`: Rewrite Secrets Before Retiring an At-Rest Encryption Key
-20. Why Existing Custom Resources Fail New CEL Rules—and How CRD Validation Ratcheting Changes Upgrades
-
 ## Infisical
 
 1. How to Back Up and Restore Self-Hosted Infisical: PostgreSQL, `ENCRYPTION_KEY`, and `AUTH_SECRET`

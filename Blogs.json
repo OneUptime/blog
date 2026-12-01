@@ -836114,5 +836114,17 @@
       "Security"
     ],
     "post": "2026-11-29-audit-opentelemetry-ignored-keys-redaction-bypass"
+  },
+  {
+    "title": "Why Existing Custom Resources Fail New CEL Rules—and How CRD Validation Ratcheting Changes Upgrades",
+    "description": "Understand how CRD validation ratcheting treats existing invalid values, why CEL rule scope and oldSelf matter, and how to test stricter schemas before upgrading.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CRD",
+      "Validation",
+      "CEL"
+    ],
+    "post": "2026-11-29-crd-cel-validation-ratcheting-upgrades"
   }
 ]
