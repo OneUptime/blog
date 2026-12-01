@@ -15970,10 +15970,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Log Sampling
 
-10. How to Keep Critical Events Out of Vector Sampling with an Explicit Exclusion Condition
-
-    Research: [Source](https://www.reddit.com/r/devops/comments/udgohy) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
-
 11. How to Record Vector Sampling Rates in Events for Downstream Count Estimates
 
     Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).

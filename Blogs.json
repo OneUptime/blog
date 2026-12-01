@@ -834263,5 +834263,16 @@
       "Observability"
     ],
     "post": "2026-12-01-how-to-explain-why-vector-transaction-sampling-does-not-keep-the-configured-percentage-of-log-lines"
+  },
+  {
+    "title": "How to Keep Critical Events Out of Vector Sampling with an Explicit Exclusion Condition",
+    "description": "Preserve critical and audit events through Vector's sample transform with a normalized exclusion policy, and test malformed severities alongside ordinary traffic.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Vector",
+      "Logging",
+      "Observability"
+    ],
+    "post": "2026-12-01-how-to-keep-critical-events-out-of-vector-sampling-with-an-explicit-exclusion-condition"
   }
 ]
