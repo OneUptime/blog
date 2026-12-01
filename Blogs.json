@@ -837828,5 +837828,18 @@
       "Disaster Recovery"
     ],
     "post": "2026-12-01-reattach-proxmox-backup-disk-replacement-server"
+  },
+  {
+    "title": "Test an Encrypted Proxmox Tape Restore in an Empty Datastore",
+    "description": "Test Proxmox tape recovery with recovered encryption keys, explicit datastore mapping, a fresh destination, and a verified restore of usable files.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Proxmox",
+      "Backup",
+      "Air-Gapped",
+      "Backup Testing",
+      "Encrypted Backups"
+    ],
+    "post": "2026-12-01-test-encrypted-proxmox-tape-restore-empty-datastore"
   }
 ]

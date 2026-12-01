@@ -9856,10 +9856,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Air-Gapped Backups
 
-9. How to Test an Encrypted Proxmox Tape Restore into a Separate Empty Datastore
-
-    Research: [Source](https://forum.proxmox.com/threads/tape-encryption-keys-testing-restore.103847/) · [Documentation](https://pbs.proxmox.com/docs/tape-backup.html).
-
 10. How to Rebuild a Proxmox Tape Catalog After Losing the Original Backup Server
 
     Research: [Source](https://www.reddit.com/r/Proxmox/comments/1i17ihq) · [Documentation](https://pbs.proxmox.com/docs/tape-backup.html).
