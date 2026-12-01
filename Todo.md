@@ -9789,10 +9789,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## PromQL
 
-1. How to Keep PromQL topk Graphs to a Fixed Set of Series with the @ Modifier
-
-    Research: [Source](https://stackoverflow.com/questions/71552862/prometheus-topk-function-returning-all-results) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/basics/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
 4. How to Count Distinct Label Values Seen Anywhere in a PromQL Time Window
 
     Research: [Source](https://stackoverflow.com/questions/71323993/prometheus-query-to-count-unique-label-values-over-a-period/71332369) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).

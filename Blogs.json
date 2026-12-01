@@ -834852,5 +834852,17 @@
       "Observability"
     ],
     "post": "2026-11-22-promql-threshold-samples-versus-time-steps"
+  },
+  {
+    "title": "How to Keep PromQL topk Graphs to a Fixed Set of Series with the @ Modifier",
+    "description": "Freeze the membership of a PromQL topk graph while keeping each selected series' values moving through the dashboard time range.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-11-22-promql-topk-fixed-series-at-modifier"
   }
 ]
