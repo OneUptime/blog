@@ -9805,10 +9805,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/71323993/prometheus-query-to-count-unique-label-values-over-a-period/71332369) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
 
-7. How to Return a Labeled 0 or 1 When Comparing Two PromQL Aggregations
-
-    Research: [Source](https://stackoverflow.com/questions/78385233/return-1-or-0-from-promql-query-if-the-output-out-both-promql-result-are-same) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
 9. How to Preserve Unmatched Hardware Sensors When Enriching PromQL Labels
 
     Research: [Source](https://stackoverflow.com/questions/72217597/prometheus-queries-how-to-give-a-default-label-when-it-is-missing/72218915) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/operators/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/functions/).

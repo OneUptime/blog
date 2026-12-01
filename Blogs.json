@@ -834804,5 +834804,17 @@
       "Observability"
     ],
     "post": "2026-11-22-promql-label-replace-counter-rates"
+  },
+  {
+    "title": "How to Return a Labeled 0 or 1 When Comparing Two PromQL Aggregations",
+    "description": "Compare grouped Prometheus metrics with the bool modifier while preserving useful labels and treating missing matches explicitly.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-11-22-promql-labeled-boolean-aggregation-comparison"
   }
 ]
