@@ -834074,5 +834074,17 @@
       "Air-Gapped"
     ],
     "post": "2026-12-01-how-to-use-a-local-oci-layout-as-a-named-buildkit-context-for-disconnected-builds"
+  },
+  {
+    "title": "How to Verify Vendored Python Dependencies in a BuildKit Stage with Networking Disabled",
+    "description": "Test a Python wheelhouse inside an isolated BuildKit RUN step, require locked hashes, and distinguish dependency installation checks from a fully offline build.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Docker",
+      "BuildKit",
+      "Python",
+      "Air-Gapped"
+    ],
+    "post": "2026-12-01-how-to-verify-vendored-python-dependencies-in-a-buildkit-stage-with-networking-disabled"
   }
 ]
