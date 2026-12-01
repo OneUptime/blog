@@ -834479,5 +834479,18 @@
       "Logging"
     ],
     "post": "2026-11-29-pgbadger-pgbouncer-pool-postgresql-queries"
+  },
+  {
+    "title": "How to Check pgBadger Exit Status and Report Freshness in Scheduled Jobs",
+    "description": "Capture pgBadger's actual exit status, require a report from the current run, and monitor the age of the last successful generation without mistaking old HTML for success.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "PostgreSQL",
+      "PgBadger",
+      "Monitoring",
+      "Logging",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-pgbadger-scheduled-job-exit-status-report-freshness"
   }
 ]
