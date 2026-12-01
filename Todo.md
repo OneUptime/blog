@@ -10104,10 +10104,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/7243) · [Documentation](https://opentelemetry.io/docs/specs/otel/protocol/exporter/).
 
-8. How to Diagnose Browser OTLP Batches Lost When Page-Hide Exports Exceed the Keepalive Budget
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/7230) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/experimental/CHANGELOG.md).
-
 9. How to Measure Browser OTLP Payload Savings Before Switching from JSON to Protobuf
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3118) · [Documentation](https://opentelemetry.io/docs/specs/otlp/).

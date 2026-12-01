@@ -834901,5 +834901,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-23-how-to-detect-otlp-batches-lost-behind-http-redirects-in-python-exporters"
+  },
+  {
+    "title": "How to Diagnose Browser OTLP Batches Lost When Page-Hide Exports Exceed the Keepalive Budget",
+    "description": "Diagnose navigation-time OTLP loss by checking exporter versions, serialized bytes, concurrent keepalive requests, and receiver-side span counts.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "JavaScript",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-23-how-to-diagnose-browser-otlp-batches-lost-when-page-hide-exports-exceed-the-keepalive-budget"
   }
 ]
