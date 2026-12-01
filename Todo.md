@@ -11677,10 +11677,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/fluent/fluent-bit/issues/9156) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/parsers/configuring-parser) · [Documentation 2](https://docs.fluentbit.io/manual/data-pipeline/filters/lua).
 
-4. How to Decode Escaped JSON into a Nested Fluent Bit Field Without Flattening the Record
-
-    Research: [Source 1](https://stackoverflow.com/questions/79843982/how-to-parse-an-escaped-json-string-into-a-json-object-and-use-it-as-an-object-i) · [Source 2](https://github.com/fluent/fluent-bit/issues/1278) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/parsers/decoders).
-
 5. How to Preserve Kubernetes Metadata When Applying a Fluent Bit Parser Filter
 
     Research: [Source 1](https://stackoverflow.com/questions/79843982/how-to-parse-an-escaped-json-string-into-a-json-object-and-use-it-as-an-object-i) · [Source 2](https://stackoverflow.com/questions/69581731/fluent-bit-kubernetes-annotation-does-not-work) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/parser).

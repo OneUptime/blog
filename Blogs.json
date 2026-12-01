@@ -835761,5 +835761,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-fluent-bit-bound-cri-docker-multiline-buffers"
+  },
+  {
+    "title": "How to Decode Escaped JSON into a Nested Fluent Bit Field Without Flattening the Record",
+    "description": "Turn a JSON string into a nested Fluent Bit object with decode_field_as while preserving outer metadata and avoiding unnecessary unescaping.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Logging",
+      "JSON"
+    ],
+    "post": "2026-11-28-fluent-bit-decode-json-nested-field"
   }
 ]
