@@ -834454,5 +834454,17 @@
       "Data Pipeline"
     ],
     "post": "2026-11-29-pgbadger-html-json-saved-binary-analysis"
+  },
+  {
+    "title": "How to Resolve Perl 5.42 Precedence Errors When Running pgBadger",
+    "description": "Diagnose pgBadger startup failures after a Perl 5.42 upgrade, identify the fixed upstream releases, and verify the actual interpreter and reporting executable.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "PostgreSQL",
+      "PgBadger",
+      "Perl",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-pgbadger-perl-542-precedence-errors"
   }
 ]

@@ -112,7 +112,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## pgBadger
 
-35. How to Resolve Perl 5.42 Precedence Errors When Running pgBadger
 36. How to Configure PostgreSQL Log Message Language for pgBadger Compatibility
 37. How to Restrict pgBadger Analysis to an Incident Window Spanning Multiple Days
 38. How to Analyze PgBouncer Pool Activity Alongside PostgreSQL Queries with pgBadger
