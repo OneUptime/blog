@@ -11976,10 +11976,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49858) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
 
-3. How to Audit allowed_values Exceptions That Bypass OpenTelemetry Log Masking
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/43826) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
 4. How to Redact Multiline Secrets as One Value Instead of Leaving Log Fragments
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/50296) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).

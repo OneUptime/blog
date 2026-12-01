@@ -836092,5 +836092,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-k3s-reimport-pruned-airgap-images"
+  },
+  {
+    "title": "How to Audit allowed_values Exceptions That Bypass OpenTelemetry Log Masking",
+    "description": "Test whether an allowed_values exception preserves a whole log value, then narrow exceptions with anchored patterns and mixed-content regression cases.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-audit-opentelemetry-allowed-values-redaction-bypass"
   }
 ]
