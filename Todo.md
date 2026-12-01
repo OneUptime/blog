@@ -12314,10 +12314,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/helm/helm/issues/32546) · [Documentation](https://docs.helm.sh/docs/topics/provenance/).
 
-17. How to Diagnose Helm OCI Pull Errors from Mixed Chart and Container Image Indexes
-
-    Research: [Source](https://github.com/helm/helm/issues/31775) · [Documentation 1](https://helm.sh/docs/v3/topics/registries/) · [Documentation 2](https://github.com/helm/helm/blob/main/pkg/registry/client.go).
-
 18. How to Investigate Helm OCI Provenance Failures When Repository and Chart Names Differ
 
     Research: [Source](https://github.com/helm/helm/issues/32546) · [Documentation 1](https://helm.sh/docs/v3/topics/registries/) · [Documentation 2](https://docs.helm.sh/docs/topics/provenance/).
