@@ -836996,5 +836996,17 @@
       "Sampling"
     ],
     "post": "2026-11-30-how-to-apply-different-root-sampling-rates-within-one-javascript-tracerprovider"
+  },
+  {
+    "title": "How to Avoid Event Enrichment in Read-Only SpanProcessor OnEnd Callbacks",
+    "description": "Move event enrichment before span end, keep SpanProcessor on_end callbacks read-only, and verify summary events on both successful and failing operations.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Python",
+      "Tracing",
+      "Debugging"
+    ],
+    "post": "2026-11-30-how-to-avoid-event-enrichment-in-read-only-spanprocessor-onend-callbacks"
   }
 ]

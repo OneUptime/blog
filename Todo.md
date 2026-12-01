@@ -11495,10 +11495,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3279) · [Documentation](https://grafana.com/docs/tempo/latest/traceql/construct-traceql-queries/).
 
-18. How to Avoid Event Enrichment in Read-Only SpanProcessor OnEnd Callbacks
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/1089) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/trace/sdk.md).
-
 19. How to Diagnose OTTL Context Errors When Combining Span Predicates with Event Filters
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/7151) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/filterprocessor/README.md).
