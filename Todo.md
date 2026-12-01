@@ -15970,10 +15970,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Log Sampling
 
-2. How to Diagnose Cross-Request Log Loss When Zap Samples Identical Messages
-
-    Research: [Source 1](https://github.com/uber-go/zap/discussions/1113) · [Source 2](https://stackoverflow.com/questions/51244871/how-to-add-new-columns-fields-to-a-zap-log-entry) · [Documentation 1](https://pkg.go.dev/go.uber.org/zap/zapcore) · [Documentation 2](https://github.com/uber-go/zap/blob/master/FAQ.md).
-
 3. How to Count Zap Sampling Drops with SamplerHook Without Re-Logging Each Dropped Entry
 
     Research: [Source](https://github.com/uber-go/zap/discussions/1113) · [Documentation](https://pkg.go.dev/go.uber.org/zap/zapcore).

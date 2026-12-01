@@ -834169,5 +834169,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-find-logs-dropped-by-zap-production-sampling-inside-fast-loops"
+  },
+  {
+    "title": "How to Diagnose Cross-Request Log Loss When Zap Samples Identical Messages",
+    "description": "Explain why request-scoped Zap loggers share sampling counters, reproduce one request consuming another request's allowance, and choose a policy that preserves the required evidence.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Go",
+      "Zap",
+      "Logging",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-diagnose-cross-request-log-loss-when-zap-samples-identical-messages"
   }
 ]
