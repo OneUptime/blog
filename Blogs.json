@@ -836426,5 +836426,17 @@
       "DevOps"
     ],
     "post": "2026-11-29-infisical-cli-headless-ci-universal-auth"
+  },
+  {
+    "title": "How to Reload Deployments After an Infisical Secret Change Without Creating a Restart Loop",
+    "description": "Configure Infisical's native Deployment reloads, verify stable secret versions, and distinguish changing output, competing controllers, and container crashes from a restart loop.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Infisical",
+      "Kubernetes",
+      "Deployment",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-infisical-deployment-reload-without-restart-loop"
   }
 ]
