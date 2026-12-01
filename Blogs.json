@@ -835398,5 +835398,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-verify-that-a-telemetry-backend-preserves-custom-opentelemetry-resource-attributes"
+  },
+  {
+    "title": "How to Wait for Asynchronous Resource Attributes in a Custom JavaScript OpenTelemetry Exporter",
+    "description": "Wait for JavaScript resource detection before a custom exporter serializes spans, preserve its callback contract, and test the asynchronous boundary.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Observability",
+      "JavaScript"
+    ],
+    "post": "2026-11-24-how-to-wait-for-asynchronous-resource-attributes-in-a-custom-javascript-opentelemetry-exporter"
   }
 ]
