@@ -836985,5 +836985,16 @@
       "Monitoring"
     ],
     "post": "2026-11-30-how-to-alert-on-a-broken-federation-link-separately-from-downstream-prometheus-targets"
+  },
+  {
+    "title": "How to Apply Different Root Sampling Rates Within One JavaScript TracerProvider",
+    "description": "Route new root spans to different sampling ratios inside one JavaScript TracerProvider, while preserving parent decisions across instrumentation scopes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "JavaScript",
+      "Sampling"
+    ],
+    "post": "2026-11-30-how-to-apply-different-root-sampling-rates-within-one-javascript-tracerprovider"
   }
 ]

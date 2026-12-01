@@ -11863,10 +11863,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/5884) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/packages/sdk-trace/README.md).
 
-4. How to Apply Different Root Sampling Rates Within One JavaScript TracerProvider
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/4783) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/packages/sdk-trace/README.md).
-
 5. How to Change a JavaScript Head-Sampling Ratio Through a Delegating Sampler at Runtime
 
     Research: [Source](https://stackoverflow.com/questions/77289085/opentelemetry-adjust-sampling-ratio-programmatically) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/packages/sdk-trace/README.md).
