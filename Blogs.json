@@ -837755,5 +837755,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-validate-nodejs-otlp-yaml-configuration"
+  },
+  {
+    "title": "Assess the Exposure Window of a Scheduled Backup NAS",
+    "description": "Measure when a scheduled backup NAS is reachable, assess who can change recovery data, and distinguish exposure duration from backup freshness and restore readiness.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Backup",
+      "NAS",
+      "Ransomware Protection",
+      "Disaster Recovery",
+      "Monitoring"
+    ],
+    "post": "2026-12-01-assess-scheduled-nas-backup-exposure"
   }
 ]

@@ -9856,10 +9856,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Air-Gapped Backups
 
-1. How to Assess the Backup Exposure Window of a NAS That Powers On Only for Scheduled Copies
-
-    Research: [Source](https://www.reddit.com/r/sysadmin/comments/181cyli) · [Documentation](https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf).
-
 2. How to Verify That an Offline Backup Is Physically Disconnected from Production
 
     Research: [Source 1](https://www.reddit.com/r/sysadmin/comments/hy6ljb) · [Source 2](https://www.reddit.com/r/msp/comments/of4ykc) · [Documentation](https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf).
