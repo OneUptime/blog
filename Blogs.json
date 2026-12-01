@@ -835933,5 +835933,16 @@
       "Observability"
     ],
     "post": "2026-11-28-fluent-bit-second-rewrite-tag-record-fields"
+  },
+  {
+    "title": "How to Capture the Sender IP for Syslog Devices That Omit Hostnames in Fluent Bit",
+    "description": "Add the observed network source address to Fluent Bit syslog records, test messages with a missing hostname, and preserve the distinction between devices and forwarding peers.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Syslog",
+      "Logging"
+    ],
+    "post": "2026-11-28-fluent-bit-syslog-sender-address-missing-hostname"
   }
 ]

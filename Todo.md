@@ -11673,10 +11673,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/78928089/simple-parsing-of-json-timestamp-not-working-in-fluentbit) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/filters/parser) · [Documentation 2](https://docs.fluentbit.io/manual/data-pipeline/parsers/configuring-parser).
 
-9. How to Capture the Sender IP for Syslog Devices That Omit Hostnames in Fluent Bit
-
-    Research: [Source](https://www.reddit.com/r/devops/comments/n7512e) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/inputs/syslog).
-
 11. How to Diagnose OTLP Transport and Port Mismatches Between Fluent Bit and an OpenTelemetry Collector
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1ef5fee) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/opentelemetry).
