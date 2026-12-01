@@ -837101,5 +837101,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-30-how-to-detect-aging-federated-samples-while-the-prometheus-federation-target-is-still-up"
+  },
+  {
+    "title": "How to Detect Incomplete apt-offline Bundles Before Transferring Them to Disconnected Servers",
+    "description": "Check apt-offline download status and verify every requested package archive against its manifest before transporting a bundle to a disconnected server.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "APT",
+      "Debian",
+      "Linux",
+      "Python"
+    ],
+    "post": "2026-11-30-how-to-detect-incomplete-apt-offline-bundles-before-transferring-them-to-disconnected-servers"
   }
 ]
