@@ -838101,5 +838101,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-parse-custom-delimited-key-value-logs-ottl"
+  },
+  {
+    "title": "Parse Vendor Logs with OTTL Grok Patterns and Named Captures",
+    "description": "Extract typed fields from vendor-style logs with OTTL Grok patterns, custom definitions, explicit aliases, and tests for nonmatches and conversion failures.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Grok",
+      "Log Parsing"
+    ],
+    "post": "2026-12-01-parse-vendor-logs-ottl-grok-named-captures"
   }
 ]
