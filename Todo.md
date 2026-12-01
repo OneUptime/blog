@@ -11752,10 +11752,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Grafana Alloy
 
-1. How to Alert on Hosts That Stop Sending Metrics Through Grafana Alloy
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1md3ti1) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.remote_write/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/functions/).
-
 2. How to Connect Grafana Alloy Embedded Unix Exporter Targets to a Prometheus Scrape Pipeline
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1hrcn0l) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.exporter.unix/).

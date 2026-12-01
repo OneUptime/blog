@@ -835512,5 +835512,17 @@
       "Observability"
     ],
     "post": "2026-11-26-how-to-verify-exemplar-recovery-after-a-prometheus-restart-with-memory-snapshots"
+  },
+  {
+    "title": "How to Alert on Hosts That Stop Sending Metrics Through Grafana Alloy",
+    "description": "Detect Alloy hosts that stop delivering metrics with independent inventory, stable host labels, and separate scrape-failure and missing-sender rules.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Prometheus",
+      "PromQL",
+      "Alerting"
+    ],
+    "post": "2026-11-28-alloy-alert-hosts-stop-sending-metrics"
   }
 ]
