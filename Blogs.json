@@ -835955,5 +835955,17 @@
       "Observability"
     ],
     "post": "2026-11-28-fluent-bit-timestamp-parser-missing-record-key"
+  },
+  {
+    "title": "How to Diagnose OTLP Transport and Port Mismatches Between Fluent Bit and an OpenTelemetry Collector",
+    "description": "Diagnose Fluent Bit OTLP delivery failures by matching transport, listener ports, TLS, and Kubernetes Service routing, then verify the path with a log canary.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "OpenTelemetry",
+      "OTLP",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-how-to-diagnose-otlp-transport-and-port-mismatches-between-fluent-bit-and-an-opentelemetry-collector"
   }
 ]

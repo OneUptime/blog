@@ -11669,10 +11669,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Fluent Bit
 
-11. How to Diagnose OTLP Transport and Port Mismatches Between Fluent Bit and an OpenTelemetry Collector
-
-    Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1ef5fee) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/opentelemetry).
-
 ## Grafana Alloy
 
 2. How to Connect Grafana Alloy Embedded Unix Exporter Targets to a Prometheus Scrape Pipeline
