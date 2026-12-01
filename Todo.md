@@ -11792,10 +11792,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1lj9pyn) · [Documentation](https://grafana.com/docs/alloy/latest/access_permissions/linux/).
 
-13. How to Drop Stale Journal Entries Before Grafana Alloy Replays Them to Loki
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1lsxkeg) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.journal/) · [Documentation 2](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.process/).
-
 15. How to Fix Unknown TraceService Errors When Grafana Alloy Exports to the Wrong Tempo Port
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1irxqer) · [Documentation 1](https://grafana.com/docs/tempo/latest/troubleshooting/send-traces/alloy/) · [Documentation 2](https://grafana.com/docs/alloy/latest/access_permissions/).

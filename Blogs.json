@@ -835560,5 +835560,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-alloy-docker-log-stream-refresh-disconnects"
+  },
+  {
+    "title": "How to Drop Stale Journal Entries Before Grafana Alloy Replays Them to Loki",
+    "description": "Bound journal startup lookback, discard entries by their actual timestamp, and verify intentional drops before replayed logs reach Loki.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Grafana Loki",
+      "journald",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-alloy-drop-stale-journal-entries"
   }
 ]
