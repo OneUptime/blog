@@ -834701,5 +834701,16 @@
       "Alerting"
     ],
     "post": "2026-11-21-prometheus-rule-group-output-limit"
+  },
+  {
+    "title": "How to Use Rule Group `query_offset` When Metrics Arrive Late",
+    "description": "Delay the logical evaluation time of a Prometheus rule group so late samples can arrive before its calculations run.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring"
+    ],
+    "post": "2026-11-21-prometheus-rule-group-query-offset"
   }
 ]
