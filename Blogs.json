@@ -836055,5 +836055,18 @@
       "System Upgrade Controller"
     ],
     "post": "2026-11-28-k3s-offline-upgrade-system-image-staging"
+  },
+  {
+    "title": "How to Pin Offline K3s Upgrade Plans Without Depending on an Internet Release Channel",
+    "description": "Pin K3s upgrade Plans to a specific version, verify generated image tags, and enforce server-before-agent ordering without an external release channel.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "k3s",
+      "Kubernetes",
+      "Air-Gapped",
+      "Upgrade",
+      "System Upgrade Controller"
+    ],
+    "post": "2026-11-28-k3s-pinned-offline-upgrade-plans"
   }
 ]
