@@ -114,7 +114,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Kubernetes
 
-18. How to Recover from a Failed PVC Expansion by Retrying a Smaller—but Still Valid—Requested Size
 ## Infisical
 
 9. Infisical Universal Auth Fails: Separate 401 Credential or Lockout Errors from 403 Role and Scope Denials

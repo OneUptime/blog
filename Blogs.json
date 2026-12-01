@@ -837646,5 +837646,17 @@
       "Observability"
     ],
     "post": "2026-12-01-pod-level-cpu-memory-budgets-without-double-counting"
+  },
+  {
+    "title": "Retry a Failed PVC Expansion with a Smaller Valid Request",
+    "description": "Recover from an oversized PVC expansion request by checking resize state, selecting a valid smaller target, and verifying backend and filesystem completion.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Kubernetes Storage",
+      "PersistentVolumeClaim",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-retry-failed-pvc-expansion-smaller-request"
   }
 ]
