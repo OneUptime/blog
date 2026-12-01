@@ -836860,5 +836860,16 @@
       "Security"
     ],
     "post": "2026-11-29-redact-logs-before-persistent-export-queue"
+  },
+  {
+    "title": "How to Redact Multiline Secrets as One Value Instead of Leaving Log Fragments",
+    "description": "Mask a multiline credential as one value, distinguish newline matching from multiline anchors, and test body and attribute outputs with synthetic data.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-redact-multiline-secrets-opentelemetry"
   }
 ]
