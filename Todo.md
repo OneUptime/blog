@@ -11693,10 +11693,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/devops/comments/n7512e) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/inputs/syslog).
 
-10. How to Fix Graylog Missing Host Errors by Mapping Fluent Bit GELF Fields
-
-    Research: [Source](https://www.reddit.com/r/graylog/comments/18x33ea) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/gelf).
-
 11. How to Diagnose OTLP Transport and Port Mismatches Between Fluent Bit and an OpenTelemetry Collector
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1ef5fee) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/opentelemetry).

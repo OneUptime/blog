@@ -835807,5 +835807,16 @@
       "Observability"
     ],
     "post": "2026-11-28-fluent-bit-filter-severity-inside-json-string"
+  },
+  {
+    "title": "How to Fix Graylog Missing Host Errors by Mapping Fluent Bit GELF Fields",
+    "description": "Map real Fluent Bit record fields to GELF host and short_message, distinguish destination settings from source identity, and verify the result in Graylog.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Graylog",
+      "Logging"
+    ],
+    "post": "2026-11-28-fluent-bit-gelf-map-host-short-message"
   }
 ]
