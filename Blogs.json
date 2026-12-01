@@ -837136,5 +837136,17 @@
       "Sampling"
     ],
     "post": "2026-11-30-how-to-diagnose-an-opentelemetry-sampling-environment-variable-overridden-by-go-withsampler"
+  },
+  {
+    "title": "How to Diagnose APT NO_PUBKEY Errors Caused by Unreadable Keyring Files",
+    "description": "Trace an APT missing-public-key error through the selected source, keyring permissions, parent directories, and file format before downloading or replacing any keys.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "APT",
+      "Debian",
+      "Linux",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-30-how-to-diagnose-apt-no-pubkey-errors-caused-by-unreadable-keyring-files"
   }
 ]
