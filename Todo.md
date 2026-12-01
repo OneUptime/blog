@@ -10049,10 +10049,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3118) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/3.x/migration-guide.md).
 
-19. How to Test OTLP JSON Forward Compatibility with Unknown Fields and Integer Enum Values
-
-    Research: [Source](https://stackoverflow.com/questions/72719361/send-traces-to-opentelemetry-collector) · [Documentation](https://github.com/open-telemetry/opentelemetry-proto/blob/main/docs/specification.md).
-
 20. How to Validate OTLP Signal Export Configuration After Moving Node.js SDK Settings into YAML
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/6814) · [Documentation](https://opentelemetry.io/docs/languages/sdk-configuration/declarative-configuration/).
