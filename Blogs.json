@@ -836893,5 +836893,16 @@
       "Security"
     ],
     "post": "2026-11-29-remove-opentelemetry-redaction-audit-key-names"
+  },
+  {
+    "title": "How to Remove a Secret from Both Parsed Log Attributes and the Original JSON Body",
+    "description": "Remove a token from parsed attributes, the original JSON body, and retained raw-message copies while preserving useful structured log fields.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-remove-secrets-parsed-attributes-original-json-body"
   }
 ]
