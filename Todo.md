@@ -11835,11 +11835,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/5884) · [Documentation](https://opentelemetry.io/docs/specs/otel/trace/sdk/).
 
-20. How to Test That a Custom Head Sampler Uses the Original Span Name Before Instrumentation Renames It
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/11639) · [Documentation](https://github.com/open-telemetry/opentelemetry-java/blob/main/sdk/trace/src/main/java/io/opentelemetry/sdk/trace/samplers/Sampler.java).
-
-
 ## Log Redaction
 
 ## Cardinality

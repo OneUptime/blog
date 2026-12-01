@@ -837512,5 +837512,16 @@
       "Monitoring"
     ],
     "post": "2026-11-30-how-to-test-prometheus-federation-with-curl-and-correctly-encoded-match-parameters"
+  },
+  {
+    "title": "How to Test That a Custom Head Sampler Uses the Original Span Name Before Instrumentation Renames It",
+    "description": "Build a deterministic JavaScript test that captures the original name seen by a head sampler and proves that later span renaming changes export data without rerunning sampling.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "JavaScript",
+      "Sampling"
+    ],
+    "post": "2026-11-30-how-to-test-that-a-custom-head-sampler-uses-the-original-span-name-before-instrumentation-renames-it"
   }
 ]
