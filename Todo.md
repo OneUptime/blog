@@ -16053,10 +16053,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Liveness Probes
 
-1. How to Fix Malformed HTTP POST Arguments in a Kubernetes Exec Liveness Probe
-
-    Research: [Source 1](https://stackoverflow.com/questions/75950328/why-curl-doesnt-work-in-livenessprobe-in-kubernetes) · [Source 2](https://stackoverflow.com/questions/53807528/liveness-probe-with-http-post) · [Documentation 1](https://curl.se/docs/manpage.html) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
 2. How to Preserve Failure Exit Codes in Kubernetes Exec Probes That Use Shell Pipelines
 
     Research: [Source](https://stackoverflow.com/questions/67462890/kubernetes-how-to-write-livenessprobe-and-readinessprobe-with-exec-having-pipe) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
