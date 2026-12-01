@@ -12270,10 +12270,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Helm Charts
 
-1. How to Make Helm Chart JSON Schemas Self-Contained for Air-Gapped Validation
-
-    Research: [Source 1](https://github.com/immich-app/immich-charts/issues/387) · [Source 2](https://www.reddit.com/r/ArgoCD/comments/1i83bih) · [Documentation](https://helm.sh/docs/v3/topics/charts/).
-
 8. How to Route Helm Overrides to the Correct Aliased Subchart
 
     Research: [Source](https://stackoverflow.com/questions/75453240/helm-not-using-values-override) · [Documentation 1](https://helm.sh/docs/v3/topics/charts/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/subcharts_and_globals/).

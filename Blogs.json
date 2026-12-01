@@ -836369,5 +836369,16 @@
       "DevOps"
     ],
     "post": "2026-11-29-helm-repair-chart-lock-internal-mirror"
+  },
+  {
+    "title": "How to Make Helm Chart JSON Schemas Self-Contained for Air-Gapped Validation",
+    "description": "Bundle Helm values schemas with internal references and test valid and invalid values in both source charts and packaged archives.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "DevOps"
+    ],
+    "post": "2026-11-29-helm-self-contained-json-schema-air-gapped"
   }
 ]
