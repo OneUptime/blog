@@ -837032,5 +837032,16 @@
       "Package Management"
     ],
     "post": "2026-11-30-how-to-build-an-offline-apt-dependency-bundle-without-relying-on-the-download-host-s-installed-packages"
+  },
+  {
+    "title": "How to Catch Cardinality Regressions in a Metrics Endpoint Before a Kubernetes Rollout",
+    "description": "Compare representative baseline and candidate metrics snapshots, enforce explicit cardinality budgets in CI, and verify the scrape path before promoting a Kubernetes release.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Kubernetes",
+      "Observability"
+    ],
+    "post": "2026-11-30-how-to-catch-cardinality-regressions-in-a-metrics-endpoint-before-a-kubernetes-rollout"
   }
 ]
