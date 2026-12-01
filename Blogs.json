@@ -836725,5 +836725,16 @@
       "Security"
     ],
     "post": "2026-11-29-mask-numeric-opentelemetry-log-fields"
+  },
+  {
+    "title": "How to Reduce Repeated Node-Pressure Evictions by Configuring Minimum Resource Reclaim",
+    "description": "Set a practical kubelet evictionMinimumReclaim margin and verify that it reduces repeated pressure episodes without excessive disruption.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-minimum-resource-reclaim-repeated-node-pressure-evictions"
   }
 ]
