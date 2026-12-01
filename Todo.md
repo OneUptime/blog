@@ -121,7 +121,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 9. Infisical Universal Auth Fails: Separate 401 Credential or Lockout Errors from 403 Role and Scope Denials
 ## Oracle Database
 
-3. ORA-12516 Under Load: How to Distinguish Exhausted `PROCESSES` and `SESSIONS` from Missing Listener Handlers and Connection Leaks
 4. ORA-65096 When Creating an Oracle User: Are You in `CDB$ROOT` Instead of the Target PDB?
 5. Oracle PDB Returns to `MOUNTED` After Every Restart: How to Use `SAVE STATE` and Verify Its Service
 9. An Oracle Session Is Blocking Production: How to Find the Root Blocker and Choose `CANCEL SQL`, `DISCONNECT SESSION`, or `KILL SESSION`

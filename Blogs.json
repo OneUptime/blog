@@ -837583,5 +837583,18 @@
       "Storage Management"
     ],
     "post": "2026-11-30-oracle-ora-01653-ora-01654-unable-to-extend"
+  },
+  {
+    "title": "ORA-12516 Under Load: How to Distinguish Exhausted `PROCESSES` and `SESSIONS` from Missing Listener Handlers and Connection Leaks",
+    "description": "Diagnose ORA-12516 by correlating listener handlers, Oracle process and session limits, PDB settings, and application pool ownership before changing capacity.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Oracle Database",
+      "Troubleshooting",
+      "Connection Pooling",
+      "Performance",
+      "DBA"
+    ],
+    "post": "2026-11-30-oracle-ora-12516-processes-sessions-handlers-leaks"
   }
 ]
