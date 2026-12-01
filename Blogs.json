@@ -835631,5 +835631,17 @@
       "Log Rotation"
     ],
     "post": "2026-11-28-alloy-read-rotating-application-logs"
+  },
+  {
+    "title": "How to Reduce Duplicate Metric Scrapes While a Grafana Alloy Cluster Starts",
+    "description": "Reduce Alloy startup scrape duplication with working peer discovery, component sharding, and a carefully chosen minimum cluster size and timeout.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Prometheus",
+      "High Availability",
+      "Monitoring"
+    ],
+    "post": "2026-11-28-alloy-reduce-startup-duplicate-scrapes"
   }
 ]
