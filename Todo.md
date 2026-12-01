@@ -11697,10 +11697,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1ef5fee) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/opentelemetry).
 
-13. How to Diagnose Fluent Bit CPU Spikes from Very Large Tail Records Under Tight Memory Limits
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/9903) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/inputs/tail) · [Documentation 2](https://github.com/aws/aws-for-fluent-bit/blob/mainline/troubleshooting/debugging.md).
-
 16. How to Diagnose Fluent Bit S3 Disk Growth When Generic Storage Limits Do Not Apply
 
     Research: [Source](https://github.com/fluent/fluent-bit/issues/7390) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/outputs/s3).

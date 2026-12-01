@@ -835829,5 +835829,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-fluent-bit-keep-tailing-after-oversized-line"
+  },
+  {
+    "title": "How to Diagnose Fluent Bit CPU Spikes from Very Large Tail Records Under Tight Memory Limits",
+    "description": "Separate large-record processing, Tail backpressure, memory reclaim, and CPU throttling when Fluent Bit consumes CPU but stops making progress.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Performance",
+      "Troubleshooting",
+      "Kubernetes"
+    ],
+    "post": "2026-11-28-fluent-bit-large-tail-records-cpu-memory-limits"
   }
 ]
