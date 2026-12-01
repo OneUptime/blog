@@ -117,7 +117,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 8. How to Externalize Kubernetes ServiceAccount Token Signing Without Distributing the Private Key to Every API Server
 9. How to Replace Broad `nodes/proxy` RBAC with Fine-Grained Kubelet Permissions—and What Still Requires Proxy Access
 10. How to Configure DRA Prioritized Alternatives When the Preferred GPU or Device Class Is Unavailable
-11. How to Give a CSI Driver Short-Lived ServiceAccount Tokens with `CSIDriver.spec.tokenRequests`
 12. How to Set Pod-Level CPU and Memory Budgets Without Double-Counting Container Requests
 13. How to Restart Only Selected Container Exit Codes with Kubernetes `restartPolicyRules`
 14. How to Prefer Same-Node Service Endpoints with `trafficDistribution` Without Assuming Guaranteed Locality

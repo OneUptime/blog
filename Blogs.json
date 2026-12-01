@@ -836126,5 +836126,16 @@
       "CEL"
     ],
     "post": "2026-11-29-crd-cel-validation-ratcheting-upgrades"
+  },
+  {
+    "title": "How to Give a CSI Driver Short-Lived ServiceAccount Tokens with `CSIDriver.spec.tokenRequests`",
+    "description": "Configure kubelet to pass Pod-bound ServiceAccount tokens to a supported CSI driver, choose the audience and lifetime, and verify token renewal without exposing credentials.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CSI",
+      "Storage"
+    ],
+    "post": "2026-11-29-csi-driver-short-lived-serviceaccount-token-requests"
   }
 ]
