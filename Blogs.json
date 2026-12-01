@@ -834274,5 +834274,17 @@
       "Observability"
     ],
     "post": "2026-12-01-how-to-keep-critical-events-out-of-vector-sampling-with-an-explicit-exclusion-condition"
+  },
+  {
+    "title": "How to Archive All Logs and Route Errors with Copy and Move Actions in the Alpha OpenTelemetry Routing Connector",
+    "description": "Copy error records into a dedicated pipeline and move every record to an archive using version-pinned routing actions, with a local OTLP fixture that verifies both destinations.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Collector",
+      "Routing"
+    ],
+    "post": "2026-12-01-how-to-archive-all-logs-and-route-errors-with-copy-and-move-actions-in-the-alpha-opentelemetry-routing-connector"
   }
 ]

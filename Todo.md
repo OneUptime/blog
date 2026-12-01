@@ -15887,10 +15887,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Telemetry Routing
 
-1. How to Archive All Logs and Route Errors with Copy and Move Actions in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Source 2](https://www.reddit.com/r/Observability/comments/1kr1cz6) · [Source 3](https://stackoverflow.com/questions/76533269/can-i-configure-multiple-exporters-with-different-filters) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
-
 2. How to Migrate Removed match_once Settings in the Alpha OpenTelemetry Routing Connector Without Duplicating Default Streams
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
