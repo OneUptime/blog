@@ -837987,5 +837987,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-diagnose-collector-authentication-after-queue-replay"
+  },
+  {
+    "title": "Debug OTLP HTTP 200 Responses with No Received Spans",
+    "description": "Compare valid, empty, and wrongly wrapped OTLP requests against receiver counters and captured spans to explain successful HTTP responses with no telemetry.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "Troubleshooting",
+      "Tracing"
+    ],
+    "post": "2026-12-01-debug-otlp-http-200-no-received-spans"
   }
 ]

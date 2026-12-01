@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-14. How to Debug OTLP HTTP 200 Responses That Contain No Received Spans
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/discussions/12913) · [Documentation](https://opentelemetry.io/docs/specs/otlp/).
-
 15. How to Diagnose Collector Export Failures After an OTLP Backend Already Accepted the Data
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/16389) · [Documentation](https://opentelemetry.io/docs/specs/otlp/).
