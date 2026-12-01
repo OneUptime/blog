@@ -835784,5 +835784,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-fluent-bit-detect-stalled-certificate-hot-reload"
+  },
+  {
+    "title": "How to Apply Different Fluent Bit Parsers to stdout and stderr in the Same Kubernetes Pod",
+    "description": "Use stream-specific Kubernetes annotations to parse JSON on stdout and text on stderr while preserving container metadata and original log content.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Kubernetes",
+      "Logging",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-fluent-bit-different-parsers-stdout-stderr"
   }
 ]
