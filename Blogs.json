@@ -834134,5 +834134,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-diagnose-buildkit-registry-login-failures-at-a-separate-oauth-token-endpoint"
+  },
+  {
+    "title": "How to Configure an Internal HTTP Registry for Rootless BuildKit Without Mixing TLS Options",
+    "description": "Configure an explicitly approved HTTP registry in rootless BuildKit, distinguish http from insecure, and verify that the intended daemon uses the registry setting.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "BuildKit",
+      "Docker",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-configure-an-internal-http-registry-for-rootless-buildkit-without-mixing-tls-options"
   }
 ]
