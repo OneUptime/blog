@@ -11934,10 +11934,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Log Redaction
 
-1. How to Test String and Map Log Bodies with the Alpha OpenTelemetry Redaction Processor
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37239) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
 20. How to Redact Nested Windows Event Log Fields in Structured Bodies
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37239) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/windowseventlogreceiver/README.md).

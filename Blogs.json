@@ -836938,5 +836938,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-soft-node-pressure-eviction-prestop-termination-window"
+  },
+  {
+    "title": "How to Test String and Map Log Bodies with the Alpha OpenTelemetry Redaction Processor",
+    "description": "Build a local OTLP regression test that checks redaction of plain text, structured maps, nested objects, and arrays before a Collector upgrade.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-test-opentelemetry-redaction-string-map-log-bodies"
   }
 ]
