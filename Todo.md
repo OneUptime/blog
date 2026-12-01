@@ -11773,10 +11773,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/debian/comments/1g8mdeu) · [Documentation 1](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html).
 
-9. How to Handle Expired APT Release Metadata on One Offline Mirror Without Disabling All Expiry Checks
-
-    Research: [Source](https://unix.stackexchange.com/questions/2544/how-to-work-around-release-file-expired-problem-on-a-local-mirror) · [Documentation 1](https://manpages.debian.org/trixie/apt/sources.list.5.en.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html).
-
 10. How to Diagnose APT Release Files That Are Not Valid Yet by Checking System Time
 
     Research: [Source 1](https://askubuntu.com/questions/1513255/problem-with-update-archive-ubuntu) · [Source 2](https://askubuntu.com/questions/1569138/ubuntu-server-26-04-install-cant-get-past-mirror-configuration) · [Documentation](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html).

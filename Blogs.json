@@ -837241,5 +837241,17 @@
       "Observability"
     ],
     "post": "2026-11-30-how-to-federate-a-promql-aggregation-by-materializing-it-as-a-recording-rule"
+  },
+  {
+    "title": "How to Handle Expired APT Release Metadata on One Offline Mirror Without Disabling All Expiry Checks",
+    "description": "Apply a bounded metadata-validity window to one intermittently refreshed Debian mirror while preserving archive signatures, clock checks, and expiry enforcement on other sources.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "APT",
+      "Debian",
+      "Linux",
+      "Security"
+    ],
+    "post": "2026-11-30-how-to-handle-expired-apt-release-metadata-on-one-offline-mirror-without-disabling-all-expiry-checks"
   }
 ]
