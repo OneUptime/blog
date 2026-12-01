@@ -835772,5 +835772,17 @@
       "JSON"
     ],
     "post": "2026-11-28-fluent-bit-decode-json-nested-field"
+  },
+  {
+    "title": "How to Detect Fluent Bit Collectors That Stop Forwarding After a Certificate-Triggered Hot Reload",
+    "description": "Detect stalled Fluent Bit pipelines after certificate rotation by correlating reload events with input progress, output progress, and downstream canary freshness.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-fluent-bit-detect-stalled-certificate-hot-reload"
   }
 ]

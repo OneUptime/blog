@@ -11733,11 +11733,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/fluent/fluent-bit/issues/8918) · [Documentation](https://github.com/fluent/fluent-bit-docs/blob/master/administration/hot-reload.md).
 
-20. How to Detect Fluent Bit Collectors That Stop Forwarding After a Certificate-Triggered Hot Reload
-
-    Research: [Source](https://github.com/fluent/fluent-bit/issues/10518) · [Documentation 1](https://github.com/fluent/fluent-bit-docs/blob/master/administration/hot-reload.md) · [Documentation 2](https://github.com/aws/aws-for-fluent-bit/blob/mainline/troubleshooting/debugging.md).
-
-
 ## Grafana Alloy
 
 2. How to Connect Grafana Alloy Embedded Unix Exporter Targets to a Prometheus Scrape Pipeline
