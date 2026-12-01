@@ -11122,10 +11122,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## K3s
 
-1. How to Reduce Air-Gapped K3s Restart Delays with Conditional Image Imports
-
-    Research: [Source](https://github.com/k3s-io/k3s/issues/15026) · [Documentation](https://docs.k3s.io/add-ons/import-images).
-
 2. How to Reimport Pruned K3s Images When an Unchanged Air-Gap Archive Is Skipped
 
     Research: [Source](https://github.com/k3s-io/k3s/issues/15026) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://docs.k3s.io/installation/airgap).
