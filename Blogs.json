@@ -835110,5 +835110,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-compare-coredns-replicas-to-isolate-dns-failures-to-one-kubernetes-node"
+  },
+  {
+    "title": "How to Compare Current EndpointSlice Readiness with Historical Probe Failure Events",
+    "description": "Compare Pod and EndpointSlice state with probe Event timestamps and object UIDs to distinguish an active readiness failure from an earlier incident.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-compare-current-endpointslice-readiness-with-historical-probe-failure-events"
   }
 ]

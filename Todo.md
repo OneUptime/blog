@@ -10466,10 +10466,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/67963991/is-probing-of-a-pod-retried-after-a-readiness-probe-fails) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-12. How to Compare Current EndpointSlice Readiness with Historical Probe Failure Events
-
-    Research: [Source](https://stackoverflow.com/questions/59419074/readiness-probe-failed-but-still-running-and-endpoint-doesnt-remove-the-pod-id) · [Documentation](https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/).
-
 13. How to Break a StatefulSet Bootstrap Deadlock Caused by Quorum-Based Readiness Checks
 
     Research: [Source](https://stackoverflow.com/questions/50971333/readiness-probe-for-statefulset-not-individual-pod-container) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) · [Documentation 2](https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/).
