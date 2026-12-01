@@ -836391,5 +836391,16 @@
       "DevOps"
     ],
     "post": "2026-11-29-helm-set-kubernetes-version-offline-template"
+  },
+  {
+    "title": "How to Identify Active Page Cache Behind MemoryPressure During Disk-Intensive Kubernetes Jobs",
+    "description": "Attribute MemoryPressure during storage-heavy jobs to active file cache using cgroup snapshots, kubelet signals, and workload evidence.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-identify-active-page-cache-kubernetes-memorypressure"
   }
 ]

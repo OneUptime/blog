@@ -12195,10 +12195,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/kubernetes/kubernetes/issues/52386) · [Source 2](https://www.reddit.com/r/kubernetes/comments/1qq8lf7/question_about_eviction_thresholds_and/) · [Documentation](https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/).
 
-2. How to Identify Active Page Cache Behind MemoryPressure During Disk-Intensive Kubernetes Jobs
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/43916) · [Documentation](https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/).
-
 3. How to Preserve Default Kubelet Eviction Signals When Overriding One evictionHard Threshold
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/119985) · [Documentation](https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/).
