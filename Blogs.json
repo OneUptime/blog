@@ -834635,5 +834635,16 @@
       "Alerting"
     ],
     "post": "2026-11-21-prometheus-absent-metric-alerts"
+  },
+  {
+    "title": "How to Prevent Prometheus Alert Rules from Failing with Many-to-Many Vector Matching Errors",
+    "description": "Diagnose duplicate PromQL matching keys and repair alert joins by choosing a stable label key, aggregating intentionally, and testing multiple input series.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Monitoring",
+      "Alerting"
+    ],
+    "post": "2026-11-21-prometheus-alert-many-to-many-vector-matching"
   }
 ]
