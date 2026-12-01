@@ -836281,5 +836281,16 @@
       "DevOps"
     ],
     "post": "2026-11-29-helm-oci-mixed-chart-container-index-pull"
+  },
+  {
+    "title": "How to Investigate Helm OCI Provenance Failures When Repository and Chart Names Differ",
+    "description": "Investigate OCI chart provenance failures caused by repository-derived filenames, preserve original bytes, and require successful verification under the signed package name.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "Security"
+    ],
+    "post": "2026-11-29-helm-oci-provenance-repository-chart-name-mismatch"
   }
 ]
