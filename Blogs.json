@@ -838191,5 +838191,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-audit-ottl-set-nil-values"
+  },
+  {
+    "title": "Build an OTTL Attribute Allowlist from a Runtime Slice",
+    "description": "Use runtime slices with OTTL keep_keys, define empty and malformed-list behavior, and verify exact exported attributes without silently bypassing filtering.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Log Processing",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-build-ottl-attribute-allowlist-runtime-slice"
   }
 ]

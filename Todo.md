@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-12. How to Build an OTTL Attribute Allowlist from a Runtime Slice
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45980) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
-
 13. How to Preserve Required Correlation Fields When OTTL Limits Attribute Counts
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30998) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
