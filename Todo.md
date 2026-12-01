@@ -9481,10 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-11. How to Validate Tail-Sampling Thresholds When Several Policies Keep the Same Trace
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48898) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
-
 12. How to Choose Between Fixed Tail-Sampling Policies and the Alpha Adaptive Processor
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49311) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/adaptivetailsamplingprocessor/README.md).

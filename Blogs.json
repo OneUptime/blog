@@ -838384,5 +838384,18 @@
       "Probability Sampling"
     ],
     "post": "2026-12-01-preserve-sampling-thresholds-through-tail-rate-limiters"
+  },
+  {
+    "title": "Validate Tail-Sampling Thresholds Across Overlapping Policies",
+    "description": "Test OR and AND sampling thresholds, stricter upstream state, deterministic keeps, and hard drops with a fixture that detects errors hidden by unchanged trace counts.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Distributed Tracing",
+      "Probability Sampling"
+    ],
+    "post": "2026-12-01-validate-tail-sampling-thresholds-multiple-policies"
   }
 ]
