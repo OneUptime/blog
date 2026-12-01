@@ -11466,10 +11466,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source 1](https://groups.google.com/g/prometheus-developers/c/JELFPHd-oFM) · [Source 2](https://www.reddit.com/r/golang/comments/1haeewd) · [Documentation 1](https://github.com/prometheus/prometheus/blob/main/docs/feature_flags.md) · [Documentation 2](https://prometheus.io/docs/prometheus/3.9/configuration/configuration/).
 
-9. How to Verify Exemplar Recovery After a Prometheus Restart with Memory Snapshots
-
-    Research: [Source](https://github.com/prometheus/prometheus/issues/9228) · [Documentation](https://github.com/prometheus/prometheus/blob/main/docs/feature_flags.md).
-
 13. How to Make Managed Prometheus Exemplars Resolve to the Correct Cloud Trace Project
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/z2xhk8) · [Documentation](https://docs.cloud.google.com/stackdriver/docs/managed-prometheus/exemplars).

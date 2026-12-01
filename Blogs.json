@@ -835499,5 +835499,18 @@
       "Observability"
     ],
     "post": "2026-11-26-how-to-preserve-exemplar-referenced-java-traces-when-applying-collector-tail-sampling"
+  },
+  {
+    "title": "How to Verify Exemplar Recovery After a Prometheus Restart with Memory Snapshots",
+    "description": "Verify that shutdown snapshots restore the same Prometheus exemplars after a restart, without mistaking fresh scrapes or WAL fallback for successful snapshot recovery.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Exemplars",
+      "Monitoring",
+      "Troubleshooting",
+      "Observability"
+    ],
+    "post": "2026-11-26-how-to-verify-exemplar-recovery-after-a-prometheus-restart-with-memory-snapshots"
   }
 ]
