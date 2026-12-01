@@ -12251,10 +12251,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/69493485/duplicated-metrics-using-prometheus-federation) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
 
-9. How to Configure Staleness Tracking for Timestamped Prometheus Federation Samples
-
-    Research: [Source](https://github.com/prometheus/prometheus/issues/5302) · [Documentation](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
-
 11. How to Identify Prometheus Federation Gaps That Will Not Replay After a Network Outage
 
     Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/dwdv8e) · [Source 2](https://www.reddit.com/r/PrometheusMonitoring/comments/ggcg18) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/web/federate.go).

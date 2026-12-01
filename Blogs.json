@@ -837077,5 +837077,17 @@
       "Observability"
     ],
     "post": "2026-11-30-how-to-combine-namespace-and-metric-filters-in-prometheus-federation-without-expanding-the-selection"
+  },
+  {
+    "title": "How to Configure Staleness Tracking for Timestamped Prometheus Federation Samples",
+    "description": "Preserve source timestamps in Prometheus federation while marking missing samples stale, and verify the behavior separately for omitted series and failed federation scrapes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Federation",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-30-how-to-configure-staleness-tracking-for-timestamped-prometheus-federation-samples"
   }
 ]
