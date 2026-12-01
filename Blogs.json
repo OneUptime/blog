@@ -833896,5 +833896,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-capture-failed-exec-probe-output-when-it-is-missing-from-kubectl-logs"
+  },
+  {
+    "title": "How to Tell Whether a Liveness Failure Restarted a Container or Recreated Its Pod",
+    "description": "Use Pod UIDs, container IDs, restart counts, and events to distinguish a liveness-triggered container restart from replacement of the entire Pod.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Troubleshooting",
+      "Monitoring"
+    ],
+    "post": "2026-12-01-how-to-tell-whether-a-liveness-failure-restarted-a-container-or-recreated-its-pod"
   }
 ]
