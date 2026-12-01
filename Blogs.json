@@ -838230,5 +838230,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-flatten-ottl-log-maps-preserve-dotted-keys"
+  },
+  {
+    "title": "Extract Histogram Averages with OTTL and Keep the Distribution",
+    "description": "Append average Gauges from OpenTelemetry histograms with OTTL, preserve the original distribution, and verify naming, metadata, and missing-sum behavior.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Observability",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-extract-average-metrics-histograms-ottl"
   }
 ]

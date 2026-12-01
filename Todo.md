@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-15. How to Extract Average Metrics from Histograms with OTTL Without Replacing the Distribution
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49238) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
-
 16. How to Reduce Explicit Histogram Bucket Counts with OTTL for Backend Limits
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48527) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
