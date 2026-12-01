@@ -837742,5 +837742,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-networkpolicy-empty-egress-policytypes"
+  },
+  {
+    "title": "Validate Node.js OTLP Signals After Moving SDK Settings to YAML",
+    "description": "Validate Node.js declarative SDK configuration with explicit per-signal endpoints, a local Collector, and matching trace, metric, and log markers.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "Node.js",
+      "YAML",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-validate-nodejs-otlp-yaml-configuration"
   }
 ]

@@ -10017,18 +10017,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTLP
 
-1. How to Diagnose Unknown MetricsService and LogsService Errors from a Trace-Only OTLP Backend
-
-    Research: [Source](https://stackoverflow.com/questions/77305777/opentelemetry-collector-failing-to-export-to-jaeger-via-otlp) · [Documentation 1](https://opentelemetry.io/docs/specs/otlp/) · [Documentation 2](https://www.jaegertracing.io/docs/latest/architecture/apis/).
-
-18. How to Distinguish JavaScript OTLP JSON Exporter Packages from HTTP Protobuf Exporter Packages
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3118) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/3.x/migration-guide.md).
-
-20. How to Validate OTLP Signal Export Configuration After Moving Node.js SDK Settings into YAML
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/6814) · [Documentation](https://opentelemetry.io/docs/languages/sdk-configuration/declarative-configuration/).
-
 ## Resource Attributes
 
 2. How to Preserve telemetry.sdk Attributes When Supplying a Custom JavaScript OpenTelemetry Resource
