@@ -11916,10 +11916,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/twpqsz) · [Documentation](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
 
-16. How to Measure Metric Relabeling Savings Using Prometheus Pre- and Post-Relabel Sample Counts
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1k0hduo) · [Documentation](https://prometheus.io/docs/concepts/jobs_instances/).
-
 17. How to Bound OpenTelemetry HTTP Method Labels While Preserving Approved Custom Methods
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/3545) · [Documentation](https://opentelemetry.io/docs/specs/semconv/http/http-metrics/).

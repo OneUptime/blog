@@ -837324,5 +837324,16 @@
       "Testing"
     ],
     "post": "2026-11-30-how-to-measure-a-head-sampling-ratio-using-fresh-trace-ids-instead-of-replaying-one-id"
+  },
+  {
+    "title": "How to Measure Metric Relabeling Savings Using Prometheus Pre- and Post-Relabel Sample Counts",
+    "description": "Calculate per-target and weighted job-level sample reductions from Prometheus scrape gauges, exclude failed scrapes, and verify that filtering preserves required telemetry.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-11-30-how-to-measure-metric-relabeling-savings-using-prometheus-pre-and-post-relabel-sample-counts"
   }
 ]
