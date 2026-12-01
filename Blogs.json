@@ -837453,5 +837453,17 @@
       "Observability"
     ],
     "post": "2026-11-30-how-to-separate-label-count-and-label-length-failures-from-prometheus-series-cardinality"
+  },
+  {
+    "title": "How to Stop Sampling New Root Traces While Continuing Sampled Upstream Traces",
+    "description": "Configure parentbased_always_off and verify that new roots are dropped while sampled upstream traces and their local children continue recording.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Sampling",
+      "Python",
+      "Distributed Tracing"
+    ],
+    "post": "2026-11-30-how-to-stop-sampling-new-root-traces-while-continuing-sampled-upstream-traces"
   }
 ]

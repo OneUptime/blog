@@ -11795,10 +11795,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Head Sampling
 
-2. How to Stop Sampling New Root Traces While Continuing Sampled Upstream Traces
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/5884) · [Documentation](https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/).
-
 3. How to Test All Five ParentBased Sampler Branches with Local and Remote Span Contexts
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry.io/issues/5884) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/packages/sdk-trace/README.md).
