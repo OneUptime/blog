@@ -11959,10 +11959,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/pinojs/redact/issues/19) · [Documentation](https://github.com/pinojs/redact/blob/main/README.md).
 
-13. How to Remove Noisy Pino Headers While Masking Authorization with a Custom Serializer
-
-    Research: [Source](https://github.com/pinojs/pino/issues/1815) · [Documentation 1](https://github.com/pinojs/pino/blob/main/docs/redaction.md) · [Documentation 2](https://github.com/pinojs/pino/blob/main/docs/api.md).
-
 15. How to Redact urllib3 URL Secrets Stored in Python LogRecord.args
 
     Research: [Source](https://stackoverflow.com/questions/75929920/redact-sensitive-info-from-urllib3-logger) · [Documentation](https://docs.python.org/3/library/logging.html).

@@ -836783,5 +836783,16 @@
       "Security"
     ],
     "post": "2026-11-29-pino-redaction-child-bindings-per-call-objects"
+  },
+  {
+    "title": "How to Remove Noisy Pino Headers While Masking Authorization with a Custom Serializer",
+    "description": "Use a Pino request serializer to retain a small header set, mask authorization after serialization, and test the final JSON without mutating the request.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Node.js",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-pino-serializer-remove-headers-mask-authorization"
   }
 ]
