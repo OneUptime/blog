@@ -835232,5 +835232,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-fix-http-to-https-scheme-mismatches-in-kubernetes-readiness-probes"
+  },
+  {
+    "title": "How to Identify CoreDNS REFUSED Responses Caused by Forwarding Concurrency Limits",
+    "description": "Distinguish CoreDNS forwarding-concurrency rejections from upstream REFUSED replies by correlating the same replica's responses, rejection counter, and forwarding latency.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CoreDNS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-identify-coredns-refused-responses-caused-by-forwarding-concurrency-limits"
   }
 ]
