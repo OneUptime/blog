@@ -10410,10 +10410,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Readiness Probes
 
-1. How to Fix a Kubernetes Readiness Probe When the Application Only Binds to localhost
-
-    Research: [Source](https://stackoverflow.com/questions/61303668/kubernetes-readiness-probe-failed-dial-tcp-10-244-0-105000-connect-connectio) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
 3. How to Make an Exec Readiness Probe Fail When curl Receives an HTTP Error
 
     Research: [Source](https://stackoverflow.com/questions/66064514/kubernetes-http-health-check-not-working-as-expected-500-response-is-ignored) · [Documentation 1](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) · [Documentation 2](https://curl.se/docs/manpage.html).

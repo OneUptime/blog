@@ -835210,5 +835210,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-distinguish-coredns-search-suffix-nxdomain-responses-from-failed-application-lookups"
+  },
+  {
+    "title": "How to Fix a Kubernetes Readiness Probe When the Application Only Binds to localhost",
+    "description": "Diagnose a loopback-only application listener, bind it to the Pod network, and verify that Kubernetes readiness checks can reach the intended endpoint.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-fix-a-kubernetes-readiness-probe-when-the-application-only-binds-to-localhost"
   }
 ]
