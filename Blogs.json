@@ -835287,5 +835287,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-make-an-exec-readiness-probe-fail-when-curl-receives-an-http-error"
+  },
+  {
+    "title": "How to Make CoreDNS Retry a Second Upstream After a SERVFAIL Response",
+    "description": "Configure CoreDNS response-code failover, distinguish it from upstream ordering and health checks, and verify that a SERVFAIL response reaches the second resolver.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CoreDNS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-make-coredns-retry-a-second-upstream-after-a-servfail-response"
   }
 ]
