@@ -835979,5 +835979,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-k3s-airgap-duplicate-registry-retagging"
+  },
+  {
+    "title": "How to Verify Air-Gap Image Coverage Before Rescheduling K3s Pods to Another Node",
+    "description": "Build a node-by-node image coverage check before moving K3s workloads, accounting for exact references, init containers, architectures, and offline pull policies.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "k3s",
+      "Kubernetes",
+      "Air-Gapped",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-k3s-airgap-image-coverage-before-rescheduling"
   }
 ]

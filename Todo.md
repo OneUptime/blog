@@ -11134,10 +11134,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/k3s-io/k3s/discussions/10443) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://docs.k3s.io/advanced).
 
-5. How to Verify Air-Gap Image Coverage Before Rescheduling K3s Pods to Another Node
-
-    Research: [Source](https://github.com/k3s-io/k3s/discussions/10443) · [Documentation 1](https://docs.k3s.io/add-ons/import-images) · [Documentation 2](https://kubernetes.io/docs/concepts/containers/images/).
-
 6. How to Stage K3s System Images Before an Offline system-upgrade-controller Rollout
 
     Research: [Source](https://github.com/k3s-io/k3s/issues/12022) · [Documentation 1](https://docs.k3s.io/installation/airgap) · [Documentation 2](https://docs.k3s.io/upgrades/automated).
