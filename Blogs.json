@@ -835607,5 +835607,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-alloy-nonsequential-wal-segments"
+  },
+  {
+    "title": "How to Prepend Journald SYSLOG_IDENTIFIER to Log Messages in Grafana Alloy",
+    "description": "Preserve journald SYSLOG_IDENTIFIER before internal labels are removed, prepend it with a Loki template stage, and keep missing identifiers from damaging messages.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Grafana Loki",
+      "journald",
+      "Logging"
+    ],
+    "post": "2026-11-28-alloy-prepend-journald-syslog-identifier"
   }
 ]

@@ -11768,10 +11768,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1fzndr5) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.remote_write/).
 
-7. How to Prepend Journald SYSLOG_IDENTIFIER to Log Messages in Grafana Alloy
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1jkz8io) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.journal/) · [Documentation 2](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.process/).
-
 8. How to Send Script Output to Grafana Alloy Through the Loki Push API
 
     Research: [Source](https://www.reddit.com/r/devops/comments/1nloznd) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.api/).
