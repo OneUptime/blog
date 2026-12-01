@@ -834382,5 +834382,17 @@
       "Routing"
     ],
     "post": "2026-12-01-how-to-compact-resource-groups-split-by-fine-grained-routes-in-the-alpha-opentelemetry-routing-connector"
+  },
+  {
+    "title": "How to Verify Destination Counts Before Changing Alpha OpenTelemetry Routing Connector Rules",
+    "description": "Build a repeatable routing regression fixture that checks destination record identities and multiplicities before changing copy, move, and fallback rules.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "OTTL",
+      "Routing"
+    ],
+    "post": "2026-12-01-how-to-verify-destination-counts-before-changing-alpha-opentelemetry-routing-connector-rules"
   }
 ]
