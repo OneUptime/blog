@@ -10106,10 +10106,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/77991192/how-to-retrieve-resource-attributes-whilst-using-opentelemetry-node-js-sdk) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/upgrade-to-2.x.md) · [Documentation 2](https://opentelemetry.io/docs/specs/semconv/resource/).
 
-3. How to Diagnose OpenTelemetry Go Resource Creation Errors Caused by Conflicting Schema URLs
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-go/issues/4476) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/resource/sdk.md).
-
 4. How to Wait for Asynchronous Resource Attributes in a Custom JavaScript OpenTelemetry Exporter
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/4638) · [Documentation](https://open-telemetry.github.io/opentelemetry-js/interfaces/_opentelemetry_resources.Resource.html).

@@ -835176,5 +835176,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-diagnose-missing-prometheus-target-info-series-from-opentelemetry-resource-identity"
+  },
+  {
+    "title": "How to Diagnose OpenTelemetry Go Resource Creation Errors Caused by Conflicting Schema URLs",
+    "description": "Identify which Go resource detectors supply incompatible schema URLs, handle the wrapped error correctly, and verify a compatible resource before configuring providers.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Observability",
+      "Go"
+    ],
+    "post": "2026-11-24-how-to-diagnose-opentelemetry-go-resource-creation-errors-caused-by-conflicting-schema-urls"
   }
 ]
