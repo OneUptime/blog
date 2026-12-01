@@ -16104,10 +16104,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/29229) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
 
-11. How to Keep a DaemonSet Off a Maintenance Node When Cordon Alone Does Not Work
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/12770yi) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
-
 12. How to Make One-Time DaemonSet Node Initialization Safe to Repeat After Pod Recreation
 
     Research: [Source](https://stackoverflow.com/questions/76968325/making-daemonset-node-initialisation-pod-run-only-once-per-node) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).

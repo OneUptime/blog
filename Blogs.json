@@ -834018,5 +834018,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-confirm-which-daemonset-pods-remain-after-kubectl-drain-ignore-daemonsets"
+  },
+  {
+    "title": "How to Keep a DaemonSet Off a Maintenance Node When Cordon Alone Does Not Work",
+    "description": "Use explicit node eligibility to keep an optional DaemonSet off a maintenance node, verify removal, and restore the agent without relying on cordon.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "Node Maintenance"
+    ],
+    "post": "2026-12-01-how-to-keep-a-daemonset-off-a-maintenance-node-when-cordon-alone-does-not-work"
   }
 ]
