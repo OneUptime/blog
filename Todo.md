@@ -123,7 +123,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 ## Oracle Database
 
 1. ORA-12514 After a PDB Restart: How to Trace Service Registration with `lsnrctl services`, `LOCAL_LISTENER`, and `ALTER SYSTEM REGISTER`
-2. ORA-12154 Works in SQL Developer but Fails in Cron or a Service: How to Trace `TNS_ADMIN`, Oracle Home, and Naming Resolution
 3. ORA-12516 Under Load: How to Distinguish Exhausted `PROCESSES` and `SESSIONS` from Missing Listener Handlers and Connection Leaks
 4. ORA-65096 When Creating an Oracle User: Are You in `CDB$ROOT` Instead of the Target PDB?
 5. Oracle PDB Returns to `MOUNTED` After Every Restart: How to Use `SAVE STATE` and Verify Its Service

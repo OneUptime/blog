@@ -836736,5 +836736,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-minimum-resource-reclaim-repeated-node-pressure-evictions"
+  },
+  {
+    "title": "ORA-12154 Works in SQL Developer but Fails in Cron or a Service: How to Trace `TNS_ADMIN`, Oracle Home, and Naming Resolution",
+    "description": "Diagnose ORA-12154 across SQL Developer, cron, and services by comparing client binaries, TNS_ADMIN, naming files, JDBC settings, and the actual execution environment.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Oracle Database",
+      "Troubleshooting",
+      "Linux",
+      "TNS",
+      "Cron"
+    ],
+    "post": "2026-11-29-oracle-ora-12154-cron-service-naming"
   }
 ]
