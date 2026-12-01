@@ -834516,5 +834516,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-kubernetes-136-strict-ip-cidr-validation"
+  },
+  {
+    "title": "How to Mount Models and Static Assets from an OCI Registry with Kubernetes 1.36 Image Volumes",
+    "description": "Package model files and static assets in a data image, mount selected directories with Kubernetes 1.36 image volumes, and verify digest selection, credentials, and read-only behavior.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "OCI",
+      "Storage",
+      "Container"
+    ],
+    "post": "2026-11-29-kubernetes-136-image-volumes-models-static-assets"
   }
 ]
