@@ -837768,5 +837768,17 @@
       "Monitoring"
     ],
     "post": "2026-12-01-assess-scheduled-nas-backup-exposure"
+  },
+  {
+    "title": "Verify That Offline Backups Are Physically Disconnected",
+    "description": "Verify physical backup separation by tracing storage and network paths, confirming safe media removal, and recording evidence that expires on reconnection.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Backup",
+      "Air-Gapped",
+      "Disaster Recovery",
+      "Security"
+    ],
+    "post": "2026-12-01-verify-offline-backup-physical-disconnection"
   }
 ]
