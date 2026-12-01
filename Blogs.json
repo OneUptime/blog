@@ -837535,5 +837535,17 @@
       "Metrics Filtering"
     ],
     "post": "2026-11-30-how-to-verify-opentelemetry-attribute-filtering-happens-before-cardinality-enforcement"
+  },
+  {
+    "title": "How to Verify RECORD_ONLY Spans Reach Local Processors Without Entering the Trace Export Queue",
+    "description": "Verify RECORD_ONLY with a local span processor, a batch exporter control, and a source check of the sampled-bit gate before queue admission.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Python",
+      "Sampling",
+      "Testing"
+    ],
+    "post": "2026-11-30-how-to-verify-record-only-spans-reach-local-processors-without-entering-the-trace-export-queue"
   }
 ]
