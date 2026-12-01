@@ -12287,10 +12287,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/prometheus/prometheus/issues/5302) · [Documentation](https://prometheus.io/docs/prometheus/latest/configuration/configuration/).
 
-10. How to Alert on a Broken Federation Link Separately from Downstream Prometheus Targets
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/k9d9o7) · [Documentation 1](https://prometheus.io/docs/concepts/jobs_instances/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/).
-
 11. How to Identify Prometheus Federation Gaps That Will Not Replay After a Network Outage
 
     Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/dwdv8e) · [Source 2](https://www.reddit.com/r/PrometheusMonitoring/comments/ggcg18) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/web/federate.go).

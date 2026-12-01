@@ -836973,5 +836973,17 @@
       "Monitoring"
     ],
     "post": "2026-11-30-how-to-adjust-route-error-rate-alerts-for-opentelemetry-cardinality-overflow"
+  },
+  {
+    "title": "How to Alert on a Broken Federation Link Separately from Downstream Prometheus Targets",
+    "description": "Distinguish federation transport failures from source target failures by separating imported up metrics, matching source identity, and testing alert behavior during outages.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Federation",
+      "Alerting",
+      "Monitoring"
+    ],
+    "post": "2026-11-30-how-to-alert-on-a-broken-federation-link-separately-from-downstream-prometheus-targets"
   }
 ]
