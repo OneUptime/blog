@@ -834566,5 +834566,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-kubernetes-136-selinux-shared-volume-conflicts"
+  },
+  {
+    "title": "How to Recover from Stale CSI Attach Limits with Mutable `CSINode` Allocatable Counts",
+    "description": "Diagnose stale CSI attachment limits, configure allocatable refreshes, inspect structured ResourceExhausted errors, and verify replacement Pods use refreshed node limits.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "CSI",
+      "Storage",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-recover-stale-csi-attach-limits"
   }
 ]

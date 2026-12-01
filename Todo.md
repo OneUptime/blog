@@ -114,7 +114,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Kubernetes
 
-6. How to Recover from Stale CSI Attach Limits with Mutable `CSINode` Allocatable Counts
 7. How to Query Kubelet and System Service Logs Through the Kubernetes Node Logs API Without SSH
 8. How to Externalize Kubernetes ServiceAccount Token Signing Without Distributing the Private Key to Every API Server
 9. How to Replace Broad `nodes/proxy` RBAC with Fine-Grained Kubelet Permissions—and What Still Requires Proxy Access
