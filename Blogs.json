@@ -838062,5 +838062,18 @@
       "OTLP"
     ],
     "post": "2026-12-01-investigate-profile-attributes-after-collector-queue-batching"
+  },
+  {
+    "title": "Replace StatsD Name Mappings with OTTL Attribute Extraction",
+    "description": "Convert encoded StatsD metric names into stable names and data point attributes with OTTL, preserving measurements and testing unmatched names safely.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "StatsD",
+      "OTTL",
+      "Migration"
+    ],
+    "post": "2026-12-01-replace-statsd-name-mappings-with-ottl-attributes"
   }
 ]

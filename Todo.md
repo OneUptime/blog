@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-1. How to Replace StatsD Exporter Name Mappings with OTTL Attribute Extraction
-
-    Research: [Source](https://stackoverflow.com/questions/77695282/opentelemetry-collector-mapping-metric-name-to-labels) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
-
 2. How to Serialize an OTTL Map as JSON Without Double-Escaping Nested Values
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49715) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
