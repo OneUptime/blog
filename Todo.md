@@ -16073,10 +16073,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/k3s-io/k3s/issues/5675) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-14. How to Correlate Liveness Probe Timeouts with Container CPU Throttling
-
-    Research: [Source](https://stackoverflow.com/questions/68007937/k8s-readiness-and-liveness-probes-failing-even-though-the-endpoints-are-working) · [Documentation 1](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
 15. How to Read a Kubernetes Probe Credential from a Mounted Secret Without Embedding It in httpHeaders
 
     Research: [Source](https://stackoverflow.com/questions/41774643/define-a-livenessprobe-with-secret-httpheaders) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
