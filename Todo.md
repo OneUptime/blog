@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-18. How to Diagnose Collector Startup Hangs After Kubernetes Metadata Initialization Fails
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/16309) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/k8sattributesprocessor/README.md).
-
 19. How to Verify a Collector Binary Includes Every Component Before Reusing a Config
 
     Research: [Source](https://stackoverflow.com/questions/78655292/using-transform-in-the-otel-collector) · [Documentation](https://opentelemetry.io/docs/collector/distributions/).

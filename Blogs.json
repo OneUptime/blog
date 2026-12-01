@@ -838036,5 +838036,18 @@
       "Authentication"
     ],
     "post": "2026-12-01-preserve-dollar-signs-collector-config"
+  },
+  {
+    "title": "Diagnose Collector Startup Hangs After Kubernetes Metadata Fails",
+    "description": "Separate Kubernetes metadata cache failures from Collector startup deadlocks using bounded health checks, goroutine profiles, and a local API fixture.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Kubernetes",
+      "Troubleshooting",
+      "Debugging"
+    ],
+    "post": "2026-12-01-diagnose-collector-startup-kubernetes-metadata-hangs"
   }
 ]
