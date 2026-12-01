@@ -9801,10 +9801,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/71323993/prometheus-query-to-count-unique-label-values-over-a-period/71332369) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
 
-9. How to Preserve Unmatched Hardware Sensors When Enriching PromQL Labels
-
-    Research: [Source](https://stackoverflow.com/questions/72217597/prometheus-queries-how-to-give-a-default-label-when-it-is-missing/72218915) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/operators/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/functions/).
-
 11. How to Detect One Disappearing Prometheus Series While Other Instances Still Report
 
     Research: [Source](https://stackoverflow.com/questions/52815020/alert-on-missing-series-data/52819252) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).

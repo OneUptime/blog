@@ -834828,5 +834828,17 @@
       "Observability"
     ],
     "post": "2026-11-22-promql-maximum-winning-series-labels"
+  },
+  {
+    "title": "How to Preserve Unmatched Hardware Sensors When Enriching PromQL Labels",
+    "description": "Enrich node exporter hardware temperatures with human-readable labels while retaining sensors that have no matching metadata series.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-11-22-promql-preserve-unmatched-hardware-sensors"
   }
 ]
