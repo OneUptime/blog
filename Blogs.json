@@ -835667,5 +835667,17 @@
       "Memory"
     ],
     "post": "2026-11-28-alloy-scrape-memory-target-sharding"
+  },
+  {
+    "title": "How to Send Script Output to Grafana Alloy Through the Loki Push API",
+    "description": "Send short script output to Alloy with correctly encoded Loki push requests, bounded batches, explicit timestamps, and visible delivery failures.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Grafana Loki",
+      "Python",
+      "Logging"
+    ],
+    "post": "2026-11-28-alloy-script-output-loki-push-api"
   }
 ]
