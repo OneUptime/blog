@@ -12306,10 +12306,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/helm/helm/issues/32546) · [Documentation](https://docs.helm.sh/docs/topics/provenance/).
 
-19. How to Give Helm Pre-Install Hook Pods Registry Credentials Before Other Resources Exist
-
-    Research: [Source](https://discourse.jupyter.org/t/helm-chart-wont-pull-private-image/9706) · [Documentation 1](https://helm.sh/docs/topics/charts_hooks/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/).
-
 20. How to Inventory Helm Hook and Init-Container Images Before an Offline Upgrade
 
     Research: [Source 1](https://discourse.jupyter.org/t/helm-chart-wont-pull-private-image/9706) · [Source 2](https://github.com/bitnami/charts/issues/36357) · [Documentation 1](https://helm.sh/docs/topics/charts_hooks/) · [Documentation 2](https://docs.helm.sh/docs/helm/helm_template/).
