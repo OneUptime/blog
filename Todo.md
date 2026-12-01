@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-13. How to Preserve Required Correlation Fields When OTTL Limits Attribute Counts
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30998) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
-
 14. How to Flatten Nested Log Maps with OTTL Without Overwriting Dotted Keys
 
     Research: [Source](https://stackoverflow.com/questions/75946018/access-the-keys-of-an-attribute-with-map-type-in-opentelemetry-collector) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
