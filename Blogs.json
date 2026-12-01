@@ -838397,5 +838397,18 @@
       "Probability Sampling"
     ],
     "post": "2026-12-01-validate-tail-sampling-thresholds-multiple-policies"
+  },
+  {
+    "title": "Choose Fixed Policies or Alpha Adaptive Tail Sampling",
+    "description": "Choose between explicit tail-sampling policies and adaptive targets, then test the different rule semantics before migrating a Collector pipeline.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Adaptive Sampling",
+      "Distributed Tracing"
+    ],
+    "post": "2026-12-01-choose-fixed-or-adaptive-tail-sampling"
   }
 ]
