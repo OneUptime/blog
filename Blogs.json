@@ -835619,5 +835619,17 @@
       "Logging"
     ],
     "post": "2026-11-28-alloy-prepend-journald-syslog-identifier"
+  },
+  {
+    "title": "How to Give Grafana Alloy Read Access to Application Logs That Rotate Under Another User",
+    "description": "Give Alloy scoped access to Linux application logs and preserve that access when logrotate or the application creates replacement files.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Linux",
+      "File Permissions",
+      "Log Rotation"
+    ],
+    "post": "2026-11-28-alloy-read-rotating-application-logs"
   }
 ]

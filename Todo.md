@@ -11776,10 +11776,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1fj4bl4) · [Documentation](https://grafana.com/docs/alloy/latest/configure/windows/).
 
-12. How to Give Grafana Alloy Read Access to Application Logs That Rotate Under Another User
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1lj9pyn) · [Documentation](https://grafana.com/docs/alloy/latest/access_permissions/linux/).
-
 15. How to Fix Unknown TraceService Errors When Grafana Alloy Exports to the Wrong Tempo Port
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1irxqer) · [Documentation 1](https://grafana.com/docs/tempo/latest/troubleshooting/send-traces/alloy/) · [Documentation 2](https://grafana.com/docs/alloy/latest/access_permissions/).
