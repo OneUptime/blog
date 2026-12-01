@@ -836358,5 +836358,16 @@
       "DevOps"
     ],
     "post": "2026-11-29-helm-release-secret-accidentally-bundled-files"
+  },
+  {
+    "title": "How to Repair Chart.lock After Moving Helm Dependencies to an Internal Mirror",
+    "description": "Regenerate Chart.lock after a repository migration, preserve the approved dependency version, and verify mirror download URLs and archive integrity.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "DevOps"
+    ],
+    "post": "2026-11-29-helm-repair-chart-lock-internal-mirror"
   }
 ]

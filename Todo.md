@@ -12274,10 +12274,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/immich-app/immich-charts/issues/387) · [Source 2](https://www.reddit.com/r/ArgoCD/comments/1i83bih) · [Documentation](https://helm.sh/docs/v3/topics/charts/).
 
-4. How to Repair Chart.lock After Moving Helm Dependencies to an Internal Mirror
-
-    Research: [Source](https://stackoverflow.com/questions/54444092/error-requirements-lock-is-out-of-sync-with-requirements-yaml) · [Documentation 1](https://helm.sh/docs/v3/helm/helm_dependency/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
-
 8. How to Route Helm Overrides to the Correct Aliased Subchart
 
     Research: [Source](https://stackoverflow.com/questions/75453240/helm-not-using-values-override) · [Documentation 1](https://helm.sh/docs/v3/topics/charts/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/subcharts_and_globals/).
