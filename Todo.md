@@ -10110,10 +10110,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/4638) · [Documentation](https://open-telemetry.github.io/opentelemetry-js/interfaces/_opentelemetry_resources.Resource.html).
 
-5. How to Investigate Unhandled Resource Detector Rejections After Upgrading to OpenTelemetry JavaScript 2.0
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/5539) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/CHANGELOG.md?plain=1).
-
 6. How to Share OpenTelemetry Resource Metadata with Application Logging Without a Global getResource API
 
     Research: [Source](https://stackoverflow.com/questions/77991192/how-to-retrieve-resource-attributes-whilst-using-opentelemetry-node-js-sdk) · [Documentation 1](https://open-telemetry.github.io/opentelemetry-js/interfaces/_opentelemetry_resources.Resource.html) · [Documentation 2](https://opentelemetry.io/docs/languages/js/resources/).

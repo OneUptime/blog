@@ -835265,5 +835265,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-investigate-service-name-changing-after-a-k8sattributes-processor-upgrade"
+  },
+  {
+    "title": "How to Investigate Unhandled Resource Detector Rejections After Upgrading to OpenTelemetry JavaScript 2.0",
+    "description": "Identify the JavaScript SDK 2.0.0 resource-detector rejection regression, isolate failing detectors, and verify the fix before rolling out an upgrade.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Observability",
+      "JavaScript"
+    ],
+    "post": "2026-11-24-how-to-investigate-unhandled-resource-detector-rejections-after-upgrading-to-opentelemetry-javascript-2-0"
   }
 ]
