@@ -833952,5 +833952,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-choose-a-daemonset-surge-strategy-when-old-and-new-pods-bind-the-same-host-port"
+  },
+  {
+    "title": "How to Prevent Old and New DaemonSet Agents from Sharing a Writable Cursor Directory During Surge",
+    "description": "Prevent concurrent writes to node-local log cursors during DaemonSet updates, and understand the replay and continuity tradeoffs of isolated state directories.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "Logging"
+    ],
+    "post": "2026-12-01-how-to-prevent-old-and-new-daemonset-agents-from-sharing-a-writable-cursor-directory-during-surge"
   }
 ]

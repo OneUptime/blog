@@ -16096,10 +16096,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## DaemonSets
 
-3. How to Prevent Old and New DaemonSet Agents from Sharing a Writable Cursor Directory During Surge
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/mn8909) · [Documentation 1](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go) · [Documentation 2](https://docs.edgedelta.com/second-agent-same-cluster/).
-
 4. How to Diagnose a DaemonSet with DESIRED Zero Before Restarting Controllers
 
     Research: [Source](https://stackoverflow.com/questions/36407449/daemonset-doesnt-create-any-pods) · [Documentation](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/).
