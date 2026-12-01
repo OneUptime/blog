@@ -834358,5 +834358,17 @@
       "Routing"
     ],
     "post": "2026-12-01-how-to-test-whether-one-failed-destination-blocks-other-routes-in-the-alpha-opentelemetry-routing-connector"
+  },
+  {
+    "title": "How to Disambiguate Same-Named Log and Resource Attributes in the Alpha OpenTelemetry Routing Connector",
+    "description": "Route logs with explicit resource and log attribute paths, test conflicting values, and select a context that supports the intended record granularity.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "OTTL",
+      "Routing"
+    ],
+    "post": "2026-12-01-how-to-disambiguate-same-named-log-and-resource-attributes-in-the-alpha-opentelemetry-routing-connector"
   }
 ]

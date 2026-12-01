@@ -15927,10 +15927,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49725) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/41550) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
 
-18. How to Disambiguate Same-Named Log and Resource Attributes in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/27020) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/20298) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
-
 19. How to Compact Resource Groups Split by Fine-Grained Routes in the Alpha OpenTelemetry Routing Connector
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/groupbyattrsprocessor/README.md).
