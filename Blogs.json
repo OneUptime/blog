@@ -835132,5 +835132,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-correct-a-readiness-probe-that-uses-a-service-nodeport-instead-of-the-container-port"
+  },
+  {
+    "title": "How to Debug Resource Attribute Precedence Between Operator Environment Variables, Annotations, and Labels",
+    "description": "Trace conflicting OpenTelemetry resource attributes from workload configuration through Operator injection, then verify which value reaches telemetry.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Kubernetes",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-debug-resource-attribute-precedence-between-operator-environment-variables-annotations-and-labels"
   }
 ]
