@@ -11808,10 +11808,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1q7l2u6/issues_with_metric_values/) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/otelcol/otelcol.connector.spanmetrics/).
 
-18. How to Diagnose Grafana Alloy Docker Log Streams That Disconnect Every Refresh Interval
-
-    Research: [Source 1](https://www.reddit.com/r/grafana/comments/1xq2pjj/alloys_lokisourcedocker_cut_every_docker_log/) · [Source 2](https://github.com/grafana/alloy/issues/7290) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.docker/) · [Documentation 2](https://github.com/grafana/alloy/releases).
-
 19. How to Restore Grafana Alloy Configuration Loading When Experimental Loki WAL Requires a Stability Flag
 
     Research: [Source](https://github.com/grafana/alloy/issues/7314) · [Documentation 1](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.write/) · [Documentation 2](https://github.com/grafana/alloy/pull/7257) · [Documentation 3](https://grafana.com/whats-new/2026-10-22-alloy-v121/).

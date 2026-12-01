@@ -835548,5 +835548,17 @@
       "Monitoring"
     ],
     "post": "2026-11-28-alloy-database-connection-string-secrets"
+  },
+  {
+    "title": "How to Diagnose Grafana Alloy Docker Log Streams That Disconnect Every Refresh Interval",
+    "description": "Recognize the older HTTP Docker log-stream timeout, verify the Alloy 1.22 fix, and separate remaining disconnects from discovery updates and proxy limits.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Docker",
+      "Logging",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-alloy-docker-log-stream-refresh-disconnects"
   }
 ]
