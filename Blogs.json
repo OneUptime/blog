@@ -837043,5 +837043,16 @@
       "Observability"
     ],
     "post": "2026-11-30-how-to-catch-cardinality-regressions-in-a-metrics-endpoint-before-a-kubernetes-rollout"
+  },
+  {
+    "title": "How to Change a JavaScript Head-Sampling Ratio Through a Delegating Sampler at Runtime",
+    "description": "Change the ratio for future JavaScript root spans by replacing a sampler delegate, with executable checks that existing traces keep their parent sampling decisions.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "JavaScript",
+      "Sampling"
+    ],
+    "post": "2026-11-30-how-to-change-a-javascript-head-sampling-ratio-through-a-delegating-sampler-at-runtime"
   }
 ]
