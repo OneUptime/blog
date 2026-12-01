@@ -12231,10 +12231,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/39249048/how-to-scrape-all-metrics-from-a-federate-endpoint/62982221) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/).
 
-3. How to Combine Namespace and Metric Filters in Prometheus Federation Without Expanding the Selection
-
-    Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/gt0jhb) · [Source 2](https://stackoverflow.com/questions/39249048/how-to-scrape-all-metrics-from-a-federate-endpoint/62982221) · [Documentation](https://prometheus.io/docs/prometheus/latest/federation/).
-
 4. How to Federate a PromQL Aggregation by Materializing It as a Recording Rule
 
     Research: [Source 1](https://www.reddit.com/r/PrometheusMonitoring/comments/jwifa3) · [Source 2](https://www.reddit.com/r/PrometheusMonitoring/comments/gt0jhb) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/).
