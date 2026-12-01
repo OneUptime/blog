@@ -9481,10 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-10. How to Preserve Consistent Sampling Thresholds Through Tail-Sampling Rate Limiters
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49710) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
-
 11. How to Validate Tail-Sampling Thresholds When Several Policies Keep the Same Trace
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48898) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).

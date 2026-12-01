@@ -838371,5 +838371,18 @@
       "Distributed Tracing"
     ],
     "post": "2026-12-01-recalculate-tail-sampling-limits-num-shards"
+  },
+  {
+    "title": "Preserve Sampling Thresholds Through Tail-Sampling Rate Limiters",
+    "description": "Enable and verify probability-aware tail rate limiting, preserve stricter upstream thresholds, and distinguish valid tracestate from misleading sampling attributes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Distributed Tracing",
+      "Probability Sampling"
+    ],
+    "post": "2026-12-01-preserve-sampling-thresholds-through-tail-rate-limiters"
   }
 ]
