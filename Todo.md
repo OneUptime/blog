@@ -157,10 +157,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## NetworkPolicy
 
-18. How to Target a Namespace by Name Without Mutable Tenant Labels—and Prevent Namespace Relabeling from Bypassing Policy
-19. Why NetworkPolicy Cannot Isolate Two Containers in the Same Pod: Shared `localhost` and Network Namespaces Explained
-20. `egress: []`, an Omitted `egress`, and `policyTypes`: Which Version Actually Isolates a Pod?
-
 ## SIEM
 
 1. How to Decide Which Log Sources Belong in Your SIEM by Starting from Detection and Investigation Use Cases

@@ -837730,5 +837730,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-networkpolicy-pod-startup-isolation"
+  },
+  {
+    "title": "NetworkPolicy: Empty Egress Rules and policyTypes Explained",
+    "description": "Understand empty versus omitted egress rules, inspect Kubernetes policyTypes defaults, and verify outbound isolation with a disposable TCP connectivity lab.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Network Policies",
+      "Networking",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-networkpolicy-empty-egress-policytypes"
   }
 ]
