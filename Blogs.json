@@ -837394,5 +837394,17 @@
       "Certificate Rotation"
     ],
     "post": "2026-11-30-how-to-reload-go-https-server-certificates-with-getcertificate-and-a-synchronized-cache"
+  },
+  {
+    "title": "How to Restrict a Private APT Repository Key to Its Own Source Entry",
+    "description": "Bind a private Debian repository to a dedicated public keyring, remove leftover global trust, and verify the resulting Signed-By configuration without weakening archive authentication.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "APT",
+      "Debian",
+      "Linux",
+      "Security"
+    ],
+    "post": "2026-11-30-how-to-restrict-a-private-apt-repository-key-to-its-own-source-entry"
   }
 ]

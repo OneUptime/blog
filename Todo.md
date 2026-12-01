@@ -11753,10 +11753,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://www.reddit.com/r/debian/comments/usbwqr) · [Source 2](https://www.reddit.com/r/debian/comments/1li26fk) · [Documentation](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html).
 
-6. How to Restrict a Private APT Repository Key to Its Own Source Entry
-
-    Research: [Source 1](https://www.reddit.com/r/linuxquestions/comments/1mp9992) · [Source 2](https://askubuntu.com/questions/1391954/what-is-the-signed-by-option-in-deb-command) · [Documentation 1](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/sources.list.5.en.html).
-
 8. How to Separate HTTPS Certificate Failures from APT Repository Signature Errors
 
     Research: [Source](https://www.reddit.com/r/debian/comments/1g8mdeu) · [Documentation 1](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html).
