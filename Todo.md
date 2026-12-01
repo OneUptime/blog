@@ -11780,10 +11780,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/devops/comments/1nloznd) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.api/).
 
-9. How to Load Database Connection Strings as Secrets in Grafana Alloy
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1lvjxqu) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/local/local.file/).
-
 10. How to Apply Custom Configuration Paths and Arguments to the Grafana Alloy Windows Service
 
     Research: [Source](https://www.reddit.com/r/grafana/comments/1fj4bl4) · [Documentation](https://grafana.com/docs/alloy/latest/configure/windows/).

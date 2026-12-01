@@ -835536,5 +835536,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-alloy-cadvisor-systemd-permission-errors"
+  },
+  {
+    "title": "How to Load Database Connection Strings as Secrets in Grafana Alloy",
+    "description": "Load a PostgreSQL exporter DSN from a protected file, preserve Alloy's secret type, and validate file access, formatting, and credential rotation separately.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "PostgreSQL",
+      "Secrets Management",
+      "Monitoring"
+    ],
+    "post": "2026-11-28-alloy-database-connection-string-secrets"
   }
 ]
