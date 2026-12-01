@@ -834442,5 +834442,17 @@
       "Logging"
     ],
     "post": "2026-11-29-pgbadger-truncated-multiline-sql"
+  },
+  {
+    "title": "How to Produce pgBadger HTML and JSON Reports from One Saved Binary Analysis",
+    "description": "Save one pgBadger analysis, render HTML and JSON from that binary, and verify output paths, retained totals and unchanged source data.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "PostgreSQL",
+      "PgBadger",
+      "Observability",
+      "Data Pipeline"
+    ],
+    "post": "2026-11-29-pgbadger-html-json-saved-binary-analysis"
   }
 ]
