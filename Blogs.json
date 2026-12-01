@@ -833862,5 +833862,16 @@
       "Troubleshooting"
     ],
     "post": "2026-12-01-how-to-stop-kubernetes-http-liveness-probes-from-producing-broken-pipe-logs-on-large-responses"
+  },
+  {
+    "title": "How to Verify That a Changed Liveness Probe Reached Every StatefulSet Pod",
+    "description": "Compare StatefulSet templates, revision labels, and live Pod probe fields to find replicas that still use an older liveness configuration.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "StatefulSet",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-01-how-to-verify-that-a-changed-liveness-probe-reached-every-statefulset-pod"
   }
 ]

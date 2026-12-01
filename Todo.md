@@ -16053,10 +16053,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Liveness Probes
 
-5. How to Verify That a Changed Liveness Probe Reached Every StatefulSet Pod
-
-    Research: [Source](https://stackoverflow.com/questions/70836362/pods-in-statefulset-still-terminating-after-the-old-liveness-probe-time) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/).
-
 6. How to Monitor Certificate Expiry When an HTTPS Liveness Probe Still Passes
 
     Research: [Source](https://stackoverflow.com/questions/53354180/how-to-prevent-kubernates-probing-https) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
