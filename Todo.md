@@ -11765,10 +11765,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://askubuntu.com/questions/1144640/how-to-escape-dependency-hell) · [Documentation 1](https://manpages.ubuntu.com/manpages/jammy/man8/apt-offline.8.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).
 
-2. How to Build an Offline APT Dependency Bundle Without Relying on the Download Host's Installed Packages
-
-    Research: [Source 1](https://www.reddit.com/r/debian/comments/jrwlnx/download_packages_and_dependencies_without/) · [Source 2](https://askubuntu.com/questions/1033682/how-to-download-a-software-package-with-all-dependencies-and-sub-dependencies?noredirect=1) · [Documentation 1](https://manpages.ubuntu.com/manpages/jammy/man8/apt-offline.8.html) · [Documentation 2](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).
-
 3. How to Detect Incomplete apt-offline Bundles Before Transferring Them to Disconnected Servers
 
     Research: [Source](https://askubuntu.com/questions/1566635/im-trying-to-install-packages-on-an-offline-pc-using-apt-offline-but-im-getti/1566662) · [Documentation](https://manpages.ubuntu.com/manpages/jammy/man8/apt-offline.8.html).

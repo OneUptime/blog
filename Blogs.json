@@ -837020,5 +837020,17 @@
       "Tracing"
     ],
     "post": "2026-11-30-how-to-avoid-recording-the-same-exception-in-both-manual-and-automatic-span-events"
+  },
+  {
+    "title": "How to Build an Offline APT Dependency Bundle Without Relying on the Download Host's Installed Packages",
+    "description": "Generate an apt-offline package request from the disconnected target so dependency selection reflects that server's installed packages, architecture, repositories, and policy rather than the download laptop.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "APT",
+      "Debian",
+      "Linux",
+      "Package Management"
+    ],
+    "post": "2026-11-30-how-to-build-an-offline-apt-dependency-bundle-without-relying-on-the-download-host-s-installed-packages"
   }
 ]
