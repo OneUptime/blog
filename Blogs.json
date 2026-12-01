@@ -834723,5 +834723,16 @@
       "Alerting"
     ],
     "post": "2026-11-21-prometheus-service-specific-alert-thresholds"
+  },
+  {
+    "title": "How to Fix a Valid Prometheus Rule File That Does Not Appear on the `/rules` Page",
+    "description": "Trace a missing Prometheus rule from the selected server and loaded configuration through filesystem mounts, reloads, and Operator selection.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Monitoring",
+      "Kubernetes"
+    ],
+    "post": "2026-11-21-valid-prometheus-rule-missing-rules-page"
   }
 ]
