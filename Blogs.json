@@ -836690,5 +836690,18 @@
       "Performance"
     ],
     "post": "2026-11-29-kubernetes-traffic-distribution-prefer-same-node"
+  },
+  {
+    "title": "How to Change PVC IOPS or Throughput In Place with `VolumeAttributesClass`",
+    "description": "Change an existing EBS-backed PVC's IOPS and throughput with VolumeAttributesClass, then verify both Kubernetes reconciliation and cloud-side progress.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Storage",
+      "AWS",
+      "EBS",
+      "Performance"
+    ],
+    "post": "2026-11-29-kubernetes-volume-attributes-class-iops-throughput"
   }
 ]
