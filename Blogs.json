@@ -834976,5 +834976,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-23-how-to-investigate-go-otlp-metric-loss-after-transient-eof-errors"
+  },
+  {
+    "title": "How to Investigate Node.js OTLP Exports That Outlast timeoutMillis During TCP Connection Setup",
+    "description": "Diagnose Node.js OTLP HTTP exports that exceed timeoutMillis while connecting, verify affected transport versions, and test a socket timeout workaround.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Node.js",
+      "OTLP",
+      "Troubleshooting",
+      "Networking"
+    ],
+    "post": "2026-11-23-how-to-investigate-node-js-otlp-exports-that-outlast-timeoutmillis-during-tcp-connection-setup"
   }
 ]
