@@ -836029,5 +836029,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-k3s-internal-dns-without-upstream-nameservers"
+  },
+  {
+    "title": "How to Diagnose an Offline K3s Upgrade That Still Starts the Previous Binary",
+    "description": "Compare the staged K3s executable, systemd ExecStart path, and running process to find why an offline upgrade still reports the previous version.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "k3s",
+      "Kubernetes",
+      "Upgrade",
+      "Linux",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-k3s-offline-upgrade-previous-binary"
   }
 ]

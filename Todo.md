@@ -11138,10 +11138,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1foobm6) · [Documentation 1](https://docs.k3s.io/upgrades/automated) · [Documentation 2](https://docs.k3s.io/installation/airgap).
 
-8. How to Diagnose an Offline K3s Upgrade That Still Starts the Previous Binary
-
-    Research: [Source](https://slack-archive.rancher.com/t/34413414/hi-everyone-i-have-a-question-regarding-upgrading-our-k3s-se) · [Documentation 1](https://docs.k3s.io/upgrades/manual) · [Documentation 2](https://docs.k3s.io/installation/configuration).
-
 11. How to Separate Registry CA Trust Errors from Authentication Failures in K3s
 
     Research: [Source](https://github.com/k3s-io/k3s/discussions/3830) · [Documentation](https://docs.k3s.io/installation/private-registry).
