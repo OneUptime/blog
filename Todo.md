@@ -10454,10 +10454,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/devops/comments/1bvujwp) · [Documentation 1](https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/) · [Documentation 2](https://kubernetes.io/docs/concepts/workloads/pods/pod-termination/).
 
-18. How to Investigate Readiness Timeouts During CPU-Intensive Spring Boot Workloads
-
-    Research: [Source](https://stackoverflow.com/questions/76737587/actuator-enpoint-not-responding-under-heavy-load-on-openshift) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html).
-
 19. How to Use Separate gRPC Health Service Names for Readiness and Liveness Checks
 
     Research: [Source](https://stackoverflow.com/questions/75367341/probes-not-found-on-path?noredirect=1) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).

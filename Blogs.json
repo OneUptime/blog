@@ -835243,5 +835243,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-identify-coredns-refused-responses-caused-by-forwarding-concurrency-limits"
+  },
+  {
+    "title": "How to Investigate Readiness Timeouts During CPU-Intensive Spring Boot Workloads",
+    "description": "Diagnose Spring Boot readiness timeouts by separating health-check latency, application-thread saturation, CPU throttling, and JVM pauses under load.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Spring Boot",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-investigate-readiness-timeouts-during-cpu-intensive-spring-boot-workloads"
   }
 ]
