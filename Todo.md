@@ -112,7 +112,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## pgBadger
 
-32. How to Retain More Slow Query Examples per Normalized Statement in pgBadger
 33. How to Troubleshoot Truncated Multiline SQL in pgBadger Reports
 34. How to Produce pgBadger HTML and JSON Reports from One Saved Binary Analysis
 35. How to Resolve Perl 5.42 Precedence Errors When Running pgBadger
