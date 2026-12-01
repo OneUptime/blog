@@ -11717,10 +11717,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/fluent/fluent-bit/issues/9903) · [Documentation 1](https://docs.fluentbit.io/manual/data-pipeline/inputs/tail) · [Documentation 2](https://github.com/aws/aws-for-fluent-bit/blob/mainline/troubleshooting/debugging.md).
 
-14. How to Bound CRI and Docker Multiline Buffers in Fluent Bit 5.1.4 and Later
-
-    Research: [Source 1](https://github.com/fluent/fluent-bit/issues/8871) · [Source 2](https://github.com/fluent/fluent-bit/issues/10435) · [Documentation 1](https://github.com/fluent/fluent-bit-docs/blob/master/pipeline/parsers/multiline-parsing.md) · [Documentation 2](https://fluentbit.io/announcements/v5.1.4/).
-
 15. How to Apply Different Fluent Bit Parsers to stdout and stderr in the Same Kubernetes Pod
 
     Research: [Source](https://stackoverflow.com/questions/69581731/fluent-bit-kubernetes-annotation-does-not-work) · [Documentation](https://docs.fluentbit.io/manual/data-pipeline/filters/kubernetes).

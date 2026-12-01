@@ -835749,5 +835749,17 @@
       "Observability"
     ],
     "post": "2026-11-28-fluent-bit-application-event-time-preserve-timestamp"
+  },
+  {
+    "title": "How to Bound CRI and Docker Multiline Buffers in Fluent Bit 5.1.4 and Later",
+    "description": "Bound Fluent Bit CRI and Docker message assembly with multiline_buffer_limit, verify truncation metadata, and size the collector for concurrent buffers.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Fluent Bit",
+      "Kubernetes",
+      "Logging",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-fluent-bit-bound-cri-docker-multiline-buffers"
   }
 ]
