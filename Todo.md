@@ -11945,10 +11945,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/50296) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
 
-6. How to Mask Numeric Log Fields That String-Only Redaction Rules Miss
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37239) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).
-
 7. How to Remove Redaction Audit Key Names Before Logs Leave an Internal Collector
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/50770) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/redactionprocessor/README.md).

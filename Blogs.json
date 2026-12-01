@@ -836714,5 +836714,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-map-kubelet-filesystem-signals-to-host-mounts"
+  },
+  {
+    "title": "How to Mask Numeric Log Fields That String-Only Redaction Rules Miss",
+    "description": "Compare numeric and string OTLP values, enable attribute type conversion where needed, and verify that body redaction and output types match your policy.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-mask-numeric-opentelemetry-log-fields"
   }
 ]
