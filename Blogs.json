@@ -838410,5 +838410,18 @@
       "Distributed Tracing"
     ],
     "post": "2026-12-01-choose-fixed-or-adaptive-tail-sampling"
+  },
+  {
+    "title": "Keep Rare Trace Patterns with Adaptive Sampling Fingerprints",
+    "description": "Design stable adaptive-sampling fingerprints, verify their grouping and hashes, and understand why warmup and key limits can change rare-trace retention.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Adaptive Sampling",
+      "Distributed Tracing"
+    ],
+    "post": "2026-12-01-preserve-rare-trace-patterns-adaptive-fingerprints"
   }
 ]

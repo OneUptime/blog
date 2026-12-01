@@ -9481,10 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-13. How to Keep Rare Trace Patterns with Alpha Adaptive Tail-Sampling Fingerprints
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48898) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/adaptivetailsamplingprocessor/README.md).
-
 14. How to Distinguish any_span from same_span Rules in Alpha Adaptive Tail Sampling
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49311) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/adaptivetailsamplingprocessor/README.md).
