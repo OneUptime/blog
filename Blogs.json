@@ -835221,5 +835221,16 @@
       "Troubleshooting"
     ],
     "post": "2026-11-24-how-to-fix-a-kubernetes-readiness-probe-when-the-application-only-binds-to-localhost"
+  },
+  {
+    "title": "How to Fix HTTP-to-HTTPS Scheme Mismatches in Kubernetes Readiness Probes",
+    "description": "Diagnose readiness-probe protocol mismatches by checking the Pod listener, separating Ingress TLS from backend HTTP, and aligning the probe scheme and port.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-24-how-to-fix-http-to-https-scheme-mismatches-in-kubernetes-readiness-probes"
   }
 ]

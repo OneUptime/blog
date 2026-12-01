@@ -10426,10 +10426,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/74265227/kubernetes-health-probes-with-wildcard-hosts-and-certificates) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-8. How to Fix HTTP-to-HTTPS Scheme Mismatches in Kubernetes Readiness Probes
-
-    Research: [Source](https://stackoverflow.com/questions/57225183/kubernetes-http-health-check-fails-with-http-server-gave-http-response-to-http) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
-
 9. How to Log Which Dependency Failed a Readiness Check Without Relying on Pod Events Alone
 
     Research: [Source](https://stackoverflow.com/questions/68534861/get-the-readiness-probe-logs) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
