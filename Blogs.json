@@ -836259,5 +836259,16 @@
       "DevOps"
     ],
     "post": "2026-11-29-helm-find-images-ignoring-global-registry"
+  },
+  {
+    "title": "How to Guard Optional Nested Helm Values Before Applying Template Defaults",
+    "description": "Guard optional Helm value objects before reading their children, then test missing values, explicit overrides, and malformed input.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "DevOps"
+    ],
+    "post": "2026-11-29-helm-guard-optional-nested-values-before-defaults"
   }
 ]

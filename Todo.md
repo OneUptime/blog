@@ -12286,10 +12286,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/74257084/how-to-pass-false-value-to-helm-default) · [Documentation](https://helm.sh/docs/chart_template_guide/function_list/).
 
-7. How to Guard Optional Nested Helm Values Before Applying Template Defaults
-
-    Research: [Source](https://github.com/helm/helm/issues/8026) · [Documentation](https://helm.sh/docs/chart_template_guide/function_list/).
-
 8. How to Route Helm Overrides to the Correct Aliased Subchart
 
     Research: [Source](https://stackoverflow.com/questions/75453240/helm-not-using-values-override) · [Documentation 1](https://helm.sh/docs/v3/topics/charts/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/subcharts_and_globals/).
