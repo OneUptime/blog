@@ -834370,5 +834370,17 @@
       "Routing"
     ],
     "post": "2026-12-01-how-to-disambiguate-same-named-log-and-resource-attributes-in-the-alpha-opentelemetry-routing-connector"
+  },
+  {
+    "title": "How to Compact Resource Groups Split by Fine-Grained Routes in the Alpha OpenTelemetry Routing Connector",
+    "description": "Batch and compact fragmented routing output, verify unchanged log-record multiplicities, and check metadata compatibility before applying groupbyattrs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "OTTL",
+      "Routing"
+    ],
+    "post": "2026-12-01-how-to-compact-resource-groups-split-by-fine-grained-routes-in-the-alpha-opentelemetry-routing-connector"
   }
 ]

@@ -15927,10 +15927,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49725) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/41550) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
 
-19. How to Compact Resource Groups Split by Fine-Grained Routes in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/groupbyattrsprocessor/README.md).
-
 20. How to Verify Destination Counts Before Changing Alpha OpenTelemetry Routing Connector Rules
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/28900) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30663) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/debugexporter/README.md).
