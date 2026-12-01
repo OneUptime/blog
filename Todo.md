@@ -9805,10 +9805,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/71323993/prometheus-query-to-count-unique-label-values-over-a-period/71332369) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
 
-5. How to Retrieve Raw Prometheus Samples Instead of Resampled query_range Results
-
-    Research: [Source](https://stackoverflow.com/questions/62446427/promql-is-it-possible-to-get-total-count-in-query-range) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/basics/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
-
 6. How to Combine PromQL Alert Conditions When One Side Has No Labels
 
     Research: [Source](https://stackoverflow.com/questions/74489544/how-do-i-perform-a-logical-and-between-two-expressions-for-a-prometheus-alert) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).

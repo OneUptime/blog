@@ -834756,5 +834756,17 @@
       "Air-Gapped"
     ],
     "post": "2026-11-21-zarf-discover-operator-created-images"
+  },
+  {
+    "title": "How to Retrieve Raw Prometheus Samples Instead of Resampled query_range Results",
+    "description": "Retrieve stored sample timestamps through an instant query with a range selector, and understand why query_range returns a different time grid.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-11-22-prometheus-raw-samples-instant-range-selector"
   }
 ]
