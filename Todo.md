@@ -11142,10 +11142,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://slack-archive.rancher.com/t/34413414/hi-everyone-i-have-a-question-regarding-upgrading-our-k3s-se) · [Documentation 1](https://docs.k3s.io/upgrades/manual) · [Documentation 2](https://docs.k3s.io/installation/configuration).
 
-9. How to Provide a Default Route for K3s Nodes on an Isolated Network
-
-    Research: [Source](https://github.com/k3s-io/k3s/issues/11640) · [Documentation 1](https://docs.k3s.io/installation/airgap) · [Documentation 2](https://docs.k3s.io/installation/requirements).
-
 10. How to Diagnose Internal DNS Failures on K3s Hosts Without Upstream Nameservers
 
     Research: [Source](https://github.com/k3s-io/k3s/discussions/7306) · [Documentation 1](https://docs.k3s.io/installation/airgap) · [Documentation 2](https://docs.k3s.io/advanced).

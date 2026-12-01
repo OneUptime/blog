@@ -836003,5 +836003,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-28-k3s-conditional-airgap-image-imports"
+  },
+  {
+    "title": "How to Provide a Default Route for K3s Nodes on an Isolated Network",
+    "description": "Give isolated K3s nodes a suitable default route while preserving internal traffic paths, selecting the correct node address, and keeping internet access disabled.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "k3s",
+      "Kubernetes",
+      "Air-Gapped",
+      "Networking",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-28-k3s-default-route-isolated-network"
   }
 ]
