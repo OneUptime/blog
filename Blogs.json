@@ -834052,5 +834052,16 @@
       "Air-Gapped"
     ],
     "post": "2026-12-01-how-to-mirror-and-pin-the-dockerfile-frontend-used-by-an-air-gapped-buildkit-builder"
+  },
+  {
+    "title": "How to Bootstrap a Buildx Builder from a Mirrored BuildKit Image Without Docker Hub Access",
+    "description": "Start a Buildx docker-container builder from a pinned internal BuildKit image and separate bootstrap registry trust from the registry configuration used by builds.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Docker",
+      "BuildKit",
+      "Air-Gapped"
+    ],
+    "post": "2026-12-01-how-to-bootstrap-a-buildx-builder-from-a-mirrored-buildkit-image-without-docker-hub-access"
   }
 ]

@@ -16226,10 +16226,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/moby/buildkit/pull/7153#issuecomment-5785957508) · [Source 2](https://github.com/moby/buildkit/pull/7187) · [Documentation 1](https://docs.docker.com/build/cache/backends/local/) · [Documentation 2](https://github.com/moby/buildkit/releases/tag/v0.35.0).
 
-3. How to Bootstrap a Buildx Builder from a Mirrored BuildKit Image Without Docker Hub Access
-
-    Research: [Source](https://github.com/moby/buildkit/issues/5214) · [Documentation](https://docs.docker.com/build/builders/drivers/docker-container/).
-
 4. How to Use a Local OCI Layout as a Named BuildKit Context for Disconnected Builds
 
     Research: [Source](https://stackoverflow.com/questions/69008316/docker-use-local-image-with-buildx) · [Documentation](https://docs.docker.com/reference/cli/docker/buildx/build/).
