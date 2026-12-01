@@ -834394,5 +834394,17 @@
       "Routing"
     ],
     "post": "2026-12-01-how-to-verify-destination-counts-before-changing-alpha-opentelemetry-routing-connector-rules"
+  },
+  {
+    "title": "Align Log Timestamps and JavaScript Chart Time Zones in pgBadger",
+    "description": "Separate PostgreSQL log time, pgBadger timestamp conversion, and browser display time, then verify chart alignment with a reproducible offset fixture.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "PostgreSQL",
+      "PgBadger",
+      "Troubleshooting",
+      "Logging"
+    ],
+    "post": "2026-11-29-pgbadger-log-timestamps-javascript-time-zones"
   }
 ]
