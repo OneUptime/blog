@@ -838320,5 +838320,18 @@
       "Tracing"
     ],
     "post": "2026-12-01-tail-sample-traces-one-slow-database-span"
+  },
+  {
+    "title": "Exclude Async Work from Tail Sampling Latency Decisions",
+    "description": "Sample by an identified inbound request span while retaining asynchronous spans, with Collector tests for parented requests, service boundaries, and thresholds.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Tail Sampling",
+      "Distributed Tracing"
+    ],
+    "post": "2026-12-01-exclude-async-work-tail-sampling-latency"
   }
 ]

@@ -9481,10 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-2. How to Exclude Asynchronous Follow-Up Work from Tail-Sampling Latency Decisions
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/24912) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
-
 3. How to Test Tail-Sampling Latency Boundaries at Both Thresholds
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/43948) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
