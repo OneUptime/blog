@@ -10088,10 +10088,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/6190) · [Documentation](https://protobuf.dev/programming-guides/json/).
 
-14. How to Test an OTLP gRPC Endpoint with Explicit Protobuf Descriptors When Reflection Is Disabled
-
-    Research: [Source](https://stackoverflow.com/questions/74273230/how-to-send-a-trace-data-to-an-otlp-grpc-endpoint) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-proto) · [Documentation 2](https://github.com/fullstorydev/grpcurl).
-
 18. How to Distinguish JavaScript OTLP JSON Exporter Packages from HTTP Protobuf Exporter Packages
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/3118) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/3.x/migration-guide.md).

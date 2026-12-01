@@ -835039,5 +835039,19 @@
       "Troubleshooting"
     ],
     "post": "2026-11-23-how-to-replay-saved-otlp-json-files-with-the-alpha-file-receiver-for-offline-investigation"
+  },
+  {
+    "title": "How to Test an OTLP gRPC Endpoint with Explicit Protobuf Descriptors When Reflection Is Disabled",
+    "description": "Test OTLP gRPC exports without reflection using official proto files, complete descriptor sets, correctly encoded IDs, and a trace you can verify.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "gRPC",
+      "Grpcurl",
+      "Protobuf",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-23-how-to-test-an-otlp-grpc-endpoint-with-explicit-protobuf-descriptors-when-reflection-is-disabled"
   }
 ]
