@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-2. How to Give Each Collector Pipeline Its Own Persistent queue_batch Processor
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/16398) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/processor/queuebatchprocessor/README.md).
-
 3. How to Choose When a Collector Acknowledges OTLP Data with wait_for_result
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/9243) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/exporterhelper/README.md).

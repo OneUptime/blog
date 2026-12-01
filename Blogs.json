@@ -837853,5 +837853,17 @@
       "Performance"
     ],
     "post": "2026-12-01-migrate-collector-batching-exporter-sending-queues"
+  },
+  {
+    "title": "Give Each Collector Pipeline Its Own Persistent queue_batch Processor",
+    "description": "Configure separate persistent queue_batch processors, avoid storage identity collisions, and verify pipeline-specific recovery after a Collector process restart.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Persistent Queue",
+      "Reliability"
+    ],
+    "post": "2026-12-01-persistent-queue-batch-per-collector-pipeline"
   }
 ]
