@@ -835027,5 +835027,17 @@
       "Authentication"
     ],
     "post": "2026-11-23-how-to-refresh-short-lived-otlp-authentication-tokens-with-javascript-header-callbacks"
+  },
+  {
+    "title": "How to Replay Saved OTLP JSON Files with the Alpha File Receiver for Offline Investigation",
+    "description": "Replay saved OTLP JSON into a local Collector to inspect telemetry, control file offsets, and repeat investigations without a backend.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "Debugging",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-23-how-to-replay-saved-otlp-json-files-with-the-alpha-file-receiver-for-offline-investigation"
   }
 ]
