@@ -11952,11 +11952,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://www.reddit.com/r/devops/comments/12aygos) · [Documentation](https://prometheus.io/docs/instrumenting/writing_clientlibs/).
 
-20. How to Estimate Per-Tenant Metric Cardinality from Actual Label Combinations
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1pp1h0a/trying_to_do_capacity_planning_for_prometheus/) · [Documentation](https://prometheus.io/docs/concepts/data_model/).
-
-
 ## ExternalDNS
 
 1. How to Resolve ExternalDNS CNAME and TXT Ownership Record Collisions with a TXT Prefix

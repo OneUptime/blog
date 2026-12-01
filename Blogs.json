@@ -837207,5 +837207,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-30-how-to-distinguish-prometheus-series-churn-from-a-large-stable-active-series-set"
+  },
+  {
+    "title": "How to Estimate Per-Tenant Metric Cardinality from Actual Label Combinations",
+    "description": "Estimate per-tenant metric cardinality from observed label tuples, then account for replicas, histogram representation, observation windows, and planned tenant growth.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Metrics Cardinality",
+      "Multi-Tenant Observability",
+      "Capacity Planning"
+    ],
+    "post": "2026-11-30-how-to-estimate-per-tenant-metric-cardinality-from-actual-label-combinations"
   }
 ]
