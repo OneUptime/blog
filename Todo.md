@@ -9856,10 +9856,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Air-Gapped Backups
 
-5. How to Rotate Proxmox Backup USB Drives with Separate Removable Datastores
-
-    Research: [Source](https://forum.proxmox.com/threads/rotate-removable-hdd.159694/) · [Documentation](https://pbs.proxmox.com/docs/storage.html).
-
 6. How to Add an Existing ext4 or XFS Disk as a Removable Proxmox Backup Datastore
 
     Research: [Source](https://www.reddit.com/r/Proxmox/comments/1t8sr5b/how_to_add_a_usb_drive_as_a_datastore_for_pbs/) · [Documentation](https://pbs.proxmox.com/docs/storage.html).

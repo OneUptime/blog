@@ -837804,5 +837804,17 @@
       "Backup Planning"
     ],
     "post": "2026-12-01-offline-backup-rotation-data-loss-budget"
+  },
+  {
+    "title": "Rotate Proxmox USB Backups with Separate Removable Datastores",
+    "description": "Rotate USB backups in Proxmox Backup Server using distinct filesystem UUIDs, separate removable datastores, explicit sync jobs, verification, and safe unmounting.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Proxmox",
+      "Backup",
+      "Air-Gapped",
+      "Disaster Recovery"
+    ],
+    "post": "2026-12-01-rotate-proxmox-usb-removable-datastores"
   }
 ]
