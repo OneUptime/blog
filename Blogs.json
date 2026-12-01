@@ -836827,5 +836827,16 @@
       "Security"
     ],
     "post": "2026-11-29-python-redaction-propagated-child-handler-filters"
+  },
+  {
+    "title": "How to Redact urllib3 URL Secrets Stored in Python LogRecord.args",
+    "description": "Redact URL query secrets after Python logging merges msg and args, with tuple and mapping tests that preserve harmless URL fields and status codes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Python",
+      "Logging",
+      "Security"
+    ],
+    "post": "2026-11-29-python-urllib3-redact-logrecord-arguments"
   }
 ]
