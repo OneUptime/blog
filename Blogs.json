@@ -838075,5 +838075,18 @@
       "Migration"
     ],
     "post": "2026-12-01-replace-statsd-name-mappings-with-ottl-attributes"
+  },
+  {
+    "title": "Serialize OTTL Maps as JSON Without Double-Escaping Nested Values",
+    "description": "Serialize structured log bodies with OTTL String(), distinguish valid JSON escaping from nested JSON strings, and verify the decoded values locally.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "JSON",
+      "Log Processing"
+    ],
+    "post": "2026-12-01-serialize-ottl-maps-json-without-double-escaping"
   }
 ]

@@ -9479,10 +9479,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OTTL
 
-2. How to Serialize an OTTL Map as JSON Without Double-Escaping Nested Values
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49715) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
-
 3. How to Parse Custom-Delimited Key-Value Log Fields with OTTL
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/30998) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/ottl/ottlfuncs/README.md).
