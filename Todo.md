@@ -9477,10 +9477,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## OpenTelemetry Collector
 
-9. How to Diagnose a Stalled Collector Sending Queue When Health Checks Still Pass
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector/issues/15700) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/exporterhelper/README.md).
-
 10. How to Keep Tenant Headers Attached to Collector Batches Through a Gateway
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/29676) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/headerssetterextension/README.md).

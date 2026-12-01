@@ -837937,5 +837937,17 @@
       "Reliability"
     ],
     "post": "2026-12-01-recover-collector-storage-without-hiding-loss"
+  },
+  {
+    "title": "Diagnose a Stalled Collector Queue When Health Checks Pass",
+    "description": "Diagnose a Collector queue that stops delivering while health checks pass, using fresh metrics, bounded profiles, backend evidence, and identifiable canaries.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Troubleshooting",
+      "Reliability"
+    ],
+    "post": "2026-12-01-diagnose-stalled-collector-queue-healthy-checks"
   }
 ]
