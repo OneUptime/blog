@@ -10092,10 +10092,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/5994) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/experimental/CHANGELOG.md).
 
-4. How to Diagnose Go OTLP Log Exporter Trust Failures with a Private Certificate Authority
-
-    Research: [Source](https://stackoverflow.com/questions/79572790/otlp-log-grpc-exporter-not-working-when-using-self-signed-certificate) · [Documentation](https://opentelemetry.io/docs/specs/otel/protocol/exporter/).
-
 5. How to Diagnose Python OTLP TLS Failures Behind Corporate Certificate Inspection
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/5880) · [Documentation](https://opentelemetry-python.readthedocs.io/en/latest/exporter/otlp/otlp.html).

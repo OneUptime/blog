@@ -834913,5 +834913,18 @@
       "Troubleshooting"
     ],
     "post": "2026-11-23-how-to-diagnose-browser-otlp-batches-lost-when-page-hide-exports-exceed-the-keepalive-budget"
+  },
+  {
+    "title": "How to Diagnose Go OTLP Log Exporter Trust Failures with a Private Certificate Authority",
+    "description": "Diagnose private-CA trust failures in Go OTLP log exports by checking certificate chains, log-specific overrides, and gRPC connection ownership.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "Go",
+      "TLS",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-23-how-to-diagnose-go-otlp-log-exporter-trust-failures-with-a-private-certificate-authority"
   }
 ]
