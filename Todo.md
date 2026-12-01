@@ -112,8 +112,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## pgBadger
 
-40. How to Generate EXPLAIN Scripts for the Slowest Queries with pgbadger_tools
-
 ## Kubernetes
 
 1. How to Fix Kubernetes 1.36 Rejections of Non-Canonical IP Addresses and CIDRs

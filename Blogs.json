@@ -834492,5 +834492,17 @@
       "Troubleshooting"
     ],
     "post": "2026-11-29-pgbadger-scheduled-job-exit-status-report-freshness"
+  },
+  {
+    "title": "How to Generate EXPLAIN Scripts for the Slowest Queries with pgbadger_tools",
+    "description": "Generate reviewable EXPLAIN scripts from pgBadger binary samples, repair a pinned helper's query-limit handling locally, and verify counts before executing SQL.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "PostgreSQL",
+      "PgBadger",
+      "Performance",
+      "Troubleshooting"
+    ],
+    "post": "2026-11-29-pgbadger-tools-explain-slowest-query-scripts"
   }
 ]
