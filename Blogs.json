@@ -838512,5 +838512,17 @@
       "Observability"
     ],
     "post": "2026-12-02-compare-hour-prior-days-promql"
+  },
+  {
+    "title": "Find Peak Timestamps with Experimental PromQL",
+    "description": "Find when a metric reached its peak with ts_of_max_over_time, test latest-tie and window-boundary behavior, and distinguish occurrence time from query time.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-12-02-find-metric-peak-timestamp-promql"
   }
 ]

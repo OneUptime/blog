@@ -9483,10 +9483,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## PromQL
 
-14. How to Find a Metric Peak Timestamp with Experimental PromQL ts_of_max_over_time
-
-    Research: [Source](https://stackoverflow.com/questions/78237257/wrong-timestamp-in-promql) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/functions/).
-
 15. How to Estimate Container Running Time from container_last_seen in PromQL
 
     Research: [Source](https://stackoverflow.com/questions/64309828/how-to-create-query-to-monitoring-how-many-minutes-docker-containers-ran-for-a-d) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/basics/).
