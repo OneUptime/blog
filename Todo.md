@@ -9485,10 +9485,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Blackbox Exporter
 
-4. How to Fix Blackbox Endpoint 401s When Credentials Were Set on the Prometheus Scrape
-
-    Research: [Source](https://stackoverflow.com/questions/57863677/how-to-solve-the-promethesus-blackbox-exporter-401-error/74264283) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
-
 5. How to Probe an Authenticated API When the Browser Login Requires JavaScript
 
     Research: [Source](https://stackoverflow.com/questions/50978939/prometheus-blackbox-exporter-with-endpoint-authentication/50981008) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).

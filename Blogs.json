@@ -838622,5 +838622,18 @@
       "Kubernetes"
     ],
     "post": "2026-12-02-restore-blackbox-servicemonitor-target"
+  },
+  {
+    "title": "Fix Blackbox Target 401s Caused by Misplaced Credentials",
+    "description": "Separate exporter authentication from target authentication, place credentials in the correct Blackbox module, and verify both HTTP connections locally.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "Authentication",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-12-02-fix-blackbox-target-authentication"
   }
 ]
