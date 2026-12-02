@@ -9481,14 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-17. How to Measure Tail-Sampling Keep Rates Without Double-Counting Policy Votes
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/38142) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/documentation.md).
-
-18. How to Diagnose Tail-Sampling OTTL Policy Errors Separately from Nonmatching Traces
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45440) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/documentation.md).
-
 19. How to Assess Partial-Trace Decisions After Experimental Pebble Tail Storage Read Errors
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49906) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/tailstorage/pebbletailstorageextension/README.md).

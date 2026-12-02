@@ -838462,5 +838462,18 @@
       "Distributed Tracing"
     ],
     "post": "2026-12-01-adaptive-tail-sampling-external-parent-root-trigger"
+  },
+  {
+    "title": "Diagnose Tail-Sampling OTTL Errors Separately from Nonmatches",
+    "description": "Distinguish false OTTL conditions from tail-sampling evaluation errors using a local fixture, exact counters, and the behavior of each error mode.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OTTL",
+      "Tail Sampling",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-02-diagnose-tail-sampling-ottl-policy-errors"
   }
 ]
