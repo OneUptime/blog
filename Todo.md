@@ -9483,10 +9483,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## PromQL
 
-18. How to Divide Several Node Memory Metrics by Total RAM Without Duplicate Label Sets
-
-    Research: [Source](https://stackoverflow.com/questions/70690645/divide-different-node-exporter-memory-types-by-the-total-memory-using-group-left) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/operators/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/functions/).
-
 19. How to Count Replica Groups Where Every Instance Matches an Expected Metric Value
 
     Research: [Source](https://stackoverflow.com/questions/79305974/prometheus-how-to-group-by-lable-2-metrics-and-filter-one-with-another) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).

@@ -838561,5 +838561,17 @@
       "Monitoring"
     ],
     "post": "2026-12-02-diagnose-group-left-lost-label"
+  },
+  {
+    "title": "Divide Node Memory Metrics Without Losing Their Categories",
+    "description": "Preserve memory categories before PromQL division, match each node to its own total RAM, and test missing, zero, and duplicate denominators.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Node Exporter",
+      "Memory Monitoring"
+    ],
+    "post": "2026-12-02-divide-node-memory-metrics-promql"
   }
 ]
