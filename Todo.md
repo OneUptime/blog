@@ -9481,24 +9481,7 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-20. How to Diagnose Missing Kubernetes Attributes After Tail Sampling Rebuilds Span Batches
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/38142) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).
-
-
 ## PromQL
-
-4. How to Count Distinct Label Values Seen Anywhere in a PromQL Time Window
-
-    Research: [Source](https://stackoverflow.com/questions/71323993/prometheus-query-to-count-unique-label-values-over-a-period/71332369) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
-11. How to Detect One Disappearing Prometheus Series While Other Instances Still Report
-
-    Research: [Source](https://stackoverflow.com/questions/52815020/alert-on-missing-series-data/52819252) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
-12. How to Fix PromQL Selectors Rejected Because Every Matcher Accepts an Empty String
-
-    Research: [Source](https://stackoverflow.com/questions/77086473/why-promql-expression-name-results-in-error-message) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/basics/).
 
 13. How to Compare the Current Hour with Matching Hours from Previous Days in PromQL
 
