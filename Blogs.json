@@ -838648,5 +838648,18 @@
       "Synthetic Monitoring"
     ],
     "post": "2026-12-02-probe-api-behind-javascript-login"
+  },
+  {
+    "title": "Monitor gRPC Health with Blackbox and Google Managed Prometheus",
+    "description": "Check named gRPC health services with Blackbox Exporter, distinguish RPC success from SERVING, and configure Google Managed Prometheus PodMonitoring.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "gRPC",
+      "Prometheus",
+      "Blackbox Exporter",
+      "Google Cloud",
+      "Managed Prometheus"
+    ],
+    "post": "2026-12-02-blackbox-grpc-managed-prometheus"
   }
 ]

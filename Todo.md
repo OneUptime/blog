@@ -9485,14 +9485,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Blackbox Exporter
 
-6. How to Probe Every Backend IP Behind a Hostname While Preserving HTTP Host and TLS SNI
-
-    Research: [Source](https://stackoverflow.com/questions/74596879/how-can-i-specify-the-ip-address-for-each-target-in-prometheus-blackbox-exporter) · [Documentation](https://github.com/prometheus/blackbox_exporter).
-
-7. How to Monitor gRPC Health Services with Blackbox Exporter and Google Managed Prometheus
-
-    Research: [Source](https://stackoverflow.com/questions/76336665/how-to-configure-blackbox-exporter-with-google-managed-prometheus) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md) · [Documentation 2](https://cloud.google.com/stackdriver/docs/managed-prometheus/setup-managed).
-
 8. How to Validate JSON Health Responses with Blackbox Exporter CEL Checks
 
     Research: [Source](https://stackoverflow.com/questions/57863677/how-to-solve-the-promethesus-blackbox-exporter-401-error/74264283) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/pull/1255) · [Documentation 2](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
