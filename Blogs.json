@@ -838536,5 +838536,18 @@
       "Monitoring"
     ],
     "post": "2026-12-02-estimate-container-runtime-last-seen-promql"
+  },
+  {
+    "title": "Choose delta or increase for Decreasing Prometheus Metrics",
+    "description": "Choose delta for gauge changes and increase for cumulative counters, then test reset handling, extrapolation, and missing samples with Prometheus.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Counter",
+      "Gauge"
+    ],
+    "post": "2026-12-02-choose-delta-increase-promql"
   }
 ]

@@ -9483,10 +9483,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## PromQL
 
-16. How to Choose delta or increase When a Prometheus Metric Can Decrease
-
-    Research: [Source](https://stackoverflow.com/questions/74991963/what-is-the-difference-between-increase-and-delta-in-promql) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/functions/).
-
 17. How to Diagnose PromQL group_left Joins That Lose Their Matching Label During Aggregation
 
     Research: [Source](https://stackoverflow.com/questions/56162477/error-when-using-group-left-in-prometheus) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
