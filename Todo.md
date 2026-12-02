@@ -9485,10 +9485,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Blackbox Exporter
 
-8. How to Validate JSON Health Responses with Blackbox Exporter CEL Checks
-
-    Research: [Source](https://stackoverflow.com/questions/57863677/how-to-solve-the-promethesus-blackbox-exporter-401-error/74264283) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/pull/1255) · [Documentation 2](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
-
 9. How to Send a Valid JSON POST Body from a File in Blackbox Exporter
 
     Research: [Source](https://github.com/prometheus/blackbox_exporter/issues/539) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).

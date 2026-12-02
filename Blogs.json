@@ -838661,5 +838661,18 @@
       "Managed Prometheus"
     ],
     "post": "2026-12-02-blackbox-grpc-managed-prometheus"
+  },
+  {
+    "title": "Validate JSON Health Responses with Blackbox Exporter CEL",
+    "description": "Validate parsed JSON health fields with Blackbox Exporter CEL checks, test both failure polarities, and distinguish configuration errors from probe failures.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "CEL",
+      "JSON",
+      "API Monitoring"
+    ],
+    "post": "2026-12-02-blackbox-json-health-cel"
   }
 ]
