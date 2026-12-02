@@ -9485,10 +9485,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Blackbox Exporter
 
-5. How to Probe an Authenticated API When the Browser Login Requires JavaScript
-
-    Research: [Source](https://stackoverflow.com/questions/50978939/prometheus-blackbox-exporter-with-endpoint-authentication/50981008) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
-
 6. How to Probe Every Backend IP Behind a Hostname While Preserving HTTP Host and TLS SNI
 
     Research: [Source](https://stackoverflow.com/questions/74596879/how-can-i-specify-the-ip-address-for-each-target-in-prometheus-blackbox-exporter) · [Documentation](https://github.com/prometheus/blackbox_exporter).

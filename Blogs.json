@@ -838635,5 +838635,18 @@
       "Observability"
     ],
     "post": "2026-12-02-fix-blackbox-target-authentication"
+  },
+  {
+    "title": "Probe an Authenticated API Behind a JavaScript Login",
+    "description": "Avoid a green Blackbox probe that only reaches a login page. Test a supported machine-authenticated API with explicit status, header, and body checks.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "Authentication",
+      "API Monitoring",
+      "Synthetic Monitoring"
+    ],
+    "post": "2026-12-02-probe-api-behind-javascript-login"
   }
 ]
