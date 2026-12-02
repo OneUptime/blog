@@ -9485,14 +9485,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Blackbox Exporter
 
-10. How to Test Multiple DNS Resolvers with One Blackbox Query Module
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/c5efdt) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
-
-11. How to Separate Redirect Availability from Final-Page Latency in Blackbox Probes
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/ss6ntx) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/prober/http.go) · [Documentation 2](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
-
 12. How to Alert Separately on Blackbox Exporter Scrape Failures and Target Probe Failures
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/swo4nt) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/configuration/) · [Documentation 2](https://github.com/prometheus/blackbox_exporter).

@@ -838687,5 +838687,18 @@
       "API Monitoring"
     ],
     "post": "2026-12-02-blackbox-json-post-body-file"
+  },
+  {
+    "title": "Separate Redirect Availability from Final-Page Latency in Blackbox",
+    "description": "Use separate Blackbox probes for redirect availability, the followed HTTP journey, and direct destination latency, with a reproducible local test.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "HTTP",
+      "Monitoring",
+      "Latency"
+    ],
+    "post": "2026-12-02-blackbox-redirect-availability-latency"
   }
 ]
