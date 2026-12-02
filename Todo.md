@@ -9481,10 +9481,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Tail Sampling
 
-19. How to Assess Partial-Trace Decisions After Experimental Pebble Tail Storage Read Errors
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49906) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/tailstorage/pebbletailstorageextension/README.md).
-
 20. How to Diagnose Missing Kubernetes Attributes After Tail Sampling Rebuilds Span Batches
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/38142) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/tailsamplingprocessor/README.md).

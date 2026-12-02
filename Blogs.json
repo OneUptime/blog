@@ -838475,5 +838475,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-02-diagnose-tail-sampling-ottl-policy-errors"
+  },
+  {
+    "title": "Assess Partial Traces After Pebble Tail-Storage Read Errors",
+    "description": "Understand Pebble tail-storage read-error policies, distinguish discarded traces from partial returns, and verify how missing spans change sampling evidence.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Tail Sampling",
+      "Pebble",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-02-assess-pebble-tail-storage-read-errors"
   }
 ]
