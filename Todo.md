@@ -9483,11 +9483,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## PromQL
 
-20. How to Subtract Each Cluster Minimum from Every Member Series in PromQL
-
-    Research: [Source](https://stackoverflow.com/questions/74814337/how-to-subtract-min-of-timeseries-every-interval) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
-
 ## Blackbox Exporter
 
 1. How to Trace Blackbox Exporter HTTP Status 0 to the Failing Network Phase

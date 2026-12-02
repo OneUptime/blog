@@ -838585,5 +838585,17 @@
       "Observability"
     ],
     "post": "2026-12-02-count-replica-groups-promql"
+  },
+  {
+    "title": "Subtract Each Cluster Minimum from Its Member Series in PromQL",
+    "description": "Subtract a cluster's current minimum from every member while preserving labels, and distinguish this from historical or global minimum calculations.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-12-02-subtract-cluster-minimum-promql"
   }
 ]
