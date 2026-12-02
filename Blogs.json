@@ -838609,5 +838609,18 @@
       "Observability"
     ],
     "post": "2026-12-02-align-blackbox-probe-deadlines"
+  },
+  {
+    "title": "Restore Blackbox Target Parameters in a ServiceMonitor",
+    "description": "Repair missing or overwritten Blackbox target parameters in a ServiceMonitor, inspect the actual scrape URL, and reproduce the failure locally.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Prometheus Operator",
+      "Blackbox Exporter",
+      "ServiceMonitor",
+      "Kubernetes"
+    ],
+    "post": "2026-12-02-restore-blackbox-servicemonitor-target"
   }
 ]

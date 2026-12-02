@@ -9485,10 +9485,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Blackbox Exporter
 
-3. How to Restore Missing Blackbox Target Parameters in a ServiceMonitor
-
-    Research: [Source](https://stackoverflow.com/questions/79409361/prometheus-blackbox-exporter-params-target-is-not-showing-up-in-prometheus-s) · [Documentation 1](https://prometheus-operator.dev/docs/api-reference/api/) · [Documentation 2](https://github.com/prometheus/blackbox_exporter).
-
 4. How to Fix Blackbox Endpoint 401s When Credentials Were Set on the Prometheus Scrape
 
     Research: [Source](https://stackoverflow.com/questions/57863677/how-to-solve-the-promethesus-blackbox-exporter-401-error/74264283) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
