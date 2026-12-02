@@ -838674,5 +838674,18 @@
       "API Monitoring"
     ],
     "post": "2026-12-02-blackbox-json-health-cel"
+  },
+  {
+    "title": "Send a JSON POST Body from a File with Blackbox Exporter",
+    "description": "Send literal JSON with Blackbox Exporter body_file, verify the received bytes and headers, and diagnose file-path, parsing, and request-framing failures.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "JSON",
+      "HTTP",
+      "API Monitoring"
+    ],
+    "post": "2026-12-02-blackbox-json-post-body-file"
   }
 ]

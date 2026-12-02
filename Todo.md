@@ -9485,10 +9485,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Blackbox Exporter
 
-9. How to Send a Valid JSON POST Body from a File in Blackbox Exporter
-
-    Research: [Source](https://github.com/prometheus/blackbox_exporter/issues/539) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
-
 10. How to Test Multiple DNS Resolvers with One Blackbox Query Module
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/c5efdt) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
