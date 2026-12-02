@@ -9483,10 +9483,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## PromQL
 
-13. How to Compare the Current Hour with Matching Hours from Previous Days in PromQL
-
-    Research: [Source](https://stackoverflow.com/questions/78254674/compare-metric-to-itself-of-past-1-hour-for-the-past-x-days) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/basics/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/functions/) · [Documentation 3](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
 14. How to Find a Metric Peak Timestamp with Experimental PromQL ts_of_max_over_time
 
     Research: [Source](https://stackoverflow.com/questions/78237257/wrong-timestamp-in-promql) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/functions/).

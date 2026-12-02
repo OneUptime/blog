@@ -838500,5 +838500,17 @@
       "Troubleshooting"
     ],
     "post": "2026-12-02-fix-promql-empty-matcher-selectors"
+  },
+  {
+    "title": "Compare the Current Hour with Previous Days in PromQL",
+    "description": "Compare a rolling hour of request traffic with matching hours from previous days, preserving daily identity and making missing history explicit in PromQL.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-12-02-compare-hour-prior-days-promql"
   }
 ]
