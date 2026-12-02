@@ -838524,5 +838524,17 @@
       "Observability"
     ],
     "post": "2026-12-02-find-metric-peak-timestamp-promql"
+  },
+  {
+    "title": "Estimate Container Runtime from Last-Seen Observations",
+    "description": "Use container_last_seen to measure an observed visibility span, test gaps and repeated timestamps, and avoid treating scrape counts as exact container runtime.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Docker",
+      "Monitoring"
+    ],
+    "post": "2026-12-02-estimate-container-runtime-last-seen-promql"
   }
 ]
