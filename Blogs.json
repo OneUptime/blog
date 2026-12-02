@@ -838549,5 +838549,17 @@
       "Gauge"
     ],
     "post": "2026-12-02-choose-delta-increase-promql"
+  },
+  {
+    "title": "Fix group_left Joins After Aggregation Drops a Matching Label",
+    "description": "Diagnose PromQL joins that lose pod or other matching labels during aggregation, distinguish empty results from duplicate keys, and test the corrected query.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Vector Matching",
+      "Monitoring"
+    ],
+    "post": "2026-12-02-diagnose-group-left-lost-label"
   }
 ]

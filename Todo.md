@@ -9483,10 +9483,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## PromQL
 
-17. How to Diagnose PromQL group_left Joins That Lose Their Matching Label During Aggregation
-
-    Research: [Source](https://stackoverflow.com/questions/56162477/error-when-using-group-left-in-prometheus) · [Documentation](https://prometheus.io/docs/prometheus/latest/querying/operators/).
-
 18. How to Divide Several Node Memory Metrics by Total RAM Without Duplicate Label Sets
 
     Research: [Source](https://stackoverflow.com/questions/70690645/divide-different-node-exporter-memory-types-by-the-total-memory-using-group-left) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/operators/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/functions/).
