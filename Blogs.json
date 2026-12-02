@@ -838573,5 +838573,17 @@
       "Memory Monitoring"
     ],
     "post": "2026-12-02-divide-node-memory-metrics-promql"
+  },
+  {
+    "title": "Count Replica Groups Where Every Member Matches in PromQL",
+    "description": "Compare each replica before aggregating, count matching groups, and verify expected membership without mistaking missing metrics for success.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-12-02-count-replica-groups-promql"
   }
 ]
