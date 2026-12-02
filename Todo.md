@@ -9485,14 +9485,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Blackbox Exporter
 
-1. How to Trace Blackbox Exporter HTTP Status 0 to the Failing Network Phase
-
-    Research: [Source](https://stackoverflow.com/questions/76694627/prometheus-with-blackbox-exporter-http-status-code-of-0) · [Documentation](https://github.com/prometheus/blackbox_exporter).
-
-2. How to Align Blackbox Probe Deadlines with Prometheus Scrape Timeouts
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1h1um74) · [Documentation 1](https://github.com/prometheus/blackbox_exporter) · [Documentation 2](https://github.com/prometheus/blackbox_exporter/blob/master/prober/handler.go).
-
 3. How to Restore Missing Blackbox Target Parameters in a ServiceMonitor
 
     Research: [Source](https://stackoverflow.com/questions/79409361/prometheus-blackbox-exporter-params-target-is-not-showing-up-in-prometheus-s) · [Documentation 1](https://prometheus-operator.dev/docs/api-reference/api/) · [Documentation 2](https://github.com/prometheus/blackbox_exporter).

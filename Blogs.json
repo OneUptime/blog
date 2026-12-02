@@ -838597,5 +838597,17 @@
       "Observability"
     ],
     "post": "2026-12-02-subtract-cluster-minimum-promql"
+  },
+  {
+    "title": "Align Blackbox Probe Deadlines with Prometheus Scrape Timeouts",
+    "description": "Calculate Blackbox Exporter's effective probe budget, reproduce scrape-timeout headers locally, and distinguish a failed probe from a failed scrape.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "Monitoring",
+      "Observability"
+    ],
+    "post": "2026-12-02-align-blackbox-probe-deadlines"
   }
 ]
