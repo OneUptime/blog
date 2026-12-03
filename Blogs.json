@@ -838871,5 +838871,18 @@
       "OpenTelemetry"
     ],
     "post": "2026-12-03-package-monitoring-helm-release-with-zarf"
+  },
+  {
+    "title": "How to Verify an OpAMP APPLIED Status Matches Collector Config on Disk",
+    "description": "Cross-check OpAMP RemoteConfigStatus APPLIED against persistent_state.yaml, last_recv_remote_config.dat, effective.yaml, and the running Collector.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "OpenTelemetry Collector",
+      "Troubleshooting",
+      "Observability"
+    ],
+    "post": "2026-12-03-opamp-verify-applied-status-disk-config"
   }
 ]
