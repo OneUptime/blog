@@ -838884,5 +838884,18 @@
       "Observability"
     ],
     "post": "2026-12-03-opamp-verify-applied-status-disk-config"
+  },
+  {
+    "title": "How to Validate OpAMP Remote Configs Without a Stale effective.yaml",
+    "description": "Catch broken OpAMP remote configs before restarting the Collector by enabling validate_config on v0.160.0+ and avoiding stale effective.yaml merges.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "OpenTelemetry Collector",
+      "Configuration",
+      "Observability"
+    ],
+    "post": "2026-12-03-opamp-validate-remote-config-stale-effective"
   }
 ]
