@@ -838936,5 +838936,19 @@
       "Migration"
     ],
     "post": "2026-12-03-opamp-migrate-reports-remote-config"
+  },
+  {
+    "title": "How to Write Multi-Window Burn-Rate PromQL Without Vector-Matching Bugs",
+    "description": "Fix silent alert drops, duplicate pages, and many-to-many errors in multi-window SLO burn-rate PromQL rules, verified locally with promtool v3.16.0.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "SLO",
+      "Alerting",
+      "Recording Rules",
+      "SRE"
+    ],
+    "post": "2026-12-03-burn-rate-promql-vector-matching"
   }
 ]

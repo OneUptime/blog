@@ -5565,7 +5565,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## SLO Burn-Rates
 
-2. How to Write Multi-Window Burn-Rate PromQL Without Vector-Matching Bugs
 3. How to Choose Short and Long Burn-Rate Windows for 7-Day, 28-Day, and 30-Day SLOs
 4. How to Calculate Burn Rates for a Latency SLO from Prometheus Histogram Buckets
 5. How to Add Minimum-Traffic Guards to Burn-Rate Alerts for Low-Volume Services
