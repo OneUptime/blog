@@ -839016,5 +839016,19 @@
       "Troubleshooting"
     ],
     "post": "2026-12-03-fix-ignored-otlp-signal-variables-dotnet"
+  },
+  {
+    "title": "How to Measure Liveness Recovery Time When CrashLoopBackOff Dominates",
+    "description": "Decompose Kubernetes liveness recovery time into probe detection, termination, CrashLoopBackOff wait, and readiness so you measure real downtime instead of tuning periodSeconds blindly.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Kubelet",
+      "Liveness Probe",
+      "CrashLoopBackOff",
+      "Prometheus",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-03-liveness-recovery-time-crashloopbackoff-dominates"
   }
 ]

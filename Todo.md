@@ -11818,10 +11818,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/49172671/multiple-liveness-probes-in-kuberenetes) · [Documentation 1](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) · [Documentation 2](https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/pod-v1/#Probe).
 
-11. How to Measure Liveness Recovery Time When CrashLoopBackOff Dominates the Probe Interval
-
-    Research: [Source](https://stackoverflow.com/questions/70183300/what-happens-when-kubernetes-liveness-probe-return-false) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/).
-
 12. How to Recheck Exec-Probe Timeout Behavior After a Kubernetes or Runtime Upgrade
 
     Research: [Source](https://stackoverflow.com/questions/63887314/timeout-in-exec-type-container-probe) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).
