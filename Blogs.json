@@ -838910,5 +838910,18 @@
       "Persistence"
     ],
     "post": "2026-12-03-opamp-empty-persistent-state-panic"
+  },
+  {
+    "title": "How to Copy Restic Snapshots to Offline Disks Without Mirroring Deletions",
+    "description": "Use restic copy with --copy-chunker-params and separate keys to replicate snapshots onto offline disks without propagating primary-side deletions or corruption.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Restic",
+      "Backup",
+      "Air-Gapped",
+      "Disaster Recovery",
+      "Storage"
+    ],
+    "post": "2026-12-03-copy-restic-snapshots-to-offline-disks"
   }
 ]

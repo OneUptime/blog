@@ -9534,10 +9534,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/Proxmox/comments/1i17ihq) · [Documentation](https://pbs.proxmox.com/docs/tape-backup.html).
 
-13. How to Copy Restic Snapshots to Offline Disks Without Mirroring Source-Side Deletions
-
-    Research: [Source](https://www.reddit.com/r/restic/comments/1krv1aq/how_to_do_multidestionation_backup_properly/) · [Documentation](https://restic.readthedocs.io/en/stable/045_working_with_repos.html).
-
 14. How to Schedule Restic Data Readback Checks Before Returning Backup Disks to Offline Storage
 
     Research: [Source](https://forum.restic.net/t/do-you-use-check-read-data/8930/13) · [Documentation](https://restic.readthedocs.io/en/stable/045_working_with_repos.html).
