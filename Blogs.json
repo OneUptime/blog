@@ -838792,5 +838792,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-03-liveness-probe-timing-timeout-exceeds-period"
+  },
+  {
+    "title": "Use `for` and `keep_firing_for` to Prevent Flapping Prometheus Alerts",
+    "description": "Configure Prometheus for and keep_firing_for timers to filter transient spikes, bridge brief dips, and verify alert state transitions with promtool.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Alerting",
+      "Alertmanager",
+      "Kubernetes",
+      "Observability"
+    ],
+    "post": "2026-12-03-prometheus-for-keep-firing-for-alerts"
   }
 ]
