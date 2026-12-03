@@ -839122,5 +839122,19 @@
       "Security"
     ],
     "post": "2026-12-03-zarf-init-existing-registry-separate-credentials"
+  },
+  {
+    "title": "How to Remove Stale Recording Rules After Deleting a PrometheusRule",
+    "description": "Find out why deleted PrometheusRule recording rules linger in Prometheus Operator ConfigMaps or TSDB, verify active removal, and purge historical series safely.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Prometheus Operator",
+      "PrometheusRule",
+      "Kubernetes",
+      "TSDB",
+      "Observability"
+    ],
+    "post": "2026-12-03-remove-stale-prometheus-recording-rules"
   }
 ]
