@@ -12,7 +12,7 @@ Choose the medium against a complete recovery exercise. Measure when the require
 
 ## Define the recovery you need to complete
 
-The recovery time objective, or RTO, is the acceptable interval between service interruption and service restoration. It is a requirement to meet, not a speed quoted by a storage vendor. [AWS recovery-objective guidance](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_planning_for_recovery_objective_defined_recovery.html) also distinguishes RTO from the recovery point objective, which concerns acceptable data loss.
+The recovery time objective, or RTO, is the acceptable interval between service interruption and service restoration. It is a requirement to meet, not a speed quoted by a storage vendor. [AWS recovery-objective guidance](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html) also distinguishes RTO from the recovery point objective, which concerns acceptable data loss.
 
 Write down the service, recovery point, minimum required dataset, dependencies, and acceptance test. Restoring one database and starting a critical API is a different exercise from reconstructing every VM in a cluster. Measure both if both have deadlines.
 

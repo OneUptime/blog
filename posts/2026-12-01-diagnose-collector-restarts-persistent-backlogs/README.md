@@ -99,7 +99,7 @@ rg -n 'bbolt|freelist|Compact|persistentQueue|flock' collector-goroutines.txt
 | --- | --- | --- |
 | `bbolt.Open` with file-lock waiting | Database ownership or lock contention | Confirm another process is not using the same component database |
 | Freelist/page traversal in stacks, with storage reads | Database opening | Compare storage latency and cache conditions using a consistent offline copy |
-| Compaction stacks and debug start/finish messages | Startup compaction | Inspect temporary-space availability and compaction duration |
+| Compaction stacks and start (`debug`) / finish (`info`) messages | Startup compaction | Inspect temporary-space availability and compaction duration |
 | Queue metadata or dispatched-item recovery messages | Queue initialization | Check metadata errors and recovery progress |
 | Ready endpoint, backlog, and exporter retries | Delivery after startup | Investigate destination availability, throttling, and export throughput |
 

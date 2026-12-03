@@ -222,7 +222,7 @@ print("Final checks passed: 12 spans per pipeline, with exact parents and trigge
 
 The early check should find two spans in `default.jsonl` and four in `custom.jsonl`. The final check should find twelve in each. Every survivor is compared with its original fields and types, allowing only the `inspect` rule and expected trigger annotations. The external entry parent and local child's parent must both remain unchanged; `th:0` and vendor TraceState also remain unchanged for these inputs.
 
-Stop the Collector with Ctrl-C after both checks pass. Use a new directory on the next run so appended output cannot contaminate the assertions. In the local validation, the early checks passed around 1.1 seconds after sending; that is an observation from this fixture, not a timing guarantee.
+Stop the Collector with Ctrl-C after both checks pass. Use a new directory and a fresh Collector process on the next run so leftover files, cached decisions, or repeated writes to a running Collector cannot contaminate the assertions. In the local validation, the early checks passed around 1.1 seconds after sending; that is an observation from this fixture, not a timing guarantee.
 
 A separate fresh run removed `IsRootSpan() or` from the custom expression. The gateway SERVER entry still triggered early, but the empty-parent worker trace waited for `trace_timeout` in that pipeline. This confirmed that the custom expression replaces rather than extends the default automatically.
 

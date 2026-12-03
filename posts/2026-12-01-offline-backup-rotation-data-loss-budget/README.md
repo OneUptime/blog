@@ -12,7 +12,7 @@ Build the schedule backward from the acceptable data-loss window. Include the de
 
 ## Define the protected recovery point
 
-The [NIST recovery point objective definition](https://csrc.nist.gov/glossary/term/recovery_point_objective) concerns the point in time to which data must be recovered. [AWS recovery guidance](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_planning_for_recovery_objective_defined_recovery.html) expresses the objective as an acceptable time since that point. Use the timestamp of the source state represented by the backup, rather than the time the copy operation finished.
+The [NIST recovery point objective definition](https://csrc.nist.gov/glossary/term/recovery_point_objective) concerns the point in time to which data must be recovered. [AWS recovery guidance](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html) expresses the objective as an acceptable time since that point. Use the timestamp of the source state represented by the backup, rather than the time the copy operation finished.
 
 For example, a consistent snapshot taken at 00:00 still represents 00:00 when its copy finishes at 01:40, verification finishes at 02:20, and an operator disconnects the disk at 03:00. At 12:00, that recovery point is 12 hours old. A recent disconnection has not made the data newer.
 

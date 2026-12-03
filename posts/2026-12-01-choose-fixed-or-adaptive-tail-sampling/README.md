@@ -47,7 +47,7 @@ export COLLECTOR=/absolute/path/to/otelcol-contrib
 "$COLLECTOR" components
 ```
 
-The tested 0.166.0 binary lists `adaptive_tail_sampling`. Use a fresh disposable directory for each run; the file exporter can otherwise append old results.
+The tested 0.166.0 binary lists `adaptive_tail_sampling`. Use a fresh disposable directory and a restarted Collector for each run; the file exporter truncates on startup by default (`append: false` without `rotation`), but sending another probe to the same running Collector appends to the open output files.
 
 Save this as `collector.yaml`. The two pipelines receive the same input. The later keep-all fallback is deliberately generous so you can see whether it rescues a rejected trace; this is a semantics test, not a production sampling recommendation.
 

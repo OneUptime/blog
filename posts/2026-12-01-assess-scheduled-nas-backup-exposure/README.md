@@ -23,7 +23,7 @@ The [NIST-hosted air-gap definition](https://csrc.nist.gov/glossary/term/air_gap
 
 A failed ping or TCP connection cannot establish physical disconnection. It can also mean filtering, a stopped service, a routing problem, or a failed monitoring agent.
 
-Check the exact model and firmware. For example, [Synology documents Wake on LAN](https://kb.synology.com/en-ro/DSM/tutorial/Which_Synology_DiskStation_supports_WOL_Wake_on_LAN) for supported models after an orderly shutdown while power remains connected. That behavior should be included in the assessment when enabled; it is not a claim about every NAS.
+Check the exact model and firmware. For example, [Synology documents Wake on LAN](https://kb.synology.com/en-global/DSM/tutorial/Which_Synology_DiskStation_supports_WOL_Wake_on_LAN) for supported models after an orderly shutdown while power remains connected. That behavior should be included in the assessment when enabled; it is not a claim about every NAS.
 
 ## Map reachability and authority separately
 
@@ -43,7 +43,7 @@ Then examine each identity's effective authority: create a backup, read old back
 
 Separate routine ingestion from retention administration where the product supports it. Verify that any append-only or immutable setting covers the relevant objects and cannot be bypassed by the routine backup identity. Test permission boundaries with disposable data, not the only recovery copy.
 
-The joint [CISA/FBI StopRansomware guide](https://www.ic3.gov/CSA/2023/231019.pdf) explains why this matters: attackers target accessible backups, stored credentials, and unpatched backup systems. A short connection window does not remove those access paths while the NAS is running.
+The joint [CISA, FBI, NSA, and MS-ISAC StopRansomware guide](https://www.ic3.gov/CSA/2023/231019.pdf) explains why this matters: attackers target accessible backups, stored credentials, and unpatched backup systems. A short connection window does not remove those access paths while the NAS is running.
 
 ## Measure the complete operating cycle
 

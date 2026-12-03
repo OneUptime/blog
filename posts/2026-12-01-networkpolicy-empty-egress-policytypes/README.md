@@ -158,7 +158,7 @@ kubectl -n policy-empty-lab get networkpolicy outbound-test -o yaml
 probe || true
 ```
 
-After the CNI processes the change, fresh TCP connections should fail. `|| true` lets an interactive shell continue after this expected failure; read the probe's printed result. Policy propagation is asynchronous, and established connections have implementation-dependent behavior. Repeat fresh probes and use your CNI's enforcement diagnostics if results do not settle. These limitations are documented under [Pod lifecycle and existing connections](https://kubernetes.io/docs/concepts/services-networking/network-policies/#pod-lifecycle).
+After the CNI processes the change, fresh TCP connections should fail. `|| true` lets an interactive shell continue after this expected failure; read the probe's printed result. Policy propagation is asynchronous, and established connections have implementation-dependent behavior. Repeat fresh probes and use your CNI's enforcement diagnostics if results do not settle. These limitations are documented under [Pod lifecycle](https://kubernetes.io/docs/concepts/services-networking/network-policies/#pod-lifecycle) and [NetworkPolicy's impact on existing connections](https://kubernetes.io/docs/concepts/services-networking/network-policies/#networkpolicy-s-impact-on-existing-connections).
 
 Finally, test the difference between an empty list and an empty rule:
 

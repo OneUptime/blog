@@ -22,7 +22,7 @@ Google explicitly documents different Pod matching behavior for its two network-
 | GKE Dataplane V2 | No; use Pod or namespace selectors to allow Pod traffic |
 | Upstream Cilium defaults | Intra-cluster Pod and node IPs are excluded by default; configuration can change this |
 
-The GKE distinction comes from its [Pod IP range guidance](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/network-policy#inclusion_of_pod_ip_ranges_in_ipblock_rules). It is a reason to retest policies during a data-plane migration.
+The GKE distinction comes from its [Pod IP range guidance](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/network-policy#ipblock-pod-ips). It is a reason to retest policies during a data-plane migration.
 
 Cilium's current documentation also describes `policyCIDRMatchMode`: `pods` and `nodes` enable matching for those respective identity classes. Enabling node matching does not imply enabling Pod matching. Check the documentation and effective configuration for your installed release; managed GKE behavior should be read from GKE's own documentation. See [Cilium NetworkPolicy support](https://docs.cilium.io/en/stable/network/kubernetes/policy/).
 

@@ -8,11 +8,11 @@ Description: Debug NetworkPolicy port mismatches by tracing Service ports to bac
 
 Your Service listens on port `80`, forwards to port `8080`, and worked until you added a NetworkPolicy allowing port `80`. The application still listens on `8080`; an ingress policy selecting its Pods must allow that backend port.
 
-For ordinary Pod ingress, match the destination Pod's listening port—the number resolved from the Service's `targetPort`. For egress through Service IPs, also check your network plugin's translation and enforcement behavior. Copying the client-facing port into every policy is not a reliable rule.
+For ordinary Pod ingress, match the destination Pod's listening port - the number resolved from the Service's `targetPort`. For egress through Service IPs, also check your network plugin's translation and enforcement behavior. Copying the client-facing port into every policy is not a reliable rule.
 
 ## Trace the port mapping
 
-Kubernetes Services can map one port to another, and `targetPort` can name a port declared by a container. See the [Service port definitions](https://kubernetes.io/docs/concepts/services-networking/service/#port-definitions).
+Kubernetes Services can map one port to another, and `targetPort` can name a port declared by a container. See the [Service port definitions](https://kubernetes.io/docs/concepts/services-networking/service/#field-spec-ports).
 
 ```mermaid
 flowchart LR

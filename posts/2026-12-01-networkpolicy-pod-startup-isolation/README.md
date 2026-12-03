@@ -31,7 +31,7 @@ sequenceDiagram
 
 Provision namespace policies before admitting workloads, and use the network implementation's documented mechanism for denying traffic during initialization. Resource ordering reduces one race; it does not turn API acceptance into an enforcement acknowledgment.
 
-Readiness is not an outbound firewall. Even `PodReadyToStartContainers` describes sandbox and network setup, not acknowledgment that every desired NetworkPolicy has converged. See [Pod lifecycle conditions](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-network-readiness).
+Readiness is not an outbound firewall. Even `PodReadyToStartContainers` describes sandbox and network setup, not acknowledgment that every desired NetworkPolicy has converged. See [Pod readiness to start containers](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-ready-to-start-containers).
 
 ## Configure the actual implementation
 
@@ -50,11 +50,11 @@ env:
     value: "strict"
 ```
 
-Network-policy enforcement must also be enabled; the EKS add-on configuration uses `"enableNetworkPolicy": "true"`. Persist both settings through your installation's supported add-on or infrastructure configuration. This is a node-agent rollout, not a namespace-local toggle. AWS documents the configuration in [policy enforcement at Pod startup](https://docs.aws.amazon.com/eks/latest/userguide/cni-network-policy-configure.html#network-policy-enforcing-mode).
+Network-policy enforcement must also be enabled; the EKS add-on configuration uses `"enableNetworkPolicy": "true"`. Persist both settings through your installation's supported add-on or infrastructure configuration. This is a node-agent rollout, not a namespace-local toggle. AWS documents the configuration in [policy enforcement at Pod startup](https://docs.aws.amazon.com/eks/latest/userguide/cni-network-policy-configure.html#cni-network-policy-configure-policy).
 
 Before that rollout, install and validate policies allowing required DNS and bootstrap traffic, including CoreDNS's own dependencies. Account for the actual resolver path, API access where needed, and application dependencies. AWS excludes host-network Pods from this startup default deny. Do not confuse this variable with `POD_SECURITY_GROUP_ENFORCING_MODE`, which configures a [different security-groups feature](https://docs.aws.amazon.com/eks/latest/best-practices/sgpp.html).
 
-Scope matters: the VPC CNI policy feature applies to supported EC2 Linux configurations, not Fargate or Windows. AWS also warns that standalone Pods without controller ownership may have unreliable enforcement. Use controller-managed test workloads and check the current [AWS prerequisites and limitations](https://docs.aws.amazon.com/eks/latest/userguide/cni-network-policy.html#network-policy-considerations). Other CNIs require their own documented startup controls.
+Scope matters: the VPC CNI policy feature applies to supported EC2 Linux configurations, not Fargate or Windows. AWS also documents that the VPC CNI network policy agent groups Pods on the same node by namespace and the name prefix before the last hyphen (`-`), so directly created standalone Pods with overlapping prefixes can share rules unexpectedly unless each prefix is unique or workloads are controller-managed. Use controller-managed test workloads and check the current [AWS prerequisites](https://docs.aws.amazon.com/eks/latest/userguide/cni-network-policy-configure.html#cni-network-policy-prereqs) and [considerations](https://docs.aws.amazon.com/eks/latest/userguide/cni-network-policy.html#cni-network-policy-considerations). Other CNIs require their own documented startup controls.
 
 ## Test from an init container
 

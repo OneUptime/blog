@@ -142,7 +142,7 @@ If it stays Pending, inspect its scheduling events. Adding a pod request can leg
 
 ## Include startup requirements and runtime overhead
 
-The easy arithmetic above deliberately uses ordinary containers only. Without pod-level overrides, regular init containers contribute through the maximum of the startup requirement and the sum of application-container requirements. Restartable init containers, used as native sidecars, need additional accounting because they overlap with later containers. Follow the [init-container resource rules](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/#resource-requests-and-limits) and [sidecar accounting](https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#resource-requests-and-limits), rather than summing every container listed in the manifest.
+The easy arithmetic above deliberately uses ordinary containers only. Without pod-level overrides, regular init containers contribute through the maximum of the startup requirement and the sum of application-container requirements. Restartable init containers, used as native sidecars, need additional accounting because they overlap with later containers. Follow the [init-container resource rules](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/#resource-sharing-within-containers) and [sidecar accounting](https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#resource-sharing-within-containers), rather than summing every container listed in the manifest.
 
 An explicit pod request must still accommodate that effective container requirement. For example, an init container requesting `1500m` cannot fit inside a `1`-CPU pod request simply because the application later requests only `500m`.
 

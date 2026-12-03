@@ -174,7 +174,7 @@ Allow up to ten seconds for export, then stop the Collector and capture server w
 
 ## Decode the captured attributes before asserting equality
 
-Save `compare.py` and run it. This comparator intentionally supports only the string attributes used by the fixture. It rejects unsupported value shapes and duplicate profile IDs rather than silently losing them.
+Save `compare.py` and run it. This comparator intentionally supports only the string attributes used by the fixture. It rejects conflicting `key`/`keyStrindex` fields, unsupported value shapes, and duplicate profile IDs rather than silently losing them.
 
 ```python
 import json
@@ -190,7 +190,10 @@ def snapshot(documents):
         def attributes(entries):
             decoded = {}
             for entry in entries:
-                key = entry.get('key') or lookup(entry.get('keyStrindex', 0))
+                literal_key = entry.get('key', '')
+                key_index = entry.get('keyStrindex', 0)
+                assert not (literal_key and key_index), 'Conflicting key and keyStrindex'
+                key = literal_key if literal_key else lookup(key_index)
                 value = entry['value']
                 assert set(value) in ({'stringValue'}, {'stringValueStrindex'})
                 text = (value['stringValue'] if 'stringValue' in value

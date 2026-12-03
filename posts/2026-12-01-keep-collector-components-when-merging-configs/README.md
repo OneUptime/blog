@@ -14,7 +14,7 @@ Multiple Collector configuration files merge into one configuration. Component d
 
 The [configuration resolver](https://github.com/open-telemetry/opentelemetry-collector/blob/v0.166.0/confmap/resolver.go) processes configuration URIs in the supplied order. Maps combine recursively; later conflicting values take precedence. By default, a later list replaces the earlier list at the same path.
 
-Defining a processor or exporter does not activate it. The [service configuration](https://opentelemetry.io/docs/collector/configuration/#service-section) determines which components participate in each pipeline.
+Defining a processor or exporter does not activate it. The [service configuration](https://opentelemetry.io/docs/collector/configuration/#service) determines which components participate in each pipeline.
 
 ```mermaid
 flowchart LR
