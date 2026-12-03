@@ -838832,5 +838832,18 @@
       "SRE"
     ],
     "post": "2026-12-03-derive-slo-burn-rate-thresholds"
+  },
+  {
+    "title": "How to Investigate OpAMP Configs Stuck in APPLYING After a Supervisor Restart",
+    "description": "Debug OpenTelemetry OpAMP configurations stuck in APPLYING after a Supervisor restart, inspect persistent_state.yaml, recover live agents, and verify the v0.166.0 fix.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "Supervisor",
+      "Troubleshooting",
+      "Observability"
+    ],
+    "post": "2026-12-03-opamp-config-stuck-applying-supervisor-restart"
   }
 ]

@@ -11085,10 +11085,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52299) · [Documentation](https://github.com/open-telemetry/opamp-spec/blob/main/specification.md).
 
-8. How to Investigate OpAMP Configurations Stuck in APPLYING After a Supervisor Restart
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52300) · [Documentation](https://github.com/open-telemetry/opamp-spec/blob/main/specification.md).
-
 9. How to Diagnose OpAMP Supervisor Startup Panics from Empty Persistent State Files
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52720) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/README.md).
