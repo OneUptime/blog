@@ -839083,5 +839083,18 @@
       "Observability"
     ],
     "post": "2026-12-03-opamp-preserve-tls-server-verification"
+  },
+  {
+    "title": "How to Keep .NET OTLP Destinations from Sharing Named Exporter Options",
+    "description": "Stop multiple .NET OTLP exporters from overwriting endpoints or leaking headers by isolating named OtlpExporterOptions per destination and signal.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      ".NET",
+      "C#",
+      "Observability"
+    ],
+    "post": "2026-12-03-isolate-dotnet-otlp-named-exporter-options"
   }
 ]

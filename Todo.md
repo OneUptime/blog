@@ -11660,10 +11660,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## OTLP Exporters
 
-3. How to Keep Separate .NET OTLP Destinations from Sharing the Same Named Exporter Options
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-dotnet/discussions/6002) · [Source 2](https://github.com/open-telemetry/opentelemetry-dotnet/discussions/5236) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
-
 4. How to Diagnose OTLP HTTP Export Failures Caused by Async-Only .NET DelegatingHandlers
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/issues/7299) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
