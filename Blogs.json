@@ -838700,5 +838700,18 @@
       "Latency"
     ],
     "post": "2026-12-02-blackbox-redirect-availability-latency"
+  },
+  {
+    "title": "How to Debug an OpAMP Supervisor Bootstrap Timeout Before the Collector Connects",
+    "description": "Find out why the OpAMP Supervisor says the Collector never connected during bootstrap, read the right log file, and fix the cause in minutes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "Supervisor",
+      "Collector",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-03-opamp-supervisor-bootstrap-timeout"
   }
 ]

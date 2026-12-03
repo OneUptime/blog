@@ -11079,10 +11079,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension are alpha components. Verify release-specific support when drafting.
 
-1. How to Diagnose an OpAMP Supervisor Bootstrap Timeout Before the Collector Connects
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/44913) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/specification/README.md).
-
 2. How to Keep Local Compliance Settings from Being Overwritten by OpAMP Remote Configuration
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/32048) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/39963) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/specification/README.md).
