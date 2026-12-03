@@ -839177,5 +839177,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-03-diagnose-zarf-image-pulls-blocked-nodeport"
+  },
+  {
+    "title": "How to Diagnose .NET OTLP HTTP Export Failures From Async DelegatingHandlers",
+    "description": "Diagnose silent .NET OTLP HTTP export failures caused by synchronous HttpClient.Send calls hitting async-only DelegatingHandlers, and fix them cleanly.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      ".NET",
+      "HttpClient",
+      "Observability",
+      "Debugging"
+    ],
+    "post": "2026-12-03-diagnose-dotnet-otlp-http-async-delegatinghandler"
   }
 ]

@@ -11649,10 +11649,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## OTLP Exporters
 
-4. How to Diagnose OTLP HTTP Export Failures Caused by Async-Only .NET DelegatingHandlers
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/issues/7299) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
-
 5. How to Restore OTLP HTTP Request Diagnostics After .NET Adds Exporter-Specific Logging Filters
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/issues/7299) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/RELEASENOTES.md).
