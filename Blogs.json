@@ -839003,5 +839003,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-03-fix-dotnet-useotlpexporter-addotlpexporter-notsupportedexception"
+  },
+  {
+    "title": "How to Fix Ignored Signal-Specific OTLP Environment Variables in .NET",
+    "description": "Learn why OpenTelemetry .NET ignores signal-specific OTLP environment variables with AddOtlpExporter and how to fix it with UseOtlpExporter or manual configuration.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      ".NET",
+      "C#",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-03-fix-ignored-otlp-signal-variables-dotnet"
   }
 ]

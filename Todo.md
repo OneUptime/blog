@@ -11665,10 +11665,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## OTLP Exporters
 
-1. How to Fix Ignored Signal-Specific OTLP Environment Variables in Manually Configured .NET SDKs
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-dotnet/issues/4154) · [Source 2](https://github.com/open-telemetry/opentelemetry-dotnet/discussions/5236) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
-
 3. How to Keep Separate .NET OTLP Destinations from Sharing the Same Named Exporter Options
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-dotnet/discussions/6002) · [Source 2](https://github.com/open-telemetry/opentelemetry-dotnet/discussions/5236) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
