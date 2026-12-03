@@ -838977,5 +838977,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-03-zarf-registry-crashloopbackoff-amd64-arm64"
+  },
+  {
+    "title": "How to Name Prometheus Recording Rules with `level:metric:operations`",
+    "description": "Use Prometheus's level:metric:operations naming convention for counters, ratios, histograms, and federated rules, and enforce it with promtool and a Python linter.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "Recording Rules",
+      "Naming Convention",
+      "Observability"
+    ],
+    "post": "2026-12-03-prometheus-recording-rule-naming-convention"
   }
 ]
