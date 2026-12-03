@@ -838752,5 +838752,18 @@
       "Observability"
     ],
     "post": "2026-12-03-opamp-collector-first-boot-outage-fallback"
+  },
+  {
+    "title": "How to Preserve OpAMP Collector Identity and Cached Config Across Pod Restarts",
+    "description": "Persist the OpAMP Supervisor storage directory across Kubernetes pod restarts to keep collector identity, avoid ghost agents, and boot from cached remote config.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "OpenTelemetry Collector",
+      "Kubernetes",
+      "Persistence"
+    ],
+    "post": "2026-12-03-opamp-persist-identity-cached-config"
   }
 ]
