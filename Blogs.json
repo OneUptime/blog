@@ -838726,5 +838726,18 @@
       "Observability"
     ],
     "post": "2026-12-03-opamp-local-compliance-config-precedence"
+  },
+  {
+    "title": "How to Keep the OpAMP Extension When Adding Collector Extensions Locally",
+    "description": "Add health_check, pprof and auth extensions in a local file under the OpAMP Supervisor without losing or hijacking the injected opamp extension.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "OpenTelemetry Collector",
+      "Configuration",
+      "Observability"
+    ],
+    "post": "2026-12-03-opamp-keep-extension-local-extensions"
   }
 ]
