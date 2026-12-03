@@ -127,7 +127,7 @@ Use this decision flow to choose the right connector wiring without fighting the
 ```mermaid
 flowchart TD
     Q1{"Crossing input and output signals (e.g. logs -> traces)?"}
-    Q1 -- Yes --> A1["Not supported by routingconnector; use a cross-signal connector (count, spanmetrics)"]
+    Q1 -- Yes --> A1["Not supported by routingconnector; use a cross-signal connector (count, span_metrics)"]
     Q1 -- No --> Q2{"Routing multiple signals (traces, metrics, logs)?"}
     Q2 -- Yes --> A2["Split into routing/traces, routing/metrics, routing/logs; share resource/otelcol OTTL via YAML anchors"]
     Q2 -- No --> Q3{"Multiple ingress pipelines of the SAME signal with identical rules?"}

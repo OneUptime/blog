@@ -6,7 +6,7 @@ Tags: OpenTelemetry, OpenTelemetry Collector, Logging, Sampling, Troubleshooting
 
 Description: Diagnose silent missing_randomness log drops and fail-open spikes in the alpha OpenTelemetry Collector probabilistic sampler using internal metrics and debug logs.
 
-You roll out `probabilistic_sampler` in an OpenTelemetry Collector logs pipeline to trim ingestion volume to 20%. Dashboard volume falls more than expected, a couple of batch workers stop emitting logs altogether, and the Collector's own stdout shows zero warnings and zero errors. Or the opposite happens: someone sets `fail_closed: false` to stop drops, and log volume jumps to 60% of raw traffic instead of 20%.
+You roll out `probabilistic_sampler` in an OpenTelemetry Collector logs pipeline to trim ingestion volume to 20%. Dashboard volume falls more than expected, a couple of batch workers stop emitting logs altogether, and the Collector's own logs show zero warnings and zero errors. Or the opposite happens: someone sets `fail_closed: false` to stop drops, and log volume jumps to 60% of raw traffic instead of 20%.
 
 In OpenTelemetry Collector Contrib [`v0.166.0`](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/probabilisticsamplerprocessor/metadata.yaml), the `probabilistic_sampler` processor is `beta` for traces and `alpha` for logs. When it cannot obtain valid randomness for a log record, it tags the decision with `policy="missing_randomness"` and refuses the record silently by default.
 
@@ -268,10 +268,9 @@ connectors:
 processors:
   filter/missing_rnd_tap:
     error_mode: ignore
-    logs:
-      log_record:
-        # Filter drops matching records; keep only traceless logs for inspection.
-        - log.trace_id.string != "00000000000000000000000000000000"
+    log_conditions:
+      # Filter drops matching records; keep only traceless logs for inspection.
+      - log.trace_id.string != "00000000000000000000000000000000"
 
 exporters:
   prometheus/diag:

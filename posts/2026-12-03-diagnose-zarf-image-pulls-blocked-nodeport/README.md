@@ -21,7 +21,7 @@ On clusters with strict host firewalls, blocked CNI overlays, or default-deny `N
 
 Zarf's default internal registry relies on **localhost NodePort routing** (`127.0.0.1:31999`). As maintainers confirmed in [Zarf Discussion #4761](https://github.com/zarf-dev/zarf/discussions/4761), `kube-proxy` in `nftables` mode and restrictive CNIs can block NodePort loopback access, requiring either Zarf's [registry proxy mode](https://docs.zarf.dev/ref/init-package/#proxy-mode-alpha), adjusted NodePort/firewall rules, or an external private registry.
 
-> **Verification scope:** All Zarf `v1.0.1` CLI help outputs, flag validation checks, `zarf tools download-init -a amd64`, `zarf package inspect definition`, `zarf package inspect manifests --no-color`, `helm template` renders for proxy mode, and Go source/Helm chart references below were verified offline (`KUBECONFIG=/dev/null`) against `zarf` `v1.0.1`, the official `v1beta1` init package (`oci://ghcr.io/zarf-dev/packages/v1beta1/init:v1.0.1`), and the pinned `v1.0.1` source tree. Live cluster commands (`kubectl`, `crictl`, `curl`, `nft`, `iptables`, `cilium`, and live `zarf init` runs) were not executed against a live Kubernetes cluster; their expected outputs reflect standard Kubernetes, containerd, and kube-proxy behavior.
+> **Verification scope:** All Zarf `v1.0.1` CLI help outputs, flag validation checks, `zarf tools download-init -a amd64`, `zarf package inspect definition`, `zarf package inspect manifests --no-color`, `helm template` renders for proxy mode, and Go source/Helm chart references below were verified offline (`KUBECONFIG=/dev/null`) against `zarf` `v1.0.1`, the official `v1beta1` init package (`oci://ghcr.io/zarf-dev/packages/v1beta1/init:v1.0.1`), and the pinned `v1.0.1` source tree. Live cluster commands (`kubectl`, `crictl`, `curl`, `nft`, `iptables`, `cilium-dbg`, and live `zarf init` runs) were not executed against a live Kubernetes cluster; their expected outputs reflect standard Kubernetes, containerd, and kube-proxy behavior.
 
 ## Why Zarf pushes succeed while kubelet pulls fail
 
@@ -185,7 +185,7 @@ sysctl net.ipv4.conf.all.route_localnet
 sudo iptables -t nat -S KUBE-NODEPORTS | grep 31999
 
 # Cilium kube-proxy replacement and service map
-kubectl -n kube-system exec ds/cilium -- cilium-dbg status --verbose | grep -E "KubeProxyReplacement|Host Firewall|Socket LB"
+kubectl -n kube-system exec ds/cilium -- cilium-dbg status --verbose | grep -E "KubeProxyReplacement|Host firewall|Socket LB"
 kubectl -n kube-system exec ds/cilium -- cilium-dbg service list | grep 31999
 
 # Restrictive NetworkPolicies in namespace zarf
@@ -372,7 +372,7 @@ kubectl -n zarf get secret zarf-state -o jsonpath='{.data.state}' | base64 -d \
   | jq '{ipFamily, registryInfo: {registryMode: .registryInfo.registryMode, address: .registryInfo.address, port: .registryInfo.port, mtlsStrategy: .registryInfo.mtlsStrategy}}'
 kubectl -n zarf get svc zarf-docker-registry
 kubectl -n zarf get daemonset zarf-registry-proxy zarf-injector
-kubectl -n monitoring get pods -o custom-columns=NAME:.metadata.name,NODE:.spec.nodeName,STATUS:.status.phase,IMAGE:.spec.containers[0].image
+kubectl -n monitoring get pods -o 'custom-columns=NAME:.metadata.name,NODE:.spec.nodeName,STATUS:.status.phase,IMAGE:.spec.containers[0].image'
 ```
 
 Expected output after switching to proxy mode:

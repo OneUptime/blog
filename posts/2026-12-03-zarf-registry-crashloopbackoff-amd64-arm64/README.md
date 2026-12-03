@@ -416,7 +416,7 @@ When deploying a self-hosted [OneUptime air-gapped installation](https://oneupti
 - [Zarf Init Package Reference](https://docs.zarf.dev/ref/init-package/)
 - [Zarf Deploy Reference](https://docs.zarf.dev/ref/deploy/)
 - [Zarf `zarf init` Command Reference](https://docs.zarf.dev/commands/zarf_init/)
-- [GitHub Discussion #3759: `zarf init` on mixed ARM and AMD cluster](https://github.com/zarf-dev/zarf/discussions/3759)
+- [GitHub Discussion #3759: `zarf init` into existing multi-architecture cluster](https://github.com/zarf-dev/zarf/discussions/3759)
 - [GitHub Issue #3817: Support `zarf init` into existing multi-architecture clusters](https://github.com/zarf-dev/zarf/issues/3817)
 - [GitHub PR #4565: Add `nodeSelector` to Zarf agent and registry charts](https://github.com/zarf-dev/zarf/pull/4565)
 - [Zarf `v1.0.1` Source: `src/pkg/cluster/injector.go`](https://github.com/zarf-dev/zarf/blob/v1.0.1/src/pkg/cluster/injector.go)

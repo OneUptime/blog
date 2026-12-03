@@ -226,8 +226,8 @@ flowchart LR
     Multi -->|"No"| Hosted{"Using ASP.NET Core or Generic Host DI?"}
     Hosted -->|"Yes"| UseDi["Fix 1: services.AddOpenTelemetry().UseOtlpExporter()"]
     Hosted -->|"No"| OwnDi{"Already managing your own ServiceCollection?"}
-    OwnDi -->|"No"| SdkCreate["Fix 2a: OpenTelemetrySdk.Create(...).UseOtlpExporter()"]
-    OwnDi -->|"Yes"| LightDi["Fix 2b: ServiceCollection + AddLogging + UseOtlpExporter()"]
+    OwnDi -->|"No"| SdkCreate["Option 2A: OpenTelemetrySdk.Create(...) with UseOtlpExporter()"]
+    OwnDi -->|"Yes"| LightDi["Option 2B: ServiceCollection + AddLogging + UseOtlpExporter()"]
 ```
 
 ### Fix 1: Switch to `UseOtlpExporter()` in hosted DI apps (Recommended)
@@ -248,7 +248,7 @@ builder.Services.AddOpenTelemetry()
     .WithMetrics(metrics => metrics
         .AddMeter("OneUptime.Checkout")
         .AddAspNetCoreInstrumentation())
-    .WithLogging()
+    .WithLogging() // Optional (1.9.0+); UseOtlpExporter() enables logging automatically
     .UseOtlpExporter();
 ```
 
@@ -352,7 +352,7 @@ services.AddLogging();
 services.AddOpenTelemetry()
     .WithTracing(t => t.AddSource("OneUptime.Cli"))
     .WithMetrics(m => m.AddMeter("OneUptime.Cli"))
-    .WithLogging()
+    .WithLogging() // Optional (1.9.0+); UseOtlpExporter() enables logging automatically
     .UseOtlpExporter();
 
 using var serviceProvider = services.BuildServiceProvider();
@@ -484,9 +484,9 @@ Because `OtlpExporterOptions.Endpoint` is bound directly here, include the full 
 | Pattern | Requires Host / DI | Reads `OTEL_EXPORTER_OTLP_<SIGNAL>_*` natively | Supports multiple OTLP exporters | Minimum OpenTelemetry .NET version |
 | --- | --- | --- | --- | --- |
 | `services.AddOpenTelemetry().UseOtlpExporter()` | `IServiceCollection` + `OpenTelemetry.Extensions.Hosting` | Yes | No (`NotSupportedException`) | `1.8.0` (`1.18.0` for `Configure<OtlpExporterOptions>`) |
-| `OpenTelemetrySdk.Create(...).UseOtlpExporter()` | No | Yes (all signals) | No | `1.10.0` |
-| `Sdk.Create*` + `AddOtlpExporter` + override helper | No | Yes (via helper) | Yes | Any `1.x` |
-| Named `AddOtlpExporter("name", ...)` | `IServiceCollection` | No (binds config sections) | Yes | Any `1.x` |
+| `OpenTelemetrySdk.Create(b => b.UseOtlpExporter())` | No | Yes (all signals) | No | `1.10.0` |
+| `Sdk.Create*` + `AddOtlpExporter` + override helper | No | Yes (via helper) | Yes | `1.4.0+` (`1.7.0+` for logs `IConfiguration`, `1.16.0+` for `Compression`) |
+| Named `AddOtlpExporter("name", ...)` | `IServiceCollection` | No (binds config sections) | Yes | `1.4.0+` (`1.7.0+` for `OpenTelemetryLoggerOptions`, `1.9.0+` for `WithLogging`) |
 
 ## Routing .NET signals to OneUptime
 

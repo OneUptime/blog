@@ -147,7 +147,7 @@ if settings.Certificate != nil {
 }
 ```
 
-Clearing `CertFile`, `KeyFile`, and `TPMConfig` is required because `configtls` rejects configurations that specify both a file path (`cert_file`) and inline PEM (`cert_pem`) at the same time.
+Clearing `CertFile` and `KeyFile` is required because `configtls` rejects configurations that specify both a file path (`cert_file` or `key_file`) and inline PEM (`cert_pem` or `key_pem`) at the same time; clearing `TPMConfig` prevents `configtls` from trying to load an offered PEM key through the TPM.
 
 ```mermaid
 flowchart TD

@@ -26,7 +26,7 @@ processors:
       - key: http.request.header.authorization
         action: delete
 exporters:
-  otlphttp:
+  otlp_http:
     endpoint: https://otlp.approved.example.com:4318
     tls:
       insecure: false
@@ -65,7 +65,7 @@ processors:
 exporters:
   debug:
     verbosity: detailed
-  otlphttp:
+  otlp_http:
     endpoint: http://collector-gateway.dev.internal:4318
     tls:
       insecure: true
@@ -81,7 +81,7 @@ The `debug` exporter is in the pipeline so you can see the spans in the Collecto
 
 ```text
 exporters:
-    otlphttp:
+    otlp_http:
         endpoint: http://collector-gateway.dev.internal:4318
         tls:
             insecure: true
@@ -126,7 +126,7 @@ flowchart TD
     D --> E["effective.yaml"]
 ```
 
-Your compliance file sits below the remote config, so every key the remote config also sets gets replaced. That is why the processor list and the exporter endpoint changed.
+Your compliance file is merged before the remote config, so every key the remote config also sets gets replaced. That is why the processor list and the exporter endpoint changed.
 
 GitHub issue [#39963](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/39963) records how this design came about. Local `config_files` were first merged last, so they were final and could not be overridden. People also wanted local files as a low-priority "base layer", and the maintainers settled on making the order of `config_files` decide precedence, with the special entries marking where each Supervisor-generated part goes. That gives you both options, but you only get "local wins" if you list the special entries yourself.
 
@@ -171,7 +171,7 @@ With the same remote config as before, `effective.yaml` now shows the compliance
 
 ```text
 exporters:
-    otlphttp:
+    otlp_http:
         endpoint: https://otlp.approved.example.com:4318
         tls:
             insecure: false
@@ -239,13 +239,19 @@ processors:
         action: delete
 
 exporters:
-  otlphttp:
+  otlp_http:
     # Approved destination only, TLS required.
     endpoint: https://oneuptime.com/otlp
+    # Clear per-signal overrides so a remote config cannot bypass endpoint.
+    traces_endpoint: ""
+    logs_endpoint: ""
+    metrics_endpoint: ""
+    profiles_endpoint: ""
     headers:
       x-oneuptime-token: ${env:ONEUPTIME_TOKEN}
     tls:
       insecure: false
+      insecure_skip_verify: false
 
 service:
   pipelines:
@@ -322,7 +328,7 @@ sequenceDiagram
 
 You can't fully lock the config down from the local side, so check the result. The Supervisor writes the merged config to `<storage::directory>/effective.yaml` (default `/var/lib/otelcol/supervisor` on Linux and macOS). It also reports the effective config to the server, because `reports_effective_config` defaults to `true`.
 
-This script checks the rules that the merge cannot enforce on its own. It needs PyYAML (`pip install pyyaml`). Keep its scope in mind: it only checks `traces` and `logs` pipelines, and it only checks the endpoint of exporters whose type is `otlp` or `otlphttp`. A remote config that adds a different exporter type (`kafka`, `file`, a vendor exporter, or even `debug`) passes unchecked, so add an allowlist of exporter types or extend the endpoint check for your environment:
+This script checks the rules that the merge cannot enforce on its own. It needs PyYAML (`pip install pyyaml`). Keep its scope in mind: it only checks `traces` and `logs` pipelines, and it only checks the endpoints and TLS flags of OTLP exporters (`otlp_grpc`, `otlp_http`, and their deprecated aliases `otlp` and `otlphttp`). A remote config that adds a different exporter type (`kafka`, `file`, a vendor exporter, or even `debug`) passes unchecked, so add an allowlist of exporter types or extend the endpoint check for your environment:
 
 ```python
 #!/usr/bin/env python3
@@ -332,10 +338,12 @@ import yaml
 
 REQUIRED_PROCESSOR = "attributes/compliance"
 APPROVED_ENDPOINTS = {"https://oneuptime.com/otlp"}
+OTLP_EXPORTER_TYPES = ("otlp_grpc", "otlp_http", "otlp", "otlphttp")
+SIGNAL_ENDPOINT_KEYS = ("traces_endpoint", "logs_endpoint", "metrics_endpoint", "profiles_endpoint")
 
 path = sys.argv[1] if len(sys.argv) > 1 else "/var/lib/otelcol/supervisor/effective.yaml"
 with open(path) as f:
-    cfg = yaml.safe_load(f)
+    cfg = yaml.safe_load(f) or {}
 
 problems = []
 
@@ -347,14 +355,21 @@ elif proc.get("include") or proc.get("exclude"):
 
 pipelines = (cfg.get("service") or {}).get("pipelines") or {}
 for name, p in pipelines.items():
-    if name.split("/")[0] in ("traces", "logs") and REQUIRED_PROCESSOR not in (p.get("processors") or []):
+    if name.split("/")[0] in ("traces", "logs") and REQUIRED_PROCESSOR not in ((p or {}).get("processors") or []):
         problems.append(f"pipeline {name} does not run {REQUIRED_PROCESSOR}")
 
 for name, exp in (cfg.get("exporters") or {}).items():
-    if name.split("/")[0] in ("otlp", "otlphttp"):
-        endpoint = (exp or {}).get("endpoint")
+    if name.split("/")[0] in OTLP_EXPORTER_TYPES:
+        exp = exp or {}
+        endpoint = exp.get("endpoint")
         if endpoint not in APPROVED_ENDPOINTS:
             problems.append(f"exporter {name} sends to unapproved endpoint {endpoint}")
+        for key in SIGNAL_ENDPOINT_KEYS:
+            if exp.get(key):
+                problems.append(f"exporter {name} sets unapproved {key} {exp[key]}")
+        tls = exp.get("tls") or {}
+        if tls.get("insecure") or tls.get("insecure_skip_verify"):
+            problems.append(f"exporter {name} disables TLS or certificate verification")
 
 if problems:
     print("COMPLIANCE CHECK FAILED")
@@ -387,7 +402,7 @@ Run it from a systemd timer or your config management tool on each host, and run
 
 All the output above came from a local run on v0.166.0:
 
-1. Download `opampsupervisor_0.166.0_<os>_<arch>` and `otelcol-contrib_0.166.0` from the [opentelemetry-collector-releases](https://github.com/open-telemetry/opentelemetry-collector-releases/releases) page.
+1. Download `opampsupervisor_0.166.0_<os>_<arch>` (from the `cmd/opampsupervisor/v0.166.0` release) and `otelcol-contrib_0.166.0` (from the `v0.166.0` release) from the [opentelemetry-collector-releases](https://github.com/open-telemetry/opentelemetry-collector-releases/releases) page.
 2. Run any OpAMP server that can push a remote config. A small Go program using [opamp-go](https://github.com/open-telemetry/opamp-go) v0.25.0, which returns a fixed YAML body in `ServerToAgent.RemoteConfig`, is enough.
 3. Point `server::endpoint` at your local server (for example `ws://127.0.0.1:4320/v1/opamp`), set `storage::directory` to a local folder, and start the Supervisor with `./opampsupervisor --config supervisor.yaml`. Then read `effective.yaml` in that storage folder.
 4. Send a span with a `user.email` attribute to the OTLP HTTP receiver and look at `agent.log` in the same storage folder:

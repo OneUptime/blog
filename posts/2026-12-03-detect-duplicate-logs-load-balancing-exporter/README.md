@@ -228,7 +228,7 @@ otelcol_loadbalancer_backend_outcome{endpoint="backend-3:4317",success="false"} 
 otelcol_loadbalancer_backend_outcome{endpoint="backend-3:4317",success="true"} 1
 ```
 
-**Scenario 3 (Tier 2 `queue_size: 2`, Tier 1 `queue_size: 2`, 7 batches at 150ms spacing):** Batches 1 through 4 are coalesced by Tier 1 `sending_queue.batch` into 2 batched exports that silently fill `backend-3`'s 2-slot queue (`1.0x` on healthy backends, `144` reported sent, `backend-3` `success="true": 2`, zero errors). Batches 5 and 6 then fail with `sending queue is full` (`error_type="_OTHER"`), triggering 4 Tier 1 attempts each (`4.0x` copies on healthy backends, adding 8 outcomes for a total of 10 on each healthy sibling), while batch 7 overflows Tier 1's queue (`otelcol_exporter_enqueue_failed_log_records = 36`):
+**Scenario 3 (Tier 2 `queue_size: 2`, Tier 1 `queue_size: 2`, `max_elapsed_time: 3s`, 7 batches at 150ms spacing):** Batches 1 through 4 are coalesced by Tier 1 `sending_queue.batch` into 2 batched exports that silently fill `backend-3`'s 2-slot queue (`1.0x` on healthy backends, `144` reported sent, `backend-3` `success="true": 2`, zero errors). Batches 5 and 6 then fail with `sending queue is full` (`error_type="_OTHER"`), triggering 4 Tier 1 attempts each (`4.0x` copies on healthy backends, adding 8 outcomes for a total of 10 on each healthy sibling), while batch 7 overflows Tier 1's queue (`otelcol_exporter_enqueue_failed_log_records = 36`):
 
 ```text
 === backend-1 per-batch deliveries ===
@@ -308,11 +308,11 @@ jq -r '
 ```sql
 SELECT
   count() AS total_records,
-  uniqExact(log_attributes['log.record.uid']) AS unique_records,
-  round(count() / nullIf(uniqExact(log_attributes['log.record.uid']), 0), 2) AS amplification_factor
+  uniqExact(LogAttributes['log.record.uid']) AS unique_records,
+  round(count() / nullIf(uniqExact(LogAttributes['log.record.uid']), 0), 2) AS amplification_factor
 FROM otel_logs
-WHERE timestamp >= now() - INTERVAL 15 MINUTE
-  AND mapContains(log_attributes, 'log.record.uid');
+WHERE Timestamp >= now() - INTERVAL 15 MINUTE
+  AND mapContains(LogAttributes, 'log.record.uid');
 ```
 
 ### 4. Alert on Gateway Log Signatures

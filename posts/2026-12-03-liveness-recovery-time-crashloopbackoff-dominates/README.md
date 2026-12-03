@@ -111,13 +111,13 @@ sequenceDiagram
     participant K as Kubelet SyncPod
     participant C as Container
 
-    Note over P,C: Kill #1 - Backoff is 0s (Config A: 65s total)
+    Note over P,C: Kill 1 - Backoff is 0s (Config A: 65s total)
     P->>K: 3 failures in 27s (initialDelay 5s + 2*10s + 2s)
     K->>C: SIGTERM -> ignores -> SIGKILL after 30s (exit 137)
     K->>C: Inline restart immediately (0s backoff)
     C-->>K: Ready=True after 8s (Total = 65s, probe = 41.5%)
 
-    Note over P,C: Kill #8 - Backoff capped at 300s (Config A: 365s total)
+    Note over P,C: Kill 8 - Backoff capped at 300s (Config A: 365s total)
     P->>K: 3 failures in 27s
     K->>C: SIGTERM -> SIGKILL after 30s (exit 137)
     Note over K: CrashLoopBackOff waits 300s (+ up to ~30s worker jitter)

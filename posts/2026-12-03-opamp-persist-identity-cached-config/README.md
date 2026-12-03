@@ -360,7 +360,7 @@ sequenceDiagram
     B->>FS: Read ID-1 (no file lock) and overwrite effective.yaml (port 51951)
     B->>S: Connect with duplicate ID-1
     Note over A,FS: Pod A Collector restarts and reads Pod B effective.yaml
-    Note over A,B: Same netns hits 409 Conflict; separate pods hit connection refused
+    Note over A,B: Same netns hits 409 Conflict, while separate pods hit connection refused
 ```
 
 ### Shared `storage::directory` (for example, an RWX PVC)

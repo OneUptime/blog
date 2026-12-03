@@ -257,7 +257,7 @@ Prometheus Operator addresses this with `spec.enforcedNamespaceLabel` (typically
 1. **Forces the output label.** It sets `rule.Labels[enforcedNamespaceLabel] = promRule.Namespace` on every recording and alerting rule.
 2. **Rewrites every PromQL vector selector.** Using `prom-label-proxy`'s `injectproxy.NewPromQLEnforcer`, it injects `namespace="<promRule.Namespace>"` into every metric selector inside `expr`. For example, `rate(http_requests_total{app="payments"}[5m])` in namespace `payments` is rewritten to `rate(http_requests_total{app="payments",namespace="payments"}[5m])`.
 
-Cluster-wide platform rules (such as node exporter, etcd, or cross-namespace SLO alerts) will break if restricted to a single namespace. Exempt them using `spec.excludedFromEnforcement`, which replaces the deprecated `spec.prometheusRulesExcludedFromEnforce` field ([`pkg/apis/monitoring/v1/types.go`](https://github.com/prometheus-operator/prometheus-operator/blob/v0.95.2/pkg/apis/monitoring/v1/types.go)):
+Cluster-wide platform rules (such as node exporter, etcd, or cross-namespace SLO alerts) will break if restricted to a single namespace. Exempt them using `spec.excludedFromEnforcement`, which replaces the deprecated `spec.prometheusRulesExcludedFromEnforce` field ([`pkg/apis/monitoring/v1/prometheus_types.go`](https://github.com/prometheus-operator/prometheus-operator/blob/v0.95.2/pkg/apis/monitoring/v1/prometheus_types.go) and [`pkg/apis/monitoring/v1/types.go`](https://github.com/prometheus-operator/prometheus-operator/blob/v0.95.2/pkg/apis/monitoring/v1/types.go)):
 
 ```yaml
 prometheus:
@@ -298,7 +298,7 @@ Selectors on the `Prometheus` CRD only filter resources that the Prometheus Oper
 | `namespaces` | `""` (core) | `get`, `list`, `watch` | `ClusterRole` (required) | `ClusterRole` with `get` on `resourceNames` (or `list`/`watch`) | Reads namespace names and labels for `ruleNamespaceSelector` |
 | `prometheusrules` | `monitoring.coreos.com` | `get`, `list`, `watch` | `ClusterRole` | Per-namespace `Role` + `RoleBinding` | Watches `PrometheusRule` objects in target namespaces |
 | `prometheusrules/status` | `monitoring.coreos.com` | `create`, `update`, `patch`, `delete` | `ClusterRole` (when status gate enabled) | Per-namespace `Role` (when status gate enabled) | Writes `status.bindings` when `--feature-gates=StatusForConfigurationResources=true` |
-| `configmaps` | `""` (core) | `get`, `list`, `watch`, `create`, `update`, `delete` | `ClusterRole` (or Prometheus-ns `Role` when `--prometheus-instance-namespaces` is set) | `Role` in Prometheus namespace(s) (or all watched namespaces if `--watch-referenced-objects-in-all-namespaces=true`) | Creates and syncs `prometheus-<name>-rulefiles-*` ConfigMaps |
+| `configmaps` | `""` (core) | `get`, `list`, `watch`, `create`, `update`, `delete` | `ClusterRole` (or Prometheus-ns `Role` when `--prometheus-instance-namespaces` is set) | `Role` in each `--namespaces` entry, or only in `--prometheus-instance-namespaces` (unless `--watch-referenced-objects-in-all-namespaces=true`) | Creates and syncs `prometheus-<name>-rulefiles-*` ConfigMaps |
 | `events` | `events.k8s.io` | `create`, `patch` | `ClusterRole` (optional; startup checks cluster-wide access) | `ClusterRole` (optional; without cluster-wide access, Event emission is disabled) | Emits `InvalidConfiguration` warnings on rejected rules |
 
 Below is the minimal cluster-scoped RBAC subset required for cross-namespace `PrometheusRule` discovery, in addition to the operator's `configmaps` and workload permissions (the `kube-prometheus-stack` chart creates a full `ClusterRole` automatically when `global.rbac.create: true`):
@@ -323,7 +323,7 @@ rules:
     verbs: ["create", "patch"]
 ```
 
-For locked-down clusters where cluster-wide `list` on `namespaces` is forbidden, pass `--namespaces=monitoring,payments,checkout` to the operator, bind a per-namespace `Role` granting `prometheusrules` read access in each of those namespaces, and grant a minimal `ClusterRole` with `verbs: ["get"]` on `namespaces` restricted to `resourceNames: ["monitoring", "payments", "checkout"]`. Note that `cmd/operator/main.go` checks `events.k8s.io/events` (`create`, `patch`) cluster-wide at startup; if you omit that from the `ClusterRole`, the operator still runs and logs rejected rules, but skips writing Kubernetes Event objects.
+For locked-down clusters where cluster-wide `list` on `namespaces` is forbidden, pass `--namespaces=monitoring,payments,checkout` along with `--prometheus-instance-namespaces=monitoring` to the operator (otherwise `Prometheus`, `StatefulSet`, `Secret`, and `ConfigMap` informers and RBAC checks default to every namespace in `--namespaces`), bind a per-namespace `Role` granting `prometheusrules` read access in each of those namespaces, and grant a minimal `ClusterRole` with `verbs: ["get"]` on `namespaces` restricted to `resourceNames: ["monitoring", "payments", "checkout"]`. Note that `cmd/operator/main.go` checks `events.k8s.io/events` (`create`, `patch`) cluster-wide at startup; if you omit that from the `ClusterRole`, the operator still runs and logs rejected rules, but skips writing Kubernetes Event objects.
 
 ## Troubleshooting Missing Cross-Namespace Rules
 

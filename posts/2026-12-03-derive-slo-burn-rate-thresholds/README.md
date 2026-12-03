@@ -118,8 +118,8 @@ An error ratio `e` cannot exceed `1.0` (100% outage), so the maximum physically 
 
 Chapter 5 of the SRE Workbook calls this out under Extreme Availability Goals. Check what happens to the standard 30-day fast-page rule (`c = 2%`, `W = 1h`, `r = 14.4x`) across different SLO targets:
 
-| SLO Target | Error Budget (`B`) | Max Burn Rate (`1/B`) | `14.4x` Error Threshold | 100% Outage Time to 2% Spend | 100% Outage Full Exhaustion | Status |
-|------------|--------------------|-----------------------|-------------------------|------------------------------|-----------------------------|--------|
+| SLO Target | Error Budget (`B`) | Max Burn Rate (`1/B`) | `14.4x` Error Threshold | 100% Outage Alert Time (2% in 1h) | 100% Outage Full Exhaustion | Status |
+|------------|--------------------|-----------------------|-------------------------|-----------------------------------|-----------------------------|--------|
 | 90.000%    | 10.000%            | `10x`                 | 144.000%                | Never (1h = 1.39% spend)     | 72.0 hours                  | **Unreachable** |
 | 95.000%    | 5.000%             | `20x`                 | 72.000%                 | 43.2 min                     | 36.0 hours                  | Reachable (strict) |
 | 99.000%    | 1.000%             | `100x`                | 14.400%                 | 8.64 min                     | 7.20 hours                  | Good |

@@ -48,7 +48,7 @@ In Restic v0.20.0 ([`cmd/restic/cmd_copy.go`](https://github.com/restic/restic/b
 
 - **Lock separation:** It opens `--from-repo` with a non-exclusive read lock (or `--no-lock` on read-only storage) and opens `--repo` with an append-only lock. It never requests an exclusive lock on the offline disk and has no delete path against the destination.
 - **Persistent snapshot identity:** Each copied snapshot gets a new destination ID, clears `parent` (repo-local), and stores the source snapshot ID in its `original` field (or preserves an existing `original` ID on multi-hop copies). Subsequent runs match destination `original` IDs (and snapshot IDs) plus snapshot metadata (`Time`, `Tree`, `Hostname`, `Username`, `UID`, `GID`, `Paths`, `Tags`, `Excludes`) and skip already-copied snapshots.
-- **Blob deduplication and re-encryption:** Before reading a tree or data blob, Restic checks the destination index. Only missing blobs are read, decrypted and verified under the source key, re-encrypted under the destination key, and packed onto the offline disk.
+- **Blob deduplication and re-encryption:** After walking the source snapshot's trees to list referenced blobs, Restic checks the destination index before copying any tree or data blob. Only blobs missing from the destination are read from source packs, decrypted and verified under the source key, re-encrypted under the destination key, and packed onto the offline disk.
 - **Resumability:** Per the [official docs](https://restic.readthedocs.io/en/v0.20.0/045_working_with_repos.html#copying-snapshots-between-repositories), an interrupted copy resumes on rerun, losing at most about 10 minutes of uncommitted index progress.
 
 ```mermaid

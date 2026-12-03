@@ -483,7 +483,7 @@ last_remote_config_status:
     error_message: ""
 ```
 
-Once your canary Supervisors boot cleanly on `v0.166.0` and report `APPLIED`, your managed Collectors can keep shipping OTLP traces, metrics, and logs to your observability backend, such as [OneUptime](https://oneuptime.com/docs) over `otlphttp` (`https://oneuptime.com/otlp` with `x-oneuptime-token`), while Supervisor `healthcheck::endpoint` probes and log alerts catch any stray legacy config before you widen the rollout.
+Once your canary Supervisors boot cleanly on `v0.166.0` and report `APPLIED`, your managed Collectors can keep shipping OTLP traces, metrics, and logs to your observability backend, such as [OneUptime](https://oneuptime.com/docs) over `otlp_http` (`https://oneuptime.com/otlp` with `x-oneuptime-token`), while Supervisor `healthcheck::endpoint` probes and log alerts catch any stray legacy config before you widen the rollout.
 
 ## Pre-Upgrade Checklist
 

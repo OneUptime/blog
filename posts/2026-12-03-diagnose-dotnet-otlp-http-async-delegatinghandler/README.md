@@ -224,7 +224,7 @@ OpenTelemetry .NET intentionally does **not** log exporter failures through `Mic
 
 Instead, every OTLP exporter failure goes to the `OpenTelemetry-Exporter-OpenTelemetryProtocol` `EventSource`:
 
-- **Before `1.18.0` (`1.9.0`, `1.15.3`, `1.17.0`):** `OtlpHttpExportClient.SendExportRequest` lacked a catch-all `catch (Exception)` block (it caught only `HttpRequestException` in `1.9.0`/`1.10.0`, plus timeout and unexpected cancellation exceptions in `1.11.0` through `1.17.0`), so `NotSupportedException` escaped to `OtlpExporterTransmissionHandler.TrySubmitRequest` and logged **Event ID `12` (`TrySubmitRequestException`)**.
+- **Before `1.18.0` (`1.9.0` through `1.17.0`):** `OtlpHttpExportClient.SendExportRequest` (called `BaseOtlpHttpExportClient<TRequest>.SendExportRequest` in `1.9.0`/`1.10.0`) lacked a catch-all `catch (Exception)` block (it caught only `HttpRequestException` in `1.9.0` through `1.16.0`, plus timeout and unexpected cancellation exceptions starting in `1.17.0`), so `NotSupportedException` escaped to `OtlpExporterTransmissionHandler.TrySubmitRequest` and logged **Event ID `12` (`TrySubmitRequestException`)**.
 - **`1.18.0` to `1.21.0` (PR [#7597](https://github.com/open-telemetry/opentelemetry-dotnet/pull/7597)):** `OtlpHttpExportClient.SendExportRequest` added a catch-all `catch (Exception ex)` block that logs **Event ID `2` (`FailedToReachCollector`)** and returns a failed `ExportClientHttpResponse` so the persistent-storage retry thread does not terminate.
 - **Bypassed auth handlers returning `401` or `403`:** Starting in `1.11.0`, `OtlpHttpExportClient` logs **Event ID `17` (`HttpRequestFailed`)** with the HTTP status code, adding the response body in `1.14.0+` and capping the logged response body at 4 KiB in `1.20.1+`.
 

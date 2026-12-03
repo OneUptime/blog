@@ -22,7 +22,7 @@ Everything below was tested against the latest release at the time of writing: S
 
 The Supervisor needs an `AgentDescription` (service name, version, host attributes) before it can register with the OpAMP server. Only the Collector knows that information, and the Collector cannot start without a config. The [Supervisor specification](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/specification/README.md#bootstrapping) solves this by starting the Collector once with a throwaway "noop" config whose only job is to load the `opamp` extension and report back.
 
-Here is what [`getBootstrapInfo` in v0.166.0](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/supervisor/supervisor.go#L516-L684) actually does:
+Here is what Supervisor startup does in v0.166.0, from [the feature-gate probe](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/supervisor/supervisor.go#L411-L424) through [`getBootstrapInfo`](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/supervisor/supervisor.go#L516-L684):
 
 ```mermaid
 sequenceDiagram
@@ -340,7 +340,7 @@ telemetry:
     level: info
 ```
 
-Once the Collector runs, its pipelines can send data anywhere OTLP goes. For OneUptime, `/etc/otelcol/collector.yaml` can use an `otlphttp` exporter pointed at `https://oneuptime.com/otlp` (or your self-hosted URL) with an `x-oneuptime-token` header. This config passes `otelcol-contrib validate` on 0.166.0:
+Once the Collector runs, its pipelines can send data anywhere OTLP goes. For OneUptime, `/etc/otelcol/collector.yaml` can use an `otlp_http` exporter pointed at `https://oneuptime.com/otlp` (or your self-hosted URL) with an `x-oneuptime-token` header. This config passes `otelcol-contrib validate` on 0.166.0:
 
 ```yaml
 receivers:
@@ -355,7 +355,7 @@ processors:
   batch: {}
 
 exporters:
-  otlphttp/oneuptime:
+  otlp_http/oneuptime:
     endpoint: https://oneuptime.com/otlp
     headers:
       x-oneuptime-token: ${env:ONEUPTIME_TOKEN}
@@ -365,15 +365,15 @@ service:
     traces:
       receivers: [otlp]
       processors: [batch]
-      exporters: [otlphttp/oneuptime]
+      exporters: [otlp_http/oneuptime]
     metrics:
       receivers: [otlp]
       processors: [batch]
-      exporters: [otlphttp/oneuptime]
+      exporters: [otlp_http/oneuptime]
     logs:
       receivers: [otlp]
       processors: [batch]
-      exporters: [otlphttp/oneuptime]
+      exporters: [otlp_http/oneuptime]
 ```
 
 The Collector inherits the Supervisor's environment, so `ONEUPTIME_TOKEN` only has to be set for the Supervisor process (for example in its systemd unit). A host that never bootstraps sends no telemetry at all, so it also helps to alert on silence, not just on errors. One option is a OneUptime [Incoming Request monitor](https://oneuptime.com/docs/monitor/incoming-request-monitor) used as a heartbeat: have a cron job or systemd timer ping its heartbeat URL only while the Supervisor service is active, and let the monitor raise an incident when the pings stop.
@@ -384,7 +384,7 @@ The Collector inherits the Supervisor's environment, so `ONEUPTIME_TOKEN` only h
 |---|---|
 | Collector includes the OpAMP extension | `otelcol components`, then look for `name: opamp` under extensions |
 | Real error from the bootstrap run | `tail storage_dir/agent.log` or `agent::passthrough_logs: true` |
-| Bootstrap config is valid on its own | `otelcol validate --config storage_dir/effective.yaml` |
+| Bootstrap config is valid on its own | `otelcol validate --config storage_dir/effective.yaml` (add `--feature-gates service.AllowNoPipelines` if `effective.yaml` has no `pipelines` section) |
 | No config files hidden in `agent::args` | Move them to `agent::config_files` |
 | Collector simply starts slowly | `agent::bootstrap_timeout: 10s` |
 | Supervisor and Collector versions match | Upgrade both together; both are alpha |

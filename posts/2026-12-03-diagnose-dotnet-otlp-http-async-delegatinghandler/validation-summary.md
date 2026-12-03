@@ -1,0 +1,38 @@
+# Validation Summary: How to Diagnose .NET OTLP HTTP Export Failures From Async DelegatingHandlers
+
+## Status
+validated
+
+## Post Type
+Technical Guide
+
+## Technologies Covered
+- OpenTelemetry .NET (`OpenTelemetry.Exporter.OpenTelemetryProtocol`, `OpenTelemetry.Extensions.Hosting`)
+- .NET `System.Net.Http` (`HttpClient`, `DelegatingHandler`, `HttpMessageHandler`, `SocketsHttpHandler`)
+- `Microsoft.Extensions.Http` (`IHttpClientFactory`, `ConfigureHttpClientDefaults`, `RemoveAllLoggers`, `AddDefaultLogger`, `HttpClientLoggerHandler`, `LoggingHttpMessageHandler`)
+- `Microsoft.Extensions.Http.Diagnostics` (`AddExtendedHttpClientLogging`, `HttpClientLogger`, `IHttpClientAsyncLogger`)
+- `Microsoft.Extensions.Http.Resilience` (`ResilienceHandler`) and legacy `Microsoft.Extensions.Http.Polly` (`PolicyHttpMessageHandler`)
+- .NET Diagnostics (`EventSource`, `EventListener`, `dotnet-trace`, OpenTelemetry Self-Diagnostics)
+- OneUptime OTLP ingestion (`https://oneuptime.com/otlp`, `x-oneuptime-token`)
+
+## Sources Consulted
+- `https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.21.0/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/ExportClient/OtlpExportClient.cs` - Verified `SendHttpRequest` lines 295-304, `SynchronousSendSupportedByCurrentPlatform` platform guards, `CreateHttpRequest`, and `MaxLoggedResponseSizeBytes` (4 KiB).
+- `https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.21.0/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpExporterOptionsExtensions.cs` - Verified `TryEnableIHttpClientFactoryIntegration` lines 167-241 and `AppendPathIfNotPresent`.
+- `https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.21.0/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/ExportClient/OtlpHttpExportClient.cs` (plus tags `core-1.9.0` through `core-1.18.0`, including `BaseOtlpHttpExportClient.cs` in `1.9.0`/`1.10.0`) - Verified exception handling across versions, `HttpRequestFailed` Event ID `17`, response body logging in `1.14.0+`, timeout/cancellation catch blocks added in `1.17.0` (`#7455`), and catch-all `catch (Exception)` added in `1.18.0` (`#7597`).
+- `https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.21.0/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/OpenTelemetryProtocolExporterEventSource.cs` - Verified EventSource name (`OpenTelemetry-Exporter-OpenTelemetryProtocol`) and Event IDs `2` (`FailedToReachCollector`), `12` (`TrySubmitRequestException`), `17` (`HttpRequestFailed`), and `21` (`ExportSuccess`).
+- `https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.21.0/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/OtlpExporterHttpClientNames.cs` and `OtlpServiceCollectionExtensions.cs` - Verified named clients (`OtlpTraceExporter`, `OtlpMetricExporter`, `OtlpLogExporter`) and default `Warning` `LoggerFilterRule` registrations (`#7743`, `#7959`).
+- `https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.21.0/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpExporterOptions.cs`, `OtlpTraceExporter.cs`, `OtlpMetricExporter.cs`, `OtlpLogExporter.cs`, `README.md`, and `CHANGELOG.md` - Verified `AllowAutoRedirect = false` (`#7958`), `MaxResponseSizeBytes` (`1.18.0+`), `UseOtlpExporter` respecting `Configure<OtlpExporterOptions>` (`#7540`), `SuppressInstrumentationScope.Begin()`, `#configure-httpclient` guidance, and TFM matrix across `core-1.9.0`, `core-1.10.0`, `core-1.20.1`, and `core-1.21.0` (`build/Common.props`, `#6899`).
+- `https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.21.0/docs/troubleshooting/README.md` and `src/OpenTelemetry/CHANGELOG.md` - Verified `OTEL_DOTNET_SELF_DIAGNOSTICS_SINKS`, `OTEL_DOTNET_SELF_DIAGNOSTICS_LOG_DIRECTORY`, `OTEL_LOG_LEVEL` (`info`/`debug`), `OpenTelemetry:SelfDiagnostics` auto-binding (`1.21.0`, `#8008`), `SelfDiagnosticsOptions` (`1.20.0`, `#7588`), and legacy `OTEL_DIAGNOSTICS.json`.
+- `https://github.com/dotnet/runtime/blob/main/src/libraries/System.Net.Http/src/System/Net/Http/DelegatingHandler.cs`, `HttpMessageHandler.cs`, `DefaultHttpClientBuilderServiceCollection.cs`, `HttpClientBuilderExtensions.Logging.cs`, `HttpClientLoggerHandler.cs`, `LoggingHttpMessageHandler.cs`, `EventSource.cs`, and `src/native/eventpipe/ep-provider.c` - Verified exact line citations (`DelegatingHandler.cs#L45-L51`, `HttpMessageHandler.cs#L22-L25`), `ConfigureHttpClientDefaults` descriptor ordering, `RemoveAllLoggers()`/`AddDefaultLogger()`, and EventPipe keyword `0` matching for keyword-less `EventSource` events.
+- `https://github.com/dotnet/extensions/blob/main/src/Libraries/Microsoft.Extensions.Http.Diagnostics/Logging/Internal/HttpClientLogger.cs`, `HttpClientLoggingHttpClientBuilderExtensions.cs`, tag `v8.10.0` `HttpClientLoggingServiceCollectionExtensions.cs`, and tags `v8.7.0`/`v8.8.0` `ResilienceHandler.cs` (PR `#5333`) - Verified exact line citations (`HttpClientLogger.cs#L127-L134`), `Synchronous logging is not supported` message, `AddExtendedHttpClientLogging` `IHttpClientBuilder` overload, `IRedactorProvider` requirement in `8.10.0`, and `ResilienceHandler.Send()` shipping in `8.8.0`.
+- `https://github.com/dotnet/aspnetcore/blob/v8.0.0/src/HttpClientFactory/Polly/src/PolicyHttpMessageHandler.cs` - Verified legacy Polly v7 `PolicyHttpMessageHandler` overrides only `SendAsync()`.
+- `https://github.com/dotnet/docs/blob/main/docs/core/diagnostics/dotnet-trace.md` - Verified `dotnet-trace collect --process-id <PID> --providers "OpenTelemetry-Exporter-OpenTelemetryProtocol:0:4"` syntax and level `4` (`Informational`).
+- `https://oneuptime.com/docs/telemetry/open-telemetry` - Verified OneUptime OTLP endpoint (`https://oneuptime.com/otlp`) and `x-oneuptime-token` header documentation.
+
+## Issues Found
+- **Inaccurate version range for `OtlpHttpExportClient.SendExportRequest` timeout and cancellation catch blocks (`README.md` line 227):** The bullet previously stated that `SendExportRequest` caught only `HttpRequestException` in `1.9.0`/`1.10.0`, and caught timeout and unexpected cancellation exceptions in `1.11.0` through `1.17.0`. Direct inspection of `OtlpHttpExportClient.cs` across tags `core-1.11.0`, `core-1.12.0`, `core-1.13.0`, `core-1.14.0`, `core-1.15.0`, `core-1.15.3`, `core-1.16.0`, and `core-1.17.0` confirmed that `SendExportRequest` caught only `HttpRequestException` through `1.16.0`; timeout (`TaskCanceledException`) and unexpected cancellation (`OperationCanceledException`) catch blocks were added in `1.17.0` (PR `#7455`). Updated line 227 in `README.md` to state the exact version range (`1.9.0` through `1.16.0` for `HttpRequestException`-only handling, and starting in `1.17.0` for timeout/cancellation catches) and noted the `BaseOtlpHttpExportClient<TRequest>` class name in `1.9.0`/`1.10.0`.
+
+## Review Notes
+- Verified all 17 external and internal links return HTTP 200 and that both referenced internal OneUptime blog posts exist at their absolute `https://oneuptime.com/blog/post/<slug>/view` URLs.
+- Verified markdown formatting rules: zero em/en dashes, every fenced code block has a language tag, valid heading hierarchy, no unclosed code fences, no problematic `<S>`/`<B>`/`<I>`/`<U>` generics in code, and all three Mermaid diagrams have valid syntax.
+- Built and executed the verbatim `Program.cs` repro snippet along with `OtlpDiagnosticsListener` and `OtlpBearerTokenHandler` cleanly in a temporary `/tmp` project against `.NET 6.0.201`, `OpenTelemetry.Exporter.OpenTelemetryProtocol 1.9.0`, `OpenTelemetry.Extensions.Hosting 1.9.0`, and `Microsoft.Extensions.Http.Diagnostics 8.10.0` (0 build errors), then removed the temporary directory.

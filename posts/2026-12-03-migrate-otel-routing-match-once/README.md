@@ -379,15 +379,15 @@ PASS: zero default duplicates
 
 ## Forwarding clean routed streams to OneUptime
 
-Once your local fixture proves zero default duplication, replace the temporary `file/*` exporters with your production OTLP exporters and batch processors. If you send routed telemetry to [OneUptime](https://oneuptime.com/docs/telemetry/open-telemetry), each destination pipeline can target its own OneUptime project or ingestion key via `otlphttp`:
+Once your local fixture proves zero default duplication, replace the temporary `file/*` exporters with your production OTLP exporters and batch processors. If you send routed telemetry to [OneUptime](https://oneuptime.com/docs/telemetry/open-telemetry), each destination pipeline can target its own OneUptime project or ingestion key via `otlp_http` (the non-deprecated component name for `otlphttp` in `v0.166.0`):
 
 ```yaml
 exporters:
-  otlphttp/oneuptime_prod:
+  otlp_http/oneuptime_prod:
     endpoint: https://oneuptime.com/otlp
     headers:
       x-oneuptime-token: "${ONEUPTIME_PROD_TOKEN}"
-  otlphttp/oneuptime_default:
+  otlp_http/oneuptime_default:
     endpoint: https://oneuptime.com/otlp
     headers:
       x-oneuptime-token: "${ONEUPTIME_DEFAULT_TOKEN}"
