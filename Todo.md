@@ -9561,10 +9561,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Zarf
 
-4. How to Initialize Zarf Against an Existing Registry with Separate Pull and Push Credentials
-
-    Research: [Source](https://github.com/zarf-dev/zarf/issues/3729) · [Documentation](https://docs.zarf.dev/ref/init-package/).
-
 5. How to Bootstrap Multi-Node Air-Gapped K3s Before Initializing Zarf
 
     Research: [Source](https://github.com/zarf-dev/zarf/discussions/4761) · [Documentation](https://docs.zarf.dev/ref/init-package/).

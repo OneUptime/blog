@@ -839109,5 +839109,18 @@
       "Observability"
     ],
     "post": "2026-12-03-log-sampling-priority-opentelemetry-probabilistic-sampler"
+  },
+  {
+    "title": "Initialize Zarf with an Existing Registry and Separate Pull/Push Credentials",
+    "description": "Configure Zarf v1.0.1 init against an existing Harbor, Artifactory, Nexus, or ECR registry with separate push and read-only pull credentials, verified offline.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Zarf",
+      "Container Registry",
+      "Air-Gapped",
+      "Security"
+    ],
+    "post": "2026-12-03-zarf-init-existing-registry-separate-credentials"
   }
 ]
