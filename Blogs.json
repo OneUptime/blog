@@ -838923,5 +838923,18 @@
       "Storage"
     ],
     "post": "2026-12-03-copy-restic-snapshots-to-offline-disks"
+  },
+  {
+    "title": "How to Migrate OpAMP Supervisor Configs Away from reports_remote_config",
+    "description": "Fix OpAMP Supervisor startup errors in v0.166.0 by removing reports_remote_config, unifying on accepts_remote_config, and migrating fleet YAML cleanly.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "OpenTelemetry Collector",
+      "Configuration",
+      "Migration"
+    ],
+    "post": "2026-12-03-opamp-migrate-reports-remote-config"
   }
 ]
