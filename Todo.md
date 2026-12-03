@@ -11065,10 +11065,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/32762) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/41756) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/specification/README.md).
 
-12. How to Preserve TLS Server Verification When OpAMP Connection Settings Change
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/security/advisories/GHSA-c35f-chp7-9chr) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/security/advisories/GHSA-c35f-chp7-9chr).
-
 13. How to Investigate False Unhealthy Reports After OpAMP Endpoint or Credential Rotation
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51009) · [Documentation](https://github.com/open-telemetry/opamp-spec/blob/main/specification.md).

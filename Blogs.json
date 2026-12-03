@@ -839070,5 +839070,18 @@
       "Alerting"
     ],
     "post": "2026-12-03-latency-slo-burn-rate-histogram-buckets"
+  },
+  {
+    "title": "How to Preserve TLS Server Verification When OpAMP Connection Settings Change",
+    "description": "Fix GHSA-c35f-chp7-9chr in OpAMP Supervisor so connection settings updates keep TLS verification, handle mTLS changes safely, and audit patched fleets.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "TLS",
+      "Security",
+      "Observability"
+    ],
+    "post": "2026-12-03-opamp-preserve-tls-server-verification"
   }
 ]
