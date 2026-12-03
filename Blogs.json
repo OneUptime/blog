@@ -838990,5 +838990,18 @@
       "Observability"
     ],
     "post": "2026-12-03-prometheus-recording-rule-naming-convention"
+  },
+  {
+    "title": "Fix NotSupportedException Mixing UseOtlpExporter and AddOtlpExporter in .NET",
+    "description": "Learn why OpenTelemetry .NET throws NotSupportedException when UseOtlpExporter and AddOtlpExporter share an IServiceCollection, and how libraries and hosts should fix it.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      ".NET",
+      "C#",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-03-fix-dotnet-useotlpexporter-addotlpexporter-notsupportedexception"
   }
 ]
