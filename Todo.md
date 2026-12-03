@@ -9563,10 +9563,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Zarf
 
-3. How to Diagnose Zarf Registry CrashLoopBackOff on Mixed AMD64 and ARM64 Clusters
-
-    Research: [Source](https://github.com/zarf-dev/zarf/discussions/3759) · [Documentation](https://docs.zarf.dev/ref/init-package/).
-
 4. How to Initialize Zarf Against an Existing Registry with Separate Pull and Push Credentials
 
     Research: [Source](https://github.com/zarf-dev/zarf/issues/3729) · [Documentation](https://docs.zarf.dev/ref/init-package/).

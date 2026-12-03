@@ -838964,5 +838964,18 @@
       "Alerting"
     ],
     "post": "2026-12-03-prometheus-operator-select-rules-across-namespaces"
+  },
+  {
+    "title": "Diagnose Zarf Registry CrashLoopBackOff on Mixed AMD64 and ARM64 Clusters",
+    "description": "Diagnose and fix zarf-docker-registry CrashLoopBackOff on mixed AMD64 and ARM64 Kubernetes clusters using Zarf v1.0.1 nodeSelector values, affinity rules, or an external registry.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Zarf",
+      "Air-Gapped",
+      "Multi-Architecture",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-03-zarf-registry-crashloopbackoff-amd64-arm64"
   }
 ]
