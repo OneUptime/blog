@@ -9569,10 +9569,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Zarf
 
-1. How to Package a Monitoring Helm Release with Zarf for Disconnected Kubernetes Deployment
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1rwy7dw/air_gapped_on_premise_deployments/) · [Documentation](https://docs.zarf.dev/ref/create/).
-
 3. How to Diagnose Zarf Registry CrashLoopBackOff on Mixed AMD64 and ARM64 Clusters
 
     Research: [Source](https://github.com/zarf-dev/zarf/discussions/3759) · [Documentation](https://docs.zarf.dev/ref/init-package/).

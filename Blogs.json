@@ -838858,5 +838858,18 @@
       "Observability"
     ],
     "post": "2026-12-03-fallback-key-opentelemetry-probabilistic-log-sampler"
+  },
+  {
+    "title": "Package a Monitoring Helm Release with Zarf for Disconnected Kubernetes",
+    "description": "Bundle OpenTelemetry Collector and kube-state-metrics Helm charts, manifests, and digest-pinned images into a single Zarf v1beta1 package for disconnected Kubernetes clusters.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Helm",
+      "Air-Gapped",
+      "Monitoring",
+      "OpenTelemetry"
+    ],
+    "post": "2026-12-03-package-monitoring-helm-release-with-zarf"
   }
 ]
