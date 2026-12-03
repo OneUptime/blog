@@ -839150,5 +839150,19 @@
       "Observability"
     ],
     "post": "2026-12-03-diagnose-missing-randomness-opentelemetry-log-sampler"
+  },
+  {
+    "title": "Troubleshoot a Rejected PrometheusRule with Kubernetes Events and ConfigMaps",
+    "description": "Diagnose rejected PrometheusRule resources across admission webhooks, operator events and metrics, generated rulefiles ConfigMaps, and Prometheus reload failures.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Prometheus Operator",
+      "PrometheusRule",
+      "Kubernetes",
+      "Alerting",
+      "Observability"
+    ],
+    "post": "2026-12-03-troubleshoot-rejected-prometheusrule-events-config"
   }
 ]

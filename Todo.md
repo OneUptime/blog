@@ -2894,8 +2894,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 ## Prometheus Rules
 
 7. How to Template `$labels`, `$value`, External Labels, and Runbook URLs in Prometheus Alerts
-20. How to Troubleshoot a Rejected `PrometheusRule` with Kubernetes Events and Generated Config
-
 21. How to Count Configured Prometheus Alert Rules Separately from Active Alerts
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/v80yg6) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/api/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/).
