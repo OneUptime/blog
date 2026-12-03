@@ -838950,5 +838950,19 @@
       "SRE"
     ],
     "post": "2026-12-03-burn-rate-promql-vector-matching"
+  },
+  {
+    "title": "How to Make Prometheus Operator Select PrometheusRule Across Namespaces",
+    "description": "Configure ruleNamespaceSelector, ruleSelector, Helm values, RBAC, and enforcedNamespaceLabel so Prometheus Operator discovers PrometheusRule resources across Kubernetes namespaces.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Prometheus Operator",
+      "PrometheusRule",
+      "Kubernetes",
+      "Helm",
+      "Alerting"
+    ],
+    "post": "2026-12-03-prometheus-operator-select-rules-across-namespaces"
   }
 ]

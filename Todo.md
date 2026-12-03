@@ -2896,7 +2896,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 7. How to Template `$labels`, `$value`, External Labels, and Runbook URLs in Prometheus Alerts
 17. How to Name Prometheus Recording Rules with the `level:metric:operations` Convention
 18. How to Remove Stale Recording Rules After Deleting a `PrometheusRule` Resource
-19. How to Make Prometheus Operator Select `PrometheusRule` Resources Across Namespaces
 20. How to Troubleshoot a Rejected `PrometheusRule` with Kubernetes Events and Generated Config
 
 21. How to Count Configured Prometheus Alert Rules Separately from Active Alerts
