@@ -838765,5 +838765,19 @@
       "Persistence"
     ],
     "post": "2026-12-03-opamp-persist-identity-cached-config"
+  },
+  {
+    "title": "Migrate Log-Body Routing from Legacy OTel Processor to Alpha Routing Connector",
+    "description": "Migrate legacy OpenTelemetry routingprocessor log-body pipelines to the alpha routing connector in otelcol-contrib v0.166.0, choosing between direct OTTL predicates and transform extraction.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "OTTL",
+      "Routing",
+      "Logging",
+      "Migration"
+    ],
+    "post": "2026-12-03-migrate-otel-log-body-routing-connector"
   }
 ]

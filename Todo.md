@@ -11789,10 +11789,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
 
-6. How to Migrate Log-Body Routing from the Legacy OpenTelemetry Processor to the Alpha Routing Connector
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/20298) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
-
 7. How to Share the Alpha OpenTelemetry Routing Connector Across Signals Without Crossing Pipeline Types
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/43897) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/35762) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector/blob/main/connector/README.md).
