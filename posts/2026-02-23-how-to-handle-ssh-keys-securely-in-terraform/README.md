@@ -195,12 +195,37 @@ Connect using the AWS CLI:
 # Connect via Session Manager - no SSH key needed
 aws ssm start-session --target i-1234567890abcdef0
 
-# Or use SSH over Session Manager (for SCP/port forwarding)
-# Add this to ~/.ssh/config:
+# Port forwarding without SSH - e.g. reach a service on port 8080 of the instance
+aws ssm start-session --target i-1234567890abcdef0 \
+  --document-name AWS-StartPortForwardingSession \
+  --parameters 'portNumber=8080,localPortNumber=8080'
+```
+
+Both commands above work with no SSH keys at all, because Session Manager authenticates you through IAM.
+
+If you specifically need SSH-based tooling such as `scp`, `rsync`, or Ansible, you can tunnel SSH through Session Manager. Be aware that this only replaces the network path: the `ProxyCommand` gives SSH a transport, but `sshd` on the instance still authenticates the user, so a key is still required. To keep the "no long-lived keys" property, generate a throwaway key locally and push it to the instance with EC2 Instance Connect, which makes it valid for only 60 seconds:
+
+```bash
+# ~/.ssh/config
 # Host i-* mi-*
 #   ProxyCommand sh -c "aws ssm start-session --target %h --document-name AWS-StartSSHSession --parameters 'portNumber=%p'"
-ssh ec2-user@i-1234567890abcdef0
+
+# Generate a short-lived key pair (never stored in Terraform or on the instance)
+ssh-keygen -t ed25519 -f /tmp/ssm_temp_key -N "" -q
+
+# Push the public key to the instance; it is accepted for 60 seconds
+aws ec2-instance-connect send-ssh-public-key \
+  --instance-id i-1234567890abcdef0 \
+  --instance-os-user ec2-user \
+  --ssh-public-key file:///tmp/ssm_temp_key.pub
+
+# Connect within 60 seconds, tunnelled over Session Manager
+ssh -i /tmp/ssm_temp_key ec2-user@i-1234567890abcdef0
+
+rm -f /tmp/ssm_temp_key /tmp/ssm_temp_key.pub
 ```
+
+This requires the EC2 Instance Connect agent on the instance (preinstalled on Amazon Linux 2, Amazon Linux 2023, and recent Ubuntu AMIs) and the `ec2-instance-connect:SendSSHPublicKey` IAM permission for the caller. Port 22 still does not need to be open in the security group, since the traffic flows through Session Manager. See the AWS guide on [allowing SSH connections for Session Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager-getting-started-enable-ssh-connections.html) for details.
 
 ## Approach 4: Ephemeral SSH Certificates
 
