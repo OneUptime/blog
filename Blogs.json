@@ -839030,5 +839030,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-03-liveness-recovery-time-crashloopbackoff-dominates"
+  },
+  {
+    "title": "Share Alpha OTel Routing Across Signals Without Crossing Pipeline Types",
+    "description": "Why one alpha OpenTelemetry routing connector fails across traces, metrics, and logs in v0.166.0, when sharing works, and how to split named routers cleanly.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Routing Connector",
+      "OTTL",
+      "Observability"
+    ],
+    "post": "2026-12-03-share-otel-routing-connector-across-signals"
   }
 ]
