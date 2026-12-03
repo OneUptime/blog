@@ -24,7 +24,7 @@ For valid inputs in this processor path:
 | A span already has a stricter upstream `th` | Preserve that stricter value on that span |
 | A top-level hard `drop` policy matches | Export no spans for the decided trace |
 
-The [decision loop](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/processor.go#L901), [AND evaluator](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/internal/sampling/and.go#L51), and [threshold writer](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/internal/sampling/util.go#L105) implement these separate operations.
+The [decision loop](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/processor.go#L901), [AND evaluator](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/internal/sampling/and.go#L56), and [threshold writer](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/internal/sampling/util.go#L112) implement these separate operations.
 
 With a shared randomness value, the 25% selection is contained within the 50% selection. Their OR is 50%, and their AND is 25%; these are not independent draws whose probabilities should be added or multiplied.
 

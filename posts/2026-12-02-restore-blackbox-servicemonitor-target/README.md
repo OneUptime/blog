@@ -8,7 +8,7 @@ Description: Repair missing or overwritten Blackbox target parameters in a Servi
 
 ---
 
-A ServiceMonitor can discover Blackbox Exporter successfully while asking it to probe the wrong address—or no address at all. A `target` label on the discovered endpoint is not automatically a `target` query parameter. Conversely, the absence of `__param_target` from the final target labels is normal.
+A ServiceMonitor can discover Blackbox Exporter successfully while asking it to probe the wrong address - or no address at all. A `target` label on the discovered endpoint is not automatically a `target` query parameter. Conversely, the absence of `__param_target` from the final target labels is normal.
 
 Start with the actual request URL. Blackbox needs a request resembling `/probe?module=http_2xx&target=https://api.example.test/health`. The address receiving that request is the exporter; the URL inside `target` is the system being tested.
 

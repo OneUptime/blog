@@ -76,7 +76,7 @@ groups:
       )
 ```
 
-`label_replace` adds a constant `baseline_day` label to each historical result. Its empty source and regex match the absent source label. The `or` union can then retain all three label sets. Without that extra label, equal service identities collide and the left-hand result wins; `or` does not concatenate duplicate identities. [Label replacement](https://prometheus.io/docs/prometheus/latest/querying/functions/#label_replace), [set operators](https://prometheus.io/docs/prometheus/latest/querying/operators/#logical-set-binary-operators)
+`label_replace` adds a constant `baseline_day` label to each historical result. Its empty source and regex match the absent source label. The `or` union can then retain all three label sets. Without that extra label, equal service identities collide and the left-hand result wins; `or` does not concatenate duplicate identities. [Label replacement](https://prometheus.io/docs/prometheus/latest/querying/functions/#label_replace), [set operators](https://prometheus.io/docs/prometheus/latest/querying/operators/#logicalset-binary-operators)
 
 Keep these dependent rules in one group: Prometheus evaluates them sequentially with a common evaluation timestamp. The one-minute interval refreshes the rolling comparison every minute; it does not change the one-hour measurement window. After testing, load the file through your Prometheus configuration's `rule_files`. [Recording rules](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/)
 

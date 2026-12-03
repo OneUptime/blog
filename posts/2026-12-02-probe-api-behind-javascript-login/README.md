@@ -80,7 +80,7 @@ The `Accept` header expresses a preference; the response-header assertion verifi
 
 These settings are documented in the [0.29.1 configuration reference](https://github.com/prometheus/blackbox_exporter/blob/v0.29.1/CONFIGURATION.md). Choose an assertion suited to your real response contract rather than treating a regular expression as a general JSON schema validator.
 
-The token file contains the token without the `Bearer ` prefix. In production, supply and renew it through the application's approved credential process; configuring a file does not perform an interactive login or acquire a replacement token. Use HTTPS for real Bearer credentials, as required by [Bearer token usage](https://www.rfc-editor.org/rfc/rfc6750#section-2.1). Restrict access to credentialed modules and their allowed destinations.
+The token file contains the token without the `Bearer ` prefix. In production, supply and renew it through the application's approved credential process; configuring a file does not perform an interactive login or acquire a replacement token. Use HTTPS for real Bearer credentials, as required by [Bearer token usage](https://www.rfc-editor.org/rfc/rfc6750#section-5.3). Restrict access to credentialed modules and their allowed destinations.
 
 ## Reproduce a login-page false green
 

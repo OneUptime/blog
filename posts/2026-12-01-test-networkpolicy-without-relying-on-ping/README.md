@@ -154,7 +154,7 @@ Inspect the DNS status, answer, and responding server. `+ignore` prevents a trun
 
 These DNS commands illustrate protocol-specific probes; the HTTP ingress policy above does not restrict DNS. For an actual DNS policy, repeat the same allowed-versus-denied test around that policy. Avoid treating a UDP send with no response as proof of reachability.
 
-For SCTP, verify platform and network-plugin support, then exercise a real association and application exchange with an SCTP-capable client. TCP success cannot substitute for this check. Kubernetes documents additional SCTP considerations in [Protocols for Services](https://kubernetes.io/docs/reference/networking/service-protocols/#sctp).
+For SCTP, verify platform and network-plugin support, then exercise a real association and application exchange with an SCTP-capable client. TCP success cannot substitute for this check. Kubernetes documents additional SCTP considerations in [Protocols for Services](https://kubernetes.io/docs/reference/networking/service-protocols/#protocol-sctp).
 
 ## When ICMP control is itself the requirement
 

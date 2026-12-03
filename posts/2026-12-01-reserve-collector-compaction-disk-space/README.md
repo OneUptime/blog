@@ -126,7 +126,7 @@ Moving scratch space to another disk therefore changes both failure behavior and
 
 ## Choose compaction timing deliberately
 
-Merge this illustrative storage configuration into an existing pipeline. Both paths must be on the verified volume, and the exporter must reference `storage: file_storage`. Preserve any other service extensions:
+Merge this illustrative storage configuration into an existing pipeline. Both paths must be on the verified volume, and the exporter must reference `storage: file_storage` under `sending_queue`. Preserve any other service extensions:
 
 ```yaml
 extensions:

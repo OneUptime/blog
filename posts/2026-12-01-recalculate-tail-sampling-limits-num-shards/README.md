@@ -34,7 +34,7 @@ Choose multiples of the shard count when exact division matters. That fixes roun
 
 ## Recheck burst capacity separately
 
-A trace is evaluated whole on one shard. Consequently, `burst_capacity` is **not divided**. When it is omitted, version 0.166.0 pins it to twice the original configured rate *before* dividing that rate. This applies to both span and byte policies, as verified by the [policy-division tests](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/sharded_processor_test.go#L110).
+A trace is evaluated whole on one shard. Consequently, `burst_capacity` is **not divided**. When it is omitted, version 0.166.0 pins it to twice the original configured rate *before* dividing that rate. This applies to both span and byte policies in [divideSharedPolicyRates](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/sharded_processor.go#L132-L147) and is exercised by the [policy-division tests](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/sharded_processor_test.go#L99-L169).
 
 ```mermaid
 flowchart LR
@@ -237,7 +237,7 @@ In the tested run, the single-shard pipeline exported six traces and twelve span
 
 Live trace slots and decision caches serve different purposes. Caches retain trace IDs and decisions after span data is released; they are LRU capacities, not retention durations. A hot shard can churn through its decision cache while other caches have free space. The [cache documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/README.md#late-arriving-spans) explains why that matters for late arrivals.
 
-Nor is `num_traces` a RAM limit. Trace sizes vary, and caches, queued input, batchers, and additional event loops consume memory. The shared `traces_on_memory` gauge reports a processor-wide count; it does not turn separate shard capacities into a shared pool. Verify memory and eviction behavior under your own workload rather than assuming constant bytes per slot. See the [shared-counter implementation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/sharded_processor.go#L31).
+Nor is `num_traces` a RAM limit. Trace sizes vary, and caches, queued input, batchers, and additional event loops consume memory. The shared `otelcol_processor_tail_sampling_sampling_traces_on_memory` gauge reports a processor-wide count; it does not turn separate shard capacities into a shared pool. Verify memory and eviction behavior under your own workload rather than assuming constant bytes per slot. See the [shared-counter implementation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/sharded_processor.go#L37-L44).
 
 Shards live inside one processor instance. Adding Collector replicas creates additional independent capacities and buckets; it does not divide these settings across the fleet. Continue routing all spans of a trace to the same Collector instance, as required by the [tail sampler's scaling guidance](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/processor/tailsamplingprocessor/README.md#scaling-collectors-with-the-tail-sampling-processor).
 

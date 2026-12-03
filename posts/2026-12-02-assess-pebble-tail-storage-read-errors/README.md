@@ -258,6 +258,6 @@ Capture the Collector version, effective `on_read_error` setting, storage warnin
 
 Compare affected traces with known canary roles or application evidence. A missing ERROR span can remove a keep condition; a readable ERROR child can preserve a trace whose parent is absent. Neither result establishes that the original request was successful or that the exported trace is complete.
 
-Check failed appends separately. A batch that never reached storage can leave incomplete evidence even with `drop_trace`, because the later read can succeed. The [existing Pebble setup guide](/blog/post/2026-08-25-tail-sampling-pebble-storage) covers that boundary, trace affinity, and capacity planning.
+Check failed appends separately. A batch that never reached storage can leave incomplete evidence even with `drop_trace`, because the later read can succeed. The [existing Pebble setup guide](https://oneuptime.com/blog/post/2026-08-25-tail-sampling-pebble-storage/view) covers that boundary, trace affinity, and capacity planning.
 
 Finally, restarting this experimental extension is not a replay procedure: the [documented startup behavior](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/extension/tailstorage/pebbletailstorageextension/README.md#limitations) clears stored pending traces. Preserve incident evidence before operational changes. Choose `return_partial` only when decisions from the readable subset are an accepted tradeoff; it does not repair the storage failure or restore missing telemetry.

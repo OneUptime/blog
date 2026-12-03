@@ -67,7 +67,7 @@ The [PVC API reference](https://kubernetes.io/docs/reference/kubernetes-api/core
 For the example in this article, confirm all of the following:
 
 - The requested size is `1Ti`, but PVC capacity is still `100Gi`.
-- The controller has reported `ControllerResizeFailed`.
+- The controller has reported `ControllerResizeInfeasible` in `status.allocatedResourceStatuses.storage`.
 - The PV and storage provider still report `100Gi`; the backend is not completing the larger expansion.
 - The provider can satisfy a new `200Gi` request.
 
@@ -115,7 +115,7 @@ Save the following as `retry-size.json`. Its tests deliberately match only the s
   {
     "op": "test",
     "path": "/status/allocatedResourceStatuses/storage",
-    "value": "ControllerResizeFailed"
+    "value": "ControllerResizeInfeasible"
   },
   {
     "op": "replace",
@@ -154,7 +154,7 @@ kubectl get pvc "$storage_claim" -n "$storage_namespace" --watch \
   -o custom-columns='NAME:.metadata.name,REQUEST:.spec.resources.requests.storage,CAPACITY:.status.capacity.storage,ALLOCATED:.status.allocatedResources.storage,RESIZE:.status.allocatedResourceStatuses.storage'
 ```
 
-For a two-stage expansion, progress can pass through `ControllerResizeInProgress`, `NodeResizePending`, and `NodeResizeInProgress`. `ControllerResizeFailed` and `NodeResizeFailed` indicate different failure locations; transient errors do not necessarily produce a failed status. An empty resize status alone is insufficient evidence of success. Compare capacity, conditions, and events using the [PVC status definitions](https://kubernetes.io/docs/reference/kubernetes-api/core/persistent-volume-claim-v1/).
+For a two-stage expansion, progress can pass through `ControllerResizeInProgress`, `NodeResizePending`, and `NodeResizeInProgress`. `ControllerResizeInfeasible` and `NodeResizeInfeasible` indicate terminal infeasible failures at different stages (older PVC API reference prose still mentions the pre-v1.31 names `ControllerResizeFailed` and `NodeResizeFailed`, while Kubernetes 1.34+ reports the `*Infeasible` status values alongside `ControllerResizeError` or `NodeResizeError` conditions); transient or non-infeasible errors do not necessarily set an infeasible status. An empty resize status alone is insufficient evidence of success. Compare capacity, conditions, and events using the [PVC status definitions](https://kubernetes.io/docs/reference/kubernetes-api/core/persistent-volume-claim-v1/).
 
 For a filesystem volume, check the mounted filesystem from the application container. Replace the example names and mount path:
 

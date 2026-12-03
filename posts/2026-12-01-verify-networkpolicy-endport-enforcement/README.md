@@ -45,7 +45,7 @@ kubectl get daemonsets -A \
 
 The DaemonSet list helps identify network-agent images, but managed platforms may package or hide implementation details. Check the provider's support documentation for the actual cluster version and dataplane.
 
-For example, Google documents that **GKE Dataplane V2 supports these ranges from GKE 1.32 onward**; earlier versions ignore `endPort`. Its troubleshooting instructions also recommend reading the stored object back to check whether the field survived. This is a specific platform limit, not a universal Kubernetes version requirement. See [GKE's port-range troubleshooting guidance](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/dataplane-v2#port_ranges_for_network_policies_dont_take_effect).
+For example, Google documents that **GKE Dataplane V2 supports these ranges from GKE 1.32 onward**; earlier versions ignore `endPort`. Its troubleshooting instructions also recommend reading the stored object back to check whether the field survived. This is a specific platform limit, not a universal Kubernetes version requirement. See [GKE's port-range troubleshooting guidance](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/dataplane-v2#network-policy-dataplane).
 
 ## Create listeners on both sides of the boundary
 
