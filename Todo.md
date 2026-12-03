@@ -9562,10 +9562,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/zarf-dev/zarf/discussions/4761) · [Documentation](https://docs.zarf.dev/ref/init-package/).
 
-6. How to Diagnose Zarf Image Pulls When NodePort Registry Access Is Blocked by the Cluster Network
-
-    Research: [Source](https://github.com/zarf-dev/zarf/discussions/4761) · [Documentation](https://docs.zarf.dev/ref/init-package/).
-
 7. How to Plan K3s Upgrades Separately from Zarf Package and Init Upgrades
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1foobm6) · [Documentation 1](https://docs.zarf.dev/best-practices/upgrading-zarf/) · [Documentation 2](https://docs.k3s.io/upgrades/manual).

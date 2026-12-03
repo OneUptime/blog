@@ -839164,5 +839164,18 @@
       "Observability"
     ],
     "post": "2026-12-03-troubleshoot-rejected-prometheusrule-events-config"
+  },
+  {
+    "title": "Diagnose Zarf Image Pulls When NodePort Registry Access Is Blocked",
+    "description": "Diagnose why Zarf pods fail to pull images from 127.0.0.1:31999 on restricted Kubernetes networks and fix it with Zarf v1.0.1 proxy mode, custom ports, or an external registry.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Zarf",
+      "Air-Gapped",
+      "Networking",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-03-diagnose-zarf-image-pulls-blocked-nodeport"
   }
 ]
