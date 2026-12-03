@@ -11079,10 +11079,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension are alpha components. Verify release-specific support when drafting.
 
-4. How to Start an OpAMP-Managed Collector During a First-Boot Control-Plane Outage
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/44368) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/README.md).
-
 5. How to Preserve OpAMP Collector Identity and Cached Configuration Across Pod Restarts
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/32034) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/specification/README.md).

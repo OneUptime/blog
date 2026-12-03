@@ -838739,5 +838739,18 @@
       "Observability"
     ],
     "post": "2026-12-03-opamp-keep-extension-local-extensions"
+  },
+  {
+    "title": "How to Start an OpAMP-Managed Collector When the Server Is Down on First Boot",
+    "description": "Use startup_fallback_configs in the OpAMP Supervisor so a brand-new Collector still collects telemetry when the control plane is unreachable on first boot.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "OpenTelemetry Collector",
+      "Reliability",
+      "Observability"
+    ],
+    "post": "2026-12-03-opamp-collector-first-boot-outage-fallback"
   }
 ]
