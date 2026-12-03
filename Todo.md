@@ -11748,10 +11748,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49725) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/pprofextension/README.md).
 
-12. How to Detect Duplicate Logs on Healthy Backends During OpenTelemetry Load-Balancing Exporter Retries
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47600) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
-
 14. How to Measure the Memory Cost of Copy Actions in the Alpha OpenTelemetry Routing Connector
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/28900) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).

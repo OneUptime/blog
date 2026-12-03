@@ -839043,5 +839043,18 @@
       "Observability"
     ],
     "post": "2026-12-03-share-otel-routing-connector-across-signals"
+  },
+  {
+    "title": "Detect Duplicate Logs During OpenTelemetry Load-Balancing Exporter Retries",
+    "description": "Learn why OpenTelemetry load_balancing exporter retries duplicate logs on healthy backends, how to detect amplification via Collector metrics and UIDs, and how to fix it.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Logging",
+      "Load Balancing",
+      "Collector",
+      "Observability"
+    ],
+    "post": "2026-12-03-detect-duplicate-logs-load-balancing-exporter"
   }
 ]
