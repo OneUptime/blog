@@ -839056,5 +839056,19 @@
       "Observability"
     ],
     "post": "2026-12-03-detect-duplicate-logs-load-balancing-exporter"
+  },
+  {
+    "title": "How to Calculate Latency SLO Burn Rates from Prometheus Histogram Buckets",
+    "description": "Calculate multi-window latency SLO burn rates from Prometheus classic and native histogram buckets without histogram_quantile traps, verified with promtool v3.16.0.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "PromQL",
+      "SLO",
+      "Burn Rate",
+      "Latency",
+      "Alerting"
+    ],
+    "post": "2026-12-03-latency-slo-burn-rate-histogram-buckets"
   }
 ]

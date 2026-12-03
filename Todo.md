@@ -5564,7 +5564,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 ## SLO Burn-Rates
 
 3. How to Choose Short and Long Burn-Rate Windows for 7-Day, 28-Day, and 30-Day SLOs
-4. How to Calculate Burn Rates for a Latency SLO from Prometheus Histogram Buckets
 5. How to Add Minimum-Traffic Guards to Burn-Rate Alerts for Low-Volume Services
 6. How to Handle Zero-Traffic and No-Data Windows Without Hiding an SLO Outage
 7. How to Use Synthetic Transactions to Stabilize Burn-Rate Alerts for Sparse Services
