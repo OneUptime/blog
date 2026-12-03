@@ -838897,5 +838897,18 @@
       "Observability"
     ],
     "post": "2026-12-03-opamp-validate-remote-config-stale-effective"
+  },
+  {
+    "title": "How to Diagnose OpAMP Supervisor Panics from Empty Persistent State Files",
+    "description": "Diagnose and safely recover from OpAMP Supervisor startup panics caused by empty or corrupted persistent_state.yaml files without losing Collector identity or creating ghost agents.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "OpenTelemetry Collector",
+      "Troubleshooting",
+      "Persistence"
+    ],
+    "post": "2026-12-03-opamp-empty-persistent-state-panic"
   }
 ]
