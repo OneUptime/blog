@@ -839136,5 +839136,19 @@
       "Observability"
     ],
     "post": "2026-12-03-remove-stale-prometheus-recording-rules"
+  },
+  {
+    "title": "Diagnose Logs Refused for Missing Randomness in OTel Probabilistic Sampler",
+    "description": "Diagnose silent missing_randomness log drops and fail-open spikes in the alpha OpenTelemetry Collector probabilistic sampler using internal metrics and debug logs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Logging",
+      "Sampling",
+      "Troubleshooting",
+      "Observability"
+    ],
+    "post": "2026-12-03-diagnose-missing-randomness-opentelemetry-log-sampler"
   }
 ]

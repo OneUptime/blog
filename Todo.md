@@ -11765,10 +11765,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/vectordotdev/vector/issues/20278) · [Documentation 1](https://vector.dev/docs/reference/configuration/unit-tests/) · [Documentation 2](https://vector.dev/docs/reference/configuration/transforms/sample/).
 
-15. How to Diagnose Logs Refused for Missing Randomness by the Alpha OpenTelemetry Probabilistic Sampler
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md).
-
 17. How to Preserve Threshold Attributes from the Alpha OpenTelemetry Log Sampler Through Transforms
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
