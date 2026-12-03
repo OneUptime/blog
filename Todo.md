@@ -11826,10 +11826,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/vectordotdev/vector/issues/20278) · [Documentation 1](https://vector.dev/docs/reference/configuration/unit-tests/) · [Documentation 2](https://vector.dev/docs/reference/configuration/transforms/sample/).
 
-14. How to Choose a Fallback Key for Logs Without Trace IDs in the Alpha OpenTelemetry Probabilistic Sampler
-
-    Research: [Source 1](https://www.reddit.com/r/microservices/comments/1b3xh57) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md).
-
 15. How to Diagnose Logs Refused for Missing Randomness by the Alpha OpenTelemetry Probabilistic Sampler
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md).

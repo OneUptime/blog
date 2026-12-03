@@ -838845,5 +838845,18 @@
       "Observability"
     ],
     "post": "2026-12-03-opamp-config-stuck-applying-supervisor-restart"
+  },
+  {
+    "title": "Choose a Fallback Key for Logs Without Trace IDs in OTel Probabilistic Sampler",
+    "description": "Learn how to pick and configure a fallback key for logs without trace IDs in the alpha OpenTelemetry Collector probabilistic sampler without losing data.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Logging",
+      "Sampling",
+      "Observability"
+    ],
+    "post": "2026-12-03-fallback-key-opentelemetry-probabilistic-log-sampler"
   }
 ]
