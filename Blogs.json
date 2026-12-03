@@ -838818,5 +838818,19 @@
       "Migration"
     ],
     "post": "2026-12-03-migrate-otel-routing-match-once"
+  },
+  {
+    "title": "How to Derive SLO Burn-Rate Thresholds from Error-Budget Spend",
+    "description": "Derive multi-window SLO burn-rate thresholds from your error-budget spend target for 7d, 28d, 30d, and 90d windows, with a Python calculator and verified PromQL rules.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "SLO",
+      "Error Budget",
+      "Burn Rate",
+      "Alerting",
+      "Prometheus",
+      "SRE"
+    ],
+    "post": "2026-12-03-derive-slo-burn-rate-thresholds"
   }
 ]
