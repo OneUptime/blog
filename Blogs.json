@@ -838805,5 +838805,18 @@
       "Observability"
     ],
     "post": "2026-12-03-prometheus-for-keep-firing-for-alerts"
+  },
+  {
+    "title": "Migrate Removed match_once in OTel Routing Without Duplicating Defaults",
+    "description": "Migrate legacy match_once configs in the alpha OpenTelemetry routing connector v0.166.0 using layered routers, copy actions, and fallbacks without duplicating default_pipelines.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Collector",
+      "Routing",
+      "OTTL",
+      "Migration"
+    ],
+    "post": "2026-12-03-migrate-otel-routing-match-once"
   }
 ]
