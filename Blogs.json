@@ -838713,5 +838713,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-03-opamp-supervisor-bootstrap-timeout"
+  },
+  {
+    "title": "How to Keep Local Compliance Settings from Being Overwritten by OpAMP",
+    "description": "Pin redaction and exporter settings with OpAMP Supervisor config_files so remote config cannot override them, then verify the merged result.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "Compliance",
+      "Security",
+      "Observability"
+    ],
+    "post": "2026-12-03-opamp-local-compliance-config-precedence"
   }
 ]
