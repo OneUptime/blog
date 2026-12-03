@@ -839096,5 +839096,18 @@
       "Observability"
     ],
     "post": "2026-12-03-isolate-dotnet-otlp-named-exporter-options"
+  },
+  {
+    "title": "Set Percentage-Based Log Priorities in OTel Probabilistic Sampler",
+    "description": "Configure per-log percentage overrides with sampling_priority in OpenTelemetry Collector probabilistic_sampler, avoiding silent fallbacks and 0% base-rate bugs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Logging",
+      "Sampling",
+      "Observability"
+    ],
+    "post": "2026-12-03-log-sampling-priority-opentelemetry-probabilistic-sampler"
   }
 ]
