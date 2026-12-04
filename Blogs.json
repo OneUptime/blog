@@ -839530,5 +839530,18 @@
       "SRE"
     ],
     "post": "2026-12-04-compare-prometheus-tsdb-blocks-cardinality-growth-deployments"
+  },
+  {
+    "title": "How to Debug False Unhealthy Reports After OpAMP Endpoint or Credential Rotation",
+    "description": "Investigate false ComponentHealth unhealthy alerts after OpAMP endpoint or credential rotation, separate control-plane bugs from real Collector outages, and verify the v0.162.0+ fix.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "OpenTelemetry Collector",
+      "Security",
+      "Observability"
+    ],
+    "post": "2026-12-04-investigate-false-unhealthy-reports-opamp-rotation"
   }
 ]
