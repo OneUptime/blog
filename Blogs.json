@@ -839294,5 +839294,19 @@
       "Security"
     ],
     "post": "2026-12-04-disable-default-registry-fallback-mirrored-registries-air-gapped-rke2"
+  },
+  {
+    "title": "Preserve OTel Probabilistic Log Sampler Threshold Attributes in Transforms",
+    "description": "Preserve sampling.threshold and sampling.randomness through OTel Collector transform and redaction processors to protect multi-tier log sampling and volume counts.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Logging",
+      "Sampling",
+      "OTTL",
+      "Observability"
+    ],
+    "post": "2026-12-04-preserve-otel-probabilistic-log-sampler-threshold-attributes"
   }
 ]

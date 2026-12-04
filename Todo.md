@@ -11723,10 +11723,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/vectordotdev/vector/issues/20278) · [Documentation 1](https://vector.dev/docs/reference/configuration/unit-tests/) · [Documentation 2](https://vector.dev/docs/reference/configuration/transforms/sample/).
 
-17. How to Preserve Threshold Attributes from the Alpha OpenTelemetry Log Sampler Through Transforms
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/transformprocessor/README.md).
-
 18. How to Compare Retained Log Cohorts Before Changing the Alpha OpenTelemetry Sampler's Hash Seed
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Source 2](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md).
