@@ -9804,10 +9804,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Kube-state-metrics
 
-1. How to Restore Missing Node Labels in kube-state-metrics Without Enabling Every Label
-
-    Research: [Source](https://github.com/grafana/k8s-monitoring-helm/issues/687) · [Documentation](https://github.com/kubernetes/kube-state-metrics/blob/main/docs/developer/cli-arguments.md).
-
 2. How to Join Application Ownership Labels onto Pod State Metrics Without Replacing Scrape Labels
 
     Research: [Source](https://stackoverflow.com/questions/52994392/how-to-get-a-pods-labels-in-prometheus-when-pulling-the-metrics-from-kube-state) · [Documentation 1](https://github.com/kubernetes/kube-state-metrics/blob/main/docs/metrics/workload/pod-metrics.md) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/operators/).

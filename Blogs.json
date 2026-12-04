@@ -839334,5 +839334,18 @@
       "Cardinality"
     ],
     "post": "2026-12-04-replace-trace-id-metric-labels-with-prometheus-exemplars"
+  },
+  {
+    "title": "Restore Missing Node Labels in kube-state-metrics Without Enabling All Labels",
+    "description": "Configure kube-state-metrics --metric-labels-allowlist to export specific Kubernetes node labels in kube_node_labels without triggering wildcard cardinality spikes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Kube-state-metrics",
+      "Prometheus",
+      "Cardinality",
+      "Observability"
+    ],
+    "post": "2026-12-04-restore-missing-node-labels-kube-state-metrics-allowlist"
   }
 ]
