@@ -11906,10 +11906,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## CRI-O
 
-1. How to Import Offline Image Archives into the Image Store Used by CRI-O
-
-    Research: [Source](https://github.com/cri-o/cri-o/issues/5696) · [Documentation](https://github.com/cri-o/cri-o/blob/main/transfer.md).
-
 2. How to Diagnose Images Visible in Podman but Missing from CRI-O
 
     Research: [Source](https://github.com/cri-o/cri-o/issues/5696) · [Documentation 1](https://github.com/cri-o/cri-o/blob/main/cri.md) · [Documentation 2](https://github.com/containers/container-libs/blob/main/storage/docs/containers-storage.conf.5.md).
