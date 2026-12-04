@@ -839660,5 +839660,18 @@
       "Platform Engineering"
     ],
     "post": "2026-12-04-supply-environment-specific-helm-config-zarf-package-values"
+  },
+  {
+    "title": "Recover CoreDNS Metrics After a Failed Reload While DNS Queries Still Work",
+    "description": "Diagnose why CoreDNS drops :9153/metrics during a failed Corefile reload while DNS stays green, safely recover metrics, and validate Corefiles first.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "CoreDNS",
+      "Kubernetes",
+      "Prometheus",
+      "DNS",
+      "Observability"
+    ],
+    "post": "2026-12-04-recover-coredns-metrics-after-failed-reload-dns-still-works"
   }
 ]

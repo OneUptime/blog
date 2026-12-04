@@ -10064,10 +10064,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1l3taht) · [Documentation](https://coredns.io/plugins/cache/).
 
-14. How to Recover CoreDNS Metrics After a Failed Reload While DNS Queries Still Work
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/165t2ar) · [Documentation 1](https://coredns.io/plugins/metrics/) · [Documentation 2](https://coredns.io/plugins/reload/).
-
 15. How to Verify Every CoreDNS Replica Loaded the Intended Corefile After a ConfigMap Change
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1rtqcnl/help_k3s_coredns_does_not_refresh_automatically/) · [Documentation](https://coredns.io/plugins/reload/).
