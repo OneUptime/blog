@@ -11708,10 +11708,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Telemetry Routing
 
-10. How to Diagnose Missing service.name Retry Loops in Older OpenTelemetry Collector Metric Routing
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/41550) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/filterprocessor/README.md).
-
 11. How to Profile CPU Spikes When Alpha OpenTelemetry streamID Routing Splits High-Cardinality Metric Batches
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49725) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/pprofextension/README.md).

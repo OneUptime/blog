@@ -839216,5 +839216,18 @@
       "High Availability"
     ],
     "post": "2026-12-04-bootstrap-multi-node-air-gapped-k3s-before-zarf-init"
+  },
+  {
+    "title": "Diagnose Missing service.name Retry Loops in OTel Metric Routing",
+    "description": "Diagnose and stop loadbalancing metric retry loops caused by missing service.name in OpenTelemetry Collector v0.86.0 to v0.135.0, plus filter, transform, and upgrade fixes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Load Balancing",
+      "Observability",
+      "Debugging"
+    ],
+    "post": "2026-12-04-diagnose-missing-service-name-otel-metric-routing-retry-loops"
   }
 ]
