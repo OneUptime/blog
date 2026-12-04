@@ -9928,10 +9928,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## RKE2
 
-1. How to Disable Default Registry Fallback for Explicitly Mirrored Registries in Air-Gapped RKE2
-
-    Research: [Source](https://www.reddit.com/r/rancher/comments/17efy1i) · [Documentation](https://docs.rke2.io/install/private_registry).
-
 2. How to Verify RKE2 Uses a Private Mirror When Image Names Still Show docker.io
 
     Research: [Source](https://www.reddit.com/r/rancher/comments/17efy1i) · [Documentation](https://docs.rke2.io/install/private_registry).

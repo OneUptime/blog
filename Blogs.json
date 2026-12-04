@@ -839281,5 +839281,18 @@
       "Observability"
     ],
     "post": "2026-12-04-alert-separately-blackbox-scrape-vs-target-probe-failures"
+  },
+  {
+    "title": "Disable Default Registry Fallback for Mirrored Registries in Air-Gapped RKE2",
+    "description": "Stop air-gapped RKE2 containerd from falling back to public registries on mirror misses using disable-default-registry-endpoint, hosts.toml checks, and node configs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "RKE2",
+      "Air-Gapped",
+      "Containerd",
+      "Security"
+    ],
+    "post": "2026-12-04-disable-default-registry-fallback-mirrored-registries-air-gapped-rke2"
   }
 ]
