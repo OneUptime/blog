@@ -11826,10 +11826,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/cri-o/cri-o/issues/5696) · [Documentation](https://github.com/cri-o/cri-o/blob/main/docs/crio.conf.5.md).
 
-5. How to Prevent Unqualified CRI-O Image-Volume References from Resolving to an Unexpected Registry
-
-    Research: [Source 1](https://github.com/cri-o/cri-o/issues/8780) · [Source 2](https://www.reddit.com/r/kubernetes/comments/d8g0yq) · [Documentation](https://github.com/containers/container-libs/blob/main/image/docs/containers-registries.conf.5.md).
-
 6. How to Trace Which Registry Mirror CRI-O Actually Used for an Image Pull
 
     Research: [Source 1](https://www.reddit.com/r/kubernetes/comments/17dyskk) · [Source 2](https://www.reddit.com/r/openshift/comments/jsysld) · [Documentation 1](https://github.com/containers/container-libs/blob/main/image/docs/containers-registries.conf.5.md) · [Documentation 2](https://github.com/cri-o/cri-o/blob/main/README.md).
