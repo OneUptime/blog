@@ -839400,5 +839400,18 @@
       "Observability"
     ],
     "post": "2026-12-04-reconcile-daemonset-numbermisscheduled-node-label-changes"
+  },
+  {
+    "title": "How to Make Helm Charts Render Offline When lookup Finds No Cluster Resources",
+    "description": "Handle empty Helm lookup maps safely so charts render deterministically offline in helm template, CI, Argo CD, and air-gapped Zarf pipelines.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "Air-Gapped",
+      "GitOps",
+      "DevOps"
+    ],
+    "post": "2026-12-04-make-helm-charts-render-offline-when-lookup-returns-empty"
   }
 ]
