@@ -839255,5 +839255,18 @@
       "Observability"
     ],
     "post": "2026-12-04-enable-experimental-auth-extensions-opamp-supervisor"
+  },
+  {
+    "title": "How to Mask Sensitive Fields in Synthetic Monitor Failure Screenshots",
+    "description": "Mask passwords, tokens, billing inputs, and PII in Playwright and OneUptime synthetic monitor failure screenshots using locators, CSS style rules, and custom fixtures.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Synthetic Monitoring",
+      "Playwright",
+      "Security",
+      "Observability",
+      "OneUptime"
+    ],
+    "post": "2026-12-04-mask-sensitive-fields-synthetic-monitor-failure-screenshots"
   }
 ]

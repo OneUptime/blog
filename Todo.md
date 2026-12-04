@@ -10880,10 +10880,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source 1](https://www.reddit.com/r/devops/comments/1wt0v99/need_guidance_on_running_scripted_browser/) · [Source 2](https://stackoverflow.com/questions/76761603/playwright-authentication-data-is-not-being-passed-to-the-context-from-the-stat) · [Documentation 1](https://playwright.dev/docs/api/class-page) · [Documentation 2](https://playwright.dev/docs/test-assertions).
 
-10. How to Mask Sensitive Fields in Synthetic Monitor Failure Screenshots
-
-    Research: [Source](https://github.com/microsoft/playwright/issues/20375) · [Documentation 1](https://playwright.dev/docs/api/class-page#page-screenshot) · [Documentation 2](https://oneuptime.com/docs/en/monitor/synthetic-monitor).
-
 11. How to Inspect Failed Synthetic Runs with Playwright Traces Kept on a Private Host
 
     Research: [Source 1](https://www.reddit.com/r/QualityAssurance/comments/16uw5bq) · [Source 2](https://www.reddit.com/r/devops/comments/1wt0v99/need_guidance_on_running_scripted_browser/) · [Documentation 1](https://playwright.dev/docs/trace-viewer) · [Documentation 2](https://playwright.dev/docs/test-use-options).
