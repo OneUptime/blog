@@ -10957,10 +10957,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Span Events
 
-1. How to Plan an OpenTelemetry Span Event API Migration Without Losing Trace-Timeline Details
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/4414) · [Documentation](https://opentelemetry.io/blog/2026/deprecating-span-events/).
-
 2. How to Evaluate the Development-Stage Log-to-Span-Event Bridge Before Migrating Instrumentation
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/4393) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/logs/sdk.md).

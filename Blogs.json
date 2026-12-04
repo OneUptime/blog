@@ -839347,5 +839347,18 @@
       "Observability"
     ],
     "post": "2026-12-04-restore-missing-node-labels-kube-state-metrics-allowlist"
+  },
+  {
+    "title": "Plan an OpenTelemetry Span Event Migration Without Losing Trace Timelines",
+    "description": "Plan a zero-blind-spot OpenTelemetry migration from Span Events to log-based events without breaking trace timelines, sampling, Collector OTTL rules, or error alerts.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Distributed Tracing",
+      "Logging",
+      "Observability",
+      "Migration"
+    ],
+    "post": "2026-12-04-plan-opentelemetry-span-event-migration-trace-timelines"
   }
 ]
