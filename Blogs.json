@@ -839517,5 +839517,18 @@
       "Observability"
     ],
     "post": "2026-12-04-profile-cpu-spikes-otel-streamid-routing-metric-batches"
+  },
+  {
+    "title": "Compare Prometheus TSDB Blocks to Find Cardinality Growth Across Deployments",
+    "description": "Use promtool tsdb analyze, safe snapshots, and a zero-dependency Python diff script to compare Prometheus TSDB blocks and isolate cardinality spikes after deployments.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "TSDB",
+      "Cardinality",
+      "Observability",
+      "SRE"
+    ],
+    "post": "2026-12-04-compare-prometheus-tsdb-blocks-cardinality-growth-deployments"
   }
 ]

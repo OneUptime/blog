@@ -11309,10 +11309,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-go-contrib/issues/3071) · [Documentation 1](https://opentelemetry.io/docs/languages/go/instrumentation/) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/4322) · [Documentation 3](https://github.com/open-telemetry/opentelemetry-go-contrib/blob/main/CHANGELOG.md).
 
-11. How to Compare Prometheus TSDB Blocks to Find Cardinality Growth Across Deployments
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1v2o121/prometheus_failed_compation/) · [Documentation](https://prometheus.io/docs/prometheus/latest/command-line/promtool/).
-
 14. How to Prevent Semantic-Convention Dual Emission from Doubling HTTP Metric Series
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1mbwd5o) · [Documentation](https://opentelemetry.io/docs/specs/semconv/non-normative/http-migration/).
