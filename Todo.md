@@ -10126,10 +10126,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Alertmanager
 
-1. How to Schedule Recurring Alertmanager Maintenance Windows in a Local Time Zone
-
-    Research: [Source](https://stackoverflow.com/questions/63718859/dont-alert-using-prometheus-alertmanager-at-particular-time-maintance-window-i) · [Documentation](https://prometheus.io/docs/alerting/latest/configuration/).
-
 2. How to Configure Alertmanager Mute Intervals That Cross Midnight
 
     Research: [Source](https://stackoverflow.com/questions/76637560/alertmanager-how-to-receive-alert-only-during-a-time-interval) · [Documentation](https://prometheus.io/docs/alerting/latest/configuration/).

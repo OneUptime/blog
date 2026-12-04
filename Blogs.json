@@ -839465,5 +839465,18 @@
       "Observability"
     ],
     "post": "2026-12-04-opt-in-k8s-label-resource-attributes-opentelemetry-operator"
+  },
+  {
+    "title": "How to Schedule Recurring Alertmanager Maintenance Windows in a Local Time Zone",
+    "description": "Configure Alertmanager time_intervals with IANA time zones, handle DST transitions and route inheritance pitfalls, and verify mute windows with amtool.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Alertmanager",
+      "Prometheus",
+      "Alerting",
+      "Observability",
+      "SRE"
+    ],
+    "post": "2026-12-04-schedule-recurring-alertmanager-maintenance-windows-local-timezone"
   }
 ]
