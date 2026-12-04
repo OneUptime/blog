@@ -10914,10 +10914,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Exemplars
 
-1. How to Replace Trace ID Metric Labels with Real Prometheus Exemplars
-
-    Research: [Source](https://community.grafana.com/t/exemplars-not-working/147674) · [Documentation 1](https://grafana.com/docs/mimir/latest/manage/use-exemplars/before-you-begin/) · [Documentation 2](https://github.com/prometheus/client_python/blob/master/docs/content/instrumenting/exemplars.md).
-
 4. How to Verify That the OpenTelemetry Java Agent Generates Exemplars Before Debugging Grafana
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-java-instrumentation/discussions/13698) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-java-instrumentation) · [Documentation 2](https://opentelemetry.io/docs/specs/otel/metrics/data-model/).

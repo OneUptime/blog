@@ -839321,5 +839321,18 @@
       "Observability"
     ],
     "post": "2026-12-04-combine-in-process-health-checks-kubernetes-liveness-probe"
+  },
+  {
+    "title": "How to Replace Trace ID Metric Labels with Real Prometheus Exemplars",
+    "description": "Migrate high-cardinality trace_id metric labels to OpenMetrics exemplars across Python, OpenTelemetry, Prometheus v3.16, and Mimir without losing trace links.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Exemplars",
+      "OpenTelemetry",
+      "Observability",
+      "Cardinality"
+    ],
+    "post": "2026-12-04-replace-trace-id-metric-labels-with-prometheus-exemplars"
   }
 ]
