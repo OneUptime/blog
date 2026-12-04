@@ -839268,5 +839268,18 @@
       "OneUptime"
     ],
     "post": "2026-12-04-mask-sensitive-fields-synthetic-monitor-failure-screenshots"
+  },
+  {
+    "title": "Alert Separately on Blackbox Scrape Failures and Target Probe Failures",
+    "description": "Separate Blackbox Exporter scrape failures from real target probe outages using dedicated self-scraping, PromQL guards, Alertmanager inhibition, and promtool tests.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "Alerting",
+      "Alertmanager",
+      "Observability"
+    ],
+    "post": "2026-12-04-alert-separately-blackbox-scrape-vs-target-probe-failures"
   }
 ]

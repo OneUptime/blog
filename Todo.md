@@ -9476,10 +9476,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Blackbox Exporter
 
-12. How to Alert Separately on Blackbox Exporter Scrape Failures and Target Probe Failures
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/swo4nt) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/configuration/configuration/) · [Documentation 2](https://github.com/prometheus/blackbox_exporter).
-
 13. How to Restore Blackbox ICMP Socket Permissions After a Linux Upgrade
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1k9b6tk) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/prober/icmp.go) · [Documentation 2](https://github.com/prometheus/blackbox_exporter).
