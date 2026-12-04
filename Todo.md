@@ -9523,10 +9523,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/Proxmox/comments/1i17ihq) · [Documentation](https://pbs.proxmox.com/docs/tape-backup.html).
 
-14. How to Schedule Restic Data Readback Checks Before Returning Backup Disks to Offline Storage
-
-    Research: [Source](https://forum.restic.net/t/do-you-use-check-read-data/8930/13) · [Documentation](https://restic.readthedocs.io/en/stable/045_working_with_repos.html).
-
 15. How to Reclaim Space on a Nearly Full Offline Restic Disk When Prune Needs Working Space
 
     Research: [Source](https://forum.restic.net/t/my-backup-hdd-is-completely-full-now-how-to-prune/4461) · [Documentation](https://restic.readthedocs.io/en/stable/060_forget.html).

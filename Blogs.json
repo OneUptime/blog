@@ -839360,5 +839360,18 @@
       "Migration"
     ],
     "post": "2026-12-04-plan-opentelemetry-span-event-migration-trace-timelines"
+  },
+  {
+    "title": "Schedule Restic Data Readback Checks Before Returning Offline Backup Disks",
+    "description": "Schedule deterministic cold-disk Restic data readback checks with N/M slices, receipts, and OneUptime alerts before returning offline backup disks to storage.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Restic",
+      "Backup",
+      "Air-Gapped",
+      "Disaster Recovery",
+      "Reliability"
+    ],
+    "post": "2026-12-04-schedule-restic-data-readback-checks-offline-backup-disks"
   }
 ]
