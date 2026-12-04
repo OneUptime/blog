@@ -839491,5 +839491,18 @@
       "Observability"
     ],
     "post": "2026-12-04-fail-synthetic-graphql-checks-resolver-errors-http-200"
+  },
+  {
+    "title": "How to Plan K3s Upgrades Separately from Zarf Package and Init Upgrades",
+    "description": "Decouple air-gapped K3s node upgrades from Zarf CLI, init package, and workload package rollouts with webhook-safe draining, etcd snapshots, and phased gates.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "k3s",
+      "Zarf",
+      "Air-Gapped",
+      "Platform Engineering"
+    ],
+    "post": "2026-12-04-plan-k3s-upgrades-separately-from-zarf-package-init-upgrades"
   }
 ]
