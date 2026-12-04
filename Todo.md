@@ -10176,10 +10176,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/79303448/how-to-add-a-default-baggage-header-to-all-fetch-requests-in-opentelemetry-for-b) · [Documentation](https://opentelemetry.io/docs/languages/js/context/).
 
-5. How to Keep W3C Trace Headers When Adding a Baggage Propagator in JavaScript
-
-    Research: [Source](https://stackoverflow.com/questions/79303448/how-to-add-a-default-baggage-header-to-all-fetch-requests-in-opentelemetry-for-b) · [Documentation](https://opentelemetry.io/docs/specs/otel/context/api-propagators/).
-
 6. How to Copy Only Approved Baggage Keys into Java Auto-Instrumented Spans
 
     Research: [Source](https://stackoverflow.com/questions/71617845/using-baggage-with-opentelemetry-java-automaton-tools) · [Documentation](https://opentelemetry.io/docs/concepts/signals/baggage/).

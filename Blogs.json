@@ -839751,5 +839751,18 @@
       "Storage"
     ],
     "post": "2026-12-04-prevent-unqualified-cri-o-image-volume-references-unexpected-registry"
+  },
+  {
+    "title": "How to Keep W3C Trace Headers When Adding a Baggage Propagator in JavaScript",
+    "description": "Prevent W3CBaggagePropagator from dropping traceparent and tracestate headers in OpenTelemetry JavaScript by composing propagators, handling CORS, and testing in CI.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "JavaScript",
+      "Baggage",
+      "Context Propagation",
+      "Distributed Tracing"
+    ],
+    "post": "2026-12-04-keep-w3c-trace-headers-adding-baggage-propagator-javascript"
   }
 ]
