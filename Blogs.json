@@ -839387,5 +839387,18 @@
       "Observability"
     ],
     "post": "2026-12-04-validate-otel-traces-sampler-arg-detect-unsafe-fallback"
+  },
+  {
+    "title": "How to Reconcile DaemonSet numberMisscheduled After Node Label Changes",
+    "description": "Diagnose and clear Kubernetes DaemonSet status.numberMisscheduled after node label or taint changes using controller internals, jq audits, and PromQL alerts.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "Scheduling",
+      "Troubleshooting",
+      "Observability"
+    ],
+    "post": "2026-12-04-reconcile-daemonset-numbermisscheduled-node-label-changes"
   }
 ]

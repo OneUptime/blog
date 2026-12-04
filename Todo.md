@@ -11749,10 +11749,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## DaemonSets
 
-5. How to Reconcile DaemonSet numberMisscheduled After Node Label Changes
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/118823) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Documentation 2](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go).
-
 6. How to Investigate Clock Skew When Ready DaemonSet Pods Never Become Available
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/29229) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
