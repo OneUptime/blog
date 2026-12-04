@@ -11265,10 +11265,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Head Sampling
 
-6. How to Validate OTEL_TRACES_SAMPLER_ARG and Detect Unsafe Fallback Sampling
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-python/issues/3851) · [Documentation 1](https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-python/blob/main/opentelemetry-sdk/src/opentelemetry/sdk/_configuration/__init__.py).
-
 7. How to Diagnose Decimal-Separator Sampling Errors in Older OpenTelemetry .NET Deployments
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/pull/6444) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry/CHANGELOG.md).

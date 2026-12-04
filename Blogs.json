@@ -839373,5 +839373,19 @@
       "Reliability"
     ],
     "post": "2026-12-04-schedule-restic-data-readback-checks-offline-backup-disks"
+  },
+  {
+    "title": "How to Validate OTEL_TRACES_SAMPLER_ARG and Detect Unsafe Fallback Sampling",
+    "description": "Prevent silent 100% fallback sampling from invalid OTEL_TRACES_SAMPLER_ARG values across OpenTelemetry SDKs with CI checks, K8s CEL policies, startup guards, and runtime alerts.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Sampling",
+      "Head Sampling",
+      "Distributed Tracing",
+      "Kubernetes",
+      "Observability"
+    ],
+    "post": "2026-12-04-validate-otel-traces-sampler-arg-detect-unsafe-fallback"
   }
 ]
