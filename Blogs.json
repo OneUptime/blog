@@ -839413,5 +839413,18 @@
       "DevOps"
     ],
     "post": "2026-12-04-make-helm-charts-render-offline-when-lookup-returns-empty"
+  },
+  {
+    "title": "Distinguish OTLP ResourceExhausted Throttling from Oversized Batch Rejections",
+    "description": "Tell OTLP/gRPC ResourceExhausted rate-limit throttling apart from permanently rejected oversized batches using RetryInfo, Collector logs, metrics, and byte-bounded batching.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "gRPC",
+      "OpenTelemetry Collector",
+      "Observability"
+    ],
+    "post": "2026-12-04-distinguish-otlp-resourceexhausted-throttling-vs-oversized-batch"
   }
 ]
