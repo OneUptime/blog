@@ -839686,5 +839686,18 @@
       "Observability"
     ],
     "post": "2026-12-04-catch-login-redirects-synthetic-http-checks-false-success"
+  },
+  {
+    "title": "How to Choose initial_value for OTel Counters During Application Scale-Up",
+    "description": "Learn how OpenTelemetry Collector cumulative_to_delta initial_value modes (auto, keep, drop) handle HPA scale-ups, restarts, missing start times, and staleness.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Telemetry",
+      "Kubernetes",
+      "Observability"
+    ],
+    "post": "2026-12-04-choose-initial-value-otel-counters-application-scale-up"
   }
 ]

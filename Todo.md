@@ -10328,10 +10328,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Metric Temporality
 
-1. How to Choose initial_value Behavior for OpenTelemetry Counters During Application Scale-Up
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/20770) · [Documentation](https://raw.githubusercontent.com/open-telemetry/opentelemetry-collector-contrib/main/processor/cumulativetodeltaprocessor/README.md).
-
 2. How to Fix Cumulative-to-Delta Values That Stay Cumulative Because max_staleness Has No Unit
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/44901) · [Documentation](https://raw.githubusercontent.com/open-telemetry/opentelemetry-collector-contrib/main/processor/cumulativetodeltaprocessor/README.md).
