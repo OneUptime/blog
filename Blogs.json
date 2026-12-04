@@ -839203,5 +839203,18 @@
       "Observability"
     ],
     "post": "2026-12-04-restore-dotnet-otlp-http-request-diagnostics-logging-filters"
+  },
+  {
+    "title": "How to Bootstrap Multi-Node Air-Gapped K3s Before Initializing Zarf",
+    "description": "Bootstrap a 3-server HA air-gapped K3s cluster with embedded etcd and worker nodes before running zarf init, covering staging, ports, readiness checks, and registry modes.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "k3s",
+      "Zarf",
+      "Air-Gapped",
+      "High Availability"
+    ],
+    "post": "2026-12-04-bootstrap-multi-node-air-gapped-k3s-before-zarf-init"
   }
 ]

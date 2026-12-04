@@ -9558,10 +9558,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Zarf
 
-5. How to Bootstrap Multi-Node Air-Gapped K3s Before Initializing Zarf
-
-    Research: [Source](https://github.com/zarf-dev/zarf/discussions/4761) · [Documentation](https://docs.zarf.dev/ref/init-package/).
-
 7. How to Plan K3s Upgrades Separately from Zarf Package and Init Upgrades
 
     Research: [Source](https://www.reddit.com/r/kubernetes/comments/1foobm6) · [Documentation 1](https://docs.zarf.dev/best-practices/upgrading-zarf/) · [Documentation 2](https://docs.k3s.io/upgrades/manual).
