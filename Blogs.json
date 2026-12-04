@@ -839595,5 +839595,18 @@
       "Observability"
     ],
     "post": "2026-12-04-expose-partial-dual-stack-outages-blackbox-ipv4-ipv6-checks"
+  },
+  {
+    "title": "Diagnose Expired Certs Still Served After cert-manager Updates the Secret",
+    "description": "Pinpoint why clients still see expired TLS certificates after cert-manager renews the Secret across edge proxies, Ingress, subPath mounts, and app caches.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Cert-Manager",
+      "TLS",
+      "Security",
+      "Observability"
+    ],
+    "post": "2026-12-04-diagnose-expired-cert-still-served-after-cert-manager-updates-secret"
   }
 ]

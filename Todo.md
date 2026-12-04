@@ -9974,10 +9974,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## cert-manager
 
-1. How to Diagnose an Expired Certificate Still Served After cert-manager Updates the TLS Secret
-
-    Research: [Source](https://stackoverflow.com/questions/62878666/kubernetes-cert-manager-issue) · [Documentation 1](https://cert-manager.io/docs/usage/certificate/) · [Documentation 2](https://cert-manager.io/docs/faq/).
-
 2. How to Rename Mounted cert-manager Keystore Files While Preserving Secret Updates
 
     Research: [Source](https://stackoverflow.com/questions/78539915/proper-way-to-mount-some-files-from-secret-with-specified-name) · [Documentation](https://kubernetes.io/docs/concepts/configuration/secret/).
