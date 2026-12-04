@@ -839229,5 +839229,18 @@
       "Debugging"
     ],
     "post": "2026-12-04-diagnose-missing-service-name-otel-metric-routing-retry-loops"
+  },
+  {
+    "title": "How to Calculate Prometheus Pod Counts from Operator Shards and Replicas",
+    "description": "Calculate exact Prometheus Operator Pod, StatefulSet, and PVC counts from spec.shards and spec.replicas, including shard naming, hashmod splits, and scale-down retention.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Prometheus Operator",
+      "Kubernetes",
+      "Observability",
+      "High Availability"
+    ],
+    "post": "2026-12-04-calculate-prometheus-pod-counts-operator-shards-replicas"
   }
 ]
