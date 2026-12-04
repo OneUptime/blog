@@ -10808,10 +10808,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/Playwright/comments/1e6lyjg/page_load_behavior_varies/) · [Documentation 1](https://playwright.dev/docs/api/class-request) · [Documentation 2](https://playwright.dev/docs/api/class-page).
 
-9. How to Catch Login Redirects That Make Synthetic HTTP Checks Report a False Success
-
-    Research: [Source 1](https://www.reddit.com/r/devops/comments/1wt0v99/need_guidance_on_running_scripted_browser/) · [Source 2](https://stackoverflow.com/questions/76761603/playwright-authentication-data-is-not-being-passed-to-the-context-from-the-stat) · [Documentation 1](https://playwright.dev/docs/api/class-page) · [Documentation 2](https://playwright.dev/docs/test-assertions).
-
 11. How to Inspect Failed Synthetic Runs with Playwright Traces Kept on a Private Host
 
     Research: [Source 1](https://www.reddit.com/r/QualityAssurance/comments/16uw5bq) · [Source 2](https://www.reddit.com/r/devops/comments/1wt0v99/need_guidance_on_running_scripted_browser/) · [Documentation 1](https://playwright.dev/docs/trace-viewer) · [Documentation 2](https://playwright.dev/docs/test-use-options).

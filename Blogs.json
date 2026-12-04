@@ -839673,5 +839673,18 @@
       "Observability"
     ],
     "post": "2026-12-04-recover-coredns-metrics-after-failed-reload-dns-still-works"
+  },
+  {
+    "title": "Catch Login Redirects That Make Synthetic HTTP Checks Report False Success",
+    "description": "Stop synthetic HTTP and browser monitors from reporting green on 302 login redirects, SSO hops, and HTTP 200 auth walls using curl, Blackbox Exporter, Playwright, and OneUptime.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Synthetic Monitoring",
+      "HTTP",
+      "Playwright",
+      "Authentication",
+      "Observability"
+    ],
+    "post": "2026-12-04-catch-login-redirects-synthetic-http-checks-false-success"
   }
 ]
