@@ -9480,10 +9480,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1k9b6tk) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/prober/icmp.go) · [Documentation 2](https://github.com/prometheus/blackbox_exporter).
 
-14. How to Expose Partial Dual-Stack Outages with Separate Blackbox IPv4 and IPv6 Checks
-
-    Research: [Source](https://stackoverflow.com/questions/54773928/probes-returning-zero/55159455) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
-
 15. How to Let an HTTP Proxy Resolve Blackbox Probe Targets in a Restricted Network
 
     Research: [Source](https://github.com/prometheus/blackbox_exporter/issues/1158) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).

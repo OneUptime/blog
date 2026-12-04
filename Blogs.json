@@ -839582,5 +839582,18 @@
       "Observability"
     ],
     "post": "2026-12-04-detect-dropped-span-links-batch-size-exceeds-sdk-limit"
+  },
+  {
+    "title": "Expose Partial Dual-Stack Outages with Separate Blackbox IPv4 and IPv6 Checks",
+    "description": "Configure strict IPv4 and IPv6 Blackbox Exporter modules, PromQL partial-outage alerts, and IPv6 egress canaries so dual-stack failures never hide behind fallback.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "IPv6",
+      "Networking",
+      "Observability"
+    ],
+    "post": "2026-12-04-expose-partial-dual-stack-outages-blackbox-ipv4-ipv6-checks"
   }
 ]
