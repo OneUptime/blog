@@ -9800,10 +9800,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/76492125/confusion-regarding-kubernetes-pod-status-metrics) · [Documentation](https://github.com/kubernetes/kube-state-metrics/blob/main/docs/metrics/workload/pod-metrics.md).
 
-7. How to Update Terminating-Pod Alerts for Sparse kube_pod_status_reason Series in kube-state-metrics 2.20
-
-    Research: [Source](https://stackoverflow.com/questions/53817837) · [Documentation 1](https://github.com/kubernetes/kube-state-metrics/blob/main/docs/metrics/workload/pod-metrics.md) · [Documentation 2](https://github.com/kubernetes/kube-state-metrics/releases).
-
 8. How to Recover Missing CronJob Metrics Dropped by Managed Prometheus Collection Filters
 
     Research: [Source](https://stackoverflow.com/questions/77728930/google-managed-prometheus-not-collecting-metrics-from-gke-cronjobs) · [Documentation 1](https://github.com/kubernetes/kube-state-metrics/blob/main/docs/metrics/workload/cronjob-metrics.md) · [Documentation 2](https://github.com/kubernetes/kube-state-metrics/blob/main/docs/developer/cli-arguments.md).

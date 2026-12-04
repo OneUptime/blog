@@ -839621,5 +839621,18 @@
       "Observability"
     ],
     "post": "2026-12-04-restore-https-proxy-python-otlp-http-exporter-1-45-0"
+  },
+  {
+    "title": "Update Terminating-Pod Alerts for Sparse kube_pod_status_reason in KSM 2.20",
+    "description": "Fix terminating-pod alerts, changes() queries, and Grafana No Data panels after kube-state-metrics v2.20 makes kube_pod_status_reason sparse.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Kube-state-metrics",
+      "Prometheus",
+      "Alerting",
+      "Observability"
+    ],
+    "post": "2026-12-04-update-terminating-pod-alerts-sparse-kube-pod-status-reason-ksm-2-20"
   }
 ]
