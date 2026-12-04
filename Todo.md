@@ -9519,10 +9519,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/Proxmox/comments/1i17ihq) · [Documentation](https://pbs.proxmox.com/docs/tape-backup.html).
 
-15. How to Reclaim Space on a Nearly Full Offline Restic Disk When Prune Needs Working Space
-
-    Research: [Source](https://forum.restic.net/t/my-backup-hdd-is-completely-full-now-how-to-prune/4461) · [Documentation](https://restic.readthedocs.io/en/stable/060_forget.html).
-
 16. How to Detect Missing Source Mounts Before Creating an Incomplete Offline Restic Snapshot
 
     Research: [Source](https://forum.restic.net/t/behavior-with-mounted-unmounted-external-drives/2041) · [Documentation](https://restic.readthedocs.io/en/stable/040_backup.html).

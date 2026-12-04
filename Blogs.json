@@ -839699,5 +839699,18 @@
       "Observability"
     ],
     "post": "2026-12-04-choose-initial-value-otel-counters-application-scale-up"
+  },
+  {
+    "title": "Reclaim Space on a Nearly Full Offline Restic Disk When Prune Needs Room",
+    "description": "Break the Restic prune ENOSPC deadlock on nearly full offline backup disks with staged zero-repack pruning, safe headroom recovery, and pre-flight guards.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Restic",
+      "Backup",
+      "Air-Gapped",
+      "Disaster Recovery",
+      "Reliability"
+    ],
+    "post": "2026-12-04-reclaim-space-nearly-full-offline-restic-disk-prune"
   }
 ]
