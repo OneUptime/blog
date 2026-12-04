@@ -839242,5 +839242,18 @@
       "High Availability"
     ],
     "post": "2026-12-04-calculate-prometheus-pod-counts-operator-shards-replicas"
+  },
+  {
+    "title": "How to Enable Experimental Authentication Extensions in the OpAMP Supervisor",
+    "description": "Enable opampsupervisor.Extensions in OpAMP Supervisor v0.153.0+ to wire oauth2client, bearertokenauth, and basic_auth across WebSocket and HTTP.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "Authentication",
+      "Security",
+      "Observability"
+    ],
+    "post": "2026-12-04-enable-experimental-auth-extensions-opamp-supervisor"
   }
 ]

@@ -11042,10 +11042,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension are alpha components. Verify release-specific support when drafting.
 
-11. How to Enable Experimental Authentication Extensions in the OpAMP Supervisor
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/32762) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/41756) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/specification/README.md).
-
 13. How to Investigate False Unhealthy Reports After OpAMP Endpoint or Credential Rotation
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51009) · [Documentation](https://github.com/open-telemetry/opamp-spec/blob/main/specification.md).
