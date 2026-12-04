@@ -9546,10 +9546,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Zarf
 
-8. How to Supply Environment-Specific Helm Configuration Through Zarf Package Values
-
-    Research: [Source](https://github.com/zarf-dev/zarf/discussions/4847) · [Documentation](https://docs.zarf.dev/ref/package-values/).
-
 9. How to Pass YAML Lists into Zarf Manifests Without Turning Them into Literal Strings
 
     Research: [Source](https://github.com/zarf-dev/zarf/discussions/4152) · [Documentation](https://docs.zarf.dev/best-practices/variables-to-values/).

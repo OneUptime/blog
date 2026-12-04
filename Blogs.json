@@ -839647,5 +839647,18 @@
       "Observability"
     ],
     "post": "2026-12-04-validate-alertmanager-matcher-quoting-utf8-strict-mode"
+  },
+  {
+    "title": "Supply Environment-Specific Helm Config Through Zarf Package Values",
+    "description": "Configure Helm charts per enclave using Zarf v1.1.0 Package Values, sourcePath/targetPath mappings, JSON Schema validation, and offline manifest inspection.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Zarf",
+      "Helm",
+      "Air-Gapped",
+      "Platform Engineering"
+    ],
+    "post": "2026-12-04-supply-environment-specific-helm-config-zarf-package-values"
   }
 ]
