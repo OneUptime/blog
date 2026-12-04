@@ -9908,10 +9908,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## RKE2
 
-2. How to Verify RKE2 Uses a Private Mirror When Image Names Still Show docker.io
-
-    Research: [Source](https://www.reddit.com/r/rancher/comments/17efy1i) · [Documentation](https://docs.rke2.io/install/private_registry).
-
 3. How to Find the Real RKE2 Mirror Error When Pod Events Only Show an Upstream Pull Failure
 
     Research: [Source](https://www.reddit.com/r/rancher/comments/1guba82) · [Documentation](https://docs.rke2.io/install/private_registry).

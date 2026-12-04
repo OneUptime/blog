@@ -839556,5 +839556,18 @@
       "High Availability"
     ],
     "post": "2026-12-04-keep-cluster-wide-recording-rules-correct-prometheus-operator-sharding"
+  },
+  {
+    "title": "How to Verify RKE2 Uses a Private Mirror When Image Names Still Show docker.io",
+    "description": "Prove RKE2 pulls images from your private mirror even though kubectl and crictl still show docker.io, using hosts.toml, sentinel tags, debug logs, and tcpdump.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "RKE2",
+      "Air-Gapped",
+      "Containerd",
+      "Security"
+    ],
+    "post": "2026-12-04-verify-rke2-uses-private-mirror-image-names-docker-io"
   }
 ]
