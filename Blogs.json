@@ -839608,5 +839608,18 @@
       "Observability"
     ],
     "post": "2026-12-04-diagnose-expired-cert-still-served-after-cert-manager-updates-secret"
+  },
+  {
+    "title": "Restore HTTPS_PROXY Support in Python OTLP HTTP Exporter 1.45.0+",
+    "description": "Fix Python OTLP HTTP exporter 1.45.0 bypassing HTTPS_PROXY by upgrading to 1.45.1+, applying safe session workarounds, and verifying proxy routing.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Python",
+      "OTLP",
+      "Proxy",
+      "Observability"
+    ],
+    "post": "2026-12-04-restore-https-proxy-python-otlp-http-exporter-1-45-0"
   }
 ]

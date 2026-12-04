@@ -11589,10 +11589,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/pull/8075) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/CHANGELOG.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
 
-15. How to Restore HTTPS_PROXY Support After Python OTLP HTTP Exporter 1.45.0 Bypasses the Proxy
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-python/issues/5710) · [Source 2](https://github.com/open-telemetry/opentelemetry-python/pull/5714) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-python/blob/main/CHANGELOG.md) · [Documentation 2](https://opentelemetry-python.readthedocs.io/en/latest/exporter/otlp/otlp.html).
-
 17. How to Handle a Single Oversized Span That Still Exceeds OTLP Limits After Reducing Batch Count
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/issues/5022) · [Documentation 1](https://opentelemetry.io/docs/specs/otel/protocol/exporter/) · [Documentation 2](https://opentelemetry.io/docs/specs/otlp/).
