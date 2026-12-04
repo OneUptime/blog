@@ -839504,5 +839504,18 @@
       "Platform Engineering"
     ],
     "post": "2026-12-04-plan-k3s-upgrades-separately-from-zarf-package-init-upgrades"
+  },
+  {
+    "title": "Profile OTel Collector CPU Spikes Under streamID Metric Routing",
+    "description": "Profile OpenTelemetry Collector CPU spikes when load_balancing routing_key streamID splits high-cardinality metric batches, using pprof, diff_base, and live v0.159.0 vs v0.166.0 benchmarks.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Profiling",
+      "Performance",
+      "Observability"
+    ],
+    "post": "2026-12-04-profile-cpu-spikes-otel-streamid-routing-metric-batches"
   }
 ]
