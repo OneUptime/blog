@@ -11738,10 +11738,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Liveness Probes
 
-7. How to Combine Several In-Process Health Checks into One Kubernetes Liveness Result
-
-    Research: [Source](https://stackoverflow.com/questions/49172671/multiple-liveness-probes-in-kuberenetes) · [Documentation 1](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) · [Documentation 2](https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/pod-v1/#Probe).
-
 12. How to Recheck Exec-Probe Timeout Behavior After a Kubernetes or Runtime Upgrade
 
     Research: [Source](https://stackoverflow.com/questions/63887314/timeout-in-exec-type-container-probe) · [Documentation](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).

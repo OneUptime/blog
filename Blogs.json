@@ -839308,5 +839308,18 @@
       "Observability"
     ],
     "post": "2026-12-04-preserve-otel-probabilistic-log-sampler-threshold-attributes"
+  },
+  {
+    "title": "Combine Multiple In-Process Health Checks into One Kubernetes Liveness Probe",
+    "description": "Aggregate lock-free worker heartbeats, event-loop lag, and bounded active checks into one fast Kubernetes /livez endpoint without triggering false restarts.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Liveness Probe",
+      "Health Check",
+      "Reliability",
+      "Observability"
+    ],
+    "post": "2026-12-04-combine-in-process-health-checks-kubernetes-liveness-probe"
   }
 ]
