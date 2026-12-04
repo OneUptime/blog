@@ -839712,5 +839712,18 @@
       "Reliability"
     ],
     "post": "2026-12-04-reclaim-space-nearly-full-offline-restic-disk-prune"
+  },
+  {
+    "title": "Diagnose Split Go gRPC Traces When OTEL_PROPAGATORS Is Never Registered",
+    "description": "Diagnose why Go gRPC traces split even when OTEL_PROPAGATORS is set, trace otelgrpc init-order and sync.Once traps, and fix propagation with autoprop and CI tests.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Go",
+      "gRPC",
+      "OpenTelemetry",
+      "Context Propagation",
+      "Distributed Tracing"
+    ],
+    "post": "2026-12-04-diagnose-split-go-grpc-traces-otel-propagators-not-registered"
   }
 ]

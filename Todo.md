@@ -10278,10 +10278,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/72707748/how-can-i-pass-a-context-context-via-gins-context) · [Documentation](https://opentelemetry.io/docs/languages/go/instrumentation/).
 
-10. How to Diagnose Split Go gRPC Traces When OTEL_PROPAGATORS Is Set but No Propagator Is Registered
-
-    Research: [Source](https://stackoverflow.com/questions/76603368/unify-spans-of-different-services-with-opentelemetry) · [Documentation](https://pkg.go.dev/go.opentelemetry.io/otel/propagation).
-
 11. How to Resolve Conflicting B3 and W3C Sampling Headers in Spring Boot Requests
 
     Research: [Source](https://stackoverflow.com/questions/79020551/springboot-3-micrometer-tracing-issue) · [Documentation](https://opentelemetry.io/docs/specs/otel/context/api-propagators/).
