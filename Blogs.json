@@ -839439,5 +839439,18 @@
       "Podman"
     ],
     "post": "2026-12-04-import-offline-image-archives-cri-o-image-store"
+  },
+  {
+    "title": "Expose Remote-Write-Ingested Metrics Through a Prometheus Federation Endpoint",
+    "description": "Configure a Prometheus relay with the remote-write receiver so /federate exposes pushed metrics, and avoid the five label, lookback, and histogram gotchas.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Prometheus Federation",
+      "Remote Write",
+      "Observability",
+      "Monitoring"
+    ],
+    "post": "2026-12-04-expose-remote-write-metrics-prometheus-federation"
   }
 ]

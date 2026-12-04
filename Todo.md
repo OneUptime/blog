@@ -11559,10 +11559,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Prometheus Federation
 
-5. How to Expose Remote-Write-Ingested Metrics Through a Prometheus Federation Endpoint
-
-    Research: [Source](https://stackoverflow.com/questions/77080570/scrape-metrics-from-prometheus-that-were-written-with-remote-write) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/federation/) · [Documentation 2](https://prometheus.io/docs/prometheus/latest/querying/api/).
-
 7. How to Look Up Metric HELP and TYPE Metadata Missing from Prometheus Federation
 
     Research: [Source](https://stackoverflow.com/questions/68609858/promtheus-federation-ignoring-dropping-help-line-from-metrics) · [Documentation 1](https://prometheus.io/docs/prometheus/latest/querying/api/) · [Documentation 2](https://github.com/prometheus/prometheus/blob/main/web/federate.go).
