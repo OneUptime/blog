@@ -839190,5 +839190,18 @@
       "Debugging"
     ],
     "post": "2026-12-03-diagnose-dotnet-otlp-http-async-delegatinghandler"
+  },
+  {
+    "title": "Restore .NET OTLP HTTP Request Diagnostics After Logging Filters",
+    "description": "Restore .NET OTLP HTTP request diagnostics after OpenTelemetry 1.20+ adds exporter-specific Warning logging filters, without triggering telemetry loops.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      ".NET",
+      "HttpClient",
+      "Logging",
+      "Observability"
+    ],
+    "post": "2026-12-04-restore-dotnet-otlp-http-request-diagnostics-logging-filters"
   }
 ]

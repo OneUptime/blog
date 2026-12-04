@@ -11649,10 +11649,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## OTLP Exporters
 
-5. How to Restore OTLP HTTP Request Diagnostics After .NET Adds Exporter-Specific Logging Filters
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/issues/7299) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/RELEASENOTES.md).
-
 6. How to Repair Directory Ownership Errors in Experimental .NET OTLP Disk Retry Storage
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/RELEASENOTES.md) · [Documentation](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md).
