@@ -839452,5 +839452,18 @@
       "Monitoring"
     ],
     "post": "2026-12-04-expose-remote-write-metrics-prometheus-federation"
+  },
+  {
+    "title": "Opt In to Kubernetes Label Resource Attributes with OpenTelemetry Operator",
+    "description": "Enable spec.defaults.useLabelsForResourceAttributes in the OpenTelemetry Operator to derive service.name and service.version from Kubernetes Pod labels safely.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Kubernetes",
+      "Resource Attributes",
+      "Auto-Instrumentation",
+      "Observability"
+    ],
+    "post": "2026-12-04-opt-in-k8s-label-resource-attributes-opentelemetry-operator"
   }
 ]
