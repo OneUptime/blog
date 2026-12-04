@@ -9644,10 +9644,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/77268484/opentelemetry-unable-to-link-spans-with-trace-in-a-straightforward-clean-way/78718689) · [Documentation](https://javadoc.io/static/io.opentelemetry/opentelemetry-api/1.67.0/io/opentelemetry/api/trace/Span.html).
 
-4. How to Detect Dropped Span Links When Batch Size Exceeds the SDK Link Limit
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-specification/discussions/4130) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/trace/sdk.md).
-
 5. How to Budget Attributes Per Span Link When Recording Per-Message Metadata
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-js/pull/6479) · [Documentation](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/trace/sdk.md).

@@ -839569,5 +839569,18 @@
       "Security"
     ],
     "post": "2026-12-04-verify-rke2-uses-private-mirror-image-names-docker-io"
+  },
+  {
+    "title": "How to Detect Dropped Span Links When Batch Size Exceeds the SDK Link Limit",
+    "description": "Detect silent OpenTelemetry span link truncation above the 128-link SDK limit using dropped_links_count, OTTL, Collector metrics, and safe chunking.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Distributed Tracing",
+      "Span Links",
+      "Tracing",
+      "Observability"
+    ],
+    "post": "2026-12-04-detect-dropped-span-links-batch-size-exceeds-sdk-limit"
   }
 ]
