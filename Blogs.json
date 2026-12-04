@@ -839725,5 +839725,18 @@
       "Distributed Tracing"
     ],
     "post": "2026-12-04-diagnose-split-go-grpc-traces-otel-propagators-not-registered"
+  },
+  {
+    "title": "Alert on Container Disk Growth Without an ephemeral-storage Limit",
+    "description": "Detect runaway Kubernetes container disk growth before DiskPressure eviction using kubelet /stats/summary, OpenTelemetry kubelet_stats, and limit-free PromQL alerts.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Kubelet",
+      "Prometheus",
+      "Storage",
+      "Observability"
+    ],
+    "post": "2026-12-04-alert-container-disk-growth-without-ephemeral-storage-limit"
   }
 ]

@@ -11382,10 +11382,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/78416) · [Documentation 1](https://kubernetes.io/docs/concepts/architecture/nodes/) · [Documentation 2](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/).
 
-16. How to Alert on Container Disk Growth When No ephemeral-storage Limit Is Configured
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1vbsjd7/how_to_properly_monitor_kubernetes_container_disk/) · [Documentation](https://github.com/kubernetes/kubernetes/blob/master/staging/src/k8s.io/kubelet/pkg/apis/stats/v1alpha1/types.go).
-
 17. How to Read Kubernetes Pressure Conditions in Go Without Treating False as a Node Failure
 
     Research: [Source 1](https://stackoverflow.com/questions/67306583/how-to-get-the-status-of-kubernetes-nodes-via-the-client) · [Source 2](https://stackoverflow.com/questions/55046274/worker-nodes-showing-up-as-notready-after-upgrade-to-latest-k8-version) · [Documentation](https://kubernetes.io/docs/reference/node/node-status/).
