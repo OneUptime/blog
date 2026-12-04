@@ -10836,10 +10836,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/Playwright/comments/1xhuukl/running_our_playwright_checkout_test_against/) · [Documentation 1](https://playwright.dev/docs/frames) · [Documentation 2](https://playwright.dev/docs/test-assertions).
 
-5. How to Fail Synthetic GraphQL Checks on Resolver Errors Returned with HTTP 200
-
-    Research: [Source 1](https://stackoverflow.com/questions/79541667/how-to-measure-availability-of-a-graphql-endpoint) · [Source 2](https://stackoverflow.com/questions/70773094/curl-graphql-command-failing-with-200) · [Documentation 1](https://www.graphql.org/learn/debug-errors/) · [Documentation 2](https://playwright.dev/docs/api-testing).
-
 6. How to Verify Live WebSocket Messages in Playwright Synthetic Checks
 
     Research: [Source](https://www.reddit.com/r/Playwright/comments/1wsech7/web_socket_calls_automation/) · [Documentation 1](https://playwright.dev/docs/api/class-websocket) · [Documentation 2](https://playwright.dev/docs/network).

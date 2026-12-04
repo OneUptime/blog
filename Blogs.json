@@ -839478,5 +839478,18 @@
       "SRE"
     ],
     "post": "2026-12-04-schedule-recurring-alertmanager-maintenance-windows-local-timezone"
+  },
+  {
+    "title": "How to Fail Synthetic GraphQL Checks on Resolver Errors Returned with HTTP 200",
+    "description": "Detect GraphQL HTTP 200 resolver failures in Playwright, curl+jq, and OneUptime synthetic monitors using structural JSON validation, error classification, and browser interception.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Synthetic Monitoring",
+      "GraphQL",
+      "Playwright",
+      "API Monitoring",
+      "Observability"
+    ],
+    "post": "2026-12-04-fail-synthetic-graphql-checks-resolver-errors-http-200"
   }
 ]
