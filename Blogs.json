@@ -839634,5 +839634,18 @@
       "Observability"
     ],
     "post": "2026-12-04-update-terminating-pod-alerts-sparse-kube-pod-status-reason-ksm-2-20"
+  },
+  {
+    "title": "How to Validate Alertmanager Matcher Quoting Before Enabling UTF-8 Strict Mode",
+    "description": "Validate Alertmanager matcher quoting, backslash escapes, YAML wrappers, and API filters before enabling --enable-feature=utf8-strict-mode.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Alertmanager",
+      "Prometheus",
+      "Alerting",
+      "OpenTelemetry",
+      "Observability"
+    ],
+    "post": "2026-12-04-validate-alertmanager-matcher-quoting-utf8-strict-mode"
   }
 ]

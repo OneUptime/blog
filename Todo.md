@@ -10118,10 +10118,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/prometheus/alertmanager/issues/5326) · [Documentation](https://github.com/prometheus/alertmanager/blob/main/CHANGELOG.md).
 
-7. How to Validate Alertmanager Matcher Quoting Before Enabling UTF-8 Strict Mode
-
-    Research: [Source](https://github.com/prometheus/alertmanager/issues/5042) · [Documentation 1](https://prometheus.io/docs/alerting/latest/configuration/) · [Documentation 2](https://github.com/prometheus/alertmanager/blob/main/README.md).
-
 8. How to Diagnose Alertmanager Silence Forms That Reject Dotted OpenTelemetry Labels
 
     Research: [Source](https://github.com/prometheus/alertmanager/issues/5042) · [Documentation](https://github.com/prometheus/alertmanager/blob/main/CHANGELOG.md).
