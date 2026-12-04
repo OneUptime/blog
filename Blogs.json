@@ -839543,5 +839543,18 @@
       "Observability"
     ],
     "post": "2026-12-04-investigate-false-unhealthy-reports-opamp-rotation"
+  },
+  {
+    "title": "Keep Cluster-Wide Recording Rules Correct with Prometheus Operator Sharding",
+    "description": "Fix broken avg, histogram_quantile, group_left joins, and absent alerts after enabling Prometheus Operator sharding using ruleSelector splits, ThanosRuler, and shard labels.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Prometheus Operator",
+      "Kubernetes",
+      "Observability",
+      "High Availability"
+    ],
+    "post": "2026-12-04-keep-cluster-wide-recording-rules-correct-prometheus-operator-sharding"
   }
 ]

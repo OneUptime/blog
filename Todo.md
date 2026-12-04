@@ -9714,10 +9714,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Prometheus Operator
 
-2. How to Keep Cluster-Wide Recording Rules Correct After Enabling Prometheus Operator Sharding
-
-    Research: [Source](https://stackoverflow.com/questions/75470182/prometheus-operator-what-is-the-difference-between-shards-and-replicas) · [Documentation](https://prometheus-operator.dev/docs/platform/high-availability/).
-
 3. How to Keep Scaled-Down Prometheus Shards Queryable with the Beta Shard Retention Policy
 
     Research: [Source](https://stackoverflow.com/questions/75470182/prometheus-operator-what-is-the-difference-between-shards-and-replicas) · [Documentation](https://prometheus-operator.dev/docs/platform/sharding/).
