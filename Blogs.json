@@ -839777,5 +839777,19 @@
       "Observability"
     ],
     "post": "2026-12-06-connect-grafana-alloy-unix-exporter-prometheus-scrape"
+  },
+  {
+    "title": "How to Inventory Helm Hook and Init-Container Images Before an Offline Upgrade",
+    "description": "Render Helm upgrade hooks, initContainers, CronJobs, and CR image fields offline, audit private pull secrets, and mirror every container image before upgrading.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "Air-Gapped",
+      "Container Registry",
+      "DevOps",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-06-inventory-helm-hook-init-container-images-offline-upgrade"
   }
 ]

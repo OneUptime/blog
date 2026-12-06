@@ -11401,10 +11401,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/76629888/helm-retrieve-the-version-of-a-plugin-in-a-template) · [Documentation 1](https://docs.helm.sh/docs/helm/helm_template/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
 
-20. How to Inventory Helm Hook and Init-Container Images Before an Offline Upgrade
-
-    Research: [Source 1](https://discourse.jupyter.org/t/helm-chart-wont-pull-private-image/9706) · [Source 2](https://github.com/bitnami/charts/issues/36357) · [Documentation 1](https://helm.sh/docs/topics/charts_hooks/) · [Documentation 2](https://docs.helm.sh/docs/helm/helm_template/).
-
 
 ## Certificate Rotation
 
