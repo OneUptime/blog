@@ -839791,5 +839791,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-06-inventory-helm-hook-init-container-images-offline-upgrade"
+  },
+  {
+    "title": "Diagnose Empty Backend Addresses in OTel Collector Kubernetes Resolver",
+    "description": "Fix empty backend rings and missing endpoint exporter errors in the OpenTelemetry Collector load_balancing exporter k8s resolver across RBAC, FQDNs, and EndpointSlices.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Kubernetes",
+      "Load Balancing",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-06-diagnose-empty-backend-addresses-otel-collector-k8s-resolver"
   }
 ]

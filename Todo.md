@@ -11568,10 +11568,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/36809) · [Source 2](https://www.reddit.com/r/OpenTelemetry/comments/1pk0il9/leveraging_multitenancy_for_tracing/) · [Source 3](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48895) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://opentelemetry.io/docs/collector/configuration/).
 
-16. How to Diagnose Empty Backend Addresses in an OpenTelemetry Collector Kubernetes Resolver
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/44472) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
-
 17. How to Compare Metric-Name and Stream-ID Routing in the OpenTelemetry Collector's Alpha Metric Load Balancing
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49725) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/41550) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
