@@ -9500,10 +9500,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/fdh8zl) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/prober/tcp.go) · [Documentation 2](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
 
-20. How to Keep Blackbox Exporter TLS Settings Separate from Probe Target mTLS
-
-    Research: [Source](https://stackoverflow.com/questions/77614389/why-cant-prometheus-blackbox-exporter-verify-a-tls-endpoints-self-signed-certif) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md) · [Documentation 2](https://prometheus-operator.dev/docs/api-reference/api/).
-
 
 ## Air-Gapped Backups
 

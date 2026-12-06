@@ -839804,5 +839804,19 @@
       "Troubleshooting"
     ],
     "post": "2026-12-06-diagnose-empty-backend-addresses-otel-collector-k8s-resolver"
+  },
+  {
+    "title": "How to Keep Blackbox Exporter TLS Settings Separate from Probe Target mTLS",
+    "description": "Separate Prometheus scrape TLS in Probe CRD and web-config.yml from target mTLS modules in blackbox.yml so Blackbox scrapes and target probes stay independent.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "TLS",
+      "mTLS",
+      "Kubernetes",
+      "Prometheus Operator"
+    ],
+    "post": "2026-12-06-keep-blackbox-exporter-tls-separate-from-probe-target-mtls"
   }
 ]
