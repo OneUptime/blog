@@ -10975,10 +10975,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Grafana Alloy
 
-2. How to Connect Grafana Alloy Embedded Unix Exporter Targets to a Prometheus Scrape Pipeline
-
-    Research: [Source](https://www.reddit.com/r/grafana/comments/1hrcn0l) · [Documentation](https://grafana.com/docs/alloy/latest/reference/components/prometheus/prometheus.exporter.unix/).
-
 ## Kyverno
 
 1. How to Escape Legacy Kyverno ClusterPolicy Variables When Rendering Them Through Helm

@@ -839764,5 +839764,18 @@
       "Distributed Tracing"
     ],
     "post": "2026-12-04-keep-w3c-trace-headers-adding-baggage-propagator-javascript"
+  },
+  {
+    "title": "How to Connect Grafana Alloy Unix Exporter to a Prometheus Scrape Pipeline",
+    "description": "Wire Grafana Alloy prometheus.exporter.unix targets into prometheus.scrape, discovery.relabel, remote_write, and OTLP pipelines without silent metric drops.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Grafana Alloy",
+      "Prometheus",
+      "Node Exporter",
+      "OpenTelemetry",
+      "Observability"
+    ],
+    "post": "2026-12-06-connect-grafana-alloy-unix-exporter-prometheus-scrape"
   }
 ]
