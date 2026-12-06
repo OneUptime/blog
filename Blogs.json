@@ -839886,5 +839886,19 @@
       "Troubleshooting"
     ],
     "post": "2026-12-06-handle-single-oversized-span-exceeding-otlp-limits"
+  },
+  {
+    "title": "How to Exercise CRD-Dependent Helm Template Branches Without a Live Cluster",
+    "description": "Test CRD-guarded Helm templates offline using --api-versions capability profiles, helm-unittest, and kubeconform before a live cluster upgrade blows up.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "CRD",
+      "CI/CD",
+      "Testing",
+      "DevOps"
+    ],
+    "post": "2026-12-06-exercise-crd-dependent-helm-template-branches-without-cluster"
   }
 ]

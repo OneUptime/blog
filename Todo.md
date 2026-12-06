@@ -11381,10 +11381,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/75453240/helm-not-using-values-override) · [Documentation 1](https://helm.sh/docs/v3/topics/charts/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/subcharts_and_globals/).
 
-12. How to Exercise CRD-Dependent Helm Template Branches Without a Live Cluster
-
-    Research: [Source](https://stackoverflow.com/questions/76629888/helm-retrieve-the-version-of-a-plugin-in-a-template) · [Documentation 1](https://docs.helm.sh/docs/helm/helm_template/) · [Documentation 2](https://helm.sh/docs/v3/topics/charts/).
-
 
 ## Certificate Rotation
 
