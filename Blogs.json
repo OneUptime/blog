@@ -839900,5 +839900,18 @@
       "DevOps"
     ],
     "post": "2026-12-06-exercise-crd-dependent-helm-template-branches-without-cluster"
+  },
+  {
+    "title": "How to Route Helm Overrides to the Correct Aliased Subchart",
+    "description": "Learn how Helm aliases rewrite subchart metadata, why overrides under the original chart name fail silently, and how to route values safely.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "OpenTelemetry",
+      "DevOps",
+      "Configuration"
+    ],
+    "post": "2026-12-06-route-helm-overrides-to-correct-aliased-subchart"
   }
 ]

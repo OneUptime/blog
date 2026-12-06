@@ -11377,10 +11377,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Helm Charts
 
-8. How to Route Helm Overrides to the Correct Aliased Subchart
-
-    Research: [Source](https://stackoverflow.com/questions/75453240/helm-not-using-values-override) · [Documentation 1](https://helm.sh/docs/v3/topics/charts/) · [Documentation 2](https://helm.sh/docs/chart_template_guide/subcharts_and_globals/).
-
 
 ## Certificate Rotation
 
