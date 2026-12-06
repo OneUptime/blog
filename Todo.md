@@ -9582,10 +9582,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://docs.zarf.dev/faq/) · [Documentation](https://docs.zarf.dev/ref/create/).
 
-20. How to Verify a Zarf Package Contains Every Required Image Before Crossing the Air Gap
-
-    Research: [Source 1](https://www.reddit.com/r/kubernetes/comments/1jjj4vp) · [Source 2](https://github.com/zarf-dev/zarf/discussions/2061) · [Documentation 1](https://docs.zarf.dev/commands/zarf_package_inspect_images/) · [Documentation 2](https://docs.zarf.dev/ref/deploy/).
-
 ## OTLP
 
 ## Resource Attributes

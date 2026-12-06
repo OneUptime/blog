@@ -839818,5 +839818,18 @@
       "Prometheus Operator"
     ],
     "post": "2026-12-06-keep-blackbox-exporter-tls-separate-from-probe-target-mtls"
+  },
+  {
+    "title": "Verify a Zarf Package Contains Every Required Image Before the Air Gap",
+    "description": "Build a pre-transfer verification gate for Zarf packages that audits Helm hooks, CRDs, optional components, and OCI image CPU architectures before crossing the air gap.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Zarf",
+      "Kubernetes",
+      "Air-Gapped",
+      "Helm",
+      "OCI"
+    ],
+    "post": "2026-12-06-verify-zarf-package-contains-every-required-image-air-gap"
   }
 ]
