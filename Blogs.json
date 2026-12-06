@@ -839872,5 +839872,19 @@
       "Linux"
     ],
     "post": "2026-12-06-detect-missing-source-mounts-incomplete-offline-restic-snapshot"
+  },
+  {
+    "title": "Handle a Single Oversized Span Exceeding OTLP Limits After Batch Reduction",
+    "description": "Learn why shrinking OTLP batch counts fails for one multi-MB span, and fix poison-pill trace drops with SDK SpanLimits, OTTL truncation, and Collector byte-sized batching.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OTLP",
+      "Distributed Tracing",
+      "OpenTelemetry Collector",
+      "Observability",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-06-handle-single-oversized-span-exceeding-otlp-limits"
   }
 ]
