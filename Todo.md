@@ -11606,10 +11606,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/140174) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
-17. How to Verify Startup-Probe Gating After a Liveness-Triggered Container Restart
-
-    Research: [Source](https://github.com/kubernetes/kubernetes/issues/141155) · [Documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
-
 19. How to Explain a Passing MySQL Liveness Probe That Logs Access Denied
 
     Research: [Source](https://stackoverflow.com/questions/77036325/mysql-container-liveness-and-readiness-probes-work-but-cause-a-lot-of-error-logs/77037403) · [Documentation 1](https://dev.mysql.com/doc/refman/8.4/en/mysqladmin.html) · [Documentation 2](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/).

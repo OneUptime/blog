@@ -839844,5 +839844,20 @@
       "OpenTelemetry Collector"
     ],
     "post": "2026-12-06-keep-request-tenant-ids-out-of-opentelemetry-resources"
+  },
+  {
+    "title": "How to Verify Startup-Probe Gating After a Liveness-Triggered Container Restart",
+    "description": "Verify that Kubernetes startup probes re-gate liveness and readiness checks after a liveness-triggered restart, diagnose kubelet issue #141155, and run an automated harness.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "Liveness Probe",
+      "Startup Probes",
+      "Kubelet",
+      "SRE",
+      "Observability",
+      "Troubleshooting"
+    ],
+    "post": "2026-12-06-verify-startup-probe-gating-after-liveness-container-restart"
   }
 ]
