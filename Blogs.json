@@ -839859,5 +839859,18 @@
       "Troubleshooting"
     ],
     "post": "2026-12-06-verify-startup-probe-gating-after-liveness-container-restart"
+  },
+  {
+    "title": "Detect Missing Source Mounts Before an Incomplete Offline Restic Snapshot",
+    "description": "Prevent silent empty or partial offline Restic snapshots from unmounted source volumes using immutable mountpoints, systemd guards, findmnt, sentinels, and drop-ratio checks.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Restic",
+      "Backup",
+      "Air-Gapped",
+      "Disaster Recovery",
+      "Linux"
+    ],
+    "post": "2026-12-06-detect-missing-source-mounts-incomplete-offline-restic-snapshot"
   }
 ]
