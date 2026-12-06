@@ -9590,10 +9590,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://stackoverflow.com/questions/77991192/how-to-retrieve-resource-attributes-whilst-using-opentelemetry-node-js-sdk) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/upgrade-to-2.x.md) · [Documentation 2](https://opentelemetry.io/docs/specs/semconv/resource/).
 
-8. How to Keep Request Tenant IDs Out of Process-Wide OpenTelemetry Resources
-
-    Research: [Source](https://stackoverflow.com/questions/79072721/do-the-opentelemetry-spec-docs-recommend-require-otlp-consumer-behavior-for-attr) · [Documentation](https://opentelemetry.io/docs/specs/otel/resource/data-model/).
-
 9. How to Name Team Ownership Resource Attributes Without Colliding with OpenTelemetry Semantic Conventions
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1fubpcp) · [Documentation](https://opentelemetry.io/docs/specs/otel/common/attribute-naming/).

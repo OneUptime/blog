@@ -839831,5 +839831,18 @@
       "OCI"
     ],
     "post": "2026-12-06-verify-zarf-package-contains-every-required-image-air-gap"
+  },
+  {
+    "title": "How to Keep Request Tenant IDs Out of Process-Wide OpenTelemetry Resources",
+    "description": "Keep OpenTelemetry Resources immutable for process identity while attaching request-scoped tenant IDs safely across traces, logs, metrics, and Collectors.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Resource Attributes",
+      "Multi-Tenancy",
+      "Observability",
+      "OpenTelemetry Collector"
+    ],
+    "post": "2026-12-06-keep-request-tenant-ids-out-of-opentelemetry-resources"
   }
 ]
