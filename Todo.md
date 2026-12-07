@@ -9480,10 +9480,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1k9b6tk) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/prober/icmp.go) · [Documentation 2](https://github.com/prometheus/blackbox_exporter).
 
-19. How to Check TLS Certificate Expiry on Cassandra Ports with Blackbox TCP Probes
-
-    Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/fdh8zl) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/prober/tcp.go) · [Documentation 2](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
-
 
 ## Air-Gapped Backups
 
