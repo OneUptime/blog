@@ -840115,5 +840115,19 @@
       "SRE"
     ],
     "post": "2026-12-07-compare-retained-log-cohorts-before-changing-otel-hash-seed"
+  },
+  {
+    "title": "How to Record Vector Sampling Rates in Events for Downstream Count Estimates",
+    "description": "Record Vector sample_rate_key as normalized numeric weights across excluded events and multi-stage pipelines so downstream SQL, PromQL, and OTLP counts stay accurate.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Vector",
+      "Log Sampling",
+      "Logging",
+      "Observability",
+      "OpenTelemetry",
+      "SRE"
+    ],
+    "post": "2026-12-07-record-vector-sampling-rates-in-events-downstream-counts"
   }
 ]

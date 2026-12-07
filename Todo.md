@@ -11503,10 +11503,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Log Sampling
 
-11. How to Record Vector Sampling Rates in Events for Downstream Count Estimates
-
-    Research: [Source](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Documentation](https://vector.dev/docs/reference/configuration/transforms/sample/).
-
 12. How to Split a Vector Log Stream for Pipeline Experiments Without Losing the Unsampled Remainder
 
     Research: [Source](https://github.com/vectordotdev/vector/issues/16432) · [Documentation 1](https://vector.dev/docs/reference/configuration/transforms/sample/) · [Documentation 2](https://vector.dev/docs/reference/configuration/transforms/route/) · [Documentation 3](https://vector.dev/docs/reference/vrl/functions/).
