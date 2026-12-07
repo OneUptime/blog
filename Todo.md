@@ -9480,10 +9480,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1k9b6tk) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/prober/icmp.go) · [Documentation 2](https://github.com/prometheus/blackbox_exporter).
 
-16. How to Find Which Helm-Configured Targets Actually Reached Blackbox Exporter
-
-    Research: [Source](https://stackoverflow.com/questions/67186881/how-to-find-the-targets-that-a-helm-configured-prometheus-blackbox-exporter-cont) · [Documentation 1](https://github.com/prometheus/blackbox_exporter) · [Documentation 2](https://github.com/prometheus-community/helm-charts/tree/main/charts/prometheus-blackbox-exporter).
-
 17. How to Investigate Blackbox HTTP 403s That Change with the Target Hostname
 
     Research: [Source](https://stackoverflow.com/questions/72576362/prometheus-blackbox-exporter-return-403) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/prober/http.go) · [Documentation 2](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).

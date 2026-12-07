@@ -840171,5 +840171,19 @@
       "SRE"
     ],
     "post": "2026-12-07-let-http-proxy-resolve-blackbox-probe-targets-restricted-network"
+  },
+  {
+    "title": "How to Find Which Helm-Configured Targets Actually Reached Blackbox Exporter",
+    "description": "Trace Helm-configured Blackbox Exporter targets across ServiceMonitors, Prometheus Operator, /api/v1/targets, and probe_success to catch silent probe drops.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "Helm",
+      "Kubernetes",
+      "Synthetic Monitoring",
+      "SRE"
+    ],
+    "post": "2026-12-07-find-which-helm-targets-actually-reached-blackbox-exporter"
   }
 ]
