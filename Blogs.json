@@ -840088,5 +840088,18 @@
       "Security"
     ],
     "post": "2026-12-07-validate-zarf-package-signature-air-gapped-network"
+  },
+  {
+    "title": "How to Debug a Blackbox Body Match When Probe Logs Do Not Include the Response",
+    "description": "Debug failing Prometheus Blackbox Exporter body regex checks without response bodies in probe logs using debug metrics, wire-identical curl replay, and a Go RE2 tester.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "Synthetic Monitoring",
+      "Debugging",
+      "SRE"
+    ],
+    "post": "2026-12-07-debug-blackbox-body-match-without-response-in-logs"
   }
 ]
