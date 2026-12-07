@@ -839926,5 +839926,18 @@
       "Profiling"
     ],
     "post": "2026-12-07-measure-memory-cost-copy-actions-otel-routing-connector"
+  },
+  {
+    "title": "Generate Static Tenant Routing Tables for the Alpha OTel Routing Connector",
+    "description": "Generate deterministic OpenTelemetry routing connector tables from a tenant inventory, validate merged configs on v0.166.0, and roll out changes safely.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Telemetry Routing",
+      "Multi-Tenancy",
+      "Config Generation"
+    ],
+    "post": "2026-12-07-generate-static-tenant-tables-otel-routing-connector"
   }
 ]
