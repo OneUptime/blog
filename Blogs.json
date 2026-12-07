@@ -840213,5 +840213,19 @@
       "SRE"
     ],
     "post": "2026-12-07-check-tls-cert-expiry-cassandra-ports-blackbox-tcp-probes"
+  },
+  {
+    "title": "How to Restore Blackbox ICMP Socket Permissions After a Linux Upgrade",
+    "description": "Restore Prometheus Blackbox Exporter ICMP socket permissions after Linux upgrades using systemd AmbientCapabilities, ping_group_range, and Kubernetes sysctls.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "Linux",
+      "ICMP",
+      "Synthetic Monitoring",
+      "SRE"
+    ],
+    "post": "2026-12-07-restore-blackbox-icmp-socket-permissions-after-linux-upgrade"
   }
 ]
