@@ -840074,5 +840074,19 @@
       "Probability"
     ],
     "post": "2026-12-07-estimate-chance-log-sampling-misses-rare-error"
+  },
+  {
+    "title": "Validate a Zarf Package Signature Inside an Air-Gapped Network",
+    "description": "Validate Zarf v1.1.0 package signatures and checksums offline after air-gap transfer, avoid if-possible verification gaps, and automate high-side gating.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Zarf",
+      "Air-Gapped",
+      "Kubernetes",
+      "Supply Chain Security",
+      "Cosign",
+      "Security"
+    ],
+    "post": "2026-12-07-validate-zarf-package-signature-air-gapped-network"
   }
 ]

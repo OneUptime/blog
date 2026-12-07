@@ -9566,10 +9566,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://github.com/zarf-dev/zarf/issues/2389) · [Documentation](https://docs.zarf.dev/commands/zarf_package_mirror-resources/).
 
-17. How to Validate a Zarf Package Signature After Transferring It into an Air-Gapped Network
-
-    Research: [Source](https://www.reddit.com/r/kubernetes/comments/1rwy7dw/air_gapped_on_premise_deployments/) · [Documentation](https://docs.zarf.dev/tutorials/5-package-signing-and-verification/).
-
 18. How to Turn a Zarf Skeleton Package into a Deployable Bundle with Downloaded Dependencies
 
     Research: [Source](https://github.com/zarf-dev/zarf/discussions/3983) · [Documentation 1](https://docs.zarf.dev/faq/) · [Documentation 2](https://docs.zarf.dev/ref/examples/composable-packages/).
