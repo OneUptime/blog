@@ -839939,5 +839939,18 @@
       "Config Generation"
     ],
     "post": "2026-12-07-generate-static-tenant-tables-otel-routing-connector"
+  },
+  {
+    "title": "Compare Metric-Name vs Stream-ID Routing in OTel Collector Load Balancing",
+    "description": "Compare routing_key metric vs streamID in OpenTelemetry Collector v0.166.0 alpha metric load balancing across shard skew, gateway CPU, batch splitting, and stateful processors.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Load Balancing",
+      "Metric",
+      "Performance"
+    ],
+    "post": "2026-12-07-compare-metric-name-vs-stream-id-routing-otel-load-balancing"
   }
 ]

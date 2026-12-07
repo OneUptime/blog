@@ -11532,10 +11532,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Telemetry Routing
 
-17. How to Compare Metric-Name and Stream-ID Routing in the OpenTelemetry Collector's Alpha Metric Load Balancing
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49725) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/41550) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/loadbalancingexporter/README.md).
-
 
 ## Log Sampling
 
