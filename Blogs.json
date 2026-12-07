@@ -840185,5 +840185,19 @@
       "SRE"
     ],
     "post": "2026-12-07-find-which-helm-targets-actually-reached-blackbox-exporter"
+  },
+  {
+    "title": "How to Investigate Blackbox HTTP 403s That Change with the Target Hostname",
+    "description": "Track down why Prometheus Blackbox Exporter returns HTTP 403 on one hostname and 200 on another, from IPv6 defaults and SNI drift to redirect auth stripping.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "Synthetic Monitoring",
+      "HTTP",
+      "Debugging",
+      "SRE"
+    ],
+    "post": "2026-12-07-investigate-blackbox-http-403s-changing-with-target-hostname"
   }
 ]
