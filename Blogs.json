@@ -840241,5 +840241,19 @@
       "SRE"
     ],
     "post": "2026-12-07-connect-otel-collector-opamp-extension-unix-domain-socket"
+  },
+  {
+    "title": "How to Check OpAMP Supervisor and Collector Compatibility Before a Fleet Upgrade",
+    "description": "Verify OpenTelemetry OpAMP Supervisor and Collector version, component, template, and handshake compatibility before upgrading a fleet.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OpAMP",
+      "Fleet Management",
+      "Observability",
+      "SRE"
+    ],
+    "post": "2026-12-07-check-opamp-supervisor-collector-compatibility-fleet-upgrade"
   }
 ]
