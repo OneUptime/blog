@@ -10878,10 +10878,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension are alpha components. Verify release-specific support when drafting.
 
-18. How to Detect Orphaned Collector Processes After an OpAMP Supervisor Stops on Windows
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51076) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/specification/README.md).
-
 
 ## Fluent Bit
 
