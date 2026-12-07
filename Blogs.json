@@ -839965,5 +839965,19 @@
       "Observability"
     ],
     "post": "2026-12-07-preserve-telemetry-sdk-attributes-custom-js-otel-resource"
+  },
+  {
+    "title": "Verify Server-Requested Heartbeat Intervals in the OTel OpAMP Extension",
+    "description": "Learn how to verify whether the OpenTelemetry Collector opamp extension honors server-requested heartbeat_interval_seconds over WebSocket and HTTP transports.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpAMP",
+      "OpenTelemetry Collector",
+      "Observability",
+      "Go",
+      "SRE"
+    ],
+    "post": "2026-12-07-verify-server-requested-heartbeat-intervals-opamp-extension"
   }
 ]

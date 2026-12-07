@@ -10922,10 +10922,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension are alpha components. Verify release-specific support when drafting.
 
-14. How to Verify Server-Requested Heartbeat Intervals in the Collector OpAMP Extension
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51427) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/extension/opampextension/README.md).
-
 15. How to Connect the Collector OpAMP Extension Through a Unix Domain Socket
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/50603) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/extension/opampextension/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/releases/).
