@@ -10878,10 +10878,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension are alpha components. Verify release-specific support when drafting.
 
-15. How to Connect the Collector OpAMP Extension Through a Unix Domain Socket
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/50603) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/extension/opampextension/README.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/releases/).
-
 16. How to Check OpAMP Supervisor and Collector Compatibility Before a Fleet Upgrade
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48739) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/README.md).
