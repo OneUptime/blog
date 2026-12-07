@@ -840060,5 +840060,19 @@
       "Observability"
     ],
     "post": "2026-12-07-name-team-ownership-resource-attributes-otel-semconv"
+  },
+  {
+    "title": "Estimate the Chance Log Sampling Misses Every Occurrence of a Rare Error",
+    "description": "Calculate the exact probability that log sampling misses every occurrence of a rare error across independent events, Poisson windows, and hashed keys, then fix it with stratified OTel routing.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Logging",
+      "Log Sampling",
+      "OpenTelemetry",
+      "Observability",
+      "SRE",
+      "Probability"
+    ],
+    "post": "2026-12-07-estimate-chance-log-sampling-misses-rare-error"
   }
 ]

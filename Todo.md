@@ -11527,10 +11527,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Source 2](https://www.reddit.com/r/ExperiencedDevs/comments/1fkuhq5) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md).
 
-19. How to Estimate the Chance That Log Sampling Misses Every Occurrence of a Rare Error
-
-    Research: [Source 1](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Source 2](https://www.reddit.com/r/devops/comments/udgohy) · [Documentation](https://opentelemetry.io/docs/concepts/sampling/).
-
 
 ## Liveness Probes
 
