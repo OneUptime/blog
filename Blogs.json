@@ -840143,5 +840143,19 @@
       "SRE"
     ],
     "post": "2026-12-07-split-vector-log-stream-experiments-without-losing-remainder"
+  },
+  {
+    "title": "Test Vector Log Sampling Counts Across Bursts, Not Just Event Content",
+    "description": "Test Vector log sampling counts across realistic input bursts in CI instead of relying on content-only vector test checks that miss rate, exclude, group_by, and key_field bugs.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Vector",
+      "Log Sampling",
+      "Logging",
+      "Testing",
+      "Observability",
+      "SRE"
+    ],
+    "post": "2026-12-07-test-vector-log-sampling-counts-across-input-bursts"
   }
 ]
