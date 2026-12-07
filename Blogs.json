@@ -840046,5 +840046,19 @@
       "Observability"
     ],
     "post": "2026-12-07-make-js-otel-resource-detector-merge-order-deterministic"
+  },
+  {
+    "title": "Name Team Ownership Resource Attributes Without OTel Semconv Collisions",
+    "description": "Learn how to namespace custom team ownership OpenTelemetry Resource Attributes without colliding with official Semantic Conventions, and enforce them in CI.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Semantic Conventions",
+      "Resource Attributes",
+      "OpenTelemetry Collector",
+      "Kubernetes",
+      "Observability"
+    ],
+    "post": "2026-12-07-name-team-ownership-resource-attributes-otel-semconv"
   }
 ]

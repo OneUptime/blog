@@ -9582,10 +9582,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
 ## Resource Attributes
 
-9. How to Name Team Ownership Resource Attributes Without Colliding with OpenTelemetry Semantic Conventions
-
-    Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1fubpcp) · [Documentation](https://opentelemetry.io/docs/specs/otel/common/attribute-naming/).
-
 ## Span Links
 
 1. How to Evaluate Link-Aware Sampling for .NET Producer and Consumer Traces
