@@ -839952,5 +839952,18 @@
       "Performance"
     ],
     "post": "2026-12-07-compare-metric-name-vs-stream-id-routing-otel-load-balancing"
+  },
+  {
+    "title": "Preserve telemetry.sdk Attributes in Custom JavaScript OTel Resources",
+    "description": "Keep telemetry.sdk.name, language, and version intact when supplying a custom Resource in OpenTelemetry JS 2.x and 3.x without clobbering service.name.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "Observability"
+    ],
+    "post": "2026-12-07-preserve-telemetry-sdk-attributes-custom-js-otel-resource"
   }
 ]
