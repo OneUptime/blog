@@ -840020,5 +840020,18 @@
       "Observability"
     ],
     "post": "2026-12-07-carry-otel-resource-attributes-into-declarative-config"
+  },
+  {
+    "title": "Preserve OTel Service Identity Alongside Prometheus job and instance",
+    "description": "Keep service.name, service.namespace, and service.instance.id alongside Prometheus job and instance across OTLP ingest, remote write, and scraping.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Prometheus",
+      "PromQL",
+      "OpenTelemetry Collector",
+      "Observability"
+    ],
+    "post": "2026-12-07-preserve-otel-service-identity-alongside-prometheus-job-instance"
   }
 ]
