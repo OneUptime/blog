@@ -11503,10 +11503,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Log Sampling
 
-12. How to Split a Vector Log Stream for Pipeline Experiments Without Losing the Unsampled Remainder
-
-    Research: [Source](https://github.com/vectordotdev/vector/issues/16432) · [Documentation 1](https://vector.dev/docs/reference/configuration/transforms/sample/) · [Documentation 2](https://vector.dev/docs/reference/configuration/transforms/route/) · [Documentation 3](https://vector.dev/docs/reference/vrl/functions/).
-
 13. How to Test Vector Log Sampling Counts Across Input Bursts Instead of Checking Only Event Content
 
     Research: [Source](https://github.com/vectordotdev/vector/issues/20278) · [Documentation 1](https://vector.dev/docs/reference/configuration/unit-tests/) · [Documentation 2](https://vector.dev/docs/reference/configuration/transforms/sample/).

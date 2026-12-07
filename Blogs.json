@@ -840129,5 +840129,19 @@
       "SRE"
     ],
     "post": "2026-12-07-record-vector-sampling-rates-in-events-downstream-counts"
+  },
+  {
+    "title": "Split a Vector Log Stream for Experiments Without Losing the Remainder",
+    "description": "Split a Vector log stream across experimental and baseline pipelines with remap, exclusive_route, and _unmatched so zero events are lost or duplicated.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Vector",
+      "Log Sampling",
+      "Logging",
+      "Observability",
+      "OpenTelemetry",
+      "SRE"
+    ],
+    "post": "2026-12-07-split-vector-log-stream-experiments-without-losing-remainder"
   }
 ]
