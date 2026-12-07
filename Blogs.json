@@ -840283,5 +840283,19 @@
       "SRE"
     ],
     "post": "2026-12-07-check-if-opamp-effective-config-reports-omit-named-files"
+  },
+  {
+    "title": "How to Verify TLS Settings for Collector Self-Telemetry Offered Through OpAMP",
+    "description": "Audit OpAMP-offered Collector self-telemetry TLS settings, catch silent TLS drops in opampsupervisor v0.166.0, and verify mTLS and TLS 1.3 end-to-end.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OpAMP",
+      "TLS",
+      "Security",
+      "Observability"
+    ],
+    "post": "2026-12-07-verify-tls-settings-collector-self-telemetry-offered-opamp"
   }
 ]
