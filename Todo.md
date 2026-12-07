@@ -10882,10 +10882,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51076) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/specification/README.md).
 
-19. How to Check Whether OpAMP Effective Configuration Reports Omit Named Config Files
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49902) · [Documentation](https://github.com/open-telemetry/opamp-spec/blob/main/specification.md).
-
 20. How to Verify TLS Settings for Collector Self-Telemetry Offered Through OpAMP
 
     Research: [Source](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/50767) · [Documentation 1](https://github.com/open-telemetry/opamp-spec/blob/main/specification.md) · [Documentation 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.166.0/cmd/opampsupervisor/specification/README.md).

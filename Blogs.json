@@ -840269,5 +840269,19 @@
       "Observability"
     ],
     "post": "2026-12-07-capture-bounded-collector-crash-logs-opamp-failure-reports"
+  },
+  {
+    "title": "Check If OpAMP Effective Config Reports Omit Named Config Files",
+    "description": "Detect when OpAMP Supervisor or Collector effective_config reports drop named files like raw, verify multi-file merges, and ship audit alerts to OneUptime.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OpAMP",
+      "Configuration",
+      "Observability",
+      "SRE"
+    ],
+    "post": "2026-12-07-check-if-opamp-effective-config-reports-omit-named-files"
   }
 ]
