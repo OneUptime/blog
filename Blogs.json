@@ -839979,5 +839979,19 @@
       "SRE"
     ],
     "post": "2026-12-07-verify-server-requested-heartbeat-intervals-opamp-extension"
+  },
+  {
+    "title": "Detect Compounded Log Loss Across App Loggers and OTel Collector Sampling",
+    "description": "Detect and fix silent double sampling when zerolog or zap app loggers and the OpenTelemetry Collector probabilistic_sampler drop the same log stream.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Logging",
+      "Sampling",
+      "Go",
+      "Observability"
+    ],
+    "post": "2026-12-07-detect-compounded-log-loss-app-logger-otel-collector-sampling"
   }
 ]

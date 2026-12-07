@@ -11547,10 +11547,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source 1](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Source 2](https://www.reddit.com/r/devops/comments/udgohy) · [Documentation](https://opentelemetry.io/docs/concepts/sampling/).
 
-20. How to Detect Compounded Log Loss When Both the Application Logger and OpenTelemetry Collector Sample Events
-
-    Research: [Source 1](https://www.reddit.com/r/ExperiencedDevs/comments/12c3f52) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/discussions/45857) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/probabilisticsamplerprocessor/README.md) · [Documentation 2](https://github.com/rs/zerolog/blob/master/README.md).
-
 
 ## Liveness Probes
 
