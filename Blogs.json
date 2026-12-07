@@ -840255,5 +840255,19 @@
       "SRE"
     ],
     "post": "2026-12-07-check-opamp-supervisor-collector-compatibility-fleet-upgrade"
+  },
+  {
+    "title": "How to Capture Bounded Collector Crash Logs in OpAMP Failure Reports",
+    "description": "Configure OpenTelemetry OpAMP Supervisor collector_crash_log_snippet_kib to capture bounded crash tails, redact secrets, and ship failure logs to OneUptime.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "OpAMP",
+      "Logging",
+      "Debugging",
+      "Observability"
+    ],
+    "post": "2026-12-07-capture-bounded-collector-crash-logs-opamp-failure-reports"
   }
 ]
