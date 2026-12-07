@@ -9586,10 +9586,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/OpenTelemetry/comments/1fubpcp) · [Documentation](https://opentelemetry.io/docs/specs/otel/common/attribute-naming/).
 
-15. How to Make JavaScript Resource Detector Merge Order Deterministic After an SDK Upgrade
-
-    Research: [Source](https://github.com/open-telemetry/opentelemetry-js/issues/1533) · [Documentation](https://github.com/open-telemetry/opentelemetry-js/blob/main/doc/upgrade-to-2.x.md).
-
 ## Span Links
 
 1. How to Evaluate Link-Aware Sampling for .NET Producer and Consumer Traces

@@ -840033,5 +840033,18 @@
       "Observability"
     ],
     "post": "2026-12-07-preserve-otel-service-identity-alongside-prometheus-job-instance"
+  },
+  {
+    "title": "Make JavaScript OTel Resource Detector Merge Order Deterministic",
+    "description": "Pin OpenTelemetry JavaScript resource detector precedence, bound async IMDS timeouts, and stop SDK upgrades from flipping host.name or service.name.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "JavaScript",
+      "Node.js",
+      "TypeScript",
+      "Observability"
+    ],
+    "post": "2026-12-07-make-js-otel-resource-detector-merge-order-deterministic"
   }
 ]
