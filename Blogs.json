@@ -840006,5 +840006,19 @@
       "SRE"
     ],
     "post": "2026-12-07-stop-daemonset-rollout-advancing-before-agent-warms-up"
+  },
+  {
+    "title": "Carry OTEL_RESOURCE_ATTRIBUTES Into OTel Declarative Config Explicitly",
+    "description": "Preserve Kubernetes and CI resource attributes when switching to OpenTelemetry declarative YAML using resource.attributes_list, precedence rules, and Go otelconf checks.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "Resource Attributes",
+      "Configuration",
+      "Kubernetes",
+      "Go",
+      "Observability"
+    ],
+    "post": "2026-12-07-carry-otel-resource-attributes-into-declarative-config"
   }
 ]
