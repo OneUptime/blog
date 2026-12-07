@@ -840101,5 +840101,19 @@
       "SRE"
     ],
     "post": "2026-12-07-debug-blackbox-body-match-without-response-in-logs"
+  },
+  {
+    "title": "Compare Retained Log Cohorts Before Changing the OTel Sampler Hash Seed",
+    "description": "Audit retained log cohorts, whale-tenant volume swings, FNV-1a bucket clustering, and trace-log correlation breaks before changing hash_seed in the alpha OTel probabilistic_sampler.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Log Sampling",
+      "Logging",
+      "Observability",
+      "SRE"
+    ],
+    "post": "2026-12-07-compare-retained-log-cohorts-before-changing-otel-hash-seed"
   }
 ]
