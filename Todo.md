@@ -9480,10 +9480,6 @@ Research: [OneUptime air-gapped alerting](https://oneuptime.com/enterprise/air-g
 
     Research: [Source](https://www.reddit.com/r/PrometheusMonitoring/comments/1k9b6tk) · [Documentation 1](https://github.com/prometheus/blackbox_exporter/blob/master/prober/icmp.go) · [Documentation 2](https://github.com/prometheus/blackbox_exporter).
 
-15. How to Let an HTTP Proxy Resolve Blackbox Probe Targets in a Restricted Network
-
-    Research: [Source](https://github.com/prometheus/blackbox_exporter/issues/1158) · [Documentation](https://github.com/prometheus/blackbox_exporter/blob/master/CONFIGURATION.md).
-
 16. How to Find Which Helm-Configured Targets Actually Reached Blackbox Exporter
 
     Research: [Source](https://stackoverflow.com/questions/67186881/how-to-find-the-targets-that-a-helm-configured-prometheus-blackbox-exporter-cont) · [Documentation 1](https://github.com/prometheus/blackbox_exporter) · [Documentation 2](https://github.com/prometheus-community/helm-charts/tree/main/charts/prometheus-blackbox-exporter).

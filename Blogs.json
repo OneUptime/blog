@@ -840157,5 +840157,19 @@
       "SRE"
     ],
     "post": "2026-12-07-test-vector-log-sampling-counts-across-input-bursts"
+  },
+  {
+    "title": "How to Let an HTTP Proxy Resolve Blackbox Probe Targets in a Restricted Network",
+    "description": "Configure Blackbox Exporter with skip_resolve_phase_with_proxy so egress proxies resolve target hostnames in restricted networks without local DNS failures.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Prometheus",
+      "Blackbox Exporter",
+      "Synthetic Monitoring",
+      "Networking",
+      "Kubernetes",
+      "SRE"
+    ],
+    "post": "2026-12-07-let-http-proxy-resolve-blackbox-probe-targets-restricted-network"
   }
 ]
