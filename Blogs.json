@@ -839993,5 +839993,18 @@
       "Observability"
     ],
     "post": "2026-12-07-detect-compounded-log-loss-app-logger-otel-collector-sampling"
+  },
+  {
+    "title": "Stop a DaemonSet Rollout From Advancing Before Its Agent Finishes Warming Up",
+    "description": "Gate Kubernetes DaemonSet rolling updates with startup probes, readiness probes, minReadySeconds, and integer maxUnavailable so a broken agent halts on node one.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "Kubernetes",
+      "DaemonSet",
+      "OpenTelemetry",
+      "Prometheus",
+      "SRE"
+    ],
+    "post": "2026-12-07-stop-daemonset-rollout-advancing-before-agent-warms-up"
   }
 ]

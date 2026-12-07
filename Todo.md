@@ -11605,10 +11605,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
     Research: [Source](https://stackoverflow.com/questions/78520845/kubernetes-daemonset-pods-getting-restarted-for-no-clear-reason) · [Documentation 1](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) · [Documentation 2](https://kubernetes.io/docs/tasks/manage-daemon/rollback-daemon-set/).
 
-19. How to Stop a DaemonSet Rollout from Advancing Before Its Agent Has Finished Warming Up
-
-    Research: [Source](https://stackoverflow.com/questions/67281173/why-k8s-rolling-update-didnt-stop-update-when-crashloopbackoff-pods-more-than-m) · [Documentation](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/).
-
 20. How to Diagnose DaemonSet Surge Rollouts Stuck After Removing a Toleration
 
     Research: [Source](https://github.com/kubernetes/kubernetes/issues/118823) · [Documentation 1](https://kubernetes.io/docs/tasks/manage-daemon/update-daemon-set/) · [Documentation 2](https://github.com/kubernetes/kubernetes/blob/master/pkg/apis/apps/types.go).
