@@ -839913,5 +839913,18 @@
       "Configuration"
     ],
     "post": "2026-12-06-route-helm-overrides-to-correct-aliased-subchart"
+  },
+  {
+    "title": "Measure the Memory Cost of Copy Actions in the Alpha OTel Routing Connector",
+    "description": "Benchmark and profile action copy vs move in the alpha OTel routing connector v0.166.0 using Go pdata benchmarks, pprof diffs, and Collector memory metrics.",
+    "authorGitHubUsername": "nawazdhandala",
+    "tags": [
+      "OpenTelemetry",
+      "OpenTelemetry Collector",
+      "Telemetry Routing",
+      "Memory",
+      "Profiling"
+    ],
+    "post": "2026-12-07-measure-memory-cost-copy-actions-otel-routing-connector"
   }
 ]

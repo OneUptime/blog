@@ -11532,10 +11532,6 @@ Research scope: The OpenTelemetry OpAMP Supervisor and Collector OpAMP extension
 
 ## Telemetry Routing
 
-14. How to Measure the Memory Cost of Copy Actions in the Alpha OpenTelemetry Routing Connector
-
-    Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/28900) · [Source 2](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45061) · [Documentation](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md).
-
 15. How to Generate Static Tables for Changing Tenant Inventories in the Alpha OpenTelemetry Routing Connector
 
     Research: [Source 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/36809) · [Source 2](https://www.reddit.com/r/OpenTelemetry/comments/1pk0il9/leveraging_multitenancy_for_tracing/) · [Source 3](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48895) · [Documentation 1](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/routingconnector/README.md) · [Documentation 2](https://opentelemetry.io/docs/collector/configuration/).
