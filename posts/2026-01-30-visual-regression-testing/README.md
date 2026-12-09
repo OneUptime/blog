@@ -171,6 +171,35 @@ test.describe('Homepage Visual Tests', () => {
 });
 ```
 
+### Comparing Screenshots Captured Outside the Test Runner
+
+Sometimes a separate capture job owns the browser and the CI job receives only PNG artifacts. For an externally managed Chromium instance, Playwright's [CDP connection API](https://playwright.dev/docs/api/class-browsertype#browser-type-connect-over-cdp) attaches to the existing browser rather than launching one; the [Cloudbrowser connection documentation](https://cloudbrowser.tv/docs/connections) is one example of obtaining a provider-specific browser endpoint. Keep authenticated endpoints in secrets and never in image artifacts.
+
+Use a capture-only test project to compare the PNG buffer with a named snapshot. Unlike `toHaveScreenshot`, this assertion does not take new screenshots or wait for two stable frames. The capture job must establish readiness (for example, fonts loaded, animations disabled, and the intended component visible).
+
+```typescript
+// tests/external.spec.ts
+import { readFileSync } from 'node:fs';
+import { test, expect } from '@playwright/test';
+
+test('compare an externally captured PNG', () => {
+  const png = readFileSync(process.env.CAPTURE_PATH || 'current.png');
+  expect(png).toMatchSnapshot('card.png', {
+    threshold: 0,
+    maxDiffPixels: 0,
+  });
+});
+```
+
+Run the first command only for an approved reference capture; run the second for each candidate.
+
+```bash
+CAPTURE_PATH=baseline.png npx playwright test external.spec.ts --update-snapshots
+CAPTURE_PATH=current.png npx playwright test external.spec.ts
+```
+
+A mismatch produces expected, actual and diff images without launching a browser in the comparison job. Start with a strict threshold for a deterministic fixture, then tune it for the application's needs. Store separate baseline paths for different capture environments: the comparison runner's OS or project name alone does not identify the remote renderer.
+
 ### Handling Dynamic Content
 
 Real applications have dynamic content that changes between test runs. Mask or freeze these elements to prevent false positives.
