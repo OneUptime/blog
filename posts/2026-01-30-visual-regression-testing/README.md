@@ -175,7 +175,7 @@ test.describe('Homepage Visual Tests', () => {
 
 Sometimes a separate capture job owns the browser and the CI job receives only PNG artifacts. For an externally managed Chromium instance, Playwright's [CDP connection API](https://playwright.dev/docs/api/class-browsertype#browser-type-connect-over-cdp) attaches to the existing browser rather than launching one; the [Cloudbrowser connection documentation](https://cloudbrowser.tv/docs/connections) is one example of obtaining a provider-specific browser endpoint. Keep authenticated endpoints in secrets and never in image artifacts.
 
-Use a capture-only test project to compare the PNG buffer with a named snapshot. Unlike `toHaveScreenshot`, this assertion does not take new screenshots or wait for two stable frames. The capture job must establish readiness (for example, fonts loaded, animations disabled, and the intended component visible).
+Use a comparison-only test project to compare the PNG buffer with a named snapshot. Unlike `toHaveScreenshot`, this assertion does not take new screenshots or wait for two stable frames. The capture job must establish readiness (for example, fonts loaded, animations disabled, and the intended component visible).
 
 ```typescript
 // tests/external.spec.ts
