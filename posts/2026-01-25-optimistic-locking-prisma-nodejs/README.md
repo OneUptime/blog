@@ -33,18 +33,25 @@ sequenceDiagram
 
 ## Setting Up the Prisma Schema
 
+The examples in this guide use Prisma ORM 7 with PostgreSQL. Install Prisma and the PostgreSQL driver adapter:
+
+```bash
+npm install prisma@7 --save-dev
+npm install @prisma/client@7 @prisma/adapter-pg@7 pg dotenv
+```
+
 First, add a version field to your models that need optimistic locking.
 
 ```prisma
 // prisma/schema.prisma
 
 generator client {
-  provider = "prisma-client-js"
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
 }
 
 datasource db {
   provider = "postgresql"
-  url      = env("DATABASE_URL")
 }
 
 model Product {
@@ -93,10 +100,34 @@ enum OrderStatus {
 }
 ```
 
+In Prisma ORM 7, put the database connection URL in `prisma.config.ts` instead of the schema file:
+
+```typescript
+// prisma.config.ts
+import 'dotenv/config';
+import { defineConfig, env } from 'prisma/config';
+
+export default defineConfig({
+  schema: 'prisma/schema.prisma',
+  migrations: {
+    path: 'prisma/migrations',
+  },
+  datasource: {
+    url: env('DATABASE_URL'),
+  },
+});
+```
+
 Run the migration to apply the schema changes:
 
 ```bash
 npx prisma migrate dev --name add_version_fields
+```
+
+In Prisma ORM 7, `migrate dev` no longer generates Prisma Client, so generate it after the migration:
+
+```bash
+npx prisma generate
 ```
 
 ## Creating the Optimistic Lock Service
@@ -106,7 +137,7 @@ Now let us build a reusable service for optimistic locking operations.
 ```typescript
 // src/services/OptimisticLockService.ts
 
-import { PrismaClient, Prisma } from '@prisma/client';
+import { PrismaClient, Prisma } from '../generated/prisma/client';
 
 // Custom error for optimistic locking conflicts
 export class OptimisticLockError extends Error {
@@ -273,7 +304,7 @@ Let us create a repository that uses Prisma's atomic updates with proper typing.
 ```typescript
 // src/repositories/ProductRepository.ts
 
-import { PrismaClient, Product, Prisma } from '@prisma/client';
+import { PrismaClient, Product, Prisma } from '../generated/prisma/client';
 import { OptimisticLockError } from '../services/OptimisticLockService';
 
 // Input type for product updates
@@ -382,7 +413,7 @@ Here is a practical example that shows optimistic locking in an order processing
 ```typescript
 // src/services/OrderService.ts
 
-import { PrismaClient, Order, OrderStatus, Prisma } from '@prisma/client';
+import { PrismaClient, Order, OrderStatus, Prisma } from '../generated/prisma/client';
 import { ProductRepository } from '../repositories/ProductRepository';
 import { OptimisticLockError } from '../services/OptimisticLockService';
 
@@ -567,13 +598,18 @@ Here is how to handle optimistic locking errors in an Express API.
 ```typescript
 // src/api/routes/orders.ts
 
+import 'dotenv/config';
 import { Router, Request, Response, NextFunction } from 'express';
+import { PrismaPg } from '@prisma/adapter-pg';
 import { OrderService } from '../../services/OrderService';
 import { OptimisticLockError } from '../../services/OptimisticLockService';
-import { PrismaClient } from '@prisma/client';
+import { PrismaClient } from '../../generated/prisma/client';
 
 const router = Router();
-const prisma = new PrismaClient();
+const adapter = new PrismaPg({
+  connectionString: process.env.DATABASE_URL,
+});
+const prisma = new PrismaClient({ adapter });
 const orderService = new OrderService(prisma);
 
 // Error handler middleware for optimistic lock errors
