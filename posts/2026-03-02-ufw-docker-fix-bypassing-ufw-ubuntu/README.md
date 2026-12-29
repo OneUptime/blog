@@ -47,34 +47,60 @@ sudo iptables -t nat -L PREROUTING -n
 
 Docker intentionally leaves the `DOCKER-USER` chain empty for sysadmin-defined rules. Rules here apply before Docker's own rules and are respected even when Docker updates its rules.
 
+First, find your server's external network interface (for example, `eth0`, `ens3`, or `enp0s3`) so that your `DROP` rule only applies to external inbound traffic. Because `DOCKER-USER` evaluates all forwarded traffic—including outbound traffic originating from containers on Docker's bridge networks (`172.17.0.0/16`, etc.)—omitting `-i <interface>` will cut off container outbound internet access.
+
 ```bash
-# Block all external access to Docker ports by default
-# DOCKER-USER runs before DOCKER chain
-sudo iptables -I DOCKER-USER -j DROP
+# Find your external network interface name
+ip route show default
 
-# Allow specific IPs to reach Docker containers
-sudo iptables -I DOCKER-USER -s 192.168.1.0/24 -j ACCEPT  # allow local network
-sudo iptables -I DOCKER-USER -s 10.0.0.0/8 -j ACCEPT       # allow internal network
+# Replace eth0 below with your actual external interface name.
+# Block all external access to Docker ports by default.
+# DOCKER-USER runs before the DOCKER chain.
+sudo iptables -I DOCKER-USER -i eth0 -j DROP
 
-# Allow established connections (responses to outbound requests)
-sudo iptables -I DOCKER-USER -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+# Allow specific subnets to reach Docker containers
+sudo iptables -I DOCKER-USER -i eth0 -s 192.168.1.0/24 -j RETURN  # allow local network
+sudo iptables -I DOCKER-USER -i eth0 -s 10.0.0.0/8 -j RETURN       # allow internal network
+
+# Allow established connections (responses to outbound container requests)
+sudo iptables -I DOCKER-USER -i eth0 -m conntrack --ctstate ESTABLISHED,RELATED -j RETURN
 
 # View the result
 sudo iptables -L DOCKER-USER -n -v
 ```
 
-Make these rules persistent:
+> Using `-j RETURN` hands matching packets back to Docker's `FORWARD` / `DOCKER` chains so only published ports are accepted, while non-`eth0` traffic (such as container outbound connections) falls through to Docker's trailing `RETURN` rule.
+
+### Making DOCKER-USER Rules Persistent with UFW
+
+Do **not** install `iptables-persistent` to save these rules when using UFW: on Ubuntu (including 24.04), `ufw` conflicts with `iptables-persistent` / `netfilter-persistent`, so `apt install iptables-persistent` will remove `ufw`.
+
+Instead, persist your `DOCKER-USER` rules directly inside UFW's `/etc/ufw/after.rules` file:
 
 ```bash
-# Install iptables-persistent
-sudo apt install -y iptables-persistent
+sudo nano /etc/ufw/after.rules
+```
 
-# Save current rules
-sudo netfilter-persistent save
+Append the following block to the very end of `/etc/ufw/after.rules` (after the existing `COMMIT` line, replacing `eth0` with your external interface):
 
-# Rules saved to:
-# /etc/iptables/rules.v4
-# /etc/iptables/rules.v6
+```text
+# BEGIN DOCKER-USER RULES
+*filter
+:DOCKER-USER - [0:0]
+-A DOCKER-USER -i eth0 -m conntrack --ctstate ESTABLISHED,RELATED -j RETURN
+-A DOCKER-USER -i eth0 -s 192.168.1.0/24 -j RETURN
+-A DOCKER-USER -i eth0 -s 10.0.0.0/8 -j RETURN
+-A DOCKER-USER -i eth0 -j DROP
+-A DOCKER-USER -j RETURN
+COMMIT
+# END DOCKER-USER RULES
+```
+
+Reload UFW so the rules load cleanly from `/etc/ufw/after.rules` and survive reboots (if you expose containers over IPv6, add the corresponding block to `/etc/ufw/after6.rules`):
+
+```bash
+sudo ufw reload
+sudo iptables -L DOCKER-USER -n -v
 ```
 
 ## Solution 2: Disable Docker iptables Management
@@ -252,15 +278,15 @@ The cleanest production setup combines multiple layers:
 4. DOCKER-USER rules as an additional layer for specific access control
 
 ```bash
-# Example: add to DOCKER-USER to restrict access by default
+# Example: add to DOCKER-USER to restrict external access by default
+# (replace eth0 with your external interface name)
 sudo iptables -I DOCKER-USER -i eth0 -j DROP
-sudo iptables -I DOCKER-USER -i eth0 -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
-# Add specific allows as needed:
-sudo iptables -I DOCKER-USER -i eth0 -p tcp --dport 80 -j ACCEPT
-sudo iptables -I DOCKER-USER -i eth0 -p tcp --dport 443 -j ACCEPT
-
-# Save rules
-sudo netfilter-persistent save
+sudo iptables -I DOCKER-USER -i eth0 -m conntrack --ctstate ESTABLISHED,RELATED -j RETURN
+# Add specific allows as needed (ports match post-DNAT container ports):
+sudo iptables -I DOCKER-USER -i eth0 -p tcp --dport 80 -j RETURN
+sudo iptables -I DOCKER-USER -i eth0 -p tcp --dport 443 -j RETURN
 ```
+
+To make these rules survive reboots without removing UFW, place them in `/etc/ufw/after.rules` (using the `*filter` / `:DOCKER-USER` block shown in Solution 1) and run `sudo ufw reload`.
 
 This layered approach provides multiple independent barriers against accidentally exposing container services. Use [OneUptime](https://oneuptime.com) to monitor your exposed ports and get alerts when unexpected services become accessible.
