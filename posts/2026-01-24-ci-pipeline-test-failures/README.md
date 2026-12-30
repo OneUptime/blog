@@ -504,11 +504,15 @@ For complex issues, you can SSH into the runner to investigate.
 
 ```yaml
 # Add this step to debug failures
-- name: Setup tmate session
+- name: Setup upterm session
   if: failure()
-  uses: mxschmitt/action-tmate@v3
+  uses: owenthereal/action-upterm@v2
   timeout-minutes: 15
 ```
+
+Older guides use `mxschmitt/action-tmate` here, but tmate's public servers [were shut down in July 2025](https://github.com/tmate-io/tmate/issues/336), so it now needs a tmate server you run yourself.
+
+Some CI providers have SSH access built in, so there is no step to add. On Depot CI, for example, [`depot ci ssh`](https://depot.dev/docs/ci/how-to-guides/debug-with-ssh) connects you to a job while it is running.
 
 ### Artifact Collection
 

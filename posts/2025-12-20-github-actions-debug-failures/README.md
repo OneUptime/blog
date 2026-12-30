@@ -125,9 +125,9 @@ Upload screenshots on E2E failure:
 For complex issues, SSH into the runner:
 
 ```yaml
-      - name: Setup tmate session
+      - name: Setup upterm session
         if: failure()
-        uses: mxschmitt/action-tmate@v3
+        uses: owenthereal/action-upterm@v2
         timeout-minutes: 15
 ```
 
@@ -136,11 +136,13 @@ This pauses the workflow and provides SSH access. Connect with the displayed com
 For security, limit who can connect:
 
 ```yaml
-      - uses: mxschmitt/action-tmate@v3
+      - uses: owenthereal/action-upterm@v2
         if: failure()
         with:
           limit-access-to-actor: true
 ```
+
+If your workflows still use `mxschmitt/action-tmate`, note that tmate's public servers [were shut down in July 2025](https://github.com/tmate-io/tmate/issues/336). That action now only works if you point it at a tmate server you run yourself.
 
 ## Common Failure Patterns
 
