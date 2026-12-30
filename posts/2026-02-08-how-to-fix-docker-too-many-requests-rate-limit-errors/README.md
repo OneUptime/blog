@@ -159,6 +159,8 @@ sudo systemctl restart docker
 
 Now Docker checks the local mirror first. If the image is cached, it serves from local storage. If not, the mirror pulls from Docker Hub, caches it, and serves it to the client.
 
+If you would rather not run a mirror yourself, some hosted registries offer the same thing, including [Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/pull-through-cache.html) and [Depot Registry](https://depot.dev/docs/registry/pull-through-cache).
+
 For Kubernetes clusters, run the mirror as a DaemonSet or a dedicated service:
 
 ```yaml
@@ -274,19 +276,14 @@ CI pipelines are the biggest rate limit offenders because they pull images frequ
 
 ```yaml
 # GitHub Actions - cache Docker layers
-- name: Cache Docker layers
-  uses: actions/cache@v4
-  with:
-    path: /tmp/.buildx-cache
-    key: ${{ runner.os }}-buildx-${{ github.sha }}
-    restore-keys: |
-      ${{ runner.os }}-buildx-
+- name: Set up Docker Buildx
+  uses: docker/setup-buildx-action@v4
 
 - name: Build with cache
   uses: docker/build-push-action@v7
   with:
-    cache-from: type=local,src=/tmp/.buildx-cache
-    cache-to: type=local,dest=/tmp/.buildx-cache-new,mode=max
+    cache-from: type=gha
+    cache-to: type=gha,mode=max
 ```
 
 **Use pre-built base images** instead of pulling public images in every build:
